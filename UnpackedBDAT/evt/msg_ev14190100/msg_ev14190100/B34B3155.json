@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<9DD0E146>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm having a real hard time trusting you right now."
+      "<DBAF43F0>": "I'm seriously suspicious of you right now."
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<EDC6A571>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So start talking."
+      "<DBAF43F0>": "So talk."
     },
     {
       "$id": 4,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<F944D6C1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If you're a piece of Alpha, you must have seen it."
+      "<DBAF43F0>": "If you're part of Alpha, then you saw it, right?"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<3384D8F4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You know what went down, don't you?"
+      "<DBAF43F0>": "You know, don't you?"
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<624E2F6B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because it is something you need to hear from N himself."
+      "<DBAF43F0>": "Because it is something you should hear\nfrom N himself."
     },
     {
       "$id": 11,
@@ -84,19 +84,19 @@
       "$id": 12,
       "<8C7DD24D>": "<BB99C6F1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And then, you will have to decide."
+      "<DBAF43F0>": "And then you must decide."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<2471F2A2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What you are going to do."
+      "<DBAF43F0>": "What you should do."
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<30C8F2D1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And who you are going to save."
+      "<DBAF43F0>": "Who you should save."
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<2EB6562D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The path to Na'el begins with that answer."
+      "<DBAF43F0>": "Na'el lies beyond that answer."
     },
     {
       "$id": 17,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<EF4CCAB7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is it for real?"
+      "<DBAF43F0>": "Is it your real name?"
     },
     {
       "$id": 22,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<519CD6E8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In this world, it is a name only Alpha and I can claim."
+      "<DBAF43F0>": "In this world, it is a name only Alpha and I\ncan bear."
     }
   ]
 }

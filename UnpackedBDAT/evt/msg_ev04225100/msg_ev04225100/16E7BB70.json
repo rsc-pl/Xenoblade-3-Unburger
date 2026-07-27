@@ -36,13 +36,13 @@
       "$id": 4,
       "<8C7DD24D>": "<5B18CDEA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You deserted and came here... Is Ethel going to be alright?"
+      "<DBAF43F0>": "You deserted and came here... will Ethel be alright?"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<C26CCEC5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nah. They won't think anything\nof a single grunt disappearing."
+      "<DBAF43F0>": "Nah. They won't care if a single\ngrunt disappears."
     },
     {
       "$id": 6,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<A278A1F2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Well, anyway, it's nothing you lot need to worry about."
+      "<DBAF43F0>": "Anyway, it's nothing you lot need to worry about."
     },
     {
       "$id": 13,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<22861C39>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why does the Commander have to\nbe the one to take you guys on?"
+      "<DBAF43F0>": "Why does the Commander have to\nbe the one to fight you?"
     },
     {
       "$id": 18,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<B8E92FEC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There's just too much here that doesn't add up."
+      "<DBAF43F0>": "There's too much here that doesn't add up."
     },
     {
       "$id": 20,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<C0D85AD8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Got it? You lot need to hurry and get out of this area."
+      "<DBAF43F0>": "Got it? You lot need to hurry out of this area."
     },
     {
       "$id": 22,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<2204BCDF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Now that we've heard everything, that's impossible."
+      "<DBAF43F0>": "Now that we've heard all that, we can't."
     },
     {
       "$id": 25,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<289D09CF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "even if we manage to achieve our goal... what value\nis there in a life that's built on top of sacrifice?"
+      "<DBAF43F0>": "even if we manage to achieve our goal... what value\nis there in a life built on sacrifice?"
     },
     {
       "$id": 31,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<792B71E4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Bolearis. Could you send us the plans for the Castle?"
+      "<DBAF43F0>": "Bolearis. Could you send us the Castle blueprints?"
     },
     {
       "$id": 37,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<49A00CD2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "When you get right down to it, we were the ones\nwho destroyed Colony 4's Fire Clock of Life."
+      "<DBAF43F0>": "When you get right down to it, we are the ones\nwho destroyed Colony 4's Fire Clock of Life."
     },
     {
       "$id": 39,
@@ -252,7 +252,7 @@
       "$id": 40,
       "<8C7DD24D>": "<2CF4363D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Regardless, a part of the responsibility\nfor the current situation lies with us."
+      "<DBAF43F0>": "Either way, we bear part of the responsibility\nfor the current situation."
     },
     {
       "$id": 41,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<2D34767A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You all helped me. This is something of an obligation."
+      "<DBAF43F0>": "You all helped me. Think of it as repaying a debt."
     },
     {
       "$id": 47,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<2A561CC1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku is worried about you friends going\nalone, so Riku will go with you, mo."
+      "<DBAF43F0>": "Riku is worried about you friends going\nalone, so Riku will accompany you, mo."
     },
     {
       "$id": 49,
@@ -318,19 +318,19 @@
       "$id": 51,
       "<8C7DD24D>": "<3264C5F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"The past? You won't look back?\""
+      "<DBAF43F0>": "\"And what about behind you? You wouldn't look back?\""
     },
     {
       "$id": 52,
       "<8C7DD24D>": "<8834274E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"My 'partner' is always running, looking straight ahead.\""
+      "<DBAF43F0>": "\"My partner keeps running, always looking forward.\""
     },
     {
       "$id": 53,
       "<8C7DD24D>": "<E553DAEA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"I can't very well be the one to turn back, can I?\""
+      "<DBAF43F0>": "\"I can't be the one to go backward, can I?\""
     },
     {
       "$id": 54,
@@ -342,7 +342,7 @@
       "$id": 55,
       "<8C7DD24D>": "<6367B381>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Stormin' the Castle without a\nHealer? No way that's happenin'."
+      "<DBAF43F0>": "Stormin' the Castle without a\nHealer? Not happening."
     },
     {
       "$id": 56,

@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<89BE2F70>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Please stop for a moment."
+      "<DBAF43F0>": "Hold up a moment."
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<0662D89F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I have a proposal concerning the route ahead."
+      "<DBAF43F0>": "I have a suggestion about the route ahead."
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<5ACA77ED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Broadly speaking, there is a western and an eastern route."
+      "<DBAF43F0>": "Broadly speaking, there are western and eastern routes."
     },
     {
       "$id": 6,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<6CA887E4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Several units are deployed there, so\nit may be somewhat dangerous, but..."
+      "<DBAF43F0>": "Several units are deployed there, so\nit may carry some risk, but..."
     },
     {
       "$id": 10,
@@ -102,19 +102,19 @@
       "$id": 15,
       "<8C7DD24D>": "<6CA259D1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hold on. You want to deliberately choose the dangerous path?"
+      "<DBAF43F0>": "Hold on. You want to choose the dangerous path on purpose?"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<AB94E173>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I only said it \"may be somewhat dangerous.\""
+      "<DBAF43F0>": "I only said it may carry some risk."
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<0AE13789>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The scale of their deployment is not that large."
+      "<DBAF43F0>": "Their deployment is not that large."
     },
     {
       "$id": 18,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<B934AE1F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I am saying it is more efficient."
+      "<DBAF43F0>": "I'm saying it would be more efficient."
     },
     {
       "$id": 22,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<3D36F478>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You two wouldn't happen to be...\nunnecessarily considerate, would you?"
+      "<DBAF43F0>": "Are you two maybe being\nextra considerate for no reason?"
     },
     {
       "$id": 27,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<B1DD17A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's weird not to pick the safer option."
+      "<DBAF43F0>": "It doesn't make sense not to pick the safer route."
     },
     {
       "$id": 30,
@@ -210,13 +210,13 @@
       "$id": 33,
       "<8C7DD24D>": "<3239BE04>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A wasteland stretches to the\neast... the h-heat is unbearable!"
+      "<DBAF43F0>": "There's a wasteland to the\neast... and the h-heat is unbearable!"
     },
     {
       "$id": 34,
       "<8C7DD24D>": "<D46BB95E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-Yeah, that's no good! Not for Mio-chan!"
+      "<DBAF43F0>": "Y-Yeah, that's no good, Mio-chan!"
     },
     {
       "$id": 35,
@@ -246,7 +246,7 @@
       "$id": 39,
       "<8C7DD24D>": "<25E66F89>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "As for the heat, we'll manage if we just tough it out."
+      "<DBAF43F0>": "As for the heat, we'll manage if we tough it out."
     },
     {
       "$id": 40,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<5CC68E94>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alright, cheer up everyone, and let's get moving!"
+      "<DBAF43F0>": "Alright, cheer up, everyone. Let's get moving!"
     }
   ]
 }

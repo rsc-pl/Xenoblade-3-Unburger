@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<9FE24322>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You have made a choice."
+      "<DBAF43F0>": "You made a choice."
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<D8751739>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Are you satisfied with the outcome?"
+      "<DBAF43F0>": "Are you satisfied with how it ended?"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<AD02C8C1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is this the future you wished for?"
+      "<DBAF43F0>": "Is this the future you wanted?"
     },
     {
       "$id": 4,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<DEFE19EF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are caught in a cycle, just like this world."
+      "<DBAF43F0>": "Just as this world has."
     },
     {
       "$id": 8,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<AE57F887>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And this time, once again, you have lost something precious."
+      "<DBAF43F0>": "And once again, this time, you lost something precious."
     },
     {
       "$id": 10,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<5EF13B62>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If you could, would you do it all over again?"
+      "<DBAF43F0>": "If you could, would you start over?"
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<0F8074E2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "do you wish to remain in the \"endless now\"?"
+      "<DBAF43F0>": "do you want to remain in the \"endless now\"?"
     }
   ]
 }

@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<0E4B3E28>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Before a long-closed door"
+      "<DBAF43F0>": "Before a door long closed"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<AB24EDA6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What can you see beyond the door?"
+      "<DBAF43F0>": "What do you see beyond the door?"
     },
     {
       "$id": 4,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<4CD49732>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Shall we try changing that something?"
+      "<DBAF43F0>": "Shall we try changing whatever that is?"
     },
     {
       "$id": 8,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<C4F2586F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are looking at me"
+      "<DBAF43F0>": "you look at me"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<12A93586>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is the voice of your heart saying?"
+      "<DBAF43F0>": "What does the voice of your heart say?"
     },
     {
       "$id": 11,
@@ -126,13 +126,13 @@
       "$id": 19,
       "<8C7DD24D>": "<E7D1752F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The two of us will take each other's hands and begin walking"
+      "<DBAF43F0>": "The two of us will take each other's hands\nand begin to walk"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<4B733163>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If there is nothing to serve as a guidepost"
+      "<DBAF43F0>": "If there is no guidepost"
     },
     {
       "$id": 21,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<1A3549D9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because there is surely a future there"
+      "<DBAF43F0>": "Because surely, there is a future there"
     }
   ]
 }

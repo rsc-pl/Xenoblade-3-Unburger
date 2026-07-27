@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<4939CC74>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I lost my Colony in the battle with Colony 5 and have\nbeen conducting solo reconnaissance of enemy positions!"
+      "<DBAF43F0>": "I lost my Colony in the battle with Colony 5 and was\nconducting solo reconnaissance of enemy positions!"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<000C8D77>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There is a camp ahead[ML:line len=1]"
+      "<DBAF43F0>": "There is a camp up ahead[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<4662ED63>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A soldier who has lost their Fire Clock\nof Life has outlived their usefulness."
+      "<DBAF43F0>": "A soldier who has lost their Fire Clock\nof Life is no longer of any use."
     },
     {
       "$id": 17,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<C8510B59>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You ask why? Because you serve no purpose."
+      "<DBAF43F0>": "Why, you ask? Because you're of no use at all."
     },
     {
       "$id": 19,
@@ -132,13 +132,13 @@
       "$id": 20,
       "<8C7DD24D>": "<08CFD131>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I suppose you were a little useful then."
+      "<DBAF43F0>": "I suppose you were a little useful after all."
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<C1C2A93D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For now, you will be erased."
+      "<DBAF43F0>": "In any case, you'll be erased."
     },
     {
       "$id": 22,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<100AD180>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This violates our agreement."
+      "<DBAF43F0>": "That breaks our agreement."
     },
     {
       "$id": 33,
@@ -222,7 +222,7 @@
       "$id": 35,
       "<8C7DD24D>": "<28FD25A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We were supposed to have a pact of mutual\nnon-interference until this matter was settled."
+      "<DBAF43F0>": "We had agreed on mutual non-interference\nuntil this matter was settled."
     },
     {
       "$id": 36,
@@ -246,13 +246,13 @@
       "$id": 39,
       "<8C7DD24D>": "<3FCDB7F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "if our comrades have been slain, that is a different story."
+      "<DBAF43F0>": "if our comrades have been slain, that's a different story."
     },
     {
       "$id": 40,
       "<8C7DD24D>": "<896C57CE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A very different story indeed."
+      "<DBAF43F0>": "A different story altogether."
     }
   ]
 }

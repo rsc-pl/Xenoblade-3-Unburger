@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<C003770E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Be safe out there. Are you sure you'll be okay on your own?"
+      "<DBAF43F0>": "Be careful.\nAre you sure you'll be okay alone?"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<09235391>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Pfft."
+      "<DBAF43F0>": "What, me?"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<3385C37C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Honestly, it'll be a nice change of pace."
+      "<DBAF43F0>": "If anything, it'll be easier that way."
     },
     {
       "$id": 4,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<0EE2D70D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Thank you, for everything."
+      "<DBAF43F0>": "Thanks for everything."
     },
     {
       "$id": 7,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<34ADEFA1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And thanks to you all, too."
+      "<DBAF43F0>": "Thanks to all of you, too."
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<DABB34FA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "While I'm gone, I'm leaving the City in your hands."
+      "<DBAF43F0>": "And while I'm away, I'm leaving\nthe City in your hands."
     },
     {
       "$id": 10,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<41206498>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "When I find more people, I'll come back."
+      "<DBAF43F0>": "Once I find more allies, I'll come back."
     },
     {
       "$id": 21,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<053749D5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Come back safe."
+      "<DBAF43F0>": "Take care."
     },
     {
       "$id": 23,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<C9C4592D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alright then."
+      "<DBAF43F0>": "Alright."
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<0ACACDDF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "First step to rebuilding the world."
+      "<DBAF43F0>": "The first step toward restoring the world."
     },
     {
       "$id": 26,
@@ -174,7 +174,7 @@
       "$id": 27,
       "<8C7DD24D>": "<0384EB7B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "is on his way!"
+      "<DBAF43F0>": "heading out!"
     }
   ]
 }
