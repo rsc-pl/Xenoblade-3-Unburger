@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Though it's a bit weird that the\nlittle ones keep following me around."
+      "<DBAF43F0>": "Though it does bother me when the\nlittle ones follow me around sometimes."
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah... Maybe I'm popular."
+      "<DBAF43F0>": "Yeah[ML:line ] Maybe I'm popular."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, that's not it..."
+      "<DBAF43F0>": "No, that's not it[ML:line ]"
     }
   ]
 }

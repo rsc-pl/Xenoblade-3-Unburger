@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<564EDF12>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What destructive power..."
+      "<DBAF43F0>": "What destructive power[ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<CA5E54B0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This weapon has what one could call infinite range."
+      "<DBAF43F0>": "This weapon has what\nyou might call an infinite range."
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<F5881AAA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Infinite...?"
+      "<DBAF43F0>": "Infinite[ML:line len=1]?"
     },
     {
       "$id": 4,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<FEF19BAF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... if you use something like this,\nwhat will happen to the Fire Clocks of Life...?"
+      "<DBAF43F0>": "But... if you use something like this,\nwhat will happen to the Fire Clocks of Life[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<2C3F90E8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What...?"
+      "<DBAF43F0>": "What[ML:line len=1]?"
     },
     {
       "$id": 9,

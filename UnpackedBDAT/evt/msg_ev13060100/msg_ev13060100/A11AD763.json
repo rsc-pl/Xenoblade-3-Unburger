@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<A1D12D2B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<65B4DD45>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...What?"
+      "<DBAF43F0>": "[ML:line len=1]What?"
     },
     {
       "$id": 3,
@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<4CEB5F17>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...because there is nowhere left to run."
+      "<DBAF43F0>": "[ML:line len=1]because there is nowhere left to run."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<EEB33EAA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...I..."
+      "<DBAF43F0>": "[ML:line len=1 ]I..."
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<6C1F0B4D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I think... I'm glad."
+      "<DBAF43F0>": "think I'm glad[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<B3A99D78>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we had not fought..."
+      "<DBAF43F0>": "If we had not fought[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<DD914332>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "People often laughed at me."
+      "<DBAF43F0>": "People often laughed at me[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -114,13 +114,13 @@
       "$id": 17,
       "<8C7DD24D>": "<81241676>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmph..."
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line len=1 ]"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<CDCBF8B9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...The people who laughed at me..."
+      "<DBAF43F0>": "[ML:line len=1]The people who laughed at me..."
     },
     {
       "$id": 19,
@@ -138,37 +138,37 @@
       "$id": 21,
       "<8C7DD24D>": "<5006DB81>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Good riddance[ML:line len=1]"
+      "<DBAF43F0>": "You must've felt relieved[ML:line len=1]"
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<E08C711A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Someone like me survived..."
+      "<DBAF43F0>": "Someone like me survived[ML:line len=1 ]"
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<08248725>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I survived when I shouldn't have..."
+      "<DBAF43F0>": "I ended up surviving[ML:line len=1]"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<A1DAE79E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<E8F29391>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...But here, I can be of use."
+      "<DBAF43F0>": "[ML:line len=1]But here, I can be useful."
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<F14155EB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I feel like I can."
+      "<DBAF43F0>": "That's how I feel."
     },
     {
       "$id": 27,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<D7DFE48F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nikol..."
+      "<DBAF43F0>": "Nikol[ML:line len=1]"
     },
     {
       "$id": 30,
@@ -204,13 +204,13 @@
       "$id": 32,
       "<8C7DD24D>": "<CF57FA07>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Back then..."
+      "<DBAF43F0>": "Back then[ML:line ]"
     },
     {
       "$id": 33,
       "<8C7DD24D>": "<C70150C2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm glad I didn't kill you back then."
+      "<DBAF43F0>": "I'm glad I didn't kill you."
     },
     {
       "$id": 34,
@@ -234,31 +234,31 @@
       "$id": 37,
       "<8C7DD24D>": "<BB89EE65>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And now..."
+      "<DBAF43F0>": "And now[ML:line len=1]"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<9B837BF6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "we were able to become comrades."
+      "<DBAF43F0>": "we've become companions."
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<48AF195B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 40,
       "<8C7DD24D>": "<C58327F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're such an idiot..."
+      "<DBAF43F0>": "You're such an idiot[ML:line len=1]"
     },
     {
       "$id": 41,
       "<8C7DD24D>": "<1431EAB1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "you are..."
+      "<DBAF43F0>": "you are[ML:line len=1]"
     }
   ]
 }

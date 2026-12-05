@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "More than a moment is\nfine. I'm off duty today."
+      "<DBAF43F0>": "Take all the time you need. I'm off duty today."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……Did something happen? Should\nwe move somewhere else?"
+      "<DBAF43F0>": "[ML:line len=1 ]Something happen? Want\nto go somewhere else?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, it's fine! It's not\nthat kind of serious talk."
+      "<DBAF43F0>": "Ah, don't worry!\nIt's nothing bad like that."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're participating in the next\nComing-of-Age Ceremony, right?\nCongratulations…… is that okay to say?"
+      "<DBAF43F0>": "You're taking part in the next\nComing-of-Age Ceremony, right?\nCongratulations... Is it right to say that?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ahaha, so that's what this is\nabout…… Thank you, I'm happy."
+      "<DBAF43F0>": "Ahaha, so that's what this is about[ML:line len=1 ]\nThanks. I'm glad."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A lot has happened this year, so the\nceremony itself seems difficult. I'm sorry."
+      "<DBAF43F0>": "A lot has happened this year, so it looks like the\nceremony itself might be tough to hold. Sorry."
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I think it's simply that they\ndon't have enough hands."
+      "<DBAF43F0>": "I think they're simply stretched too thin."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I haven't confirmed it with\nthose in charge, but probably……"
+      "<DBAF43F0>": "I haven't asked anyone higher\nup, though, so I'm only guessing[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But I wanted everyone to eat that.\nAfter the ceremony, all the new\nadults cook a meal together, but……"
+      "<DBAF43F0>": "Still, I wanted you all to try it. After the\nceremony, all the new adults cook together[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is customary to serve it in\nreturn for the celebration. It's\na give-and-take sort of thing."
+      "<DBAF43F0>": "It's customary to serve a meal in return for\nthe celebration. Give and take, you know."
     }
   ]
 }

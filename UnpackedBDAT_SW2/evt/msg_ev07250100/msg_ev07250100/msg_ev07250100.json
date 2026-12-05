@@ -1,0 +1,270 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07250100_0010",
+      "style": 124,
+      "name": "Whoa[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07250100_0020",
+      "style": 124,
+      "name": "So this is the inside of Origin..."
+    },
+    {
+      "$id": 3,
+      "label": "ev07250100_0030",
+      "style": 124,
+      "name": "Everything here is made of machinery[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev07250100_0035",
+      "style": 124,
+      "name": "There's a little Black Fog here too[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev07250100_0040",
+      "style": 124,
+      "name": "This metal... is it the same as Noah's sword?"
+    },
+    {
+      "$id": 6,
+      "label": "ev07250100_0050",
+      "style": 124,
+      "name": "You're right. It's the same metal."
+    },
+    {
+      "$id": 7,
+      "label": "ev07250100_0060",
+      "style": 124,
+      "name": "Mio, do you know what's inside?"
+    },
+    {
+      "$id": 8,
+      "label": "ev07250100_0070",
+      "style": 124,
+      "name": "I don't."
+    },
+    {
+      "$id": 9,
+      "label": "ev07250100_0080",
+      "style": 124,
+      "name": "Whenever I was transferred, it was\nalways to a large, dim room."
+    },
+    {
+      "$id": 10,
+      "label": "ev07250100_0090",
+      "style": 124,
+      "name": "I think Z probably arranged it that way."
+    },
+    {
+      "$id": 11,
+      "label": "ev07250100_0100",
+      "style": 124,
+      "name": "Hmm..."
+    },
+    {
+      "$id": 12,
+      "label": "ev07250100_0105",
+      "style": 124,
+      "name": "So we'll have to feel our way through."
+    },
+    {
+      "$id": 13,
+      "label": "ev07250100_0110",
+      "style": 124,
+      "name": "Any sign of the Moebius?"
+    },
+    {
+      "$id": 14,
+      "label": "ev07250100_0120",
+      "style": 124,
+      "name": "Can you sense them?"
+    },
+    {
+      "$id": 15,
+      "label": "ev07250100_0130",
+      "style": 124,
+      "name": "Well[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07250100_0135",
+      "style": 124,
+      "name": "It's strange."
+    },
+    {
+      "$id": 17,
+      "label": "ev07250100_0140",
+      "style": 124,
+      "name": "It's like they're right beside me..."
+    },
+    {
+      "$id": 18,
+      "label": "ev07250100_0145",
+      "style": 124,
+      "name": "but also far away."
+    },
+    {
+      "$id": 19,
+      "label": "ev07250100_0150",
+      "style": 124,
+      "name": "I feel like they're all around me."
+    },
+    {
+      "$id": 20,
+      "label": "ev07250100_0160",
+      "style": 124,
+      "name": "Well, this is the enemy's stronghold."
+    },
+    {
+      "$id": 21,
+      "label": "ev07250100_0165",
+      "style": 124,
+      "name": "I guess that's to be expected."
+    },
+    {
+      "$id": 22,
+      "label": "ev07250100_0170",
+      "style": 124,
+      "name": "It could be that[ML:line len=1 ]"
+    },
+    {
+      "$id": 23,
+      "label": "ev07250100_0180",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 24,
+      "label": "ev07250100_0190",
+      "style": 124,
+      "name": "this place... the floor, the walls, the ceiling[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "label": "ev07250100_0200",
+      "style": 124,
+      "name": "all of it might be Moebius[ML:line len=1 ]"
+    },
+    {
+      "$id": 26,
+      "label": "ev07250100_0210",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 27,
+      "label": "ev07250100_0211",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev07250100_0212",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 29,
+      "label": "ev07250100_0213",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev07250100_0214",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 31,
+      "label": "ev07250100_0215",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 32,
+      "label": "ev07250100_0220",
+      "style": 124,
+      "name": "Moebius!?"
+    },
+    {
+      "$id": 33,
+      "label": "ev07250100_0230",
+      "style": 124,
+      "name": "No[ML:line len=1 ]"
+    },
+    {
+      "$id": 34,
+      "label": "ev07250100_0235",
+      "style": 124,
+      "name": "The way it's coming through is different from usual."
+    },
+    {
+      "$id": 35,
+      "label": "ev07250100_0240",
+      "style": 124,
+      "name": "This feeling... it's as if we're being called."
+    },
+    {
+      "$id": 36,
+      "label": "ev07250100_0250",
+      "style": 124,
+      "name": "Could it be... Queen-sama of Keves?"
+    },
+    {
+      "$id": 37,
+      "label": "ev07250100_0260",
+      "style": 124,
+      "name": "[ML:line len=1 ]Probably."
+    },
+    {
+      "$id": 38,
+      "label": "ev07250100_0270",
+      "style": 124,
+      "name": "Where is it? Can you tell?"
+    },
+    {
+      "$id": 39,
+      "label": "ev07250100_0280",
+      "style": 124,
+      "name": "[ML:line len=1 ]Below us."
+    },
+    {
+      "$id": 40,
+      "label": "ev07250100_0290",
+      "style": 124,
+      "name": "Shall we go, Noah?"
+    },
+    {
+      "$id": 41,
+      "label": "ev07250100_0300",
+      "style": 124,
+      "name": "Yeah. Let's go."
+    },
+    {
+      "$id": 42,
+      "label": "ev07250100_0310",
+      "style": 124,
+      "name": "That's what we came here for, after all."
+    }
+  ]
+}

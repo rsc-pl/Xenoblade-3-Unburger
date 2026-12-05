@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "These guys..."
+      "<DBAF43F0>": "These guys[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...A mixed unit?"
+      "<DBAF43F0>": "[ML:line len=1]...A mixed unit?"
     },
     {
       "$id": 3,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch..."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Perhaps... they don't have much leeway."
+      "<DBAF43F0>": "Maybe[ML:line len=1] they're more\npressed than we thought."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "If, as Mio said, some kind of experiment\nwas being conducted at Omega..."
+      "<DBAF43F0>": "If, as Mio said, some kind of experiment\nwas being conducted at Omega[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then they are one of its results."
+      "<DBAF43F0>": "So they're one result of those experiments?"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "An experiment that has to use both..."
+      "<DBAF43F0>": "What kind of experiment\nneeds to use both[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But the answer lies ahead..."
+      "<DBAF43F0>": "But the answer lies ahead[ML:line len=1]"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }

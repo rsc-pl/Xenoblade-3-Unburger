@@ -1,0 +1,378 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02165100_0001",
+      "style": 124,
+      "name": "[ML:undisp ](Surprised ad-lib)"
+    },
+    {
+      "$id": 2,
+      "label": "ev02165100_0003",
+      "style": 124,
+      "name": "[ML:undisp ](Surprised ad-lib)"
+    },
+    {
+      "$id": 3,
+      "label": "ev02165100_0005",
+      "style": 124,
+      "name": "[ML:undisp ](Surprised ad-lib)"
+    },
+    {
+      "$id": 4,
+      "label": "ev02165100_0007",
+      "style": 124,
+      "name": "[ML:undisp ](Surprised ad-lib)"
+    },
+    {
+      "$id": 5,
+      "label": "ev02165100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!!"
+    },
+    {
+      "$id": 6,
+      "label": "ev02165100_0011",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!!"
+    },
+    {
+      "$id": 7,
+      "label": "ev02165100_0012",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!!"
+    },
+    {
+      "$id": 8,
+      "label": "ev02165100_0013",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!!"
+    },
+    {
+      "$id": 9,
+      "label": "ev02165100_0014",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!!"
+    },
+    {
+      "$id": 10,
+      "label": "ev02165100_0015",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!!"
+    },
+    {
+      "$id": 11,
+      "label": "ev02165100_0016",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!!"
+    },
+    {
+      "$id": 12,
+      "label": "ev02165100_0017",
+      "style": 124,
+      "name": "[ML:undisp ]Mo-mo!!"
+    },
+    {
+      "$id": 13,
+      "label": "ev02165100_0020",
+      "style": 124,
+      "name": "Found you."
+    },
+    {
+      "$id": 14,
+      "label": "ev02165100_0025",
+      "style": 124,
+      "name": "You monsters."
+    },
+    {
+      "$id": 15,
+      "label": "ev02165100_0030",
+      "style": 124,
+      "name": "Monsters?"
+    },
+    {
+      "$id": 16,
+      "label": "ev02165100_0040",
+      "style": 124,
+      "name": "Noah, look."
+    },
+    {
+      "$id": 17,
+      "label": "ev02165100_0050",
+      "style": 124,
+      "name": "That's[ML:line len=1] Ethel."
+    },
+    {
+      "$id": 18,
+      "label": "ev02165100_0060",
+      "style": 124,
+      "name": "Ethel[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev02165100_0065",
+      "style": 124,
+      "name": "You mean \"Silver Ethel\"?"
+    },
+    {
+      "$id": 20,
+      "label": "ev02165100_0070",
+      "style": 124,
+      "name": "You knew of her?"
+    },
+    {
+      "$id": 21,
+      "label": "ev02165100_0080",
+      "style": 124,
+      "name": "Even in Agnus, almost everyone knows her name."
+    },
+    {
+      "$id": 22,
+      "label": "ev02165100_0090",
+      "style": 124,
+      "name": "\"Silver Ethel\"[ML:line len=1]\na warrior said to be without equal."
+    },
+    {
+      "$id": 23,
+      "label": "ev02165100_0100",
+      "style": 124,
+      "name": "The story of her bringing down three Colonies\nat once with only 100 soldiers is famous."
+    },
+    {
+      "$id": 24,
+      "label": "ev02165100_0110",
+      "style": 124,
+      "name": "But... if it's Ethel[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev02165100_0120",
+      "style": 124,
+      "name": "If it's Ethel, then what?"
+    },
+    {
+      "$id": 26,
+      "label": "ev02165100_0130",
+      "style": 124,
+      "name": "Ethel... she saved us once, a long time ago."
+    },
+    {
+      "$id": 27,
+      "label": "ev02165100_0140",
+      "style": 124,
+      "name": "She was incredibly strong..."
+    },
+    {
+      "$id": 28,
+      "label": "ev02165100_0141",
+      "style": 124,
+      "name": "...and kind."
+    },
+    {
+      "$id": 29,
+      "label": "ev02165100_0145",
+      "style": 124,
+      "name": "If it's that Ethel[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev02165100_0146",
+      "style": 124,
+      "name": "Noah?"
+    },
+    {
+      "$id": 31,
+      "label": "ev02165100_0160",
+      "style": 124,
+      "name": "It might be no use, but[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev02165100_0170",
+      "style": 124,
+      "name": "Noah!?"
+    },
+    {
+      "$id": 33,
+      "label": "ev02165100_0180",
+      "style": 124,
+      "name": "It's alright."
+    },
+    {
+      "$id": 34,
+      "label": "ev02165100_0190",
+      "style": 124,
+      "name": "Ethel! It's me!"
+    },
+    {
+      "$id": 35,
+      "label": "ev02165100_0195",
+      "style": 124,
+      "name": "Noah, from Colony 9!"
+    },
+    {
+      "$id": 36,
+      "label": "ev02165100_0200",
+      "style": 124,
+      "name": "Some time ago[ML:line len=1 ]"
+    },
+    {
+      "$id": 37,
+      "label": "ev02165100_0201",
+      "style": 124,
+      "name": "...you saved us at Colony 14!"
+    },
+    {
+      "$id": 38,
+      "label": "ev02165100_0210",
+      "style": 124,
+      "name": "You said I had a fine sword..."
+    },
+    {
+      "$id": 39,
+      "label": "ev02165100_0211",
+      "style": 124,
+      "name": "You remember, right?!"
+    },
+    {
+      "$id": 40,
+      "label": "ev02165100_0220",
+      "style": 124,
+      "name": "At Colony 14..."
+    },
+    {
+      "$id": 41,
+      "label": "ev02165100_0221",
+      "style": 124,
+      "name": "...I saved you?"
+    },
+    {
+      "$id": 42,
+      "label": "ev02165100_0230",
+      "style": 124,
+      "name": "That's right!"
+    },
+    {
+      "$id": 43,
+      "label": "ev02165100_0240",
+      "style": 124,
+      "name": "Is that so[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev02165100_0250",
+      "style": 124,
+      "name": "I don't remember ever saving monsters[ML:line ]"
+    },
+    {
+      "$id": 45,
+      "label": "ev02165100_0251",
+      "style": 124,
+      "name": "not once."
+    },
+    {
+      "$id": 46,
+      "label": "ev02165100_0260",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 47,
+      "label": "ev02165100_0262",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 48,
+      "label": "ev02165100_0263",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 49,
+      "label": "ev02165100_0264",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 50,
+      "label": "ev02165100_0270",
+      "style": 124,
+      "name": "That wasn't \"alright\" at all!"
+    },
+    {
+      "$id": 51,
+      "label": "ev02165100_0280",
+      "style": 124,
+      "name": "That was reckless!"
+    },
+    {
+      "$id": 52,
+      "label": "ev02165100_0290",
+      "style": 124,
+      "name": "Sorry. I thought there might be a chance."
+    },
+    {
+      "$id": 53,
+      "label": "ev02165100_0295",
+      "style": 124,
+      "name": "It wasn't going to be that easy, was it?"
+    },
+    {
+      "$id": 54,
+      "label": "ev02165100_0300",
+      "style": 124,
+      "name": "They've gone into hiding[ML:line len=1]"
+    },
+    {
+      "$id": 55,
+      "label": "ev02165100_0305",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 56,
+      "label": "ev02165100_0310",
+      "style": 124,
+      "name": "Good girl, Ethel."
+    },
+    {
+      "$id": 57,
+      "label": "ev02165100_0315",
+      "style": 124,
+      "name": "I really do adore your loyalty."
+    },
+    {
+      "$id": 58,
+      "label": "ev02165100_0320",
+      "style": 124,
+      "name": "Now, your enemy is before you."
+    },
+    {
+      "$id": 59,
+      "label": "ev02165100_0325",
+      "style": 124,
+      "name": "Chase them to the ends of the earth."
+    },
+    {
+      "$id": 60,
+      "label": "ev02165100_0330",
+      "style": 124,
+      "name": "You must not allow them to escape."
+    }
+  ]
+}

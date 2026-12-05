@@ -1,0 +1,78 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04190100_0010",
+      "style": 124,
+      "name": "Alright then[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04190100_0015",
+      "style": 124,
+      "name": "That should take care of our food for now."
+    },
+    {
+      "$id": 3,
+      "label": "ev04190100_0020",
+      "style": 124,
+      "name": "Yeah, we should be fine for a while."
+    },
+    {
+      "$id": 4,
+      "label": "ev04190100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04190100_0040",
+      "style": 124,
+      "name": "What is it, Mio?"
+    },
+    {
+      "$id": 6,
+      "label": "ev04190100_0050",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 7,
+      "label": "ev04190100_0060",
+      "style": 124,
+      "name": "What is it? An enemy!?"
+    },
+    {
+      "$id": 8,
+      "label": "ev04190100_0070",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!!"
+    },
+    {
+      "$id": 9,
+      "label": "ev04190100_0071",
+      "style": 124,
+      "name": "Bolearis!?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04190100_0072",
+      "style": 124,
+      "name": "[ML:undisp ]Haa... Haa... Haa..."
+    }
+  ]
+}

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, young ones. To meet again\nlike this is quite a coincidence."
+      "<DBAF43F0>": "Well, young ones. Fancy meeting\nyou again like this."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Lienda? Huh, what's going on...?"
+      "<DBAF43F0>": "Lienda-san? Huh, what's going on...?"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, is Lienda really the restorer?\nThe person we know is..."
+      "<DBAF43F0>": "Hey, is Lienda really the restorer?\nThe person we know is[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hello. We came today because we have\na request for you, Miss Lienda."
+      "<DBAF43F0>": "Hello. We came today because we have\na request for you, Lienda-san."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hmm... A child I haven't seen\nbefore. And what is this request?"
+      "<DBAF43F0>": "Hmm... A child I haven't seen before. So,\nwhat is it you wanted to ask?"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Before you became a novelist, you were\ninvolved in the work of relic restoration\nto preserve the City's culture, weren't you?"
+      "<DBAF43F0>": "Before you became a novelist,\nyou worked restoring relics\nto preserve the City's culture, correct?"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ho! What a nostalgic memory.\nIt was a long time ago, you're\nwell-informed. ...And so?"
+      "<DBAF43F0>": "Oh! That brings back memories.\nI'm impressed you knew about something\nfrom so long ago. ...And?"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Actually, there is a relic I would\nlike you to restore. ...This is it."
+      "<DBAF43F0>": "Actually, there's a relic I'd like you\nto restore. [ML:line len=1 ]Here it is."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hoho, my, my... You seem\nto have quite a treasure."
+      "<DBAF43F0>": "Well, well, what have we here...? You seem\nto have something quite remarkable."
     },
     {
       "$id": 12,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then, to repaint the faded parts, I'll\nneed the same paints as the original."
+      "<DBAF43F0>": "Then, to repaint where the paint has flaked off,\nI'll need the same paints as the original."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you can provide me with\nthis solvent and these paints,\nI'll see what I can do."
+      "<DBAF43F0>": "If you can get me this solvent\nand these paints, I'll take care\nof the rest."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes! ...A-Ahem. Thank\nyou, Miss Lienda."
+      "<DBAF43F0>": "Yes! ...A-Ahem. Thank\nyou, Lienda-san."
     },
     {
       "$id": 20,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "How can we procure\nthe necessary items?"
+      "<DBAF43F0>": "How should we get\nhold of what we need?"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "First, for the solvent, the\nraw material \"Metessia Resin\"\nis in Morukuna Wildwood."
+      "<DBAF43F0>": "First, the solvent. Its key ingredient,\n\"Metessia Resin,\" can be found\nin Morukuna Great Forest."
     },
     {
       "$id": 23,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There's a monster in the Cadensia region\ncalled a \"Pukpoka\" that has a habit of\nfinding and hoarding those shells."
+      "<DBAF43F0>": "There's a monster in the Cadensia Region\ncalled a \"Pukupoka\" that has a habit of\nfinding and hoarding those shells."
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Finding one on your own would be quite an\neffort. It's a bit rough, but defeating a\nPukpoka and taking it is the quickest way."
+      "<DBAF43F0>": "Finding one yourself would be hard work.\nA bit rough, but defeating a Pukupoka\nand taking it is the quickest way."
     },
     {
       "$id": 26,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'll stay here and watch the painting.\nSorry, but I'll leave the rest to you!"
+      "<DBAF43F0>": "Number 10 will stay here\nand watch the painting.\nSorry, but the rest is up to you!"
     },
     {
       "$id": 29,

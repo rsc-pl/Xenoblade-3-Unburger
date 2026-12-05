@@ -1,0 +1,114 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04223100_0010",
+      "style": 124,
+      "name": "What is this[ML:line len=1]?"
+    },
+    {
+      "$id": 2,
+      "label": "ev04223100_0020",
+      "style": 124,
+      "name": "Blueprints of the Castle."
+    },
+    {
+      "$id": 3,
+      "label": "ev04223100_0025",
+      "style": 124,
+      "name": "I got them when I saw an opening\nduring the Iron Giant God's adjustments."
+    },
+    {
+      "$id": 4,
+      "label": "ev04223100_0030",
+      "style": 124,
+      "name": "The Annihilator's structural\ndiagrams are included as well."
+    },
+    {
+      "$id": 5,
+      "label": "ev04223100_0035",
+      "style": 124,
+      "name": "Take these and return to Colony 4."
+    },
+    {
+      "$id": 6,
+      "label": "ev04223100_0040",
+      "style": 124,
+      "name": "Commander, does that mean[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev04223100_0050",
+      "style": 124,
+      "name": "If we will be targeted no matter where we go,\nI want to at least secure a way to destroy it eventually."
+    },
+    {
+      "$id": 8,
+      "label": "ev04223100_0060",
+      "style": 124,
+      "name": "Is that wrong?"
+    },
+    {
+      "$id": 9,
+      "label": "ev04223100_0070",
+      "style": 124,
+      "name": "B-But that would mean going up against the Castle[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev04223100_0080",
+      "style": 124,
+      "name": "And about Noah and the others[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev04223100_0090",
+      "style": 124,
+      "name": "If you meet them, give them a message."
+    },
+    {
+      "$id": 12,
+      "label": "ev04223100_0095",
+      "style": 124,
+      "name": "Tell them... I am \"serious.\""
+    },
+    {
+      "$id": 13,
+      "label": "ev04223100_0100",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 14,
+      "label": "ev04223100_0110",
+      "style": 124,
+      "name": "And that they are not to involve\nthemselves in this matter..."
+    },
+    {
+      "$id": 15,
+      "label": "ev04223100_0115",
+      "style": 124,
+      "name": "and to \"fulfill their true purpose.\""
+    },
+    {
+      "$id": 16,
+      "label": "ev04223100_0120",
+      "style": 124,
+      "name": "Commander[ML:line len=1]"
+    }
+  ]
+}

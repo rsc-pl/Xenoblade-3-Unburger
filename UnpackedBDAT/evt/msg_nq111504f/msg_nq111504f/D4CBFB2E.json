@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Captain Olesha!"
+      "<DBAF43F0>": "Squad Leader Olesha!"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Drunk? I heard you left Colony 4..."
+      "<DBAF43F0>": "Drunk?\nI heard you'd run away from Colony 4[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Please examine Hamahama\nimmediately! They say he's in\na very dangerous condition...!"
+      "<DBAF43F0>": "Please examine Hamahama right away!\nHe seems to be in a very serious condition...!"
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Overexertion...? The journey\nwas tough, sure, but not enough\nto make him collapse..."
+      "<DBAF43F0>": "Overexertion...? The journey\nwas tough, sure, but not enough\nto make him collapse[ML:line ]"
     },
     {
       "$id": 8,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "His work in the maintenance and\ndevelopment squad must have been\ntough without taking frequent breaks."
+      "<DBAF43F0>": "Even his work in the maintenance\nand development squad must have been\nhard on him without regular breaks."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! Then, so... when Hamahama\nwas slacking off work..."
+      "<DBAF43F0>": "...! S-So the reason Hamahama\nwas slacking off at work was[ML:line ]"
     },
     {
       "$id": 12,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well... there is one way."
+      "<DBAF43F0>": "Well... There may be a way."
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "On the First Hovering Reef, there's\na mushroom called a \"Sage Shroom.\""
+      "<DBAF43F0>": "On Hovering Reef 1, there's a\nmushroom called a \"Sage Shroom.\""
     },
     {
       "$id": 18,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If we prepare a tonic by brewing\nthat mushroom, then maybe..."
+      "<DBAF43F0>": "If we prepare a tonic by brewing\nthat mushroom, then maybe[ML:line ]"
     },
     {
       "$id": 21,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're going too. It was the\nFirst Hovering Reef, right?"
+      "<DBAF43F0>": "We're going too. It was Hovering Reef 1, right?"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, that's right. It's a\ndangerous place with vicious\nmonsters, so please be careful."
+      "<DBAF43F0>": "Yes, that's right. It's a dangerous place with\nvicious monsters, so please be very careful."
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In that case, we can't let him go\nalone. Let's hurry and catch up."
+      "<DBAF43F0>": "If that's the case, that's all the more\nreason we can't let him go alone.\nLet's hurry and catch up."
     }
   ]
 }

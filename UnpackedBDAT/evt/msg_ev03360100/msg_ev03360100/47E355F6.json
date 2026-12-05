@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<03603708>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The dead feel nothing."
+      "<DBAF43F0>": "[ML:line len=1]The dead feel nothing."
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<473346CE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They say nothing."
+      "<DBAF43F0>": "They say nothing[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<FA7EE0DA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That is why I..."
+      "<DBAF43F0>": "That is why I[ML:line len=1]"
     }
   ]
 }

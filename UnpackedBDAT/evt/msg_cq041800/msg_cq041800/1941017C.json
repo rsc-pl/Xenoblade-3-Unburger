@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Thank you, outsiders."
+      "<DBAF43F0>": "[ML:line len=1]Thank you, outsiders."
     },
     {
       "$id": 2,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "They are not opponents who will\nlisten to pleas for your lives."
+      "<DBAF43F0>": "They won't listen even if you beg for your lives."
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "All while knowing that a war was being fought outside..."
+      "<DBAF43F0>": "All while knowing that a war was being fought outside[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "If the battle reaches this land, then that must be our fate."
+      "<DBAF43F0>": "If the fighting reaches this land,\nthen I suppose that is our fate."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It may even be... a punishment."
+      "<DBAF43F0>": "A punishment[ML:line len=1] you might say."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "A punishment..."
+      "<DBAF43F0>": "A punishment[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Please leave here tomorrow."
+      "<DBAF43F0>": "Please leave here by tomorrow."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }

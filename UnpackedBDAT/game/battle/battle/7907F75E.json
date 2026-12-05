@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<182BDBB0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Block Rate Up"
+      "<DBAF43F0>": "Guard Rate Up"
     },
     {
       "$id": 10,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<5D8C043B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Block Rate Plus"
+      "<DBAF43F0>": "Guard Rate Plus"
     },
     {
       "$id": 19,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<C1EA5FD0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Critical Hit Plus"
+      "<DBAF43F0>": "Critical Enhancement"
     },
     {
       "$id": 24,
@@ -180,13 +180,13 @@
       "$id": 28,
       "<8C7DD24D>": "<7CFA841F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Toppled↑"
+      "<DBAF43F0>": "Down↑"
     },
     {
       "$id": 29,
       "<8C7DD24D>": "<EBA7E958>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Launched↑"
+      "<DBAF43F0>": "Rising↑"
     },
     {
       "$id": 30,
@@ -198,7 +198,7 @@
       "$id": 31,
       "<8C7DD24D>": "<EED87816>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Dazed↑"
+      "<DBAF43F0>": "Stunned↑"
     },
     {
       "$id": 32,
@@ -222,7 +222,7 @@
       "$id": 35,
       "<8C7DD24D>": "<F54AED35>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Unblockable"
+      "<DBAF43F0>": "Guard Nullification"
     },
     {
       "$id": 36,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<62966247>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Kick-Starter"
+      "<DBAF43F0>": "Start Dash"
     },
     {
       "$id": 39,
@@ -258,19 +258,19 @@
       "$id": 41,
       "<8C7DD24D>": "<A70909A5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Topple Duration Up"
+      "<DBAF43F0>": "Down Duration Up"
     },
     {
       "$id": 42,
       "<8C7DD24D>": "<4CD2D3F1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Launch Duration Up"
+      "<DBAF43F0>": "Rising Duration Up"
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<7EAD0D56>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Daze Duration Up"
+      "<DBAF43F0>": "Stun Duration Up"
     },
     {
       "$id": 44,
@@ -294,7 +294,7 @@
       "$id": 47,
       "<8C7DD24D>": "<D06DE1C2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Aggroed↑"
+      "<DBAF43F0>": "Targeting You: Dmg Up"
     },
     {
       "$id": 48,
@@ -318,19 +318,19 @@
       "$id": 51,
       "<8C7DD24D>": "<A93F6C66>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Perfect Shield"
+      "<DBAF43F0>": "Nullification Shield"
     },
     {
       "$id": 52,
       "<8C7DD24D>": "<7A13A36B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Physical Absorb"
+      "<DBAF43F0>": "Physical Absorption Shield"
     },
     {
       "$id": 53,
       "<8C7DD24D>": "<B4A648F2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ether Absorb"
+      "<DBAF43F0>": "Ether Absorption Shield"
     },
     {
       "$id": 54,
@@ -354,7 +354,7 @@
       "$id": 57,
       "<8C7DD24D>": "<9A75EB0B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Evasion Up (Mobile)"
+      "<DBAF43F0>": "Evasion Up (Moving)"
     },
     {
       "$id": 58,
@@ -372,7 +372,7 @@
       "$id": 60,
       "<8C7DD24D>": "<876585BF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Block Rate Plus (Low HP)"
+      "<DBAF43F0>": "Guard Rate Plus (Low HP)"
     },
     {
       "$id": 61,
@@ -390,13 +390,13 @@
       "$id": 63,
       "<8C7DD24D>": "<C72F4A18>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Topple Resist"
+      "<DBAF43F0>": "Down Resist"
     },
     {
       "$id": 64,
       "<8C7DD24D>": "<02F8D3C0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Launch Resist"
+      "<DBAF43F0>": "Rising Resist"
     },
     {
       "$id": 65,
@@ -408,13 +408,13 @@
       "$id": 66,
       "<8C7DD24D>": "<DCEF292C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Daze Resist"
+      "<DBAF43F0>": "Stun Resist"
     },
     {
       "$id": 67,
       "<8C7DD24D>": "<B99ED6A0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Blowdown Resist"
+      "<DBAF43F0>": "Blow Resist"
     },
     {
       "$id": 68,
@@ -426,55 +426,55 @@
       "$id": 69,
       "<8C7DD24D>": "<F59A3982>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Slower Auto-Attack Aggro"
+      "<DBAF43F0>": "Lowers auto-atk Hate"
     },
     {
       "$id": 70,
       "<8C7DD24D>": "<474B4046>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Faster Auto-Attack Aggro"
+      "<DBAF43F0>": "Boosts auto-atk Hate"
     },
     {
       "$id": 71,
       "<8C7DD24D>": "<0322218A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Slower Arts Aggro"
+      "<DBAF43F0>": "Arts Hate Down"
     },
     {
       "$id": 72,
       "<8C7DD24D>": "<49BA20B1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Faster Arts Aggro"
+      "<DBAF43F0>": "Arts Hate Up"
     },
     {
       "$id": 73,
       "<8C7DD24D>": "<E412DDEE>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Aggro Reduction Up"
+      "<DBAF43F0>": "Hate Decay Up"
     },
     {
       "$id": 74,
       "<8C7DD24D>": "<B34F4B42>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Auto Aggro Up"
+      "<DBAF43F0>": "Auto Hate Up"
     },
     {
       "$id": 75,
       "<8C7DD24D>": "<61B4E685>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Aggro Starter"
+      "<DBAF43F0>": "Starting Hate"
     },
     {
       "$id": 76,
       "<8C7DD24D>": "<0AD883FB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Faster Damage Aggro"
+      "<DBAF43F0>": "Damage Hate Up"
     },
     {
       "$id": 77,
       "<8C7DD24D>": "<89B3D607>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rescue HP Up: Other"
+      "<DBAF43F0>": "Revival HP Up"
     },
     {
       "$id": 78,
@@ -492,7 +492,7 @@
       "$id": 80,
       "<8C7DD24D>": "<B0E62971>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Slower Healing Aggro"
+      "<DBAF43F0>": "Healing Hate Down"
     },
     {
       "$id": 81,
@@ -522,19 +522,19 @@
       "$id": 85,
       "<8C7DD24D>": "<808296C3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Unbeatable"
+      "<DBAF43F0>": "KO Resist"
     },
     {
       "$id": 86,
       "<8C7DD24D>": "<F386C8FA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Night Vision"
+      "<DBAF43F0>": "Accuracy Up (Night)"
     },
     {
       "$id": 87,
       "<8C7DD24D>": "<C91EACAF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sunlight Eye"
+      "<DBAF43F0>": "Accuracy Up (Day)"
     },
     {
       "$id": 88,
@@ -570,13 +570,13 @@
       "$id": 93,
       "<8C7DD24D>": "<63838943>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chain Gauge Up (Critical)"
+      "<DBAF43F0>": "Critical Chain Gauge Increase"
     },
     {
       "$id": 94,
       "<8C7DD24D>": "<073CA3B4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chain Gauge Up (Art)"
+      "<DBAF43F0>": "Art-Use Chain Gauge Increase"
     },
     {
       "$id": 95,
@@ -588,7 +588,7 @@
       "$id": 96,
       "<8C7DD24D>": "<19327092>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ranged Attack Range Up"
+      "<DBAF43F0>": "Firing Range Up"
     },
     {
       "$id": 97,
@@ -600,13 +600,13 @@
       "$id": 98,
       "<8C7DD24D>": "<19142CFA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Anti-Deflection"
+      "<DBAF43F0>": "Nullify Deflection"
     },
     {
       "$id": 99,
       "<8C7DD24D>": "<B53CB261>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Instant KO (Low HP)"
+      "<DBAF43F0>": "Instant Death Chance (Low-HP Enemy)"
     },
     {
       "$id": 100,
@@ -618,7 +618,7 @@
       "$id": 101,
       "<8C7DD24D>": "<0275601E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Slower Attack Aggro"
+      "<DBAF43F0>": "Attack Hate Down"
     },
     {
       "$id": 102,
@@ -696,7 +696,7 @@
       "$id": 114,
       "<8C7DD24D>": "<E385D94E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recover Recharge (Critical)"
+      "<DBAF43F0>": "Recast Recovery (Critical)"
     },
     {
       "$id": 115,
@@ -732,7 +732,7 @@
       "$id": 120,
       "<8C7DD24D>": "<8E440671>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hold Aggro (Self KO)"
+      "<DBAF43F0>": "Hold Hate (Self KO)"
     },
     {
       "$id": 121,
@@ -816,7 +816,7 @@
       "$id": 134,
       "<8C7DD24D>": "<150B41C3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Party Recharge (Self KO)"
+      "<DBAF43F0>": "Party Recast (Self KO)"
     },
     {
       "$id": 135,
@@ -882,13 +882,13 @@
       "$id": 145,
       "<8C7DD24D>": "<207B9B96>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Aggro Reduce Up (Targeted)"
+      "<DBAF43F0>": "Hate Reduction Up (Targeted)"
     },
     {
       "$id": 146,
       "<8C7DD24D>": "<348054A6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Draw Aggro (Evasion)"
+      "<DBAF43F0>": "Draw Hate (Evasion)"
     },
     {
       "$id": 147,
@@ -918,7 +918,7 @@
       "$id": 151,
       "<8C7DD24D>": "<C41BACD2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Risky Recharge Up"
+      "<DBAF43F0>": "Recast Up (Danger)"
     },
     {
       "$id": 152,
@@ -948,7 +948,7 @@
       "$id": 156,
       "<8C7DD24D>": "<BC646343>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Prevent Attack: Nearby Allies"
+      "<DBAF43F0>": "Evasion Up: Nearby Allies"
     },
     {
       "$id": 157,
@@ -972,7 +972,7 @@
       "$id": 160,
       "<8C7DD24D>": "<0F4CA061>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Enable Rescue"
+      "<DBAF43F0>": "Enable Revival"
     },
     {
       "$id": 161,
@@ -1014,7 +1014,7 @@
       "$id": 167,
       "<8C7DD24D>": "<A4189E0A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Guard Efficiency Up"
+      "<DBAF43F0>": "Guard Enhancement"
     },
     {
       "$id": 168,
@@ -1092,7 +1092,7 @@
       "$id": 180,
       "<8C7DD24D>": "<282B72DC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rescue Buff"
+      "<DBAF43F0>": "Revival Buff"
     },
     {
       "$id": 181,
@@ -1152,7 +1152,7 @@
       "$id": 190,
       "<8C7DD24D>": "<2D108211>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recover Recharge (Ene. KO)"
+      "<DBAF43F0>": "Recast Recovery (Enemy KO)"
     },
     {
       "$id": 191,
@@ -1164,19 +1164,19 @@
       "$id": 192,
       "<8C7DD24D>": "<B339B728>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Critical Up (Launched)"
+      "<DBAF43F0>": "Critical Rate Up (Rising Enemy)"
     },
     {
       "$id": 193,
       "<8C7DD24D>": "<8AF374FA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recharge Rec. Up (Danger)"
+      "<DBAF43F0>": "Healing Recast Up (Danger)"
     },
     {
       "$id": 194,
       "<8C7DD24D>": "<088C46FD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Reduce Aggro (Ally KO)"
+      "<DBAF43F0>": "Reduce Hate (Ally KO)"
     },
     {
       "$id": 195,
@@ -1200,7 +1200,7 @@
       "$id": 198,
       "<8C7DD24D>": "<3D0A3383>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Reduce Aggro (Auto-Attack)"
+      "<DBAF43F0>": "Reduce Hate (Auto-Attack)"
     },
     {
       "$id": 199,
@@ -1212,7 +1212,7 @@
       "$id": 200,
       "<8C7DD24D>": "<DB74BC99>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Emergency Rescue"
+      "<DBAF43F0>": "Emergency Revive"
     },
     {
       "$id": 201,
@@ -1278,13 +1278,13 @@
       "$id": 211,
       "<8C7DD24D>": "<06A293F9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recover Recharge (Ally KO)"
+      "<DBAF43F0>": "Recast Recovery (Ally KO)"
     },
     {
       "$id": 212,
       "<8C7DD24D>": "<048C4AEF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Block Recharge"
+      "<DBAF43F0>": "Guard Recast"
     },
     {
       "$id": 213,
@@ -1326,7 +1326,7 @@
       "$id": 219,
       "<8C7DD24D>": "<37D4EFE9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Reaction Recharge"
+      "<DBAF43F0>": "Reaction Recast"
     },
     {
       "$id": 220,
@@ -1338,7 +1338,7 @@
       "$id": 221,
       "<8C7DD24D>": "<2C5D3D5A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recharge Up (In Water)"
+      "<DBAF43F0>": "Recast Up (In Water)"
     },
     {
       "$id": 222,
@@ -1350,7 +1350,7 @@
       "$id": 223,
       "<8C7DD24D>": "<846C9B7E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recharge Up (On Land)"
+      "<DBAF43F0>": "Recast Up (On Land)"
     },
     {
       "$id": 224,
@@ -1374,7 +1374,7 @@
       "$id": 227,
       "<8C7DD24D>": "<D9BB5B85>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ranged Counter"
+      "<DBAF43F0>": "Counterattack (In Range)"
     },
     {
       "$id": 228,
@@ -1404,19 +1404,19 @@
       "$id": 232,
       "<8C7DD24D>": "<52C85566>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recover Recharge (Rescue)"
+      "<DBAF43F0>": "Recast Recovery on Revival"
     },
     {
       "$id": 233,
       "<8C7DD24D>": "<2DA05422>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Starting Master Arts"
+      "<DBAF43F0>": "Starting Master Arts Recast"
     },
     {
       "$id": 234,
       "<8C7DD24D>": "<768DB15E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Starting Ouroboros Powers"
+      "<DBAF43F0>": "Starting Ouroboros Power Recast"
     },
     {
       "$id": 235,
@@ -1452,13 +1452,13 @@
       "$id": 240,
       "<8C7DD24D>": "<E46CC4FF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fast Rescue & Healing Plus"
+      "<DBAF43F0>": "Revival Speed & Healing Up"
     },
     {
       "$id": 241,
       "<8C7DD24D>": "<A596BB52>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rescue HP & Healing Plus"
+      "<DBAF43F0>": "Revival HP & Healing Up"
     },
     {
       "$id": 242,
@@ -1482,31 +1482,31 @@
       "$id": 245,
       "<8C7DD24D>": "<74959112>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recover Recharge (Evasion)"
+      "<DBAF43F0>": "Recast Recovery (Evasion)"
     },
     {
       "$id": 246,
       "<8C7DD24D>": "<23677A0D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recharge Up (Self KO)"
+      "<DBAF43F0>": "Recast Up (Self KO)"
     },
     {
       "$id": 247,
       "<8C7DD24D>": "<39FBDE62>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recharge (Nearby Ally Hit)"
+      "<DBAF43F0>": "Counter Recast (In Range)"
     },
     {
       "$id": 248,
       "<8C7DD24D>": "<82B2D897>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ranged Heal (Critical)"
+      "<DBAF43F0>": "Nearby Heal (Critical)"
     },
     {
       "$id": 249,
       "<8C7DD24D>": "<34F6F136>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Critical Hit Plus: All Allies"
+      "<DBAF43F0>": "Critical Enhancement: All Allies"
     },
     {
       "$id": 250,

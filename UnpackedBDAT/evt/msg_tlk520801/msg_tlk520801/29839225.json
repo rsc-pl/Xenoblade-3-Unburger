@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I know how you feel, but...\nyou still have things you can\ndo. Don't you forget that."
+      "<DBAF43F0>": "I know how you feel, but[ML:line ]\nyou still have things you can\ndo. Don't you forget that."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...You're right. We stood up so we\nwouldn't lose anything more..."
+      "<DBAF43F0>": "...You're right. We stood up so we\nwouldn't lose anyone else..."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'll go back to my work. If I\nstay depressed forever, they'll\nprobably laugh at me..."
+      "<DBAF43F0>": "I'll get back to work. If I keep moping,\nthose guys would laugh at me[ML:line ]"
     }
   ]
 }

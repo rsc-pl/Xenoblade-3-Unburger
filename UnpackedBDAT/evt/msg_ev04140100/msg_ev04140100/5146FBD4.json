@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<7D162F83>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<7CF43973>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Something about the food..."
+      "<DBAF43F0>": "Something about the food[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -78,31 +78,31 @@
       "$id": 11,
       "<8C7DD24D>": "<3BCF2B95>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No way..."
+      "<DBAF43F0>": "No way[ML:line len=1]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<DE87F5AA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mofuu..."
+      "<DBAF43F0>": "Mofuu[ML:line ]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<2A6851FD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wouldn't even eat Riku's share, mo!"
+      "<DBAF43F0>": "I couldn't have eaten Riku's share too, mooo[ML:line ]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<14F9772C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is awful, desu mo! False accusation, desu mo!"
+      "<DBAF43F0>": "This is awful, mo!\nIt's a false accusation, mo!"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<DE370C28>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even Manana would not do something so disgraceful, desu mo!"
+      "<DBAF43F0>": "Even Manana would not do something so disgraceful, mo!"
     },
     {
       "$id": 16,
@@ -114,19 +114,19 @@
       "$id": 17,
       "<8C7DD24D>": "<A8941447>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Manana cannot possibly calm down, desu mo!"
+      "<DBAF43F0>": "I can't possibly calm down, mo!"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<1B3AF9ED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This concerns Manana's dignity and honor, desu mo!"
+      "<DBAF43F0>": "My dignity and honor are at stake, mo!"
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<6F8CE437>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Besides..."
+      "<DBAF43F0>": "Besides[ML:line len=1]"
     },
     {
       "$id": 20,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<78F940FC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmmm..."
+      "<DBAF43F0>": "Hmmm[ML:line len=1]"
     },
     {
       "$id": 23,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<A67CEF80>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A feather? What kind of feather is it?"
+      "<DBAF43F0>": "[ML:line len=1 ]A feather? What kind of feather is it?"
     },
     {
       "$id": 25,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<7D826BA4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "These footprints... could they be from a Tirkin!?"
+      "<DBAF43F0>": "These footprints[ML:line len=1] could they be from a Tirkin!?"
     },
     {
       "$id": 27,
@@ -186,103 +186,103 @@
       "$id": 29,
       "<8C7DD24D>": "<B971B3E0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why suspect Manana, desu mo?"
+      "<DBAF43F0>": "[ML:undisp ]Why suspect Manana, mo?"
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<5B2C2C64>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Did no one consider the possibility\nthat Riku ate it, desu mo?"
+      "<DBAF43F0>": "[ML:undisp ]Didn't anyone consider the possibility\nthat Riku ate it, mo?"
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<A7915261>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No way it was Riku. This guy's a pretty small eater."
+      "<DBAF43F0>": "[ML:undisp ]No way it was Riku. This guy's a pretty small eater."
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<E15D2B00>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Right?"
+      "<DBAF43F0>": "[ML:undisp ]Right?"
     },
     {
       "$id": 33,
       "<8C7DD24D>": "<C33B91D4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Indeed, mo. Riku's policy is\nnot to consume excess calories, mo."
+      "<DBAF43F0>": "[ML:undisp ]Indeed, mo. Riku's policy is\nnot to consume excess calories, mo."
     },
     {
       "$id": 34,
       "<8C7DD24D>": "<20401DEC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He is different from Manana, mo."
+      "<DBAF43F0>": "[ML:undisp ]He is different from Manana, mo."
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<B997ECF1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Momo!"
+      "<DBAF43F0>": "[ML:undisp ]Momo!"
     },
     {
       "$id": 36,
       "<8C7DD24D>": "<53187C19>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-What does that mean!? Are\nyou saying Manana is fat, desu mo!?"
+      "<DBAF43F0>": "[ML:undisp ]Wh-What does that mean!? Are\nyou saying Manana is fat, mo!?"
     },
     {
       "$id": 37,
       "<8C7DD24D>": "<FB7B8791>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No one said anything like that!"
+      "<DBAF43F0>": "[ML:undisp ]No one said anything like that!"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<8D3D2517>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, you did, mo!"
+      "<DBAF43F0>": "[ML:undisp ]No, you did, mo!"
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<A68DD751>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Manana definitely heard you say\nManana is extremely fat, mo!"
+      "<DBAF43F0>": "[ML:undisp ]You definitely said Manana was\nextremely fat, mo!"
     },
     {
       "$id": 40,
       "<8C7DD24D>": "<A31F6BD4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I said I'm sorry already!"
+      "<DBAF43F0>": "[ML:undisp ]I said I'm sorry already!"
     },
     {
       "$id": 41,
       "<8C7DD24D>": "<B8273EA4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Apologizing is not enough, desu mo!"
+      "<DBAF43F0>": "I won't forgive you just because you apologized, mo!"
     },
     {
       "$id": 42,
       "<8C7DD24D>": "<FE9219BF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Manana's dignity and honor have been deeply wounded, desu mo!"
+      "<DBAF43F0>": "Manana's dignity and honor have been deeply wounded, mo!"
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<4EFB8A44>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Come on, try to cheer up..."
+      "<DBAF43F0>": "Come on, try to cheer up[ML:line len=1]"
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<3CD4BA1F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Manana's mood won't improve even with\nten thousand Sweetie Sausages, desu mo!"
+      "<DBAF43F0>": "[ML:undisp ]Even ten thousand Sweet-Sweet Wieners\nwouldn't cheer me up, mo!"
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<23B98932>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ten thousand!? They'd spoil before\nyou could eat them all!"
+      "<DBAF43F0>": "[ML:undisp ]Ten thousand!? They'd spoil before\nyou could eat them all!"
     },
     {
       "$id": 46,
@@ -306,7 +306,7 @@
       "$id": 49,
       "<8C7DD24D>": "<62EDB05E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Fortunately, this area is rich in nature.\nWe should be able to manage somehow."
+      "<DBAF43F0>": "Luckily, this area is rich in natural resources.\nWe might be able to manage."
     },
     {
       "$id": 50,
@@ -330,19 +330,19 @@
       "$id": 53,
       "<8C7DD24D>": "<462FFAB1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]That's not necessarily true, desu mo!"
+      "<DBAF43F0>": "[ML:undisp ]That's not necessarily true, mo!"
     },
     {
       "$id": 54,
       "<8C7DD24D>": "<62AC0526>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Manana could eat 1,000 a day, desu mo!"
+      "<DBAF43F0>": "[ML:undisp ]Manana could eat 1,000 a day, mo!"
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<7B1DCA81>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]The best-before date is 15 days,\nso that is easy, desu mo!"
+      "<DBAF43F0>": "[ML:undisp ]The best-before date is 15 days,\nso that's plenty of time, mo!"
     },
     {
       "$id": 56,
@@ -354,7 +354,7 @@
       "$id": 57,
       "<8C7DD24D>": "<51DCD1C1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Either way, that's eating too much, mo."
+      "<DBAF43F0>": "You're eating way too much, mo."
     },
     {
       "$id": 58,
@@ -366,31 +366,31 @@
       "$id": 59,
       "<8C7DD24D>": "<F61FF6A7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Momo!"
+      "<DBAF43F0>": "Mo-mo!"
     },
     {
       "$id": 60,
       "<8C7DD24D>": "<A285BB69>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]D-Did you just say Manana is fat again, mo!?"
+      "<DBAF43F0>": "D-Did you just say I'm fat again, mo!?"
     },
     {
       "$id": 61,
       "<8C7DD24D>": "<25D856A2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Did not, mo."
+      "<DBAF43F0>": "I didn't, mo."
     },
     {
       "$id": 62,
       "<8C7DD24D>": "<00ECAF2A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]No, you did, desu mo!"
+      "<DBAF43F0>": "No, you did, mo!"
     },
     {
       "$id": 63,
       "<8C7DD24D>": "<C97B4514>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Manana absolutely will not forgive you today, mooo!"
+      "<DBAF43F0>": "This time, I absolutely won't forgive you, mooo!"
     }
   ]
 }

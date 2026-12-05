@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I heard from Shitone. You're\nlending a hand too, are you?\nMy apologies for the trouble."
+      "<DBAF43F0>": "Shitone told me. You're helping us too, right?\nSorry to put you out."
     },
     {
       "$id": 2,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The details will be sent to each squad\ncaptain via transmission. Here, I just want\nyou to remember the general deployment."
+      "<DBAF43F0>": "I'll send the details to each unit's captain\nover comms. For now, I just want\nyou to remember the general deployment."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems they have a considerable number of\nforces. Even for Lambda, which excels in defense...\nthe situation is far from ideal right now."
+      "<DBAF43F0>": "They seem to have considerable forces.\nEven Lambda, strong in defense[ML:line len=1 ]\nis far from being at full strength right now."
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "......If Kouju says so,\nit's unlikely to be wrong."
+      "<DBAF43F0>": "...If Kouju says so, there's\nprobably no mistake, but..."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We have already deployed units that\nexcel in defense. We should be able to\nget confirmation of the information."
+      "<DBAF43F0>": "We've already deployed units\nthat excel at defense. They should be\nable to confirm the report."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Do we have time for that? They're\nalready attacking, aren't they?"
+      "<DBAF43F0>": "Have we got time for that?\nThey're already attacking that far in,\naren't they?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Itari, the head of strategy,\njust said we're on defense."
+      "<DBAF43F0>": "Itari, the strategy officer, just said\n\"defense\"[ML:line len=1 ] remember?"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We have already planned to\ncrush the enemy at every turn\nand to work on delaying them."
+      "<DBAF43F0>": "We've already planned both to destroy enemy\nunits as needed and to delay their advance."
     },
     {
       "$id": 15,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As for the autonomous Levnises... I'm\nthinking of placing them up high."
+      "<DBAF43F0>": "As for the autonomous Levnises[ML:line len=1 ] I'm\nthinking of placing them up high."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That sounds good. Placing them where\nit's difficult for soldiers alone\nto defend is a tactical basic."
+      "<DBAF43F0>": "Sounds good. Putting them where soldiers alone\nwould struggle to defend is basic tactics."
     },
     {
       "$id": 20,

@@ -1,0 +1,180 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06215100_0010",
+      "style": 124,
+      "name": "A traitor[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06215100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev06215100_0030",
+      "style": 124,
+      "name": "Alright then[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06215100_0040",
+      "style": 124,
+      "name": "I won't ask why."
+    },
+    {
+      "$id": 5,
+      "label": "ev06215100_0045",
+      "style": 124,
+      "name": "I mean, it's \"that,\" isn't it?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06215100_0050",
+      "style": 124,
+      "name": "If \"that\" is the reason, then I really don't get it."
+    },
+    {
+      "$id": 7,
+      "label": "ev06215100_0060",
+      "style": 124,
+      "name": "One wrong move and the City would have been wiped out."
+    },
+    {
+      "$id": 8,
+      "label": "ev06215100_0070",
+      "style": 124,
+      "name": "I'll make you pay properly for this."
+    },
+    {
+      "$id": 9,
+      "label": "ev06215100_0075",
+      "style": 124,
+      "name": "Shania[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev06215100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Ghh[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev06215100_0090",
+      "style": 124,
+      "name": "Those eyes. Those eyes of yours."
+    },
+    {
+      "$id": 12,
+      "label": "ev06215100_0095",
+      "style": 124,
+      "name": "The eyes that were always watching me."
+    },
+    {
+      "$id": 13,
+      "label": "ev06215100_0110",
+      "style": 124,
+      "name": "Why does it have to be like this?!"
+    },
+    {
+      "$id": 14,
+      "label": "ev06215100_0115",
+      "style": 124,
+      "name": "Why am I always on this side?!"
+    },
+    {
+      "$id": 15,
+      "label": "ev06215100_0120",
+      "style": 124,
+      "name": "Shania[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev06215100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Kukuku[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev06215100_0133",
+      "style": 124,
+      "name": "I've decided[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev06215100_0136",
+      "style": 124,
+      "name": "I've made up my mind."
+    },
+    {
+      "$id": 19,
+      "label": "ev06215100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 20,
+      "label": "ev06215100_0145",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 21,
+      "label": "ev06215100_0150",
+      "style": 124,
+      "name": "Shania!"
+    },
+    {
+      "$id": 22,
+      "label": "ev06215100_0153",
+      "style": 124,
+      "name": "Stop it!"
+    },
+    {
+      "$id": 23,
+      "label": "ev06215100_0156",
+      "style": 124,
+      "name": "That's not what I meant by \"pay for it\"[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev06215100_0160",
+      "style": 124,
+      "name": "Don't get the wrong idea[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev06215100_0170",
+      "style": 124,
+      "name": "This is[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev06215100_0180",
+      "style": 124,
+      "name": "the beginning!"
+    },
+    {
+      "$id": 27,
+      "label": "ev06215100_0190",
+      "style": 124,
+      "name": "SHANIA!"
+    }
+  ]
+}

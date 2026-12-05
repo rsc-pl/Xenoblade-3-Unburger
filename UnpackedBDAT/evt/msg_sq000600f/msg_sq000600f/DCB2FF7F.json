@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As we look for ingredients...\nI'd like to gather some things\nthat will last for a while."
+      "<DBAF43F0>": "As we look for ingredients[ML:line ]\nI'd like to gather some things\nthat will last for a while."
     },
     {
       "$id": 2,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "N-Not at all, not\neven a little bit."
+      "<DBAF43F0>": "Not at all. Not even a little bit."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I'm sorry."
+      "<DBAF43F0>": "[ML:line ]...I'm sorry."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The usual Mio-chan would never miss\nthe sound of Tirkin footsteps."
+      "<DBAF43F0>": "Normally, you'd never miss the sound\nof Tirkin footsteps, Mio-chan."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This isn't just Mio's fault."
+      "<DBAF43F0>": "You're not the only one\nwho should apologize, Mio."
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "However, we should reconsider\nour management methods."
+      "<DBAF43F0>": "But we should reconsider\nhow we manage it."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's get searching, shall we?"
+      "<DBAF43F0>": "Can we get going and look for it already?"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...You're right."
+      "<DBAF43F0>": "[ML:line ]...You're right."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is that..."
+      "<DBAF43F0>": "Is that[ML:line ]"
     },
     {
       "$id": 17,

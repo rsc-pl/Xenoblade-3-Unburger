@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Eilis."
+      "<DBAF43F0>": "Iris."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Noah? Don't startle me."
+      "<DBAF43F0>": "Noah? You guys startled me."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Did you hear from Leonardo too?"
+      "<DBAF43F0>": "Did you hear from Leonard too?"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...So, is this it?"
+      "<DBAF43F0>": "[ML:line len=1 ]So, is this it?"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "At the very least, it's different\nfrom Agnian equipment. I don't think\nit's Kevesi military either..."
+      "<DBAF43F0>": "At the very least, it's not Agnian equipment.\nI don't think it's Kevesi military gear either..."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This equipment..."
+      "<DBAF43F0>": "This equipment[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's definitely from\nthe Lost Numbers."
+      "<DBAF43F0>": "Just as we thought,\nit belongs to the Lost Numbers."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It feels like you know\nsomething about it."
+      "<DBAF43F0>": "Sounds like you know\nsomething about it."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I did some research\nbefore you arrived."
+      "<DBAF43F0>": "I looked into it before\nyou got here, but..."
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There was nothing usable, and nothing\nthat could identify the owner."
+      "<DBAF43F0>": "They weren't carrying anything useful\nor anything that could identify them."
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In any case, I can't just leave\na mysterious force like this alone,\nso I'll report it to Roald."
+      "<DBAF43F0>": "Either way, we can't ignore an unknown\nfaction like this. I'll report it to Roar."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Good idea."
+      "<DBAF43F0>": "Yeah."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's not right to leave the remains\nlike this. Shall we rebury them?"
+      "<DBAF43F0>": "We shouldn't leave their belongings\nlike this. Shall we rebury them?"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "? What's this..."
+      "<DBAF43F0>": "? What's this[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In any case, let's go\nreport to Leonardo."
+      "<DBAF43F0>": "In any case, let's go\nreport to Leonard."
     }
   ]
 }

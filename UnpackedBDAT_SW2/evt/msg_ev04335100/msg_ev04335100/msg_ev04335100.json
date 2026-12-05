@@ -1,0 +1,114 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04335100_0010",
+      "style": 124,
+      "name": "I wonder what Ethel-san was feeling[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04335100_0020",
+      "style": 124,
+      "name": "Do you think... that was really for the best?"
+    },
+    {
+      "$id": 3,
+      "label": "ev04335100_0030",
+      "style": 124,
+      "name": "This is just my personal view, but[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev04335100_0040",
+      "style": 124,
+      "name": "life is about density[ML:line len=1]\nor richness, you could say."
+    },
+    {
+      "$id": 5,
+      "label": "ev04335100_0050",
+      "style": 124,
+      "name": "Perhaps that was what mattered to them."
+    },
+    {
+      "$id": 6,
+      "label": "ev04335100_0060",
+      "style": 124,
+      "name": "Accomplishing something within a limited time."
+    },
+    {
+      "$id": 7,
+      "label": "ev04335100_0065",
+      "style": 124,
+      "name": "One moment lived to the full is worth\nmore than ten empty years."
+    },
+    {
+      "$id": 8,
+      "label": "ev04335100_0070",
+      "style": 124,
+      "name": "Do you think Mio-chan feels the same way[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev04335100_0080",
+      "style": 124,
+      "name": "I said it was only my personal view. I'm sure\nMio has her own feelings on the matter."
+    },
+    {
+      "$id": 10,
+      "label": "ev04335100_0090",
+      "style": 124,
+      "name": "But the time she has to do\nwhat she must is far too short[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev04335100_0100",
+      "style": 124,
+      "name": "That is why I'm here[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev04335100_0110",
+      "style": 124,
+      "name": "Taion... you've already decided, haven't you?"
+    },
+    {
+      "$id": 13,
+      "label": "ev04335100_0120",
+      "style": 124,
+      "name": "Up until now, I was afraid to take that first step."
+    },
+    {
+      "$id": 14,
+      "label": "ev04335100_0130",
+      "style": 124,
+      "name": "But now[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev04335100_0135",
+      "style": 124,
+      "name": "I can take that step."
+    },
+    {
+      "$id": 16,
+      "label": "ev04335100_0140",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    }
+  ]
+}

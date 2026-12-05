@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<459D4A7E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]?"
     },
     {
       "$id": 2,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<B51540FC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It seems to be quite large in scale..."
+      "<DBAF43F0>": "It sounds like something pretty big, though[ML:line ]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<4C4C628E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]!"
     },
     {
       "$id": 10,
@@ -84,19 +84,19 @@
       "$id": 12,
       "<8C7DD24D>": "<04870B47>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Do not rush ahead."
+      "<DBAF43F0>": "Don't overstep."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<B23BC3D0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If this fight has nothing to do with us..."
+      "<DBAF43F0>": "If this fight has nothing to do with us[ML:line ]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<A8FB3BEC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...we're supposed to ignore it, right?"
+      "<DBAF43F0>": "...then ignore it, like I told you!"
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<0D55EDC2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No... you clearly don't."
+      "<DBAF43F0>": "No... you clearly don't[ML:line ]"
     }
   ]
 }

@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<0584C841>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Let's hurry. The news that we defeated the\nConsuls should have reached them by now."
+      "<DBAF43F0>": "Let's hurry. Word that we defeated\nthe Consul should've reached them by now."
     },
     {
       "$id": 7,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<58A471F0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's possible..."
+      "<DBAF43F0>": "It's possible[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<40C00491>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What are you talking about? No way..."
+      "<DBAF43F0>": "What are you talking about? No way[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<78A51F79>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Mnh..."
+      "<DBAF43F0>": "[ML:undisp ]Mnh[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<E88064F8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It might have been Ethel's insight, but..."
+      "<DBAF43F0>": "It might have been Ethel's insight, but[ML:line len=1]"
     },
     {
       "$id": 17,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<5DF56F57>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we turn back after coming this far, then the lives of\nEthel and Kamunabi truly will have been for nothing."
+      "<DBAF43F0>": "If we turn back after coming this far,\nEthel and the others will have died for nothing."
     },
     {
       "$id": 21,

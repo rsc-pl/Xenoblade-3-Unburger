@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<C98DD8A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Yaaawn..."
+      "<DBAF43F0>": "[ML:undisp ]Yaaawn[ML:line ]"
     },
     {
       "$id": 2,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<922EC5CE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is rare to see a person sleeping\nso comfortably on the ground."
+      "<DBAF43F0>": "You don't often see someone sleeping that comfortably on bare ground."
     },
     {
       "$id": 5,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<8D086EDF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm used to it."
+      "<DBAF43F0>": "I'm good at it."
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<D124BF07>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A reaction from one of our Irises..."
+      "<DBAF43F0>": "It's a reaction from our Irises[ML:line len=1]"
     },
     {
       "$id": 11,

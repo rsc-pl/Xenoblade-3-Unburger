@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hm? Didn't you come to see\nthis sensor that I developed?"
+      "<DBAF43F0>": "Hm? Didn't you come to see\nthe sensor I developed?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is..."
+      "<DBAF43F0>": "This is[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is a detection sensor that\nreacts to the presence of enemies."
+      "<DBAF43F0>": "This sensor detects\nthe presence of enemies."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To exhibit a strong defensive capability\nwithout relying on autonomous Levnises,\nyou really need something like this."
+      "<DBAF43F0>": "If we're going to defend ourselves effectively\nwithout relying on autonomous Levnises,\nwe need something like this."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see. So it allows you to detect enemies\nwithout incurring personnel costs."
+      "<DBAF43F0>": "I see. So it lets you detect enemies\nwithout tying up personnel."
     },
     {
       "$id": 8,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This thing is designed to be able to\ntell the difference. So don't worry."
+      "<DBAF43F0>": "This thing is designed to tell the difference.\nSo don't worry."
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's a great help. The first\ninstallation site is the Old\nCliffside Way. Let's go."
+      "<DBAF43F0>": "Thanks, that helps. The first installation\nsite is the Old Cliffside Way. Let's go."
     }
   ]
 }

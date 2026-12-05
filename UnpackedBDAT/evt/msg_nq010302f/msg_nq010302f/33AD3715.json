@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "! You lot..."
+      "<DBAF43F0>": "...! You lot[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "How will you speak to Fox?"
+      "<DBAF43F0>": "What will you say to Fox?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Stop this, you can't\nattack another colony."
+      "<DBAF43F0>": "Stop attacking other colonies."
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Stop this, you can't\nattack another colony."
+      "<DBAF43F0>": "Don't go attacking other colonies."
     },
     {
       "$id": 7,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Your target is Colony\nGamma, isn't it?"
+      "<DBAF43F0>": "Your target is Colony Gamma, right?"
     },
     {
       "$id": 15,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Tsk! I can't do that!!"
+      "<DBAF43F0>": "...! I can't do that!!"
     },
     {
       "$id": 22,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We heard you went out hunting\nand rushed to tell you... I'm\nglad we made it in time."
+      "<DBAF43F0>": "We heard you'd gone out hunting\nand rushed to warn you[ML:line len=1 ]\nI'm glad we made it in time."
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You didn't have to come\ntell me directly..."
+      "<DBAF43F0>": "You didn't have to come all this way\nto tell me directly[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The black fog was out, and it was\ncausing communication interference."
+      "<DBAF43F0>": "The Black Fog was interfering\nwith our communications."
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Kite and the others should be here\nsoon. Once they arrive, let's go\nback to the colony together..."
+      "<DBAF43F0>": "Kaitz and the others should be here soon.\nOnce they arrive, let's head back\nto the colony together[ML:line len=1 ]"
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You told Kite?"
+      "<DBAF43F0>": "You told Kaitz?"
     },
     {
       "$id": 33,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "By the way, you seem to be visiting\nthe Commissary frequently lately."
+      "<DBAF43F0>": "By the way, you seem to be visiting\nthe Quartermaster Corps frequently lately."
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I hear you've been talking\nwith Camilla a lot..."
+      "<DBAF43F0>": "I hear you've been talking\nwith Camilla a lot[ML:line len=1 ]"
     },
     {
       "$id": 36,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "! How did you..."
+      "<DBAF43F0>": "...! How did you know that[ML:line len=1 ]?"
     },
     {
       "$id": 37,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Speaking of which, I hear you've been\ngoing to the Commissary a lot lately."
+      "<DBAF43F0>": "Speaking of which, I hear you've been\ngoing to the Quartermaster Corps a lot lately."
     },
     {
       "$id": 38,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Tch! What does that have to\ndo with anything right now!?"
+      "<DBAF43F0>": "[ML:line len=1 ]! What does that have to\ndo with anything right now!?"
     },
     {
       "$id": 39,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Were you consulting\nfor everyone's sake?"
+      "<DBAF43F0>": "Discussing it for everyone's sake?"
     },
     {
       "$id": 41,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "You were protecting\nCamilla, weren't you?"
+      "<DBAF43F0>": "You were protecting Camilla, right?"
     },
     {
       "$id": 42,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Were you consulting\nfor everyone's sake?"
+      "<DBAF43F0>": "Were you discussing it\nfor everyone's sake?"
     },
     {
       "$id": 43,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In that case, you should have cooperated\nwith everyone in the colony..."
+      "<DBAF43F0>": "Then you should work together with\neveryone in the colony[ML:line len=1 ]"
     },
     {
       "$id": 44,
@@ -478,7 +478,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Do you really think I'm doing this for a\nbunch of people who just complain...!?"
+      "<DBAF43F0>": "Do you really think I'm doing this for people\nwho do nothing but complain[ML:line len=1 ]!?"
     },
     {
       "$id": 46,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Tch!"
+      "<DBAF43F0>": "[ML:line len=1 ]!"
     },
     {
       "$id": 48,

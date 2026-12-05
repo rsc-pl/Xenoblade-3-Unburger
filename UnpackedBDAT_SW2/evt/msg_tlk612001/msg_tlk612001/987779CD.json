@@ -1,0 +1,74 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<449191FB>",
+      "<ACF3531A>": "ck1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Since being imprisoned in the camp,\nwe've been forced to work here."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<47095B89>",
+      "<ACF3531A>": "ck1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Agnians are waging war using the\nsupplies we're forced to make..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<C9B5314A>",
+      "<ACF3531A>": "ck1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If the things I made with my own hands\nwere to harm my family in the City[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<13205018>",
+      "<ACF3531A>": "ck1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've been living with that anxiety for\nyears now... I feel like I'm going crazy."
+    }
+  ]
+}

@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is strange, mo. The signal for the\nOrigin metal is present, but Riku cannot\nfind anything that looks like it, mo."
+      "<DBAF43F0>": "This is strange, mo. The Origin Metal\nsignal is here, but I can't find\nanything that looks like it, mo."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The location information\nshould be correct, but..."
+      "<DBAF43F0>": "The location information\nshould be correct, but[ML:line ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You think Samon-san made a mistake?"
+      "<DBAF43F0>": "Could Samon-san have made a mistake?"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I find that hard to\nbelieve... I think."
+      "<DBAF43F0>": "That seems pretty\nunlikely... I'd say."
     },
     {
       "$id": 6,

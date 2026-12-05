@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<82F4C112>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even if you throw yourself into the abyss,"
+      "<DBAF43F0>": "Even if you throw yourself in,"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<270CEFD7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "you cannot disappear..."
+      "<DBAF43F0>": "you cannot disappear[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<9E77A2D1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<BE68B4AC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your... Your Majesty the Queen..."
+      "<DBAF43F0>": "Your[ML:line len=1] Majesty..."
     },
     {
       "$id": 8,
@@ -66,19 +66,19 @@
       "$id": 9,
       "<8C7DD24D>": "<D85A1F21>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To escape from Z's grasp..."
+      "<DBAF43F0>": "To escape from Z's grasp[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<F86E8BF4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<8EE660C9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Take this."
+      "<DBAF43F0>": "Take this[ML:line len=1]"
     },
     {
       "$id": 12,
@@ -126,25 +126,25 @@
       "$id": 19,
       "<8C7DD24D>": "<DCF096D3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because you..."
+      "<DBAF43F0>": "Because you[ML:line len=1]"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<EBA07113>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, you two will surely..."
+      "<DBAF43F0>": "No. You two, I'm sure[ML:line len=1]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<91362A0B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "meet"
+      "<DBAF43F0>": "your \"true selves\"..."
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<C47D2B24>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "your \"true selves.\""
+      "<DBAF43F0>": "you should be able to meet them[ML:line len=1]"
     }
   ]
 }

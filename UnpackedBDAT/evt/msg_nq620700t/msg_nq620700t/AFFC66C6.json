@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There's another request\non the request board."
+      "<DBAF43F0>": "There's another request\non the Request Board."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's see..."
+      "<DBAF43F0>": "Let's see[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"While investigating Zalmor's Thawtunnels, I came\nacross a troublesome swarm of Ignas. I'd like\nthem exterminated before any damage is done.\""
+      "<DBAF43F0>": "\"While surveying Zalmor Thawing Cave, I spotted\na troublesome group of Ignas. Please defeat\nthem before any damage is done.\""
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"A Vvarga! That rare monster was discovered\nat Diablada Cliffs! I'd love to study its\necology. Someone, please exterminate it!\""
+      "<DBAF43F0>": "\"Bamuga! That rare monster was spotted\nat Diablada Cliffs! I'd love to study its ecology.\nSomeone, please take it down!\""
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This time's requests\nseem troublesome."
+      "<DBAF43F0>": "This one's looking tricky."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It would probably be\nbest if we did them."
+      "<DBAF43F0>": "I think it's best\nif we handle it ourselves."
     }
   ]
 }

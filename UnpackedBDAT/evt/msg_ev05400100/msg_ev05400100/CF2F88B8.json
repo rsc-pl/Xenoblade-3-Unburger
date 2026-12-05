@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<F8EF06EC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Whoa, incredible! Haha!"
+      "<DBAF43F0>": "Whoa, incredible[ML:line len=1] Haha!"
     },
     {
       "$id": 6,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<90266CFB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Castle Guard?!"
+      "<DBAF43F0>": "The Castle Guard Corps?!"
     },
     {
       "$id": 15,
@@ -126,25 +126,25 @@
       "$id": 19,
       "<8C7DD24D>": "<BD9B2F2D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This ain't an ambush..."
+      "<DBAF43F0>": "This ain't an ambush[ML:line len=1]"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<40D7C7C1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They knew everything!"
+      "<DBAF43F0>": "They knew everything[ML:line len=1]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<A285B9CD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Shania..."
+      "<DBAF43F0>": "Shania[ML:line len=1]"
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<5689E277>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No... did you...?!"
+      "<DBAF43F0>": "No... did you[ML:line len=1]?!"
     },
     {
       "$id": 23,
@@ -162,13 +162,13 @@
       "$id": 25,
       "<8C7DD24D>": "<71E8AA7B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<A03492F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 27,
@@ -180,19 +180,19 @@
       "$id": 28,
       "<8C7DD24D>": "<FF9BEEBC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This headache..."
+      "<DBAF43F0>": "This headache[ML:line len=1]"
     },
     {
       "$id": 29,
       "<8C7DD24D>": "<3EC3AF22>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...If you call it \"betrayal,\" you're wrong."
+      "<DBAF43F0>": "[ML:line len=1]If you call it \"betrayal,\" you're wrong."
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<EB3B8E75>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch!"
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1]!"
     },
     {
       "$id": 31,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<3DBDC5A7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "him..."
+      "<DBAF43F0>": "him[ML:line len=1]"
     },
     {
       "$id": 34,
@@ -222,7 +222,7 @@
       "$id": 35,
       "<8C7DD24D>": "<3E98F189>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The result of her choosing the path\nof greatest happiness for herself."
+      "<DBAF43F0>": "It's the result of her choosing the path\nthat would make her happiest."
     },
     {
       "$id": 36,
@@ -234,7 +234,7 @@
       "$id": 37,
       "<8C7DD24D>": "<1BA101B9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "However..."
+      "<DBAF43F0>": "However[ML:line len=1]"
     },
     {
       "$id": 38,
@@ -264,7 +264,7 @@
       "$id": 42,
       "<8C7DD24D>": "<6AAA91A4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmph... Don't be so hasty, boy."
+      "<DBAF43F0>": "Hmph[ML:line len=1 ] Don't be so hasty, boy."
     },
     {
       "$id": 43,
@@ -282,7 +282,7 @@
       "$id": 45,
       "<8C7DD24D>": "<3CCD84ED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "was in..."
+      "<DBAF43F0>": "was in[ML:line len=1]"
     },
     {
       "$id": 46,

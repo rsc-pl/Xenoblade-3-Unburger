@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...And with this, you are all free."
+      "<DBAF43F0>": "[ML:line len=1 ]And with this, you are all free."
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hmm... Can that truly be\ncalled freedom, I wonder."
+      "<DBAF43F0>": "Hmm... But can you really\ncall that freedom?"
     },
     {
       "$id": 4,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey now, that can't be\nright. Normally..."
+      "<DBAF43F0>": "Hey now, that can't be\nright. Normally[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But we \"live to fight.\" That\nis what our lives are for."
+      "<DBAF43F0>": "But we \"live to fight\"[ML:line len=1 ] That\nis what our lives are for."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"Live to fight\"... that\nway of life is..."
+      "<DBAF43F0>": "\"Live to fight\"... that\nway of life is[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They followed the Consul not\nbecause they valued their lives."
+      "<DBAF43F0>": "They didn't obey the Consul\nout of fear for their lives."
     },
     {
       "$id": 12,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For the hope of a true deathmatch\nwith soldiers like me... and you."
+      "<DBAF43F0>": "They wished to fight to the death in earnest\nwith me[ML:line len=1 ] and soldiers like you."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I fought to answer that hope.\nThat's all there is to it."
+      "<DBAF43F0>": "I fought to fulfill that wish.\nThat's all there is to it."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, it's not \"I see,\" Sena.\nThink about it calmly."
+      "<DBAF43F0>": "No, don't just say 'I see,' Sena.\nThink about it for a second."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "These people were enjoying a\nmutual slaughter among comrades.\nIsn't that strange?"
+      "<DBAF43F0>": "These people were enjoying\nkilling each other. Isn't that strange?"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes. To put it plainly,\nthat is what it was."
+      "<DBAF43F0>": "Yeah, to put it bluntly,\nthat's what it amounts to."
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Don't just admit it! In the\nfirst place, living to fight..."
+      "<DBAF43F0>": "Don't act like that's all right! Living\nsolely to fight in the first place[ML:line len=1 ]"
     },
     {
       "$id": 22,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is it that surprising? If\nyou are also a soldier..."
+      "<DBAF43F0>": "Is it that surprising? If\nyou are also a soldier[ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"Hope for a fight,\" \"want to die\"... I\nhaven't understood a thing you've said!"
+      "<DBAF43F0>": "You want to fight, you want to die...\nNone of this makes any sense!"
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No matter how grandly you talk, you're\njust a bloodthirsty beast, aren't you?!"
+      "<DBAF43F0>": "You can spout all the lofty nonsense you like,\nbut you're just a bloodthirsty beast, aren't you?!"
     },
     {
       "$id": 33,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Eunie! That was[ML:line len=1]"
+      "<DBAF43F0>": "Eunie! That was[ML:line len=1 ]"
     },
     {
       "$id": 38,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, you can all relax as you\nplease, too. As thanks for\njoining me on the battlefield."
+      "<DBAF43F0>": "Oh, make yourselves at home, too. Consider\nit thanks for coming to the battlefield with me."
     },
     {
       "$id": 41,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well then, I'll be off. The\nrest is up to you... right?"
+      "<DBAF43F0>": "Well, I'll be off then. I'll leave\nthe rest to you... All right?"
     },
     {
       "$id": 43,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "W-Well, you're right about that. But you\nwere the one who lost her cool first."
+      "<DBAF43F0>": "Well, sure. But you're the one\nwho lost your temper first."
     },
     {
       "$id": 48,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Eunie, I know how you feel,\nbut for now... just... right?"
+      "<DBAF43F0>": "Eunie, I know how you feel,\nbut for now... okay?"
     },
     {
       "$id": 49,
@@ -528,7 +528,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, fine, fine! I get it! I'll\ntalk to her, is that good enough?"
+      "<DBAF43F0>": "Yeah, yeah, I get it. I'll talk\nto her properly. Happy now?"
     },
     {
       "$id": 51,
@@ -538,7 +538,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes..."
+      "<DBAF43F0>": "Yes[ML:line len=1 ]"
     },
     {
       "$id": 52,
@@ -548,7 +548,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Honestly..."
+      "<DBAF43F0>": "[ML:line len=1 ]Honestly..."
     }
   ]
 }

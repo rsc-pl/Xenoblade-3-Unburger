@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Is this one of the belongings\nwe collected before?"
+      "<DBAF43F0>": "...Is this one of the personal effects\nwe recovered before?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes... It might be said that doing\nthis is meaningless, but..."
+      "<DBAF43F0>": "Yes... I know some might say there's no\npoint in doing this, but[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now that the Monument of Life\nare lost, this is the least\nI can do as a tribute..."
+      "<DBAF43F0>": "Now that the Remembrance Stone is gone,\nthis is the least I can do as a tribute..."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The Monument of Life... I guess\nthere's nothing we can do about them."
+      "<DBAF43F0>": "The Remembrance Stone... I guess\nthere's nothing we can do about that."
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Monument of Life?"
+      "<DBAF43F0>": "Remembrance Stone?"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They're stone monuments where we engrave\nthe names of our fallen comrades. They've\nbeen in the City for a long time."
+      "<DBAF43F0>": "It's a stone monument where we carve the\nnames of those we've lost. The City has\nhad one for ages."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even if we disappear from this\nworld, the names engraved on the\nMonument of Life remain..."
+      "<DBAF43F0>": "Even if we disappear from this world,\nonly the names engraved on the\nRemembrance Stone remain[ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For us people of the City, that is the\nmost important and meaningful thing."
+      "<DBAF43F0>": "For us City folk, nothing is\nmore important or meaningful."
     },
     {
       "$id": 10,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That's right, Jethro."
+      "<DBAF43F0>": "...That's right, Jasro."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If they don't exist, we can just make\nthem! A Remembrance Stone, right here."
+      "<DBAF43F0>": "If we don't have one, we'll make one!\nA Remembrance Stone, right here."
     },
     {
       "$id": 16,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For example, we could engrave it on something\nsturdy and long-lasting like a metal plate, and\nwe could carry it with us in case of an emergency."
+      "<DBAF43F0>": "For example, we could engrave it on something\nsturdy and long-lasting like an iron plate, and\ncarry it with us in case of an emergency."
     },
     {
       "$id": 20,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...is what I was thinking. Is it\nokay to build it in this plaza?"
+      "<DBAF43F0>": "[ML:line len=1 ]So that's the idea.\nCan we build it in this plaza?"
     },
     {
       "$id": 24,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We'd have to process the metal\nplate first, and engraving the\nnames would require skill."
+      "<DBAF43F0>": "First we'd have to work the metal plate,\nand engraving the names takes skill too."
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I believe there was a craftsman of that\ntrade among the refugees we protected."
+      "<DBAF43F0>": "I think one of the refugees we took in\nwas a craftsman with those skills."
     },
     {
       "$id": 29,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I have a lead on someone who might\nbe able to engrave the names."
+      "<DBAF43F0>": "I do have someone in mind who\nmight be able to engrave the names."
     },
     {
       "$id": 33,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then we'll need to find someone who is\nknowledgeable about metal processing."
+      "<DBAF43F0>": "Then we'll need to find someone\nwho's skilled at metalworking."
     },
     {
       "$id": 35,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In the City, there were quite a few\npeople who excelled in such skills."
+      "<DBAF43F0>": "There should have been quite a few people\nin the City who excelled in such skills."
     },
     {
       "$id": 38,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If they managed to escape the City safely\nand made it here, then perhaps..."
+      "<DBAF43F0>": "If they managed to escape the City\nsafely and make it here, then perhaps..."
     },
     {
       "$id": 39,
@@ -418,7 +418,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see... Then let's look\nalong those lines."
+      "<DBAF43F0>": "I see... Let's follow\nthat lead, then."
     },
     {
       "$id": 40,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 79,
-      "<DBAF43F0>": "To build the Remembrance Stone, let's\nrely on the X-Reader's response to\nsearch for survivors from the City."
+      "<DBAF43F0>": "To build the Remembrance Stone, use the\nX-Device signal to search for City survivors."
     }
   ]
 }

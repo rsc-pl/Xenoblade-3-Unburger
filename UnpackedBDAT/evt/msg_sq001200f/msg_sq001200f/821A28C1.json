@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "W-Wait, mo! Samon needs you to\nexplain what is going on, mo!!"
+      "<DBAF43F0>": "W-Wait, mo! Explain to Samon\nwhat's going on, mo!!"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, actually..."
+      "<DBAF43F0>": "Ah, actually[ML:line ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I see, mo. So that is why you\nwanted to use this ship, mo."
+      "<DBAF43F0>": "[ML:line ]...I see, mo. So that is why you\nwanted to use this ship, mo."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To make it easier for you all to find the\nmaterials for the core parts, Samon needs\nto update the data that was just sent, mo."
+      "<DBAF43F0>": "To make it easier for you to find the\ncore part materials, I need to update\nthe data I sent earlier, mo."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The data observing the source only shows\na rough location, mo. So Samon will make\nit more precise information, mo."
+      "<DBAF43F0>": "The data on the source only gives us\na rough location, mo. So I'll make\nit more precise, mo."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Right now, it is only narrowed down to\nabout a 2000-metri square area, mo."
+      "<DBAF43F0>": "We've only narrowed it down to a square\nabout 2,000 metri on each side, mo."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But if Samon tries just a little\nharder, Samon can increase the\nprecision to within 200 metri, mo."
+      "<DBAF43F0>": "But with just a little more effort,\nSamon can narrow it down to within\n200 metri, mo."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...So that means it'll\nbe way easier to find!"
+      "<DBAF43F0>": "[ML:line ]...So that means it'll\nbe way easier to find!"
     },
     {
       "$id": 11,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes. For the one in the Aetia\nregion, I know who has it."
+      "<DBAF43F0>": "Yes. For the one in the Aetia\nRegion, I know who has it."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Mo mo! Then while you all are\ngoing there, Samon will analyze\nthe remaining locations, mo."
+      "<DBAF43F0>": "Mo mo! Then while you're there,\nI'll analyze the remaining locations, mo."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Samon will send the detailed\ndata later, so please wait, mo."
+      "<DBAF43F0>": "I'll send you the detailed\ndata later, so wait for it, mo."
     },
     {
       "$id": 20,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah. First, to the Cloudkeep!"
+      "<DBAF43F0>": "Yeah. First, to the Sky Fortress[ML:line ]!"
     }
   ]
 }

@@ -1,0 +1,102 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04040100_0010",
+      "style": 124,
+      "name": "Just fall down already, dammit!"
+    },
+    {
+      "$id": 2,
+      "label": "ev04040100_0020",
+      "style": 124,
+      "name": "Phew[ML:line len=1 ] About time[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev04040100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]Hot, hot, hot!"
+    },
+    {
+      "$id": 4,
+      "label": "ev04040100_0040",
+      "style": 124,
+      "name": "Hey, can we do somethin' about this racket?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04040100_0050",
+      "style": 124,
+      "name": "How should I know? Just cancel the\nInterlink and it'll stop, right?"
+    },
+    {
+      "$id": 6,
+      "label": "ev04040100_0060",
+      "style": 124,
+      "name": "It seems to go off when we stay Interlinked for\ntoo long and our bodies begin to overheat."
+    },
+    {
+      "$id": 7,
+      "label": "ev04040100_0070",
+      "style": 124,
+      "name": "It sounds like some kind of warning alarm..."
+    },
+    {
+      "$id": 8,
+      "label": "ev04040100_0080",
+      "style": 124,
+      "name": "\"Some kind\"[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev04040100_0085",
+      "style": 124,
+      "name": "What happens if we just ignore it?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04040100_0090",
+      "style": 124,
+      "name": "I wouldn't know[ML:line len=1]\nI'm not brave enough to find out."
+    },
+    {
+      "$id": 11,
+      "label": "ev04040100_0100",
+      "style": 124,
+      "name": "Will something bad happen?"
+    },
+    {
+      "$id": 12,
+      "label": "ev04040100_0110",
+      "style": 124,
+      "name": "If somethin' fun was about to happen, don't you\nthink it'd make a more fun-soundin' sound?"
+    },
+    {
+      "$id": 13,
+      "label": "ev04040100_0120",
+      "style": 124,
+      "name": "Good point[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev04040100_0130",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

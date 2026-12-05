@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Shania..."
+      "<DBAF43F0>": "Shania[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "She... was desperately trying to live\nup to her mother's expectations..."
+      "<DBAF43F0>": "She... her mother's expectations[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "no, her desires."
+      "<DBAF43F0>": "No, her wishes. She was desperately trying to live up to them."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But reality doesn't work out that well."
+      "<DBAF43F0>": "But things don't work out that neatly in reality."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The others, and me too, we were all desperate..."
+      "<DBAF43F0>": "The others were desperate too.\nSo was I[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's about how [System:Ruby rt=you ]yourself[/System:Ruby] act."
+      "<DBAF43F0>": "It's about [System:Ruby rt=you ]yourself[/System:Ruby]—how you choose to act."
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "is strength itself..."
+      "<DBAF43F0>": "is strength itself[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's why it's so frustrating..."
+      "<DBAF43F0>": "That's why it's so frustrating[ML:line len=1 ]"
     }
   ]
 }

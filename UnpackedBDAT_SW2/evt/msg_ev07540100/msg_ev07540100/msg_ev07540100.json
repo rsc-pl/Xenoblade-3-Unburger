@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07540100_0010",
+      "style": 124,
+      "name": "Our worlds are still young[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07540100_0020",
+      "style": 124,
+      "name": "We may fail to understand one another, and hurt each other[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev07540100_0030",
+      "style": 124,
+      "name": "Even so, I suppose we have no choice but to move forward."
+    },
+    {
+      "$id": 4,
+      "label": "ev07540100_0040",
+      "style": 124,
+      "name": "But I believe."
+    },
+    {
+      "$id": 5,
+      "label": "ev07540100_0050",
+      "style": 124,
+      "name": "Even if, for now, we are apart[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev07540100_0060",
+      "style": 124,
+      "name": "one day, without fail,"
+    },
+    {
+      "$id": 7,
+      "label": "ev07540100_0065",
+      "style": 124,
+      "name": "the time will come when we can walk together[ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "label": "endtheme_lyrics0200",
+      "style": 124,
+      "name": "That those feelings can work a miracle."
+    },
+    {
+      "$id": 9,
+      "label": "endtheme_lyrics0210",
+      "style": 124,
+      "name": "Your smiling face is there."
+    },
+    {
+      "$id": 10,
+      "label": "endtheme_lyrics0220",
+      "style": 124,
+      "name": "There you are, speaking to me so cheerfully."
+    },
+    {
+      "$id": 11,
+      "label": "endtheme_lyrics0230",
+      "style": 124,
+      "name": "To protect this moment, this eternal now,"
+    },
+    {
+      "$id": 12,
+      "label": "endtheme_lyrics0240",
+      "style": 124,
+      "name": "let us return once more to that day."
+    }
+  ]
+}

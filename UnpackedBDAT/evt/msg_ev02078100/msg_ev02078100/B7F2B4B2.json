@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<E2E17CD1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah..."
+      "<DBAF43F0>": "Ah[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<95C87655>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mine too..."
+      "<DBAF43F0>": "Mine too[ML:line ]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<BAD19813>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we fight together and build up experience, we\nshould become able to use the other members' classes..."
+      "<DBAF43F0>": "If we fight together and gain experience,\nwe can learn to use the other members' classes[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<DCE6A94F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There is much I would like to test, however..."
+      "<DBAF43F0>": "I'd like to test a number of things, but[ML:line len=1 ]"
     },
     {
       "$id": 13,

@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<EE32333A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Annihilation Events\"... you mean those things?"
+      "<DBAF43F0>": "\"Annihilation Events\"[ML:line len=1] you mean those things?"
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<7556E7E5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we're going on, I would\nprefer to take the safer route."
+      "<DBAF43F0>": "If we're going anyway, I'd rather\ntake the safer route."
     },
     {
       "$id": 11,
@@ -90,13 +90,13 @@
       "$id": 13,
       "<8C7DD24D>": "<D5D35D19>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Thanks. That's a huge help."
+      "<DBAF43F0>": "[ML:line len=1]Thanks, that helps."
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<7084672A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "N-No..."
+      "<DBAF43F0>": "N-No[ML:line len=1]"
     },
     {
       "$id": 15,

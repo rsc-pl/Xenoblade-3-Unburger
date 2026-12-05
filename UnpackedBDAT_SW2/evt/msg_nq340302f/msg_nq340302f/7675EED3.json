@@ -1,0 +1,124 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<EB1FD609>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This should be enough\nEther Cylinders, right?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<265F5CA6>",
+      "<ACF3531A>": "_j1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's a great help.\nSorry to keep putting you out."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<C960C3BF>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The supplies and food[ML:line ]...\nthis should be everything."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<7E9A8A1E>",
+      "<ACF3531A>": "_j1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Good grief. Getting all this is a help, but\nbeing this busy has its drawbacks, too."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7CD3C405>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If it helps the City prosper,\nisn't that a good thing?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<3523ACB6>",
+      "<ACF3531A>": "_j1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're right. I\ncouldn't be happier."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<AEC7CD05>",
+      "<ACF3531A>": "_j1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, we've got everything and\nthe ship is ready[ML:line ]... I'll go on ahead."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<245C3E61>",
+      "<ACF3531A>": "_j1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sorry to trouble you, but\nplease report to Shiki for me."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<D8CA0216>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, got it."
+    }
+  ]
+}

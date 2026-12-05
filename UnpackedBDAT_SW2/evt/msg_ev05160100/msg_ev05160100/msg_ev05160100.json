@@ -1,0 +1,570 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05160100_0010",
+      "style": 124,
+      "name": "Taion, look[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05160100_0020",
+      "style": 124,
+      "name": "Yes. The same as back then."
+    },
+    {
+      "$id": 3,
+      "label": "ev05160100_0030",
+      "style": 124,
+      "name": "These statues[ML:line len=1]?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05160100_0040",
+      "style": 124,
+      "name": "The first Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05160100_0050",
+      "style": 124,
+      "name": "We call them the \"Founders.\""
+    },
+    {
+      "$id": 6,
+      "label": "ev05160100_0060",
+      "style": 124,
+      "name": "The first Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05160100_0070",
+      "style": 124,
+      "name": "She looks a bit[ML:line len=1] like you, Mio-chan[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05160100_0080",
+      "style": 124,
+      "name": "And this one, doesn't he look like Noah?"
+    },
+    {
+      "$id": 9,
+      "label": "ev05160100_0090",
+      "style": 124,
+      "name": "The other statues[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05160100_0095",
+      "style": 124,
+      "name": "don't look like anyone."
+    },
+    {
+      "$id": 11,
+      "label": "ev05160100_0100",
+      "style": 124,
+      "name": "What do you mean by \"Founders\"?"
+    },
+    {
+      "$id": 12,
+      "label": "ev05160100_0110",
+      "style": 124,
+      "name": "It refers to those who, in the distant past, became the\nworld's first Ouroboros and fought against Moebius."
+    },
+    {
+      "$id": 13,
+      "label": "ev05160100_0120",
+      "style": 124,
+      "name": "All of us in the City are their descendants."
+    },
+    {
+      "$id": 14,
+      "label": "ev05160100_0130",
+      "style": 124,
+      "name": "So that's what you meant\nby being descended from them[ML:line len=1 ]"
+    },
+    {
+      "$id": 15,
+      "label": "ev05160100_0135",
+      "style": 124,
+      "name": "[ML:undisp ](Nods in acknowledgement)"
+    },
+    {
+      "$id": 16,
+      "label": "ev05160100_0140",
+      "style": 124,
+      "name": "According to legend, Ouroboros[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05160100_0150",
+      "style": 124,
+      "name": "was created by the two Queens of Keves and Agnus."
+    },
+    {
+      "$id": 18,
+      "label": "ev05160100_0160",
+      "style": 124,
+      "name": "Only Ouroboros can defeat Moebius."
+    },
+    {
+      "$id": 19,
+      "label": "ev05160100_0170",
+      "style": 124,
+      "name": "However, in any one era, only six\npeople can become Ouroboros."
+    },
+    {
+      "$id": 20,
+      "label": "ev05160100_0180",
+      "style": 124,
+      "name": "When this stone cage activates, only\nthose who are qualified can become one."
+    },
+    {
+      "$id": 21,
+      "label": "ev05160100_0190",
+      "style": 124,
+      "name": "Six people[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05160100_0191",
+      "style": 124,
+      "name": "That's all there are[ML:line len=1 ]"
+    },
+    {
+      "$id": 23,
+      "label": "ev05160100_0200",
+      "style": 124,
+      "name": "So that's why those people said all that[ML:line len=1 ]"
+    },
+    {
+      "$id": 24,
+      "label": "ev05160100_0210",
+      "style": 124,
+      "name": "The number of chairs and the number of\nOuroboros Stones are both limited."
+    },
+    {
+      "$id": 25,
+      "label": "ev05160100_0220",
+      "style": 124,
+      "name": "The one my father, Guernica, was carrying\nwas one we had only just found."
+    },
+    {
+      "$id": 26,
+      "label": "ev05160100_0230",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05160100_0240",
+      "style": 124,
+      "name": "I think I kinda get this Ouroboros thing, but..."
+    },
+    {
+      "$id": 28,
+      "label": "ev05160100_0245",
+      "style": 124,
+      "name": "was it really the Queens?"
+    },
+    {
+      "$id": 29,
+      "label": "ev05160100_0250",
+      "style": 124,
+      "name": "Not the imitations sitting in the Castles."
+    },
+    {
+      "$id": 30,
+      "label": "ev05160100_0255",
+      "style": 124,
+      "name": "The true Queens."
+    },
+    {
+      "$id": 31,
+      "label": "ev05160100_0260",
+      "style": 124,
+      "name": "The true Queens, huh[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev05160100_0270",
+      "style": 124,
+      "name": "No wonder a mechanical Queen seemed so strange."
+    },
+    {
+      "$id": 33,
+      "label": "ev05160100_0280",
+      "style": 124,
+      "name": "Does that mean the Queen of Agnus is a fake, too?"
+    },
+    {
+      "$id": 34,
+      "label": "ev05160100_0290",
+      "style": 124,
+      "name": "Yes[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev05160100_0300",
+      "style": 124,
+      "name": "We are searching for the true Queens,\nwho are sleeping somewhere in the world."
+    },
+    {
+      "$id": 36,
+      "label": "ev05160100_0310",
+      "style": 124,
+      "name": "For what reason?"
+    },
+    {
+      "$id": 37,
+      "label": "ev05160100_0320",
+      "style": 124,
+      "name": "Is it not obvious?"
+    },
+    {
+      "$id": 38,
+      "label": "ev05160100_0330",
+      "style": 124,
+      "name": "To take the world back from Moebius\nand return it to its proper state."
+    },
+    {
+      "$id": 39,
+      "label": "ev05160100_0340",
+      "style": 124,
+      "name": "By the power of the two true Queens[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev05160100_0350",
+      "style": 124,
+      "name": "Doesn't that seem strange?"
+    },
+    {
+      "$id": 41,
+      "label": "ev05160100_0360",
+      "style": 124,
+      "name": "Ouroboros was created in the distant past, right?"
+    },
+    {
+      "$id": 42,
+      "label": "ev05160100_0370",
+      "style": 124,
+      "name": "But you just said they're sleeping now."
+    },
+    {
+      "$id": 43,
+      "label": "ev05160100_0375",
+      "style": 124,
+      "name": "Can humans really live that long?"
+    },
+    {
+      "$id": 44,
+      "label": "ev05160100_0380",
+      "style": 124,
+      "name": "I do not know the details."
+    },
+    {
+      "$id": 45,
+      "label": "ev05160100_0390",
+      "style": 124,
+      "name": "You don't know[ML:line len=1 ]"
+    },
+    {
+      "$id": 46,
+      "label": "ev05160100_0400",
+      "style": 124,
+      "name": "However, there is another legend."
+    },
+    {
+      "$id": 47,
+      "label": "ev05160100_0410",
+      "style": 124,
+      "name": "They say the two Queens live incomparably\nlonger than we do."
+    },
+    {
+      "$id": 48,
+      "label": "ev05160100_0420",
+      "style": 124,
+      "name": "We can count on that, right?"
+    },
+    {
+      "$id": 49,
+      "label": "ev05160100_0430",
+      "style": 124,
+      "name": "For now, it is all we can do."
+    },
+    {
+      "$id": 50,
+      "label": "ev05160100_0440",
+      "style": 124,
+      "name": "I understand."
+    },
+    {
+      "$id": 51,
+      "label": "ev05160100_0450",
+      "style": 124,
+      "name": "[ML:line len=1]So, what happens when the world\nreturns to its proper state?"
+    },
+    {
+      "$id": 52,
+      "label": "ev05160100_0460",
+      "style": 124,
+      "name": "The lives of the people you have seen here."
+    },
+    {
+      "$id": 53,
+      "label": "ev05160100_0470",
+      "style": 124,
+      "name": "That will become normal."
+    },
+    {
+      "$id": 54,
+      "label": "ev05160100_0480",
+      "style": 124,
+      "name": "Being born, growing, giving birth, aging..."
+    },
+    {
+      "$id": 55,
+      "label": "ev05160100_0485",
+      "style": 124,
+      "name": "and returning to nature."
+    },
+    {
+      "$id": 56,
+      "label": "ev05160100_0490",
+      "style": 124,
+      "name": "Can we... become like that too?"
+    },
+    {
+      "$id": 57,
+      "label": "ev05160100_0495",
+      "style": 124,
+      "name": "[ML:undisp ](Nods)"
+    },
+    {
+      "$id": 58,
+      "label": "ev05160100_0500",
+      "style": 124,
+      "name": "You will no longer need to fight in order to live."
+    },
+    {
+      "$id": 59,
+      "label": "ev05160100_0510",
+      "style": 124,
+      "name": "You will be able to weave your true\nlives, the lives you were meant to have."
+    },
+    {
+      "$id": 60,
+      "label": "ev05160100_9010",
+      "style": 124,
+      "name": "Don't let those lives end in a mere ten years."
+    },
+    {
+      "$id": 61,
+      "label": "ev05160100_9020",
+      "style": 124,
+      "name": "The ones who can weave those lives[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev05160100_9030",
+      "style": 124,
+      "name": "are those who have become Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 63,
+      "label": "ev05160100_9040",
+      "style": 124,
+      "name": "You, and you alone[ML:line len=1 ]"
+    },
+    {
+      "$id": 64,
+      "label": "ev05160100_0520",
+      "style": 124,
+      "name": "[ML:line len=1]However, there are many in\nthe City who do not welcome that."
+    },
+    {
+      "$id": 65,
+      "label": "ev05160100_0530",
+      "style": 124,
+      "name": "What?"
+    },
+    {
+      "$id": 66,
+      "label": "ev05160100_0540",
+      "style": 124,
+      "name": "Could it be... those people from before[ML:line len=1]"
+    },
+    {
+      "$id": 67,
+      "label": "ev05160100_0550",
+      "style": 124,
+      "name": "\"As long as we have the now, that's enough.\"[ML:line len=1]"
+    },
+    {
+      "$id": 68,
+      "label": "ev05160100_0560",
+      "style": 124,
+      "name": "\"As long as we can hide and survive, it doesn't matter\nthat a war is happening somewhere in the world.\"[ML:line len=1]"
+    },
+    {
+      "$id": 69,
+      "label": "ev05160100_0570",
+      "style": 124,
+      "name": "So they don't care what happens to our lives?"
+    },
+    {
+      "$id": 70,
+      "label": "ev05160100_0580",
+      "style": 124,
+      "name": "If you do not involve yourself..."
+    },
+    {
+      "$id": 71,
+      "label": "ev05160100_0585",
+      "style": 124,
+      "name": "if you never encounter it,\nit's as though it doesn't exist[ML:line len=1]"
+    },
+    {
+      "$id": 72,
+      "label": "ev05160100_0590",
+      "style": 124,
+      "name": "No matter what happens, anywhere in the world[ML:line len=1]"
+    },
+    {
+      "$id": 73,
+      "label": "ev05160100_0600",
+      "style": 124,
+      "name": "many people think that way."
+    },
+    {
+      "$id": 74,
+      "label": "ev05160100_0610",
+      "style": 124,
+      "name": "But that... isn't that the same as Moebius?"
+    },
+    {
+      "$id": 75,
+      "label": "ev05160100_0620",
+      "style": 124,
+      "name": "The only difference is whether or\nnot they are directly involved."
+    },
+    {
+      "$id": 76,
+      "label": "ev05160100_0630",
+      "style": 124,
+      "name": "Sharp, aren't you?"
+    },
+    {
+      "$id": 77,
+      "label": "ev05160100_0632",
+      "style": 124,
+      "name": "I can see why my father entrusted you with that power."
+    },
+    {
+      "$id": 78,
+      "label": "ev05160100_0640",
+      "style": 124,
+      "name": "We warriors of the City carry on\nthe convictions of the Founders."
+    },
+    {
+      "$id": 79,
+      "label": "ev05160100_0650",
+      "style": 124,
+      "name": "To cast off the rule of Moebius, liberate\nthe lives of young people like you[ML:line len=1]"
+    },
+    {
+      "$id": 80,
+      "label": "ev05160100_0660",
+      "style": 124,
+      "name": "and restore the world to the state it was meant to be."
+    },
+    {
+      "$id": 81,
+      "label": "ev05160100_0670",
+      "style": 124,
+      "name": "At least believe me about that."
+    },
+    {
+      "$id": 82,
+      "label": "ev05160100_0680",
+      "style": 124,
+      "name": "All right. I believe you."
+    },
+    {
+      "$id": 83,
+      "label": "ev05160100_0690",
+      "style": 124,
+      "name": "After seeing all this, I'd be a fool not to believe you."
+    },
+    {
+      "$id": 84,
+      "label": "ev05160100_0700",
+      "style": 124,
+      "name": "[ML:undisp ]Hah[ML:line len=1]"
+    },
+    {
+      "$id": 85,
+      "label": "ev05160100_0710",
+      "style": 124,
+      "name": "I believe you, too."
+    },
+    {
+      "$id": 86,
+      "label": "ev05160100_0720",
+      "style": 124,
+      "name": "Seeing how people live here... I felt so envious."
+    },
+    {
+      "$id": 87,
+      "label": "ev05160100_0730",
+      "style": 124,
+      "name": "That warmth[ML:line ]"
+    },
+    {
+      "$id": 88,
+      "label": "ev05160100_0731",
+      "style": 124,
+      "name": "Lives returning to nature[ML:line ]"
+    },
+    {
+      "$id": 89,
+      "label": "ev05160100_0735",
+      "style": 124,
+      "name": "I want to protect them[ML:line len=1]"
+    },
+    {
+      "$id": 90,
+      "label": "ev05160100_0740",
+      "style": 124,
+      "name": "Me too[ML:line len=1]"
+    },
+    {
+      "$id": 91,
+      "label": "ev05160100_0745",
+      "style": 124,
+      "name": "Those lives[ML:line len=1 ]"
+    },
+    {
+      "$id": 92,
+      "label": "ev05160100_0747",
+      "style": 124,
+      "name": "I want to protect them[ML:line len=1 ]"
+    }
+  ]
+}

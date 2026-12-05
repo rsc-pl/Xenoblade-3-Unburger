@@ -1,0 +1,222 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06213100_0010",
+      "style": 124,
+      "name": "The Annihilator?!"
+    },
+    {
+      "$id": 2,
+      "label": "ev06213100_0015",
+      "style": 124,
+      "name": "Agnus had one, too?!"
+    },
+    {
+      "$id": 3,
+      "label": "ev06213100_0020",
+      "style": 124,
+      "name": "Bingo!"
+    },
+    {
+      "$id": 4,
+      "label": "ev06213100_0030",
+      "style": 124,
+      "name": "But what are you planning to fire at?!"
+    },
+    {
+      "$id": 5,
+      "label": "ev06213100_0040",
+      "style": 124,
+      "name": "The target is..."
+    },
+    {
+      "$id": 6,
+      "label": "ev06213100_0045",
+      "style": 124,
+      "name": "right here."
+    },
+    {
+      "$id": 7,
+      "label": "ev06213100_0050",
+      "style": 124,
+      "name": "The City?!"
+    },
+    {
+      "$id": 8,
+      "label": "ev06213100_0060",
+      "style": 124,
+      "name": "How do you know the City's location[ML:line len=1]?"
+    },
+    {
+      "$id": 9,
+      "label": "ev06213100_0065",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 10,
+      "label": "ev06213100_0070",
+      "style": 124,
+      "name": "Don't tell me[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev06213100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Kukuku[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev06213100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]A-hahahahaha!"
+    },
+    {
+      "$id": 13,
+      "label": "ev06213100_0100",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh..."
+    },
+    {
+      "$id": 14,
+      "label": "ev06213100_0105",
+      "style": 124,
+      "name": "I guess that's how it is, huh?"
+    },
+    {
+      "$id": 15,
+      "label": "ev06213100_0110",
+      "style": 124,
+      "name": "You bastard! You sold out your City comrades too?!"
+    },
+    {
+      "$id": 16,
+      "label": "ev06213100_0120",
+      "style": 124,
+      "name": "What do you know?!"
+    },
+    {
+      "$id": 17,
+      "label": "ev06213100_0130",
+      "style": 124,
+      "name": "\"Wanting to live out your life in peace\"?"
+    },
+    {
+      "$id": 18,
+      "label": "ev06213100_0135",
+      "style": 124,
+      "name": "\"Wanting to protect natural life\"?"
+    },
+    {
+      "$id": 19,
+      "label": "ev06213100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]Hah![ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev06213100_0143",
+      "style": 124,
+      "name": "Things like that..."
+    },
+    {
+      "$id": 21,
+      "label": "ev06213100_0146",
+      "style": 124,
+      "name": "are a privilege reserved for the strong!"
+    },
+    {
+      "$id": 22,
+      "label": "ev06213100_0150",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev06213100_0160",
+      "style": 124,
+      "name": "What about people who can't live in peace?!"
+    },
+    {
+      "$id": 24,
+      "label": "ev06213100_0170",
+      "style": 124,
+      "name": "With that turmoil still inside them,"
+    },
+    {
+      "$id": 25,
+      "label": "ev06213100_0175",
+      "style": 124,
+      "name": "are they supposed to live until they die?!"
+    },
+    {
+      "$id": 26,
+      "label": "ev06213100_0180",
+      "style": 124,
+      "name": "I've got nothing!\nI don't even have the right to choose!"
+    },
+    {
+      "$id": 27,
+      "label": "ev06213100_0190",
+      "style": 124,
+      "name": "In that case..."
+    },
+    {
+      "$id": 28,
+      "label": "ev06213100_0195",
+      "style": 124,
+      "name": "Then all of it can just disappear!"
+    },
+    {
+      "$id": 29,
+      "label": "ev06213100_0200",
+      "style": 124,
+      "name": "Shania, you[ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev06213100_0210",
+      "style": 124,
+      "name": "Either way, your lives are in our hands."
+    },
+    {
+      "$id": 31,
+      "label": "ev06213100_0220",
+      "style": 124,
+      "name": "We'll saddle you with regret,"
+    },
+    {
+      "$id": 32,
+      "label": "ev06213100_0225",
+      "style": 124,
+      "name": "then we'll make sure to reap your lives!"
+    },
+    {
+      "$id": 33,
+      "label": "ev06213100_0230",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 34,
+      "label": "ev06213100_0240",
+      "style": 124,
+      "name": "Z!"
+    }
+  ]
+}

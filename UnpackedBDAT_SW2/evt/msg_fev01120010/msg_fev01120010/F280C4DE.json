@@ -1,0 +1,124 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<0EBBFF7B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Hey, look over there!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<4FCAF89C>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's the squad that\nwent ahead of us."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<36EC69FE>",
+      "<ACF3531A>": "T",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Volffs."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<3EFBD7C9>",
+      "<ACF3531A>": "T",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They're not much of a threat\nindividually, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<9A2E8F0C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The real operation hasn't\neven started. If they're being\nheld up, we should help."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<985F562A>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Knew you'd say that."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<67525B1A>",
+      "<ACF3531A>": "sX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "! You guys[ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<A6196E2D>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll back you up!"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<2088E682>",
+      "<ACF3531A>": "sX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah. Let's take 'em down quick."
+    }
+  ]
+}

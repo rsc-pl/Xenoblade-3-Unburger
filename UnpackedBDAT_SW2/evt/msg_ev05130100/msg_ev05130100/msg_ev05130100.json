@@ -1,0 +1,252 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05130100_0010",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05130100_0011",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05130100_0012",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev05130100_0013",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05130100_0014",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05130100_0015",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05130100_0020",
+      "style": 124,
+      "name": "What is this place[ML:line len=1]?"
+    },
+    {
+      "$id": 8,
+      "label": "ev05130100_0030",
+      "style": 124,
+      "name": "It is a facility for childbirth."
+    },
+    {
+      "$id": 9,
+      "label": "ev05130100_0040",
+      "style": 124,
+      "name": "\"Childbirth?\""
+    },
+    {
+      "$id": 10,
+      "label": "ev05130100_0050",
+      "style": 124,
+      "name": "Sensei, may we?"
+    },
+    {
+      "$id": 11,
+      "label": "ev05130100_0060",
+      "style": 124,
+      "name": "Come in."
+    },
+    {
+      "$id": 12,
+      "label": "ev05130100_0070",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 13,
+      "label": "ev05130100_0080",
+      "style": 124,
+      "name": "So... small[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05130100_0090",
+      "style": 124,
+      "name": "But this... is a person."
+    },
+    {
+      "$id": 15,
+      "label": "ev05130100_0100",
+      "style": 124,
+      "name": "So tiny, but moving, mo."
+    },
+    {
+      "$id": 16,
+      "label": "ev05130100_0110",
+      "style": 124,
+      "name": "I'm moved, mo!"
+    },
+    {
+      "$id": 17,
+      "label": "ev05130100_0120",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05130100_0130",
+      "style": 124,
+      "name": "Go on, touch her."
+    },
+    {
+      "$id": 19,
+      "label": "ev05130100_0140",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev05130100_0150",
+      "style": 124,
+      "name": "Gently, now[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev05130100_0160",
+      "style": 124,
+      "name": "It's... warm[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05130100_0170",
+      "style": 124,
+      "name": "Try holding out your finger."
+    },
+    {
+      "$id": 23,
+      "label": "ev05130100_0180",
+      "style": 124,
+      "name": "In my palm[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev05130100_0190",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!!"
+    },
+    {
+      "$id": 25,
+      "label": "ev05130100_0200",
+      "style": 124,
+      "name": "Hey, Sena, this is amazing!"
+    },
+    {
+      "$id": 26,
+      "label": "ev05130100_0205",
+      "style": 124,
+      "name": "Try touching him too, Sena."
+    },
+    {
+      "$id": 27,
+      "label": "ev05130100_5000",
+      "style": 124,
+      "name": "[ML:undisp ](Ad-lib reacting to the baby)"
+    },
+    {
+      "$id": 28,
+      "label": "ev05130100_5010",
+      "style": 124,
+      "name": "[ML:undisp ](Ad-lib reacting to the baby)"
+    },
+    {
+      "$id": 29,
+      "label": "ev05130100_0210",
+      "style": 124,
+      "name": "Whoa, you're right! This is amazing, Mio-chan!"
+    },
+    {
+      "$id": 30,
+      "label": "ev05130100_5020",
+      "style": 124,
+      "name": "[ML:undisp ](Ad-lib reacting to the baby)"
+    },
+    {
+      "$id": 31,
+      "label": "ev05130100_0220",
+      "style": 124,
+      "name": "N-Next... let me..."
+    },
+    {
+      "$id": 32,
+      "label": "ev05130100_0230",
+      "style": 124,
+      "name": "[ML:undisp ]Whoa!"
+    },
+    {
+      "$id": 33,
+      "label": "ev05130100_0235",
+      "style": 124,
+      "name": "Amazing... this is amazing, Sena!"
+    },
+    {
+      "$id": 34,
+      "label": "ev05130100_0240",
+      "style": 124,
+      "name": "Strange, isn't it?"
+    },
+    {
+      "$id": 35,
+      "label": "ev05130100_0245",
+      "style": 124,
+      "name": "But this is how humans are meant to be."
+    },
+    {
+      "$id": 36,
+      "label": "ev05130100_0250",
+      "style": 124,
+      "name": "If you want to know more, ask Sensei there."
+    },
+    {
+      "$id": 37,
+      "label": "ev05130100_0260",
+      "style": 124,
+      "name": "Anyone who wants to know how\nhumans are meant to be, raise your hand."
+    },
+    {
+      "$id": 38,
+      "label": "ev05130100_0270",
+      "style": 124,
+      "name": "Hmm[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev05130100_0280",
+      "style": 124,
+      "name": "In that case, I shall teach you. Prepare to be amazed[ML:line len=1]"
+    }
+  ]
+}

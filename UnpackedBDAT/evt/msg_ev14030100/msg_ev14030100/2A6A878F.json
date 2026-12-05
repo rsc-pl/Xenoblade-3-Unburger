@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<07351D5B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -42,13 +42,13 @@
       "$id": 5,
       "<8C7DD24D>": "<8A4BB928>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You were kind of spacing out."
+      "<DBAF43F0>": "You were spacing out, weren't you?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<7DB7F2C4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It was nothing..."
+      "<DBAF43F0>": "It was nothing[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<BBF09084>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Guess I've got no choice."
+      "<DBAF43F0>": "[ML:line len=1]Guess I've got no choice."
     },
     {
       "$id": 17,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<241034B3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Daedal Isle, wasn't it?"
+      "<DBAF43F0>": "Didaara Island, wasn't it?"
     },
     {
       "$id": 19,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<F17E81C8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "O-Okay..."
+      "<DBAF43F0>": "O-Okay[ML:line len=1]"
     }
   ]
 }

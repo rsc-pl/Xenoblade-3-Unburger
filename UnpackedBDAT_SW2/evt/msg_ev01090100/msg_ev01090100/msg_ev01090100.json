@@ -1,0 +1,180 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01090100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]Why do you send them off?"
+    },
+    {
+      "$id": 2,
+      "label": "ev01090100_0020",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 3,
+      "label": "ev01090100_0030",
+      "style": 124,
+      "name": "I'm asking why you send off the enemy, too."
+    },
+    {
+      "$id": 4,
+      "label": "ev01090100_0040",
+      "style": 124,
+      "name": "What do you mean, why[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev01090100_0050",
+      "style": 124,
+      "name": "You always do this."
+    },
+    {
+      "$id": 6,
+      "label": "ev01090100_0055",
+      "style": 124,
+      "name": "They're the enemy! They're Agnus!"
+    },
+    {
+      "$id": 7,
+      "label": "ev01090100_0060",
+      "style": 124,
+      "name": "I know, but[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev01090100_0070",
+      "style": 124,
+      "name": "They don't have a Sender on their side, do they?"
+    },
+    {
+      "$id": 9,
+      "label": "ev01090100_0080",
+      "style": 124,
+      "name": "Well, yeah. That's 'cause the\n[System:Ruby rt=we ]Kevesi army[/System:Ruby] went and did 'em in."
+    },
+    {
+      "$id": 10,
+      "label": "ev01090100_0090",
+      "style": 124,
+      "name": "So?"
+    },
+    {
+      "$id": 11,
+      "label": "ev01090100_0100",
+      "style": 124,
+      "name": "It's not in the regulations."
+    },
+    {
+      "$id": 12,
+      "label": "ev01090100_0110",
+      "style": 124,
+      "name": "So you kill them yourself, then send them off?"
+    },
+    {
+      "$id": 13,
+      "label": "ev01090100_0115",
+      "style": 124,
+      "name": "Isn't that a contradiction[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev01090100_0120",
+      "style": 124,
+      "name": "If we don't fight, we die."
+    },
+    {
+      "$id": 15,
+      "label": "ev01090100_0125",
+      "style": 124,
+      "name": "Even so[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev01090100_0130",
+      "style": 124,
+      "name": "Yeah, yeah, I get it already."
+    },
+    {
+      "$id": 17,
+      "label": "ev01090100_0140",
+      "style": 124,
+      "name": "\"Even an enemy deserves peace in death.\""
+    },
+    {
+      "$id": 18,
+      "label": "ev01090100_0145",
+      "style": 124,
+      "name": "\"That is my duty as a Sender.\"[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev01090100_0150",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 20,
+      "label": "ev01090100_0160",
+      "style": 124,
+      "name": "Do I really talk like that?"
+    },
+    {
+      "$id": 21,
+      "label": "ev01090100_0170",
+      "style": 124,
+      "name": "Shut it. It's not like I was trying to imitate you."
+    },
+    {
+      "$id": 22,
+      "label": "ev01090100_0180",
+      "style": 124,
+      "name": "Right, enough of this gloomy talk.\nLet's head back and take a bath."
+    },
+    {
+      "$id": 23,
+      "label": "ev01090100_0190",
+      "style": 124,
+      "name": "I feel gross, covered in sweat and blood."
+    },
+    {
+      "$id": 24,
+      "label": "ev01090100_0200",
+      "style": 124,
+      "name": "Ah... the transport[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "label": "ev01090100_0205",
+      "style": 124,
+      "name": "We missed it again[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev01090100_0210",
+      "style": 124,
+      "name": "No way! Are you serious?!"
+    },
+    {
+      "$id": 27,
+      "label": "ev01090100_0220",
+      "style": 124,
+      "name": "[ML:line len=1]Jeez, Noah! We always end up walking\nback because you send people off![ML:line len=1]"
+    }
+  ]
+}

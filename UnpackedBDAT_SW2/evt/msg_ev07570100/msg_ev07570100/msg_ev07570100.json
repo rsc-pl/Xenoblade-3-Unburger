@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07570100_0010",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07570100_0020",
+      "style": 124,
+      "name": "Noah!"
+    },
+    {
+      "$id": 3,
+      "label": "ev07570100_0030",
+      "style": 124,
+      "name": "What are you doing?"
+    },
+    {
+      "$id": 4,
+      "label": "ev07570100_0040",
+      "style": 124,
+      "name": "The fireworks festival is about to start, you know."
+    },
+    {
+      "$id": 5,
+      "label": "ev07570100_0050",
+      "style": 124,
+      "name": "If you keep dawdling, all the good spots will be taken."
+    },
+    {
+      "$id": 6,
+      "label": "ev07570100_0060",
+      "style": 124,
+      "name": "That's right! Hurry, hurry!"
+    },
+    {
+      "$id": 7,
+      "label": "ev07570100_0070",
+      "style": 124,
+      "name": "Sorry. I was just lost in thought."
+    },
+    {
+      "$id": 8,
+      "label": "ev07570100_0080",
+      "style": 124,
+      "name": "I'm coming[ML:line len=1 ]"
+    }
+  ]
+}

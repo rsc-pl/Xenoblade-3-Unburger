@@ -1,0 +1,288 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05185100_0010",
+      "style": 124,
+      "name": "Joran[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05185100_0020",
+      "style": 124,
+      "name": "You skipped training again to mess with this stuff?"
+    },
+    {
+      "$id": 3,
+      "label": "ev05185100_0030",
+      "style": 124,
+      "name": "[ML:line len=1]I wasn't skipping training."
+    },
+    {
+      "$id": 4,
+      "label": "ev05185100_0035",
+      "style": 124,
+      "name": "My head hurt this morning, and I even filed a report..."
+    },
+    {
+      "$id": 5,
+      "label": "ev05185100_0040",
+      "style": 124,
+      "name": "Huh? Noah was the one who filed it."
+    },
+    {
+      "$id": 6,
+      "label": "ev05185100_0045",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05185100_0050",
+      "style": 124,
+      "name": "Well, that's how it always goes."
+    },
+    {
+      "$id": 8,
+      "label": "ev05185100_0060",
+      "style": 124,
+      "name": "Alright... done!"
+    },
+    {
+      "$id": 9,
+      "label": "ev05185100_0070",
+      "style": 124,
+      "name": "Hey[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05185100_0075",
+      "style": 124,
+      "name": "is that[ML:line len=1]?"
+    },
+    {
+      "$id": 11,
+      "label": "ev05185100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Ehehe[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev05185100_0090",
+      "style": 124,
+      "name": "What's that, Lanz?"
+    },
+    {
+      "$id": 13,
+      "label": "ev05185100_0100",
+      "style": 124,
+      "name": "This one's Eunie[ML:line ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05185100_0101",
+      "style": 124,
+      "name": "and this one is Noah."
+    },
+    {
+      "$id": 15,
+      "label": "ev05185100_0110",
+      "style": 124,
+      "name": "Wow, they look just like us! You're really good at this!"
+    },
+    {
+      "$id": 16,
+      "label": "ev05185100_0120",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05185100_0130",
+      "style": 124,
+      "name": "This is amazing, Joran."
+    },
+    {
+      "$id": 18,
+      "label": "ev05185100_0140",
+      "style": 124,
+      "name": "You think so?"
+    },
+    {
+      "$id": 19,
+      "label": "ev05185100_0150",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 20,
+      "label": "ev05185100_0160",
+      "style": 124,
+      "name": "All we do every day is swing swords and shoot guns, right?"
+    },
+    {
+      "$id": 21,
+      "label": "ev05185100_0170",
+      "style": 124,
+      "name": "For you to do something like this... it's really amazing."
+    },
+    {
+      "$id": 22,
+      "label": "ev05185100_0180",
+      "style": 124,
+      "name": "[ML:undisp ]Ehehehe..."
+    },
+    {
+      "$id": 23,
+      "label": "ev05185100_0190",
+      "style": 124,
+      "name": "Hey, who's this?"
+    },
+    {
+      "$id": 24,
+      "label": "ev05185100_0200",
+      "style": 124,
+      "name": "Do we know this guy?"
+    },
+    {
+      "$id": 25,
+      "label": "ev05185100_0210",
+      "style": 124,
+      "name": "He looks really cool."
+    },
+    {
+      "$id": 26,
+      "label": "ev05185100_0220",
+      "style": 124,
+      "name": "That's[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05185100_0225",
+      "style": 124,
+      "name": "...m[ML:line len=1]me[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev05185100_0230",
+      "style": 124,
+      "name": "Whaaat?!"
+    },
+    {
+      "$id": 29,
+      "label": "ev05185100_0231",
+      "style": 124,
+      "name": "Whaaat?!"
+    },
+    {
+      "$id": 30,
+      "label": "ev05185100_0240",
+      "style": 124,
+      "name": "This is you?"
+    },
+    {
+      "$id": 31,
+      "label": "ev05185100_0250",
+      "style": 124,
+      "name": "It doesn't look like you at all!"
+    },
+    {
+      "$id": 32,
+      "label": "ev05185100_0260",
+      "style": 124,
+      "name": "Y-Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev05185100_0270",
+      "style": 124,
+      "name": "But[ML:line len=1] but..."
+    },
+    {
+      "$id": 34,
+      "label": "ev05185100_0275",
+      "style": 124,
+      "name": "that's what I want to be like someday[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev05185100_0280",
+      "style": 124,
+      "name": "Is that... bad?"
+    },
+    {
+      "$id": 36,
+      "label": "ev05185100_0290",
+      "style": 124,
+      "name": "Of course not! You can become like that, Joran."
+    },
+    {
+      "$id": 37,
+      "label": "ev05185100_0300",
+      "style": 124,
+      "name": "You can make something this amazing, after all."
+    },
+    {
+      "$id": 38,
+      "label": "ev05185100_0310",
+      "style": 124,
+      "name": "You really think he can?"
+    },
+    {
+      "$id": 39,
+      "label": "ev05185100_0315",
+      "style": 124,
+      "name": "You're just sayin' that."
+    },
+    {
+      "$id": 40,
+      "label": "ev05185100_0320",
+      "style": 124,
+      "name": "No, I'm not!"
+    },
+    {
+      "$id": 41,
+      "label": "ev05185100_0325",
+      "style": 124,
+      "name": "You can become like that. Absolutely."
+    },
+    {
+      "$id": 42,
+      "label": "ev05185100_0330",
+      "style": 124,
+      "name": "Right, Joran?"
+    },
+    {
+      "$id": 43,
+      "label": "ev05185100_0340",
+      "style": 124,
+      "name": "Y-Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev05185100_0350",
+      "style": 124,
+      "name": "I'll do my best."
+    },
+    {
+      "$id": 45,
+      "label": "ev05185100_0355",
+      "style": 124,
+      "name": "I'll try really, really hard."
+    }
+  ]
+}

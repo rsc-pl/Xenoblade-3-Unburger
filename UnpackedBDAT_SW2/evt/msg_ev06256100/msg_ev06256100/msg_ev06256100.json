@@ -1,0 +1,216 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06256100_0010",
+      "style": 124,
+      "name": "Hey[ML:line len=1] Hey, come on[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06256100_0020",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 3,
+      "label": "ev06256100_0030",
+      "style": 124,
+      "name": "You've got them, don't you?"
+    },
+    {
+      "$id": 4,
+      "label": "ev06256100_0035",
+      "style": 124,
+      "name": "M's memories."
+    },
+    {
+      "$id": 5,
+      "label": "ev06256100_0040",
+      "style": 124,
+      "name": "Eunie, why are you whispering?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06256100_0050",
+      "style": 124,
+      "name": "Just go with it."
+    },
+    {
+      "$id": 7,
+      "label": "ev06256100_0060",
+      "style": 124,
+      "name": "I do. Why?"
+    },
+    {
+      "$id": 8,
+      "label": "ev06256100_0070",
+      "style": 124,
+      "name": "Tell me."
+    },
+    {
+      "$id": 9,
+      "label": "ev06256100_0080",
+      "style": 124,
+      "name": "Tell you what?"
+    },
+    {
+      "$id": 10,
+      "label": "ev06256100_0090",
+      "style": 124,
+      "name": "The details about the Queen and Moebius."
+    },
+    {
+      "$id": 11,
+      "label": "ev06256100_0100",
+      "style": 124,
+      "name": "The Queen and Moebius?"
+    },
+    {
+      "$id": 12,
+      "label": "ev06256100_0110",
+      "style": 124,
+      "name": "Like their relationship with Moebius..."
+    },
+    {
+      "$id": 13,
+      "label": "ev06256100_0113",
+      "style": 124,
+      "name": "any secrets[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06256100_0116",
+      "style": 124,
+      "name": "where they are..."
+    },
+    {
+      "$id": 15,
+      "label": "ev06256100_0120",
+      "style": 124,
+      "name": "Don't you dare get ahead of us!"
+    },
+    {
+      "$id": 16,
+      "label": "ev06256100_0130",
+      "style": 124,
+      "name": "Lanz?"
+    },
+    {
+      "$id": 17,
+      "label": "ev06256100_0140",
+      "style": 124,
+      "name": "We want to know too."
+    },
+    {
+      "$id": 18,
+      "label": "ev06256100_0145",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 19,
+      "label": "ev06256100_0150",
+      "style": 124,
+      "name": "Well, that's true[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev06256100_0155",
+      "style": 124,
+      "name": "However[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev06256100_0160",
+      "style": 124,
+      "name": "Yeah. If it were really important, Mio-chan would tell us everything."
+    },
+    {
+      "$id": 22,
+      "label": "ev06256100_0170",
+      "style": 124,
+      "name": "If you aren't talking, that means you have a reason, right?"
+    },
+    {
+      "$id": 23,
+      "label": "ev06256100_0180",
+      "style": 124,
+      "name": "Yes[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev06256100_0190",
+      "style": 124,
+      "name": "As for the Queen, I think it's best\nyou hear it from her directly, not from me."
+    },
+    {
+      "$id": 25,
+      "label": "ev06256100_0200",
+      "style": 124,
+      "name": "There are plenty of things even [System:Ruby rt=M ]I[/System:Ruby] don't know."
+    },
+    {
+      "$id": 26,
+      "label": "ev06256100_0210",
+      "style": 124,
+      "name": "Tch. What the hell?"
+    },
+    {
+      "$id": 27,
+      "label": "ev06256100_0215",
+      "style": 124,
+      "name": "So we have to wait?"
+    },
+    {
+      "$id": 28,
+      "label": "ev06256100_0220",
+      "style": 124,
+      "name": "I suppose that's how it is."
+    },
+    {
+      "$id": 29,
+      "label": "ev06256100_0230",
+      "style": 124,
+      "name": "Feels kinda unfair[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev06256100_0240",
+      "style": 124,
+      "name": "Don't complain. I'm in the same boat, okay?"
+    },
+    {
+      "$id": 31,
+      "label": "ev06256100_0250",
+      "style": 124,
+      "name": "Alright, I get it."
+    },
+    {
+      "$id": 32,
+      "label": "ev06256100_0260",
+      "style": 124,
+      "name": "Can't be helped, I guess."
+    },
+    {
+      "$id": 33,
+      "label": "ev06256100_0265",
+      "style": 124,
+      "name": "Guess we'll save the fun for when we meet her."
+    }
+  ]
+}

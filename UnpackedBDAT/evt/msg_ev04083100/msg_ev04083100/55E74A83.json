@@ -30,13 +30,13 @@
       "$id": 3,
       "<8C7DD24D>": "<46E429FE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Lightning... maybe?"
+      "<DBAF43F0>": "Lightning[ML:line len=1] maybe?"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<D47D9A24>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It was awfully bright for lightning."
+      "<DBAF43F0>": "Wasn't that awfully bright for lightning?"
     },
     {
       "$id": 5,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<09E8E0BE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... this feels bad."
+      "<DBAF43F0>": "But I've got a bad feeling about it[ML:line len=1]"
     }
   ]
 }

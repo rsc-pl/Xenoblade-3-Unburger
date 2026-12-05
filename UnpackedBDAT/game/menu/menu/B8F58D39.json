@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<2AE7C78B>",
       "<554EE944>": 5,
-      "<DBAF43F0>": "Doom"
+      "<DBAF43F0>": "Instant Death"
     },
     {
       "$id": 3,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<3A3BBB3F>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "MAX RANK"
+      "<DBAF43F0>": "RANK MAX"
     },
     {
       "$id": 11,
@@ -270,7 +270,7 @@
       "$id": 43,
       "<8C7DD24D>": "<B65F86C0>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Jumps to nearest landmark. Items\nfound until now are lost."
+      "<DBAF43F0>": "Interrupts battle and moves to a landmark.\nItems obtained so far will not be lost."
     },
     {
       "$id": 44,
@@ -342,7 +342,7 @@
       "$id": 55,
       "<8C7DD24D>": "<3719D1C4>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Follow Leader"
+      "<DBAF43F0>": "Gather"
     },
     {
       "$id": 56,
@@ -420,7 +420,7 @@
       "$id": 68,
       "<8C7DD24D>": "<3D7F7CA3>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "COMPLETION BONUS"
+      "<DBAF43F0>": "COMPLETE BONUS"
     },
     {
       "$id": 69,
@@ -678,7 +678,7 @@
       "$id": 111,
       "<8C7DD24D>": "<67761E08>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Archsage's Gauntlet"
+      "<DBAF43F0>": "Great Sage's Gauntlet"
     },
     {
       "$id": 112,
@@ -744,13 +744,13 @@
       "$id": 122,
       "<8C7DD24D>": "<ACE61ECC>",
       "<554EE944>": 24,
-      "<DBAF43F0>": "Noponstone rewards are tripled!"
+      "<DBAF43F0>": "Nopon Crystal rewards are tripled!"
     },
     {
       "$id": 123,
       "<8C7DD24D>": "<B0620E51>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Noponstone"
+      "<DBAF43F0>": "Nopon Crystal"
     },
     {
       "$id": 124,
@@ -792,7 +792,7 @@
       "$id": 130,
       "<8C7DD24D>": "<D7E0AEF7>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Launch All"
+      "<DBAF43F0>": "All Rising"
     },
     {
       "$id": 131,
@@ -810,13 +810,13 @@
       "$id": 133,
       "<8C7DD24D>": "<9E03F269>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Begin an Archsage's Gauntlet run?"
+      "<DBAF43F0>": "Begin a Great Sage's Gauntlet run?"
     },
     {
       "$id": 134,
       "<8C7DD24D>": "<65FA87BE>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Select a character to enter the Gauntlet with."
+      "<DBAF43F0>": "Select a character to enter the Great Sage's Gauntlet with."
     },
     {
       "$id": 135,
@@ -906,7 +906,7 @@
       "$id": 149,
       "<8C7DD24D>": "<CD4EDE67>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Times Revived"
+      "<DBAF43F0>": "Revival Count"
     },
     {
       "$id": 150,
@@ -990,7 +990,7 @@
       "$id": 163,
       "<8C7DD24D>": "<5A5D8E04>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Completion Bonus"
+      "<DBAF43F0>": "Complete Bonus"
     },
     {
       "$id": 164,
@@ -1002,7 +1002,7 @@
       "$id": 165,
       "<8C7DD24D>": "<34E20CD7>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Save the Underdogs"
+      "<DBAF43F0>": "Turn the Tide"
     },
     {
       "$id": 166,

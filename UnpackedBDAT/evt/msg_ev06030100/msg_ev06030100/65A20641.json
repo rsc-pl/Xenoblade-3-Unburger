@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<1969C85E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mio..."
+      "<DBAF43F0>": "Mio[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<635A6C2C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<943EAF36>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yield. Give all of yourself over."
+      "<DBAF43F0>": "Give yourself over completely."
     }
   ]
 }

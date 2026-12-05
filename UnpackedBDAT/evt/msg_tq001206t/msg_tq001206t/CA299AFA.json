@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Did they fight here...?"
+      "<DBAF43F0>": "So this is where they were fighting..."
     },
     {
       "$id": 6,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The mark of a large explosion...\nWere they caught in this?"
+      "<DBAF43F0>": "The mark of a large explosion[ML:line ]\nWere they caught in this?"
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'll be sure to deliver\nthis to the City..."
+      "<DBAF43F0>": "I'll be sure to deliver\nthis to the City[ML:line ]"
     }
   ]
 }

@@ -1,0 +1,444 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<B232D209>",
+      "<ACF3531A>": "qq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh... Hello. Shulk-san, Rex-san."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<950B9430>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey. Keeping busy, I see."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<370EF6D7>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey. How's \"that\" coming along?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<4A7C638E>",
+      "<ACF3531A>": "qq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "P-Progress... Um, well[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7DA359DA>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There are no problems with its basic\noperation, but we've hit a bit of a wall."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<6BDA2A14>",
+      "<ACF3531A>": "qq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, Nee-san."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<D811CD94>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Not 'Nee-san'. At work,\nit's 'Chief', right?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<4476000D>",
+      "<ACF3531A>": "qq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "S-Sor[ML:line len=1 ] I'm sorry, Chief."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<7C65759C>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I haven't met\nyou newcomers yet, have I?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<18D6087A>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm Reishiru, a mechanic\nfor the Liberators."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<D3ADED8B>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And this is my younger\nbrother, Hamill."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<38FE9E1F>",
+      "<ACF3531A>": "qq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hello..."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<A6178E8F>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, so you're his older sister!\nNice to meet you both."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<D109956F>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From the way you were talking\nearlier, did you two build this?"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<BD5A0E1F>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, that's right."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<45BCF581>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This one's a prototype developed by\nimproving on the Armament."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<84D554E4>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Armament itself was designed\nby Shulk and Riku, but we couldn't\nmass-produce it due to cost."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<907CAD4B>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, we made it smaller for mass\nproduction and also easier to handle."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<B85D6061>",
+      "<ACF3531A>": "c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But with this size, I don't think there's\nenough space for a person to get in..."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<4FF2CA76>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You'd think so, right? Actually,\nthis machine has a little secret."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<65E023B8>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A secret?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<8539C33C>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This one... is equipped with\nan \"autonomous function.\""
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<DD00E21F>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It makes its own decisions and\nacts... just like a human."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<28A9C23A>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Seriously?"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<33EF0E24>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We call it an \"Automaton.\""
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<BBE6158B>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If it's completed, it will significantly\nalleviate our manpower shortage."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<B9BD5711>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's why we've entrusted its development\nto the skilled Reishiru and Hamill."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<558BB136>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's a direct request from our leader, so\nwe're putting our all into it, but..."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<EC2C49BE>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The real headache is the crucial autonomous\nfunction. It just won't get any smarter."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<8C4C01BA>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It suddenly stops in the middle\nof a battle, or walks into\nwalls... It's just a mess."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<97FC3D94>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm, I thought as much..."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<9A811511>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're having it perform various\nactions to learn patterns, but..."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<E52E38BC>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's tough... Is there\nanything we can do to help?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<901B243F>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm, let's see..."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<13F09D5F>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, to check its progress,\nwould you mind sparring with it?"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<3D7880F1>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was just thinking we needed\nto collect some combat data."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<E577BFE9>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Will it be all right?\nIt's not finished yet, is it?"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<D42CBE39>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hahaha, don't worry. This one isn't fragile.\nImperfect as it may be, it's still\na combat weapon."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<1A41B713>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As for the location, let's see...\nThere's a good space under the\nanti-air turret. Let's do it there."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<0D8FCCCF>",
+      "<ACF3531A>": "rq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hamill, prepare for data collection. And\ndon't forget to update the armaments."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<E4DE03DE>",
+      "<ACF3531A>": "qq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Got it, Nee-sa[ML:line len=1 ] Chief."
+    }
+  ]
+}

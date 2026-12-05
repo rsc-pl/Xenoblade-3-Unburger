@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Its movements are getting sluggish\ndesu mo! Just a little more desu mo!"
+      "<DBAF43F0>": "Its movements are getting sluggish,\nmo! Just a little more, mo!"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "All right! Let's press the att[ML:line len=1]"
+      "<DBAF43F0>": "All right! Let's press the attack[ML:line ]"
     },
     {
       "$id": 3,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ugh~! Master~! Isn't there\nsomething we can do desu mo?!"
+      "<DBAF43F0>": "Ugh~! Master-dono~! Isn't there\nsomething we can do, mo?!"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I wish there was, but... if\nit's escaped into the sky,\nthere's nothing we can do."
+      "<DBAF43F0>": "I'd like to do something, but if it's\nescaped into the sky, there's nothing we can do."
     },
     {
       "$id": 9,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Th-That's it desu mo!"
+      "<DBAF43F0>": "Th-That's it, mo!"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What if we have Eunie-dono fly\nand carry us into the sky..."
+      "<DBAF43F0>": "What if we have Eunie-dono fly\nand carry us into the sky[ML:line ]"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There's no way that's possible...\nTry to calm down a bit."
+      "<DBAF43F0>": "There's no way she can do\nthat... Calm down a little."
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ino is a useless, broken Blade desu\nmo... If there's a hole, Ino wants\nto go hide in it desu mo..."
+      "<DBAF43F0>": "Ino's a useless, broken Blade, mo... Ino just\nwants to crawl into a hole and hide, mo..."
     },
     {
       "$id": 17,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! That's right mo.\nMaster is correct desu mo."
+      "<DBAF43F0>": "[ML:line ]! That's right, mo.\nMaster-dono is right, mo."
     },
     {
       "$id": 20,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "From here, Ino and the others\nwill take responsibility and\nescort you to the caravan mo!"
+      "<DBAF43F0>": "Ino and the others will take responsibility\nfor escorting you to the caravan from here, mo!"
     }
   ]
 }

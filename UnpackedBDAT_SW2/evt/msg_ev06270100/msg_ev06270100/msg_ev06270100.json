@@ -1,0 +1,420 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06270100_0010",
+      "style": 124,
+      "name": "So this is it[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06270100_0020",
+      "style": 124,
+      "name": "Yes."
+    },
+    {
+      "$id": 3,
+      "label": "ev06270100_0030",
+      "style": 124,
+      "name": "She's beautiful[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06270100_0040",
+      "style": 124,
+      "name": "So she's the true Queen of Agnus[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06270100_0050",
+      "style": 124,
+      "name": "She's not... dead, right?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06270100_0060",
+      "style": 124,
+      "name": "It's okay. She'll wake up soon."
+    },
+    {
+      "$id": 7,
+      "label": "ev06270100_0070",
+      "style": 124,
+      "name": "[ML:undisp ]Ugh[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev06270100_0080",
+      "style": 124,
+      "name": "Ah, she's waking up!"
+    },
+    {
+      "$id": 9,
+      "label": "ev06270100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Gah[ML:line len=1]!"
+    },
+    {
+      "$id": 10,
+      "label": "ev06270100_0100",
+      "style": 124,
+      "name": "[ML:undisp ]Wh-!"
+    },
+    {
+      "$id": 11,
+      "label": "ev06270100_0110",
+      "style": 124,
+      "name": "The Queen!"
+    },
+    {
+      "$id": 12,
+      "label": "ev06270100_0120",
+      "style": 124,
+      "name": "She was killed[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06270100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Kukukukuku[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06270100_0140",
+      "style": 124,
+      "name": "How delicious."
+    },
+    {
+      "$id": 15,
+      "label": "ev06270100_0145",
+      "style": 124,
+      "name": "The taste of your despair."
+    },
+    {
+      "$id": 16,
+      "label": "ev06270100_0150",
+      "style": 124,
+      "name": "I won't let you have your way."
+    },
+    {
+      "$id": 17,
+      "label": "ev06270100_0160",
+      "style": 124,
+      "name": "This world we went to such trouble to obtain..."
+    },
+    {
+      "$id": 18,
+      "label": "ev06270100_0165",
+      "style": 124,
+      "name": "we won't let it go."
+    },
+    {
+      "$id": 19,
+      "label": "ev06270100_0170",
+      "style": 124,
+      "name": "Joran[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev06270100_0180",
+      "style": 124,
+      "name": "When did you bastards get in here[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev06270100_0190",
+      "style": 124,
+      "name": "You really are idiots."
+    },
+    {
+      "$id": 22,
+      "label": "ev06270100_0195",
+      "style": 124,
+      "name": "She's half Moebius."
+    },
+    {
+      "$id": 23,
+      "label": "ev06270100_0200",
+      "style": 124,
+      "name": "Tracking her was child's play."
+    },
+    {
+      "$id": 24,
+      "label": "ev06270100_0210",
+      "style": 124,
+      "name": "Or did beating N make you too cocky?"
+    },
+    {
+      "$id": 25,
+      "label": "ev06270100_0220",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev06270100_0230",
+      "style": 124,
+      "name": "Well, thanks to you, we got\nrid of that nuisance too."
+    },
+    {
+      "$id": 27,
+      "label": "ev06270100_0240",
+      "style": 124,
+      "name": "and fulfilled Z's orders in the process."
+    },
+    {
+      "$id": 28,
+      "label": "ev06270100_0250",
+      "style": 124,
+      "name": "So that's what this was about[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev06270100_0260",
+      "style": 124,
+      "name": "Joran[ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev06270100_0265",
+      "style": 124,
+      "name": "Are you serious?"
+    },
+    {
+      "$id": 31,
+      "label": "ev06270100_0270",
+      "style": 124,
+      "name": "\"Serious\"?"
+    },
+    {
+      "$id": 32,
+      "label": "ev06270100_0280",
+      "style": 124,
+      "name": "You're seriously siding with him[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev06270100_0285",
+      "style": 124,
+      "name": "and really killing the Queen...?"
+    },
+    {
+      "$id": 34,
+      "label": "ev06270100_0290",
+      "style": 124,
+      "name": "Of course I am."
+    },
+    {
+      "$id": 35,
+      "label": "ev06270100_0295",
+      "style": 124,
+      "name": "I'm a Moebius."
+    },
+    {
+      "$id": 36,
+      "label": "ev06270100_0300",
+      "style": 124,
+      "name": "I'm the Joran who surpassed you \"back then.\""
+    },
+    {
+      "$id": 37,
+      "label": "ev06270100_0310",
+      "style": 124,
+      "name": "\"Back then\"[ML:line len=1], huh?"
+    },
+    {
+      "$id": 38,
+      "label": "ev06270100_0315",
+      "style": 124,
+      "name": "That's right. Back then."
+    },
+    {
+      "$id": 39,
+      "label": "ev06270100_0320",
+      "style": 124,
+      "name": "Why did you take my place back then?!"
+    },
+    {
+      "$id": 40,
+      "label": "ev06270100_0330",
+      "style": 124,
+      "name": "If you'd just ignored me and run[ML:line len=1]"
+    },
+    {
+      "$id": 41,
+      "label": "ev06270100_0340",
+      "style": 124,
+      "name": "You ask me why..."
+    },
+    {
+      "$id": 42,
+      "label": "ev06270100_0345",
+      "style": 124,
+      "name": "Hmmm[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev06270100_0350",
+      "style": 124,
+      "name": "Maybe some old memory was still there[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev06270100_0360",
+      "style": 124,
+      "name": "\"Maybe if I died in your place, you'd be happy?\""
+    },
+    {
+      "$id": 45,
+      "label": "ev06270100_0365",
+      "style": 124,
+      "name": "Maybe that's what I was thinking."
+    },
+    {
+      "$id": 46,
+      "label": "ev06270100_0370",
+      "style": 124,
+      "name": "An old memory?"
+    },
+    {
+      "$id": 47,
+      "label": "ev06270100_0380",
+      "style": 124,
+      "name": "It was the only thing I could do."
+    },
+    {
+      "$id": 48,
+      "label": "ev06270100_0390",
+      "style": 124,
+      "name": "Must be nice being Lanz. You get to be Lanz."
+    },
+    {
+      "$id": 49,
+      "label": "ev06270100_0400",
+      "style": 124,
+      "name": "I've got it good?"
+    },
+    {
+      "$id": 50,
+      "label": "ev06270100_0410",
+      "style": 124,
+      "name": "A life where you can't do anything is rough, you know?"
+    },
+    {
+      "$id": 51,
+      "label": "ev06270100_0420",
+      "style": 124,
+      "name": "I guess you can't understand that feeling unless you've lived it yourself."
+    },
+    {
+      "$id": 52,
+      "label": "ev06270100_0430",
+      "style": 124,
+      "name": "Oh, I know. Want to try Interlinking with me?"
+    },
+    {
+      "$id": 53,
+      "label": "ev06270100_0440",
+      "style": 124,
+      "name": "You'll despair at what I am."
+    },
+    {
+      "$id": 54,
+      "label": "ev06270100_9010",
+      "style": 124,
+      "name": "You know, Moebius[ML:line len=1]"
+    },
+    {
+      "$id": 55,
+      "label": "ev06270100_9015",
+      "style": 124,
+      "name": "did you know that when you become one,\nmemories of your past selves come flooding back?"
+    },
+    {
+      "$id": 56,
+      "label": "ev06270100_9020",
+      "style": 124,
+      "name": "I saw all kinds of versions of me."
+    },
+    {
+      "$id": 57,
+      "label": "ev06270100_9030",
+      "style": 124,
+      "name": "Well, they mostly ended the same way."
+    },
+    {
+      "$id": 58,
+      "label": "ev06270100_9035",
+      "style": 124,
+      "name": "Dead weight is dead weight[ML:line len=1]"
+    },
+    {
+      "$id": 59,
+      "label": "ev06270100_0450",
+      "style": 124,
+      "name": "I'm \"me,\" nothing more."
+    },
+    {
+      "$id": 60,
+      "label": "ev06270100_0460",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 61,
+      "label": "ev06270100_0470",
+      "style": 124,
+      "name": "That's just a matter of chance.\nWe're different."
+    },
+    {
+      "$id": 62,
+      "label": "ev06270100_0480",
+      "style": 124,
+      "name": "That's right! We[ML:line len=1]"
+    },
+    {
+      "$id": 63,
+      "label": "ev06270100_0485",
+      "style": 124,
+      "name": "I really thought you were amazing[ML:line len=1 ]"
+    },
+    {
+      "$id": 64,
+      "label": "ev06270100_0490",
+      "style": 124,
+      "name": "I'd had more than enough of it."
+    },
+    {
+      "$id": 65,
+      "label": "ev06270100_0495",
+      "style": 124,
+      "name": "But back then, I surpassed you."
+    },
+    {
+      "$id": 66,
+      "label": "ev06270100_0500",
+      "style": 124,
+      "name": "Being here... this thrill..."
+    },
+    {
+      "$id": 67,
+      "label": "ev06270100_0510",
+      "style": 124,
+      "name": "[ML:line len=1]That's why this feels so good."
+    }
+  ]
+}

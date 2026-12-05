@@ -1,0 +1,264 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<A52088B6>",
+      "<ACF3531A>": "vc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To proceed through the Invidia Trail,\nwe must first secure one of the routes."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<F3208B93>",
+      "<ACF3531A>": "xc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Invidia Trail leaves us open to attack.\nI'd rather not take unnecessary risks."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<E9F14B33>",
+      "<ACF3531A>": "qc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I don't mind being cautious, but I'd at least like\nto recover the supplies we left there before."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<4EB4FC29>",
+      "<ACF3531A>": "xc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're one to talk about not giving up...\nI don't think it's worth the risk."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<652E9E3C>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, you guys having some trouble?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<9FF00732>",
+      "<ACF3531A>": "xc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, it's you. Well, I wouldn't\nexactly call it a problem, but..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<F55707F5>",
+      "<ACF3531A>": "vc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Previously, when we were preparing\nto attack Colony 5, we were trying\nto secure the Invidia Trail."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<E1D5C7AD>",
+      "<ACF3531A>": "vc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But Colony Lambda no longer needed\nthe route secured, so the supplies\nwere left behind."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<2E471F89>",
+      "<ACF3531A>": "xc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The three of us were discussing\nwhether or not to retrieve them."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<79D24F7E>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It sounds simple enough if you're\njust going to get supplies."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<56367922>",
+      "<ACF3531A>": "qc1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, it's not quite that simple."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<B291ABDD>",
+      "<ACF3531A>": "vc1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There are plenty of enemy soldiers\npatrolling around here. They probably\nknow about the supplies too."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<747B9D3E>",
+      "<ACF3531A>": "xc1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There's a high possibility they've\nset up ambushes or traps."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<DF47E14E>",
+      "<ACF3531A>": "qc1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The autonomous Levnises were only just\nactivated for defense, so we can't use them.\nThat's why we planned to handle it ourselves."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<4D673A82>",
+      "<ACF3531A>": "xc1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Given the circumstances, I think we'd be\njustified in giving up, but Itari and Hozumi\nboth want to recover the supplies—"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<BA89AACD>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see...... Retrieving the supplies without\na Levnis will be difficult, though[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<116E4605>",
+      "<ACF3531A>": "qc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, could you lend us a hand\nfor a little while?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<804ED1FD>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...We don't mind, but..."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<F310A8DD>",
+      "<ACF3531A>": "xc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, with you here, that changes\nthings. If we split into two groups,\nit should be less dangerous."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<C2F6C430>",
+      "<ACF3531A>": "qc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll cover the mountainous area.\nCould you check around the supplies?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<6865BE27>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If people from other colonies are after\nthem, a fight will be unavoidable."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<A20E6A8A>",
+      "<ACF3531A>": "vc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There's a high chance of combat, but once\nthe area's safe, we can retrieve them ourselves\nright away."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<E2122DF4>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Understood. We'll go\nand take a look."
+    }
+  ]
+}

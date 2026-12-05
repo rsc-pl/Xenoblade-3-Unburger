@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<3F612E59>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Gnh..."
+      "<DBAF43F0>": "[ML:undisp ]Gnh[ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<DCD5E576>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -54,25 +54,25 @@
       "$id": 7,
       "<8C7DD24D>": "<4AB22A04>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "N's true feelings."
+      "<DBAF43F0>": "N's true feelings[ML:line len=1]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<D812DAFE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To think that happened between them..."
+      "<DBAF43F0>": "To think that happened between them[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<FB203AF0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<CDD37F84>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The people of the City..."
+      "<DBAF43F0>": "The people of the City[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<60CD58A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -96,13 +96,13 @@
       "$id": 14,
       "<8C7DD24D>": "<11BBC3EE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So you killed everyone..."
+      "<DBAF43F0>": "So everyone[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<EEB89E45>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You killed Grandad..."
+      "<DBAF43F0>": "Grandad[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -120,13 +120,13 @@
       "$id": 18,
       "<8C7DD24D>": "<EBE8E08D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Heh..."
+      "<DBAF43F0>": "[ML:undisp ]Heh[ML:line len=1 ]"
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<9B1DDD3F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't mess with me."
+      "<DBAF43F0>": "Don't give me that!"
     },
     {
       "$id": 20,
@@ -144,19 +144,19 @@
       "$id": 22,
       "<8C7DD24D>": "<827D5F18>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<ADBC3A69>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Are you an idiot?"
+      "<DBAF43F0>": "[ML:line len=1]Are you an idiot?"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<90580B97>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 25,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<2D32046D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 27,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<5627DA40>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He meant you, too!"
+      "<DBAF43F0>": "He meant you, too[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -246,7 +246,7 @@
       "$id": 39,
       "<8C7DD24D>": "<1F507AA7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's all."
+      "<DBAF43F0>": "That's all[ML:line len=1]"
     },
     {
       "$id": 40,
@@ -288,25 +288,25 @@
       "$id": 46,
       "<8C7DD24D>": "<C1D10903>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](hit grunt)"
+      "<DBAF43F0>": "[ML:undisp ]Kwah!"
     },
     {
       "$id": 47,
       "<8C7DD24D>": "<6D0D521E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](hit grunt)"
+      "<DBAF43F0>": "[ML:undisp ]Uwah!"
     },
     {
       "$id": 48,
       "<8C7DD24D>": "<EE3B1581>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](hit grunt)"
+      "<DBAF43F0>": "[ML:undisp ]Aah!"
     },
     {
       "$id": 49,
       "<8C7DD24D>": "<3CFBDF67>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](hit grunt)"
+      "<DBAF43F0>": "[ML:undisp ]Kuh!"
     },
     {
       "$id": 50,
@@ -318,7 +318,7 @@
       "$id": 51,
       "<8C7DD24D>": "<915DD11B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](hit grunt)"
+      "<DBAF43F0>": "[ML:undisp ]Aah!"
     },
     {
       "$id": 52,

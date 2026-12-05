@@ -1,0 +1,42 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05030120_0010",
+      "style": 125,
+      "name": "The training yard, the barracks, your bed[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05030120_0020",
+      "style": 125,
+      "name": "Even though Mio and your friends\nare right there with you."
+    },
+    {
+      "$id": 3,
+      "label": "ev05030120_0023",
+      "style": 125,
+      "name": "Even though you're never apart..."
+    },
+    {
+      "$id": 4,
+      "label": "ev05030120_0026",
+      "style": 125,
+      "name": "So why are you alone?"
+    }
+  ]
+}

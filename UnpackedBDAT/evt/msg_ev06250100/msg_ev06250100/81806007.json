@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<5B6C7370>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Cloudkeep?"
+      "<DBAF43F0>": "The Sky Fortress?"
     },
     {
       "$id": 2,
@@ -30,19 +30,19 @@
       "$id": 3,
       "<8C7DD24D>": "<931C5808>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is the key to reach it."
+      "<DBAF43F0>": "This is the key that'll get us there."
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<CDA6A836>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even if you throw yourself into the abyss,"
+      "<DBAF43F0>": "Even if you throw yourself in,"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<75B60C1A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "you cannot disappear..."
+      "<DBAF43F0>": "you cannot disappear[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<F699B7DC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are..."
+      "<DBAF43F0>": "You are[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<B0FA6AA5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your... Your Majesty the Queen..."
+      "<DBAF43F0>": "Your[ML:line len=1] Majesty..."
     },
     {
       "$id": 11,
@@ -84,19 +84,19 @@
       "$id": 12,
       "<8C7DD24D>": "<B9CB6D00>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To escape from Z's grasp..."
+      "<DBAF43F0>": "To escape from Z's grasp[ML:line len=1 ]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<9607D4BD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<085DD714>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Take this."
+      "<DBAF43F0>": "Take this[ML:line len=1]"
     },
     {
       "$id": 15,
@@ -144,31 +144,31 @@
       "$id": 22,
       "<8C7DD24D>": "<BA48B68B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because you..."
+      "<DBAF43F0>": "Because you[ML:line len=1]"
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<05D4AF99>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, you two will surely..."
+      "<DBAF43F0>": "No. You two, I'm sure[ML:line len=1]"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<6A054CBD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "meet"
+      "<DBAF43F0>": "your \"true selves\"..."
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<AB3F597B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "your \"true selves.\""
+      "<DBAF43F0>": "you should be able to meet them[ML:line len=1]"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<BE552E54>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Our true selves, huh..."
+      "<DBAF43F0>": "Our true selves, huh[ML:line len=1]"
     },
     {
       "$id": 27,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<A0CD0F76>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The area around the fortress is thick with black fog."
+      "<DBAF43F0>": "The area around the fortress is thick with Black Fog."
     },
     {
       "$id": 31,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<D374CDEE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That came from M's memories too?"
+      "<DBAF43F0>": "That came from M-san's memories too?"
     },
     {
       "$id": 34,
@@ -264,7 +264,7 @@
       "$id": 42,
       "<8C7DD24D>": "<439208BE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "she must have kept the Queen's words safe."
+      "<DBAF43F0>": "she must have stayed true to the Queen's words all this time."
     },
     {
       "$id": 43,
@@ -276,7 +276,7 @@
       "$id": 44,
       "<8C7DD24D>": "<DBD4666C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Without leaving that place on purpose?"
+      "<DBAF43F0>": "You deliberately stayed there?"
     },
     {
       "$id": 45,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<CEB695A7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What was that about \"a thousand lives\"?"
+      "<DBAF43F0>": "What was that about \"a thousand lives\"[ML:line len=1]?"
     },
     {
       "$id": 47,
@@ -324,7 +324,7 @@
       "$id": 52,
       "<8C7DD24D>": "<774A69E9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Just because we don't have to worry about Mio's life anymore doesn't mean we can take our time."
+      "<DBAF43F0>": "Just because we don't have to worry about Mio's\nlife anymore doesn't mean we can take our time."
     },
     {
       "$id": 53,
@@ -342,7 +342,7 @@
       "$id": 55,
       "<8C7DD24D>": "<258CDFD9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hey, everyone..."
+      "<DBAF43F0>": "Hey, everyone[ML:line len=1 ]"
     },
     {
       "$id": 56,
@@ -384,7 +384,7 @@
       "$id": 62,
       "<8C7DD24D>": "<21A0C40B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Absolutely have to\"..."
+      "<DBAF43F0>": "\"Absolutely have to\"[ML:line len=1]"
     },
     {
       "$id": 63,
@@ -414,7 +414,7 @@
       "$id": 67,
       "<8C7DD24D>": "<D059E30D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't tell me... it's still there?!"
+      "<DBAF43F0>": "Don't tell me[ML:line len=1] it's still there?!"
     },
     {
       "$id": 68,
@@ -438,7 +438,7 @@
       "$id": 71,
       "<8C7DD24D>": "<BBFAB382>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Miyabi is there..."
+      "<DBAF43F0>": "Miyabi is there[ML:line len=1]"
     },
     {
       "$id": 72,

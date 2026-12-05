@@ -1,0 +1,104 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<1ED1485D>",
+      "<ACF3531A>": "nq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, it's finally time to go to Origin...\nto Na'el, huh, Matthew."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<8CCFFDEE>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, Jasro. If the worst happens,\nyou'll take care of the City[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<018B076D>",
+      "<ACF3531A>": "nq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm. I'm afraid I can't agree to that."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<C12398A5>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Haha, you're a tough one."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<B0670FCC>",
+      "<ACF3531A>": "nq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have faith in your return.\nIt will not come to that."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<031F7E46>",
+      "<ACF3531A>": "nq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When Na'el returns, let us show\nher the birth of a new City."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<2477D398>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Yeah!"
+    }
+  ]
+}

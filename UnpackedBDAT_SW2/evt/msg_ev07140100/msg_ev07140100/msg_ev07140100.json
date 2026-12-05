@@ -1,0 +1,120 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07140100_0010",
+      "style": 124,
+      "name": "H-Hey[ML:line len=1 ]\nthe sea looks strange!"
+    },
+    {
+      "$id": 2,
+      "label": "ev07140100_0020",
+      "style": 124,
+      "name": "It is not just the sea, mo."
+    },
+    {
+      "$id": 3,
+      "label": "ev07140100_0030",
+      "style": 124,
+      "name": "Mo mo mo, we'll be blown away, mo~!"
+    },
+    {
+      "$id": 4,
+      "label": "ev07140100_0040",
+      "style": 124,
+      "name": "W-We're still fine!"
+    },
+    {
+      "$id": 5,
+      "label": "ev07140100_0050",
+      "style": 124,
+      "name": "Something[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev07140100_0055",
+      "style": 124,
+      "name": "is coming."
+    },
+    {
+      "$id": 7,
+      "label": "ev07140100_0060",
+      "style": 124,
+      "name": "On the other side of the vortex[ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "label": "ev07140100_0065",
+      "style": 124,
+      "name": "there's something there."
+    },
+    {
+      "$id": 9,
+      "label": "ev07140100_0070",
+      "style": 124,
+      "name": "I can sense a whole lot of Moebius beyond the vortex[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "label": "ev07140100_0080",
+      "style": 124,
+      "name": "That must be... Origin[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev07140100_0090",
+      "style": 124,
+      "name": "You're saying that shadow is Origin?!"
+    },
+    {
+      "$id": 12,
+      "label": "ev07140100_0100",
+      "style": 124,
+      "name": "Something that ridiculously huge?!"
+    },
+    {
+      "$id": 13,
+      "label": "ev07140100_0110",
+      "style": 124,
+      "name": "It's easily ten times larger than the Castle."
+    },
+    {
+      "$id": 14,
+      "label": "ev07140100_0120",
+      "style": 124,
+      "name": "The place where it all began[ML:line len=1 ]"
+    },
+    {
+      "$id": 15,
+      "label": "ev07140100_0125",
+      "style": 124,
+      "name": "Origin."
+    },
+    {
+      "$id": 16,
+      "label": "ev07140100_0130",
+      "style": 124,
+      "name": "The Queen of Keves is in there[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "label": "ev07140100_0140",
+      "style": 124,
+      "name": "And[ML:line len=1 ]"
+    }
+  ]
+}

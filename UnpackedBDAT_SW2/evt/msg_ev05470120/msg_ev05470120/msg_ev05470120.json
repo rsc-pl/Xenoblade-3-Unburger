@@ -1,0 +1,108 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05470120_0070",
+      "style": 124,
+      "name": "Why... why... why?!"
+    },
+    {
+      "$id": 2,
+      "label": "ev05470120_0080",
+      "style": 124,
+      "name": "Stop already!"
+    },
+    {
+      "$id": 3,
+      "label": "ev05470120_0085",
+      "style": 124,
+      "name": "You're going to ruin your fists!"
+    },
+    {
+      "$id": 4,
+      "label": "ev05470120_0090",
+      "style": 124,
+      "name": "As if I care!"
+    },
+    {
+      "$id": 5,
+      "label": "ev05470120_0100",
+      "style": 124,
+      "name": "If it means I can get out of here, these fists of mine[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05470120_0110",
+      "style": 124,
+      "name": "That's enough[ML:line len=1] please stop[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05470120_0120",
+      "style": 124,
+      "name": "Mio? Are you there?"
+    },
+    {
+      "$id": 8,
+      "label": "ev05470120_0130",
+      "style": 124,
+      "name": "Don't worry."
+    },
+    {
+      "$id": 9,
+      "label": "ev05470120_0135",
+      "style": 124,
+      "name": "I'm... I'm okay[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05470120_0140",
+      "style": 124,
+      "name": "I'm prepared[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05470120_0150",
+      "style": 124,
+      "name": "Even if I can't get out of here..."
+    },
+    {
+      "$id": 12,
+      "label": "ev05470120_0155",
+      "style": 124,
+      "name": "I was able to pass my feelings on to everyone[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05470120_0160",
+      "style": 124,
+      "name": "That much, at least, came true[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05470120_0170",
+      "style": 124,
+      "name": "So... I'm okay[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev05470120_0180",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    }
+  ]
+}

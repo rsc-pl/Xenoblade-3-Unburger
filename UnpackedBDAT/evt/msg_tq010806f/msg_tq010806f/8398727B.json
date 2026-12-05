@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Samon is busy right now, mo.\nA scrap of paper isn't going to[ML:line len=1]"
+      "<DBAF43F0>": "...Samon is busy right now, mo.\nA scrap of paper isn't going to[ML:line ]"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's right, desu mo! Tanzoo-san\nasked us to, desu mo!"
+      "<DBAF43F0>": "That's right, mo! Tanzoo-san\nasked us to, mo!"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Why are you wasting your time\nwith a guy like that, mo? An\nunbelievable story, mo."
+      "<DBAF43F0>": "Why are you wasting your time\nwith a guy like that, mo? I just\ncan't believe it, mo."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Samon-san... are you\nacquainted with Tanzoo-san?"
+      "<DBAF43F0>": "Samon-san[ML:line ] do you know Tanzoo-san?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Acquainted doesn't even\nbegin... That guy is..."
+      "<DBAF43F0>": "Do I know him...? That guy is[ML:line ]"
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "He's still as bossy as ever, mo. What's\nhe going to use this for anyway, mo?"
+      "<DBAF43F0>": "He's working the Nopon hard as ever, mo.\nWhat's he going to use this for anyway, mo?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm going to become his\napprentice, desu mo!"
+      "<DBAF43F0>": "I'm going to become his\napprentice, mo!"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Apprentice? What in the\nworld is he thinking, mo..."
+      "<DBAF43F0>": "An apprentice? What on earth\nare you thinking, mo...?"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "He's a legendary chef, desu\nmo! Manana's idol, desu mo!"
+      "<DBAF43F0>": "He's a legendary chef, mo!\nManana's idol, mo!"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Chef...? That guy became a\nchef at some point, mo?"
+      "<DBAF43F0>": "Chef...? When did that guy\nbecome a chef, mo?"
     },
     {
       "$id": 20,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And while you're at it, I'm\nstill waiting for payment for\nthe time he used my Anvil, mo."
+      "<DBAF43F0>": "And while you're at it, I'm still\nwaiting for payment for his use\nof my Kocchin Anvil, mo."
     },
     {
       "$id": 30,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Momo!? Just how many\nmessages are there, mo!?"
+      "<DBAF43F0>": "Momo!? Just how much\ndo I have to pass on, mo!?"
     }
   ]
 }

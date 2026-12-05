@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<FFF93073>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "H-Hey... the sea looks strange!"
+      "<DBAF43F0>": "H-Hey[ML:line len=1 ]\nthe sea looks strange!"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<22D0C442>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mo mo mo, we'll be blown away, desu mo~!"
+      "<DBAF43F0>": "Mo mo mo, we'll be blown away, mo~!"
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<BC4B5BBE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Something..."
+      "<DBAF43F0>": "Something[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<7EB8FA18>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "On the other side of the vortex..."
+      "<DBAF43F0>": "On the other side of the vortex[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<062ADBC5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I can sense a whole lot of Moebius beyond the vortex..."
+      "<DBAF43F0>": "I can sense a whole lot of Moebius beyond the vortex[ML:line len=1 ]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<904BB5E9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That must be... Origin..."
+      "<DBAF43F0>": "That must be... Origin[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<BA218691>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The place where it all began..."
+      "<DBAF43F0>": "The place where it all began[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -108,13 +108,13 @@
       "$id": 16,
       "<8C7DD24D>": "<0496066F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Queen of Keves is in there..."
+      "<DBAF43F0>": "The Queen of Keves is in there[ML:line len=1 ]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<46A47FD5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And..."
+      "<DBAF43F0>": "And[ML:line len=1 ]"
     }
   ]
 }

@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<CD78B5A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sorry... you saved me."
+      "<DBAF43F0>": "Sorry[ML:line len=1] You saved me."
     },
     {
       "$id": 2,
@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<50099D20>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh, I went."
+      "<DBAF43F0>": "Oh[ML:line len=1] I went, all right."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<E9858D76>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And this is how it turned out."
+      "<DBAF43F0>": "And this is how it turned out[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<BCA31B6F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What... happened?"
+      "<DBAF43F0>": "What... happened[ML:line len=1]?"
     }
   ]
 }

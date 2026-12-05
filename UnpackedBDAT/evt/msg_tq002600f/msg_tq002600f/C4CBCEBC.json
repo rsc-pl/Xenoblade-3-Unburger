@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, let's just consider it\nour lucky day and take i[ML:line len=1]"
+      "<DBAF43F0>": "Well, let's just consider it\nour lucky day and take i[ML:line ]"
     },
     {
       "$id": 6,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Noah, this guy..."
+      "<DBAF43F0>": "Noah, this guy[ML:line ]"
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Why should we give it to some\nincomprehensible guy like[ML:line len=1]"
+      "<DBAF43F0>": "Why should we give it to some weirdo like you[ML:line ]"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!?"
+      "<DBAF43F0>": "[ML:line ]!?"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Everyone, get ready!"
+      "<DBAF43F0>": "[ML:line ]Everyone, get ready!"
     }
   ]
 }

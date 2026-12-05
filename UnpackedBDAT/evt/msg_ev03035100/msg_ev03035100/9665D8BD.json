@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<B34F1F2A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There's an exit through the southern waterway."
+      "<DBAF43F0>": "There's a way out through\nthe underground waterway to the south."
     },
     {
       "$id": 2,
@@ -42,19 +42,19 @@
       "$id": 5,
       "<8C7DD24D>": "<5CF63E9E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't be ridiculous! That's a pointless death!"
+      "<DBAF43F0>": "Please don't be foolish!\nYou'd be throwing your lives away!"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<CECB47AD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Taion..."
+      "<DBAF43F0>": "Taion[ML:line len=1]"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<E10DD00E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nami-san..."
+      "<DBAF43F0>": "Nami-san[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -66,25 +66,25 @@
       "$id": 9,
       "<8C7DD24D>": "<A61CF198>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Until the day of your Coming-of-Age Ceremony..."
+      "<DBAF43F0>": "Until the day you come of age..."
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<4366C666>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...you have to survive."
+      "<DBAF43F0>": "...please, survive."
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<98262E26>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Here... take this."
+      "<DBAF43F0>": "Here... take this[ML:line len=1]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<98EA6822>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-This is..."
+      "<DBAF43F0>": "Th-This is[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<E2C9EA11>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Live, and make it back to the Colony."
+      "<DBAF43F0>": "Make it back to the Colony alive."
     },
     {
       "$id": 18,

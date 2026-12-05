@@ -1,0 +1,204 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<6F05D939>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Have the monsters been\nunder control since then?\nThey haven't started increasing again?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<8998A56A>",
+      "<ACF3531A>": "dW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. After discussing it with\neveryone, we have arranged to\ncull them in two rotating teams."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<8D1D628D>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see. You're all strong, Nagiri,\nso if you all work together,\nI'm sure you'll be fine."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<4E14F428>",
+      "<ACF3531A>": "dW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'd like to agree[ML:line len=1 ] but\nI can't say that for certain."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<0D2B59C6>",
+      "<ACF3531A>": "dW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Depending on how we pair up the units,\nconflicts can arise between the two...\nlike with Number 9 and Number 3."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<FF5C0240>",
+      "<ACF3531A>": "dW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When we were under the Consul's\ncommand, such problems did not occur,\nand we were under strict control..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<DCBF7BBD>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm, but just because you're comrades\ndoesn't mean you'll always get along, right?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<4A8EBA8C>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No... I think it's precisely because you're\ncomrades that you'll argue now and then."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<55A5793C>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even I get into fights\nwith Mio-chan sometimes."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<250719D0>",
+      "<ACF3531A>": "dW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Is that so?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<6C576505>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It wasn't like that before. I think\nI was unconsciously holding back..."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<7A2BDA35>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But now, I think we've reached a\npoint where we can honestly say\nwhat we want to say to each other."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<C0C137EC>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you think of fighting as a result of that,\ndoesn't it seem like it might not be so bad?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<85DF5B6E>",
+      "<ACF3531A>": "dW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I hadn't considered that way of thinking.\nThat's worth keeping in mind."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<BB007E76>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, Nagiri, if there's anything you want\nto say to me, don't hesitate to say it."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<CDEAA4E5>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, and not just me, of course,\nbut to everyone in Colony 0, too."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<97DF4F87>",
+      "<ACF3531A>": "dW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I'll do what I can."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04365100_0010",
+      "style": 124,
+      "name": "Where is the maintenance hatch?"
+    },
+    {
+      "$id": 2,
+      "label": "ev04365100_0020",
+      "style": 124,
+      "name": "It's in the Troop Reserve Section on the upper level."
+    },
+    {
+      "$id": 3,
+      "label": "ev04365100_0030",
+      "style": 124,
+      "name": "First, we'll need to get to the floor\nwhere we can ride that elevator."
+    },
+    {
+      "$id": 4,
+      "label": "ev04365100_0040",
+      "style": 124,
+      "name": "It looks like there are no guards."
+    },
+    {
+      "$id": 5,
+      "label": "ev04365100_0050",
+      "style": 124,
+      "name": "There was quite a bit of Black Fog, mo."
+    },
+    {
+      "$id": 6,
+      "label": "ev04365100_0060",
+      "style": 124,
+      "name": "If we're going to move, now is the time."
+    },
+    {
+      "$id": 7,
+      "label": "ev04365100_0070",
+      "style": 124,
+      "name": "That said, we are indoors. Let us\nmove carefully and quickly."
+    },
+    {
+      "$id": 8,
+      "label": "ev04365100_0080",
+      "style": 124,
+      "name": "Yes, of course."
+    }
+  ]
+}

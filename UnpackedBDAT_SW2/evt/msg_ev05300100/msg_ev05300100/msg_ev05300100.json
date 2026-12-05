@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05300100_0010",
+      "style": 124,
+      "name": "Good morning, dear prisoners."
+    },
+    {
+      "$id": 2,
+      "label": "ev05300100_0020",
+      "style": 124,
+      "name": "Today is another fine morning[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05300100_0021",
+      "style": 124,
+      "name": "Or so I'd say, but I barely slept."
+    },
+    {
+      "$id": 4,
+      "label": "ev05300100_0030",
+      "style": 124,
+      "name": "Why, you ask?"
+    },
+    {
+      "$id": 5,
+      "label": "ev05300100_0040",
+      "style": 124,
+      "name": "The Eclipse is a little over a month away."
+    },
+    {
+      "$id": 6,
+      "label": "ev05300100_0050",
+      "style": 124,
+      "name": "Just thinking about which of you I will\nmake an example of on \"Hope's Hill\"..."
+    },
+    {
+      "$id": 7,
+      "label": "ev05300100_0055",
+      "style": 124,
+      "name": "...gets me so excited..."
+    },
+    {
+      "$id": 8,
+      "label": "ev05300100_0060",
+      "style": 124,
+      "name": "...that I couldn't sleep well last night either."
+    },
+    {
+      "$id": 9,
+      "label": "ev05300100_0070",
+      "style": 124,
+      "name": "That guy... he looks way too happy about this[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05300100_0080",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05300100_0090",
+      "style": 124,
+      "name": "Yes, we must make an example of them."
+    },
+    {
+      "$id": 12,
+      "label": "ev05300100_0100",
+      "style": 124,
+      "name": "That is our duty, we who control the hearts of\nthe people and govern the peace of the world."
+    },
+    {
+      "$id": 13,
+      "label": "ev05300100_0110",
+      "style": 124,
+      "name": "This is your final resting place."
+    },
+    {
+      "$id": 14,
+      "label": "ev05300100_0120",
+      "style": 124,
+      "name": "Until your lives meet their end, do try\nto enjoy yourselves here to the fullest."
+    },
+    {
+      "$id": 15,
+      "label": "ev05300100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Hahahahahaha![ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev05300100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05300100_0145",
+      "style": 124,
+      "name": "\"Enjoy yourselves,\" my ass."
+    },
+    {
+      "$id": 18,
+      "label": "ev05300100_0150",
+      "style": 124,
+      "name": "What term is that guy?"
+    },
+    {
+      "$id": 19,
+      "label": "ev05300100_0155",
+      "style": 124,
+      "name": "It's not like you're going to live\nmuch longer yourself, either."
+    },
+    {
+      "$id": 20,
+      "label": "ev05300100_0160",
+      "style": 124,
+      "name": "[ML:line len=1]Ah, s-sorry."
+    },
+    {
+      "$id": 21,
+      "label": "ev05300100_0170",
+      "style": 124,
+      "name": "It's fine, don't worry about it."
+    },
+    {
+      "$id": 22,
+      "label": "ev05300100_0175",
+      "style": 124,
+      "name": "I can't stand guys like that."
+    }
+  ]
+}

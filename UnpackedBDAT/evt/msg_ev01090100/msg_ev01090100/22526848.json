@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<E098778D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why do you send them off?"
+      "<DBAF43F0>": "[ML:line len=1]Why do you send them off?"
     },
     {
       "$id": 2,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<03F09F71>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why...?"
+      "<DBAF43F0>": "What do you mean, why[ML:line len=1]"
     },
     {
       "$id": 5,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<92645F23>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I know, but..."
+      "<DBAF43F0>": "I know, but[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<54E0AEF7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You take 'em down, then you send 'em off?"
+      "<DBAF43F0>": "So you kill them yourself, then send them off?"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<539BEC31>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Isn't that a contradiction?"
+      "<DBAF43F0>": "Isn't that a contradiction[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<6C355CBE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even so..."
+      "<DBAF43F0>": "Even so[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<43B45C00>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"That is my duty as a Sender.\""
+      "<DBAF43F0>": "\"That is my duty as a Sender.\"[ML:line len=1]"
     },
     {
       "$id": 19,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<25823C15>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... the transport..."
+      "<DBAF43F0>": "Ah... the transport[ML:line len=1 ]"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<F46EB4D1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We missed it again."
+      "<DBAF43F0>": "We missed it again[ML:line len=1]"
     },
     {
       "$id": 26,
@@ -174,7 +174,7 @@
       "$id": 27,
       "<8C7DD24D>": "<1DDC4580>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Dammit! It's 'cause you're always off\nsending people that we have to walk back!"
+      "<DBAF43F0>": "[ML:line len=1]Jeez, Noah! We always end up walking\nback because you send people off![ML:line len=1]"
     }
   ]
 }

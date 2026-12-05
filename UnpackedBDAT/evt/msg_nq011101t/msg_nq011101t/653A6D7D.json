@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm supposed to meet up with\nthe detached unit here, but..."
+      "<DBAF43F0>": "I'm supposed to meet up with\nthe detached unit here, but[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They're not here even though\nit's time! They totally stood\nme up! Isn't that terrible!?"
+      "<DBAF43F0>": "They still haven't turned up, and it's already time!\nThey've totally stood me up! Isn't that awful?!"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, no... Shouldn't you consider\nthat something might have happened?"
+      "<DBAF43F0>": "Wait... shouldn't you consider\nthat something might have happened?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Ah!"
+      "<DBAF43F0>": "[ML:line len=1 ]Ah!"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"Shark's Jaws Cape,\" right? We'll go\nand check, so you guys go on ahead."
+      "<DBAF43F0>": "\"Shark's Jaws Cape,\" right? We'll check it out.\nLaurea, you and the others go on ahead."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's fine, leave it to me. Be careful\nnot to get separated on your end, okay?"
+      "<DBAF43F0>": "Just leave it to me. Make sure you don't\nget separated, either, all right?"
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...? What's wrong, did\nsomething happen?"
+      "<DBAF43F0>": "...? What's wrong?\nDid something happen?"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Y-yeah... a-actually..."
+      "<DBAF43F0>": "Y-yeah... actually[ML:line len=1 ]"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I was supposed to meet up at the\ncolony with the comrades I parted\nwith at \"Shark's Jaws Cape\"..."
+      "<DBAF43F0>": "I was supposed to meet the others\nback at the colony after we split up\nat \"Shark's Jaws Cape,\" but[ML:line len=1 ]"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No... I wanted to send a search\nparty, but it was right after\nthat mission, so I couldn't..."
+      "<DBAF43F0>": "No... We weren't in a position to send\na search party right after that mission..."
     },
     {
       "$id": 19,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Don't worry about it. We were\naway without leave ourselves."
+      "<DBAF43F0>": "Don't worry about it. We went off\non our own too."
     },
     {
       "$id": 22,

@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01230100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Kyaah!!"
+    },
+    {
+      "$id": 2,
+      "label": "ev01230100_0020",
+      "style": 124,
+      "name": "Ah[ML:line len=1] Thank you."
+    },
+    {
+      "$id": 3,
+      "label": "ev01230100_0030",
+      "style": 124,
+      "name": "Tch. If you've got time for thanks,\nyou've got time to get up."
+    },
+    {
+      "$id": 4,
+      "label": "ev01230100_0040",
+      "style": 124,
+      "name": "If we don't take him down, he's gonna take us down!"
+    },
+    {
+      "$id": 5,
+      "label": "ev01230100_0050",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 6,
+      "label": "ev01230100_0060",
+      "style": 124,
+      "name": "You're in the way. If you're just going\nto hold us back, then disappear."
+    },
+    {
+      "$id": 7,
+      "label": "ev01230100_0070",
+      "style": 124,
+      "name": "Tch! Acting so high and mighty..."
+    },
+    {
+      "$id": 8,
+      "label": "ev01230100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Guh...![ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev01230100_0085",
+      "style": 124,
+      "name": "[ML:undisp ](Crawling ad-lib)"
+    },
+    {
+      "$id": 10,
+      "label": "ev01230100_0090",
+      "style": 124,
+      "name": "Move[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev01230100_0095",
+      "style": 124,
+      "name": "Move!!"
+    },
+    {
+      "$id": 12,
+      "label": "ev01230100_0100",
+      "style": 124,
+      "name": "If... if I don't move now[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev01230100_0105",
+      "style": 124,
+      "name": "...they'll[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev01230100_0110",
+      "style": 124,
+      "name": "...The world will[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev01230100_0120",
+      "style": 124,
+      "name": "[ML:undisp ]Heh[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev01230100_0125",
+      "style": 124,
+      "name": "Now that's more like it."
+    },
+    {
+      "$id": 17,
+      "label": "ev01230100_0130",
+      "style": 124,
+      "name": "Otherwise, there'd have been no\npoint in me coming all this way."
+    },
+    {
+      "$id": 18,
+      "label": "ev01230100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]Auh!"
+    },
+    {
+      "$id": 19,
+      "label": "ev01230100_0150",
+      "style": 124,
+      "name": "And with that, one down!"
+    },
+    {
+      "$id": 20,
+      "label": "ev01230100_0160",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 21,
+      "label": "ev01230100_0170",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 22,
+      "label": "ev01230100_0180",
+      "style": 124,
+      "name": "All at once!"
+    },
+    {
+      "$id": 23,
+      "label": "ev01230100_0190",
+      "style": 124,
+      "name": "Shall I finish this?!"
+    },
+    {
+      "$id": 24,
+      "label": "ev01230100_0200",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    }
+  ]
+}

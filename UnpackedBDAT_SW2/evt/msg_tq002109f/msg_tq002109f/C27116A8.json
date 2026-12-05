@@ -1,0 +1,554 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<DAD4F66F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]And with this, you are all free."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C6B75377>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You no longer have to take lives,\nand you no longer need to fight."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<144194B3>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm... But can you really\ncall that freedom?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A0EF5EA8>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...? What do you mean?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<35BD7F2C>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You see, we were never fighting\nfor our lives in the first place."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<602DE5A0>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey now, that can't be\nright. Normally[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<FC83B7DA>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, you're right. Normally,\nyou fight to live. Of course.\nOtherwise, you would die."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<541E3C6D>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But we \"live to fight\"[ML:line len=1 ] That\nis what our lives are for."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<2B70941E>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"Live to fight\"... that\nway of life is[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<6CAEE1A6>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now that you have fought against my\nsoldiers, you must understand, right?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<9C5E9EFD>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They didn't obey the Consul\nout of fear for their lives."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<54C410E8>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They were merely taking\nadvantage of the situation."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<D71B072F>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh...? Why would they do that...?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<984ED7A0>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Isn't it obvious?"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<DC89D78E>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They wished to fight to the death in earnest\nwith me[ML:line len=1 ] and soldiers like you."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<B82C2387>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I fought to fulfill that wish.\nThat's all there is to it."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<093CF89B>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see..."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<08409357>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, don't just say 'I see,' Sena.\nThink about it for a second."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<9B4BF769>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "These people were enjoying\nkilling each other. Isn't that strange?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<C393F7FE>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, to put it bluntly,\nthat's what it amounts to."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<5290C7D7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't act like that's all right! Living\nsolely to fight in the first place[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<C22B064C>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you do that, no matter how many\nlives you have, it will never be\nenough. Do you want to die?"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<F1FA6BA4>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, I want to die."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<C83778DE>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hah, that's hilarious."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<9538903C>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<630693F8>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Hey, are you serious?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<ED2606E1>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is it that surprising? If\nyou are also a soldier[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<E30C64E7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Don't screw with me."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<CD7807A5>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hm?"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<75564DB7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't screw with me, you bastard!"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<805162DE>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You want to fight, you want to die...\nNone of this makes any sense!"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<37E3EC4E>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You can spout all the lofty nonsense you like,\nbut you're just a bloodthirsty beast, aren't you?!"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<31D5B21B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just like that Consul said! Right?!"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<3289A03C>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "W-Wait, Eunie...!"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<C1EB0DEB>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't drag us into your\ncrazy death wish anymore!"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<3D538F6D>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Get the hell out of here!"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<3FDC1451>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eunie! That was[ML:line len=1 ]"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<8737AA57>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Tactician-kun."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<FA02C8F3>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well now, even I'm tired today. I think\nI'll take a little rest around here."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<7AC89452>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, make yourselves at home, too. Consider\nit thanks for coming to the battlefield with me."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<D38A5D3C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ashera..."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<08059B5D>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, I'll be off then. I'll leave\nthe rest to you... All right?"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<BE757C61>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eunie, that wasn't right. Make sure\nyou apologize properly later."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<82775495>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Are you taking her side, Noah?"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<9B9D9E43>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Everyone has a way they want to live.\nEthel was the same, wasn't she?"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<B72FDB74>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't you dare compare Ethel\nto someone like her..."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<792AB3C3>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, sure. But you're the one\nwho lost your temper first."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<88497DED>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eunie, I know how you feel,\nbut for now... okay?"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<5DF50E1E>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Tch..."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<129CD9F2>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, yeah, I get it. I'll talk\nto her properly. Happy now?"
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<9E353DAB>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes[ML:line len=1 ]"
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<D54D24D6>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Honestly..."
+    }
+  ]
+}

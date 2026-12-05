@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03200100_0010",
+      "style": 124,
+      "name": "What? It's just a Levnis."
+    },
+    {
+      "$id": 2,
+      "label": "ev03200100_0015",
+      "style": 124,
+      "name": "Scared me for nothing."
+    },
+    {
+      "$id": 3,
+      "label": "ev03200100_0020",
+      "style": 124,
+      "name": "Yeah... Doesn't look like this is what destroyed the Colony."
+    },
+    {
+      "$id": 4,
+      "label": "ev03200100_0030",
+      "style": 124,
+      "name": "I see... So this place is already[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03200100_0035",
+      "style": 124,
+      "name": "Commander[ML:line len=1] I will have revenge..."
+    },
+    {
+      "$id": 6,
+      "label": "ev03200100_0040",
+      "style": 124,
+      "name": "Anyone inside? Or was it unmanned?"
+    },
+    {
+      "$id": 7,
+      "label": "ev03200100_0050",
+      "style": 124,
+      "name": "Yeah. It's an autonomous reconnaissance\nmodel supplied by the Castle."
+    },
+    {
+      "$id": 8,
+      "label": "ev03200100_0060",
+      "style": 124,
+      "name": "No one needs to operate it."
+    },
+    {
+      "$id": 9,
+      "label": "ev03200100_0070",
+      "style": 124,
+      "name": "This mark... it's from Lambda, isn't it?"
+    },
+    {
+      "$id": 10,
+      "label": "ev03200100_0080",
+      "style": 124,
+      "name": "Huh? Lambda, wasn't that[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev03200100_0090",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev03200100_0100",
+      "style": 124,
+      "name": "We need to leave this place. Now."
+    },
+    {
+      "$id": 13,
+      "label": "ev03200100_0110",
+      "style": 124,
+      "name": "Even unmanned, it must have transmitted\nits combat data back to the Colony."
+    },
+    {
+      "$id": 14,
+      "label": "ev03200100_0120",
+      "style": 124,
+      "name": "There is also a chance that\nthey know it was us who fought it."
+    },
+    {
+      "$id": 15,
+      "label": "ev03200100_0130",
+      "style": 124,
+      "name": "[ML:line len=1]Right."
+    },
+    {
+      "$id": 16,
+      "label": "ev03200100_0135",
+      "style": 124,
+      "name": "And it doesn't look like there's anything else useful here."
+    },
+    {
+      "$id": 17,
+      "label": "ev03200100_0140",
+      "style": 124,
+      "name": "Let's get moving, Noah."
+    },
+    {
+      "$id": 18,
+      "label": "ev03200100_0150",
+      "style": 124,
+      "name": "Got it."
+    },
+    {
+      "$id": 19,
+      "label": "ev03200100_0155",
+      "style": 124,
+      "name": "Mio?"
+    },
+    {
+      "$id": 20,
+      "label": "ev03200100_0160",
+      "style": 124,
+      "name": "Mm."
+    },
+    {
+      "$id": 21,
+      "label": "ev03200100_0170",
+      "style": 124,
+      "name": "[ML:undisp ]Phew[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev03200100_0180",
+      "style": 124,
+      "name": "Eunie[ML:line len=1]"
+    }
+  ]
+}

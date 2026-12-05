@@ -1,0 +1,330 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05510100_0010",
+      "style": 124,
+      "name": "So... tomorrow's the day[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05510100_0030",
+      "style": 124,
+      "name": "Being a Sender..."
+    },
+    {
+      "$id": 3,
+      "label": "ev05510100_0035",
+      "style": 124,
+      "name": "means delivering people's voices, right?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05510100_0040",
+      "style": 124,
+      "name": "I thought their voices[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05510100_0043",
+      "style": 124,
+      "name": "their lives, together with my flute..."
+    },
+    {
+      "$id": 6,
+      "label": "ev05510100_0046",
+      "style": 124,
+      "name": "were always right here in my hands[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05510100_0050",
+      "style": 124,
+      "name": "I was just looking away from the truth."
+    },
+    {
+      "$id": 8,
+      "label": "ev05510100_0060",
+      "style": 124,
+      "name": "That even if I could send them on,\nI couldn't save them..."
+    },
+    {
+      "$id": 9,
+      "label": "ev05510100_0065",
+      "style": 124,
+      "name": "I should've known[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05510100_0070",
+      "style": 124,
+      "name": "To see a life right in front of me..."
+    },
+    {
+      "$id": 11,
+      "label": "ev05510100_0073",
+      "style": 124,
+      "name": "slipping through my fingers..."
+    },
+    {
+      "$id": 12,
+      "label": "ev05510100_0076",
+      "style": 124,
+      "name": "I never knew it could hurt this much[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05510100_0080",
+      "style": 124,
+      "name": "What am I even doing[ML:line len=1 ]?"
+    },
+    {
+      "$id": 14,
+      "label": "ev05510100_0090",
+      "style": 124,
+      "name": "You can't see the moon tonight."
+    },
+    {
+      "$id": 15,
+      "label": "ev05510100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 16,
+      "label": "ev05510100_0110",
+      "style": 124,
+      "name": "But... the starlight feels so warm[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05510100_0120",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05510100_0130",
+      "style": 124,
+      "name": "Hey[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev05510100_0140",
+      "style": 124,
+      "name": "When we first met[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev05510100_0145",
+      "style": 124,
+      "name": "you asked me if I wanted to keep living, remember?"
+    },
+    {
+      "$id": 21,
+      "label": "ev05510100_0150",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05510100_0160",
+      "style": 124,
+      "name": "I said... I didn't mind either way."
+    },
+    {
+      "$id": 23,
+      "label": "ev05510100_0170",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev05510100_0180",
+      "style": 124,
+      "name": "I take it back."
+    },
+    {
+      "$id": 25,
+      "label": "ev05510100_0190",
+      "style": 124,
+      "name": "I[ML:line len=1] want to live."
+    },
+    {
+      "$id": 26,
+      "label": "ev05510100_0200",
+      "style": 124,
+      "name": "I want to live, and[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05510100_0205",
+      "style": 124,
+      "name": "learn about so many more things[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev05510100_0210",
+      "style": 124,
+      "name": "I want to see so many things... with Noah[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev05510100_0215",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 30,
+      "label": "ev05510100_0220",
+      "style": 124,
+      "name": "Finally[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev05510100_0225",
+      "style": 124,
+      "name": "You called me by my name."
+    },
+    {
+      "$id": 32,
+      "label": "ev05510100_0230",
+      "style": 124,
+      "name": "[ML:line len=1 ]You're right. Sorry."
+    },
+    {
+      "$id": 33,
+      "label": "ev05510100_0240",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev05510100_0250",
+      "style": 124,
+      "name": "If I called you by name... I felt like[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev05510100_0255",
+      "style": 124,
+      "name": "I might just break[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev05510100_0260",
+      "style": 124,
+      "name": "Because those were \"my\" honest feelings."
+    },
+    {
+      "$id": 37,
+      "label": "ev05510100_0270",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 38,
+      "label": "ev05510100_0280",
+      "style": 124,
+      "name": "But you know... the one who made me feel that way[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev05510100_0285",
+      "style": 124,
+      "name": "...was you, Noah."
+    },
+    {
+      "$id": 40,
+      "label": "ev05510100_0290",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 41,
+      "label": "ev05510100_0300",
+      "style": 124,
+      "name": "So[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev05510100_0305",
+      "style": 124,
+      "name": "don't say you haven't done anything."
+    },
+    {
+      "$id": 43,
+      "label": "ev05510100_0310",
+      "style": 124,
+      "name": "So many of your feelings have reached me[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev05510100_0320",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev05510100_0323",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh!"
+    },
+    {
+      "$id": 46,
+      "label": "ev05510100_0326",
+      "style": 124,
+      "name": "[ML:undisp ](sobbing)"
+    },
+    {
+      "$id": 47,
+      "label": "ev05510100_0329",
+      "style": 124,
+      "name": "[ML:undisp ](weeping quietly)"
+    },
+    {
+      "$id": 48,
+      "label": "ev05510100_0330",
+      "style": 124,
+      "name": "I... don't want to stop here[ML:line len=1]"
+    },
+    {
+      "$id": 49,
+      "label": "ev05510100_0340",
+      "style": 124,
+      "name": "If that's allowed..."
+    },
+    {
+      "$id": 50,
+      "label": "ev05510100_0345",
+      "style": 124,
+      "name": "If the path continues on from here[ML:line len=1]"
+    },
+    {
+      "$id": 51,
+      "label": "ev05510100_0350",
+      "style": 124,
+      "name": "I want to walk it with \"my\" Noah,\njust the two of us[ML:line len=1]"
+    },
+    {
+      "$id": 52,
+      "label": "ev05510100_5000",
+      "style": 124,
+      "name": "[ML:undisp ](Crying ad-lib)"
+    }
+  ]
+}

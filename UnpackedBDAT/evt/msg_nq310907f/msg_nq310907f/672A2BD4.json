@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Were we spotted……?"
+      "<DBAF43F0>": "Were we spotted[ML:line len=1 ]?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No. It looks like they\nstopped after a collision……?"
+      "<DBAF43F0>": "No, looks like they collided\nand stopped...?"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There is still some distance to the ambush\npoint. Let's observe for a while……"
+      "<DBAF43F0>": "They're still some distance from the\nambush point. Let's see what happens[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is not good to let\nJoulietta fight alone!"
+      "<DBAF43F0>": "We can't let Giulietta fight alone!"
     },
     {
       "$id": 11,

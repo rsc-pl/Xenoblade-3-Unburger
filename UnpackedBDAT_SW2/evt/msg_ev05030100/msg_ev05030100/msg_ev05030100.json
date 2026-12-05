@@ -1,0 +1,216 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05030100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05030100_0011",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05030100_0012",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev05030100_0013",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05030100_0014",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05030100_0015",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05030100_0020",
+      "style": 124,
+      "name": "We should be safe now that we've made it this far."
+    },
+    {
+      "$id": 8,
+      "label": "ev05030100_0030",
+      "style": 124,
+      "name": "I[ML:line len=1 ]"
+    },
+    {
+      "$id": 9,
+      "label": "ev05030100_0032",
+      "style": 124,
+      "name": "wonder if I did it right?"
+    },
+    {
+      "$id": 10,
+      "label": "ev05030100_0040",
+      "style": 124,
+      "name": "Huh? What was that?"
+    },
+    {
+      "$id": 11,
+      "label": "ev05030100_0050",
+      "style": 124,
+      "name": "Huh? Did I... say something?"
+    },
+    {
+      "$id": 12,
+      "label": "ev05030100_0060",
+      "style": 124,
+      "name": "What? Yeah, you just said something\nabout whether you did it right."
+    },
+    {
+      "$id": 13,
+      "label": "ev05030100_0070",
+      "style": 124,
+      "name": "D-Did I say that? Ahaha[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05030100_0080",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev05030100_0090",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev05030100_0095",
+      "style": 124,
+      "name": "You're always alone, aren't you?"
+    },
+    {
+      "$id": 17,
+      "label": "ev05030100_0100",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 18,
+      "label": "ev05030100_0110",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev05030100_9010",
+      "style": 124,
+      "name": "The training yard, the barracks, your bed[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev05030100_9020",
+      "style": 124,
+      "name": "Even though Mio and your friends\nare right there with you."
+    },
+    {
+      "$id": 21,
+      "label": "ev05030100_9023",
+      "style": 124,
+      "name": "Even though you're never apart."
+    },
+    {
+      "$id": 22,
+      "label": "ev05030100_9026",
+      "style": 124,
+      "name": "So why are you alone?"
+    },
+    {
+      "$id": 23,
+      "label": "ev05030100_0120",
+      "style": 124,
+      "name": "Why[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev05030100_0130",
+      "style": 124,
+      "name": "So that's how I looked to you[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev05030100_0140",
+      "style": 124,
+      "name": "Sena[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev05030100_0150",
+      "style": 124,
+      "name": "I thought it would be more[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05030100_0160",
+      "style": 124,
+      "name": "like seeing me fight or work out.\nI thought that's what you'd see[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev05030100_0170",
+      "style": 124,
+      "name": "Look[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev05030100_0180",
+      "style": 124,
+      "name": "Don't!"
+    },
+    {
+      "$id": 30,
+      "label": "ev05030100_0182",
+      "style": 124,
+      "name": "That's peeking!"
+    },
+    {
+      "$id": 31,
+      "label": "ev05030100_0190",
+      "style": 124,
+      "name": "Sena, you[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev05030100_0200",
+      "style": 124,
+      "name": "I'm fine[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev05030100_0205",
+      "style": 124,
+      "name": "Really, I'm fine[ML:line len=1]"
+    }
+  ]
+}

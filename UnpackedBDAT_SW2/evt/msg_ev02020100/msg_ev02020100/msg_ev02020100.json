@@ -1,0 +1,216 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02020100_0010",
+      "style": 124,
+      "name": "Yeah. Strong, real strong."
+    },
+    {
+      "$id": 2,
+      "label": "ev02020100_0020",
+      "style": 124,
+      "name": "This \"Flow of Causality\" is a potent thing indeed."
+    },
+    {
+      "$id": 3,
+      "label": "ev02020100_0030",
+      "style": 124,
+      "name": "They went and awakened, right on schedule."
+    },
+    {
+      "$id": 4,
+      "label": "ev02020100_0040",
+      "style": 124,
+      "name": "For all your bravado when you left..."
+    },
+    {
+      "$id": 5,
+      "label": "ev02020100_0045",
+      "style": 124,
+      "name": "...a rather pathetic showing, D."
+    },
+    {
+      "$id": 6,
+      "label": "ev02020100_0050",
+      "style": 124,
+      "name": "Now, now, P."
+    },
+    {
+      "$id": 7,
+      "label": "ev02020100_0060",
+      "style": 124,
+      "name": "I played my \"role\" to perfection, I'll have you know."
+    },
+    {
+      "$id": 8,
+      "label": "ev02020100_0070",
+      "style": 124,
+      "name": "[ML:line len=1]So... this grand wager of ours..."
+    },
+    {
+      "$id": 9,
+      "label": "ev02020100_0075",
+      "style": 124,
+      "name": "So who won in the end?"
+    },
+    {
+      "$id": 10,
+      "label": "ev02020100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev02020100_0085",
+      "style": 124,
+      "name": "So it's a draw, huh."
+    },
+    {
+      "$id": 12,
+      "label": "ev02020100_0090",
+      "style": 124,
+      "name": "And after using two whole Colonies."
+    },
+    {
+      "$id": 13,
+      "label": "ev02020100_0100",
+      "style": 124,
+      "name": "If I'd gone out from the start, I could've\nhandled things quickly."
+    },
+    {
+      "$id": 14,
+      "label": "ev02020100_0110",
+      "style": 124,
+      "name": "It was \"J\"'s express wish."
+    },
+    {
+      "$id": 15,
+      "label": "ev02020100_0120",
+      "style": 124,
+      "name": "I thought everyone had been told."
+    },
+    {
+      "$id": 16,
+      "label": "ev02020100_0130",
+      "style": 124,
+      "name": "In that case, I shall take the next turn[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev02020100_0140",
+      "style": 124,
+      "name": "H, did you not have your fill of fun during\nthe recent subjugation of Colony 8?"
+    },
+    {
+      "$id": 18,
+      "label": "ev02020100_0150",
+      "style": 124,
+      "name": "This time, it is my turn."
+    },
+    {
+      "$id": 19,
+      "label": "ev02020100_0160",
+      "style": 124,
+      "name": "You are all louder than a crowd at a feast[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev02020100_0170",
+      "style": 124,
+      "name": "Z[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev02020100_0172",
+      "style": 124,
+      "name": "Z[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev02020100_0173",
+      "style": 124,
+      "name": "Z[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev02020100_0180",
+      "style": 124,
+      "name": "[ML:line len=1]Even if you try to dam the flow..."
+    },
+    {
+      "$id": 24,
+      "label": "ev02020100_0190",
+      "style": 124,
+      "name": "...it will make a tiny opening\nand try to flow again[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev02020100_0200",
+      "style": 124,
+      "name": "That is causality[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev02020100_0210",
+      "style": 124,
+      "name": "I believe I told you this before, D."
+    },
+    {
+      "$id": 27,
+      "label": "ev02020100_0220",
+      "style": 124,
+      "name": "Keh[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev02020100_0225",
+      "style": 124,
+      "name": "\"All together again,\" is it?"
+    },
+    {
+      "$id": 29,
+      "label": "ev02020100_0230",
+      "style": 124,
+      "name": "K[ML:line len=1]\nWill you go?"
+    },
+    {
+      "$id": 30,
+      "label": "ev02020100_0240",
+      "style": 124,
+      "name": "As you command[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev02020100_0250",
+      "style": 124,
+      "name": "Then[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev02020100_0260",
+      "style": 124,
+      "name": "Now then[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev02020100_0265",
+      "style": 124,
+      "name": "I wonder where it will flow this time[ML:line len=1]"
+    }
+  ]
+}

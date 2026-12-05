@@ -1,0 +1,184 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<BDC507AA>",
+      "<ACF3531A>": "hr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Darn it! We lost!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<1FD96014>",
+      "<ACF3531A>": "ir1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If only I hadn't let my guard down!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<9BD3D0C4>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Cut it out!\nYou're making us look bad!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<FF994E79>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We got beaten that badly.\nWe're just too weak, that's all!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<092A2890>",
+      "<ACF3531A>": "jr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, Kaguya-san's just too strong!\nI'm in awe of her!"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<BA3CB1AD>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, no[ML:line ] That wasn't\nall my own doing."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<42B2AA9E>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There you go being modest again."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<D978B4AC>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll go over today's fight in the simulator,\nand we won't lose next time!"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<4510878F>",
+      "<ACF3531A>": "hr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, have you forgotten?\nWe were told to go easy on using the simulator."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<053588E3>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh? Were we?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<3CDC39A1>",
+      "<ACF3531A>": "ir1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah. It's been malfunctioning a lot lately.\nThey told us to wait until it's fixed."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<1F248492>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Aw, no!"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<EBD6196B>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't be so down about it."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<F8D3B1E3>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even without the simulator,\nwe'll train with you again."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<D0B328EA>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Really?\nIt's a promise!"
+    }
+  ]
+}

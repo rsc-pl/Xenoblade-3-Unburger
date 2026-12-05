@@ -1,0 +1,664 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<64D74478>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Everyone, thank you. We've\ngathered all the parts[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<DB1A97A8>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "With this, I can build a Levnis."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<B4796686>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Rudi-san, are you okay, mo?\nYou seem down, mo..."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<F799ACA4>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<1456A9B4>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I thought having Levnises would protect my\nfriends[ML:line len=1 ] and keep everyone from getting hurt."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<B9901B15>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But... building and fixing them\nisn't the end of it, is it?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<B7090BB8>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Those kids fight and hurt\npeople as they're ordered to..."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<95B01EAE>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm the one making them do it."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<F7531D0E>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The one hurting everyone\nthe most... it was me."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<41E13FF9>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What Rudi's doing is just what\nany mechanic would do, mo."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<5BF063B6>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But..."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<48F2B2C1>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You don't like it, do you? Then, you\njust have to build something new."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<F4D3D855>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Not just for fighting, but like...\nsomething that can do other things?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<12CCD702>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Not just for fighting..."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<71D3DD5E>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A Levnis... that doesn't fight?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<A6798173>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I don't really get it, but that\ndoesn't mean it can't be done."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<949175A5>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You 'don't want to give up,' right?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<27A1ECEF>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...!"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<F98EC680>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see..."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<4488F1AA>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, Lanz is right."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<5E0FBDC9>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I can't just keep making \"that\nkid\" as I'm ordered to[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<232FEABB>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Lanz, everyone, thank you!"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<A5E0E916>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright! I'll finish it right away."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<70AAAFFE>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's done!"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<2D429946>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Amazing. In such a short time..."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<0599C70A>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But will it be all right when it's so tiny?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<82197886>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah! It can't really fight, but it\ncan handle very simple instructions."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<2B06B589>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right now, I've only programmed it\nwith the function to \"protect\" me."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<9F7C5149>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think that's enough for this one."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<E5AFF309>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Then our help is\nno longer needed."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<1527A62F>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right. I can\nget back on my own!"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<07025D78>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "My, my. And I came all\nthis way to pick you up."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<AB7EEDDF>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]!"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<7FC98018>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33105,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Consul[ML:line len=1 ]!"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<D32A1FAC>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Good day to you, Ouroboros."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<8C93D1F8>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Rest assured, I have\nno interest in you."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<9E629A70>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I came to see what was keeping\nyou so long, and look what I find..."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<B9113C1A>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I told you to build the ultimate Levnis.\nHow much time do you intend to waste?"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<76859F65>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, those hateful Agnus dogs...\nI can't wait to trample them[ML:line len=1 ]"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<BB9459D4>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "About \"that one,\" I[ML:line len=1 ]"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<35A3C533>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As I've said many times!\nGames are meant to be won."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<AF353046>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we ever end up on the back foot,\nwe're the ones who'll be crushed,\nyou see?"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<88828A10>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But[ML:line len=1 ]"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<F07E253E>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Haaaaaaaa, honestly."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<7F7C7545>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As long as you can tinker with\nLevnises, you're happy, right?\nHuh? Isn't that what you said!?"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<623683FB>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you've got time to talk back,\nI'd appreciate it if you got to work."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<758A1361>",
+      "<ACF3531A>": "qW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Otherwise, I won't be responsible\nfor what happens to your friends\nin the colony, you know?"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<8BE58F6B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33072,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, you bastard! I've\nbeen listening to you[ML:line len=1 ]"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<3D845779>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I understand. I'll go back."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<6D1976BC>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Rudi!"
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<A3676C80>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's okay."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<CFDA9C03>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I won't hesitate anymore."
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<D2BC8A42>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "'The ultimate Levnis'[ML:line len=1 ] I\nwonder if he'll be okay?"
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<B106334D>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I don't have a good feeling about\nthis. I want to prevent it from\nbeing deployed in actual combat."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<D35E6926>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There's that, but also, just now...\nWhen I think about Rudi's feelings..."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<A0E09E47>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...He said he wouldn't hesitate."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<6F38A370>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "He's not going to complete 'the\nultimate Levnis,' rather..."
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<D18B4C52>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...he intends to destroy\nit by himself, mo."
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<5CF59B64>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What!?"
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<AA512481>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Why is it moving on its own[ML:line len=1 ]"
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<C7A2B06E>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's following Rudi, mo. It's surely\nfollowing the instruction to 'protect', mo."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<55D4ED21>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Noah."
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<294B22D6>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We should follow him too."
+    }
+  ]
+}

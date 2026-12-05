@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Aw crud, you found me!"
+      "<DBAF43F0>": "Whoa, you found me[ML:line len=1 ]!"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Out with it. Why'd you run away?"
+      "<DBAF43F0>": "Hey! Why'd you run?"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I promised."
+      "<DBAF43F0>": "We promised not to say."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Who did you promise?"
+      "<DBAF43F0>": "A promise? With who?"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you come to Liberi Plaza,\nwe'll tell you everything."
+      "<DBAF43F0>": "Will you come to Liberi Plaza?\nI'll tell you everything there[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "OK, I have to go. Bye!"
+      "<DBAF43F0>": "I have to go[ML:line len=1 ] See you!"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Uhh... OK?"
+      "<DBAF43F0>": "What's that supposed to mean[ML:line len=1 ]?"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We should try finding the others\nand see if they have more to say."
+      "<DBAF43F0>": "Let's ask the other kids too."
     }
   ]
 }

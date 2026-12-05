@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<84521476>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Psst... Hey..."
+      "<DBAF43F0>": "Hey[ML:line len=1] Hey, come on[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<E28A923C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Like their relationship..."
+      "<DBAF43F0>": "Like their relationship with Moebius..."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<667DCEE6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "any secrets..."
+      "<DBAF43F0>": "any secrets[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -126,13 +126,13 @@
       "$id": 19,
       "<8C7DD24D>": "<CA7ECBF7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Well, that's true..."
+      "<DBAF43F0>": "Well, that's true[ML:line len=1]"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<753542D6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "However..."
+      "<DBAF43F0>": "However[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -150,13 +150,13 @@
       "$id": 23,
       "<8C7DD24D>": "<5D3948AE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes..."
+      "<DBAF43F0>": "Yes[ML:line len=1]"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<2559D0C4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "As for the Queen, I think it's best you hear it from her directly, not from me."
+      "<DBAF43F0>": "As for the Queen, I think it's best\nyou hear it from her directly, not from me."
     },
     {
       "$id": 25,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<674EF2CE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Feels kinda unfair..."
+      "<DBAF43F0>": "Feels kinda unfair[ML:line len=1 ]"
     },
     {
       "$id": 30,

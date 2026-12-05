@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Squad Captain..."
+      "<DBAF43F0>": "Squad Captain[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well...... yes, I am......"
+      "<DBAF43F0>": "Uh... Yes, I did..."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As you may know, Squad Captain\nShitone leads the assault team,\nan elite combat unit."
+      "<DBAF43F0>": "As you may know, Squad Captain Shitone\nis an elite combat soldier who leads\nthe assault team."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Placing these without permission\nfrom above is not allowed."
+      "<DBAF43F0>": "You're not permitted to set these up\nwithout authorization from your superiors."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm sorry, but I'll have to have\nall the installed sensors removed."
+      "<DBAF43F0>": "Sorry, but I'm going to remove every\nsensor you've installed."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The engineering corps has many people who\nact on their own, which is a problem."
+      "<DBAF43F0>": "Too many people in the engineering corps\nact on their own. It's a problem."
     },
     {
       "$id": 9,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, are you backing down? Are you\njust going to let her have her way?"
+      "<DBAF43F0>": "Hey, are you backing down? Are you\njust going to do what she says?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "She's a stickler for the rules.\nShe doesn't get along with the\nback-end engineering corps."
+      "<DBAF43F0>": "She's a stickler for the rules, so she doesn't\nreally get along with the engineering corps\nworking behind the scenes."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But this detection sensor\ncould be for the good of\nLambda in the long run, right?"
+      "<DBAF43F0>": "But this detection sensor could help\nLambda in the long run, right?"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, its usefulness is certain.\nWhich is precisely why it should\nbe installed with permission."
+      "<DBAF43F0>": "Yes, it's certainly useful. That's precisely\nwhy it should be installed with permission."
     },
     {
       "$id": 16,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I just approved the request from\nthe engineering corps. You were\nabsent, so I gave the permission."
+      "<DBAF43F0>": "I've just approved the engineering corps'\nrequest. You were away, so I gave them\npermission myself."
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then you should have said so..."
+      "<DBAF43F0>": "Then you should have said so[ML:line len=1 ]"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, I was trying to lighten your load.\nIt's good to be faithful to your duties,\nbut being too rigid will do you no good."
+      "<DBAF43F0>": "Well, I was trying to lighten your load.\nIt's good to be devoted to your duties,\nbut being too rigid won't do you any good."
     },
     {
       "$id": 22,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Goodness...... Being too\nserious is also a problem."
+      "<DBAF43F0>": "Honestly... being too serious\ncan be a problem too."
     }
   ]
 }

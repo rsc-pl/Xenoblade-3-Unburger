@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<016056EC>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Remember to auto-attack!"
+      "<DBAF43F0>": "Learn to auto-attack!"
     },
     {
       "$id": 6,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<2CBC67F4>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Try a Role Action!"
+      "<DBAF43F0>": "Try a Role Act!"
     },
     {
       "$id": 13,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<8A5C9C08>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Use Role Actions to\nrecharge the gauge"
+      "<DBAF43F0>": "Use Role Acts to\nrecharge the gauge"
     },
     {
       "$id": 15,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<1C6D2197>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Use Ground Beat\nto accumulate aggro"
+      "<DBAF43F0>": "Use Ground Beat\nto accumulate Hate"
     },
     {
       "$id": 18,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<5A267D53>",
       "<554EE944>": 158,
-      "<DBAF43F0>": "Stand still near an enemy to continue auto-attacking.\nAn icon confirming you're in range for auto-attacks will\nbe shown in the bottom-right corner of the screen."
+      "<DBAF43F0>": "Stay near an enemy to auto-attack.\nWhen you're within auto-attack range, an icon\nappears at the bottom right to show you can attack."
     },
     {
       "$id": 49,
@@ -336,7 +336,7 @@
       "$id": 54,
       "<8C7DD24D>": "<1FA6A41D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Begin a battle by drawing your weapon. First, target an\nenemy, then press [ML:icon icon=btn_a ] to draw your weapon. To withdraw\nfrom battle, hold [ML:icon icon=btn_a ] for a while to sheathe your weapon."
+      "<DBAF43F0>": "Draw your weapon to start attacking. Target an enemy, then press\n[ML:icon icon=btn_a ] to draw your weapon. Hold [ML:icon icon=btn_a ] to sheathe\nyour weapon and stop attacking."
     },
     {
       "$id": 55,
@@ -360,7 +360,7 @@
       "$id": 58,
       "<8C7DD24D>": "<ACCB8D32>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "After using an Art, you cannot use it again until\nits gauge fills back up. The Arts gauges fill up\nautomatically over time. This is called recharging."
+      "<DBAF43F0>": "After using an Art, you cannot use it again until\nits gauge fills back up. The Arts gauges fill up\nautomatically over time. This is called Recast."
     },
     {
       "$id": 59,
@@ -384,31 +384,31 @@
       "$id": 62,
       "<8C7DD24D>": "<9AE7A181>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A Talent Art's gauge is recharged by performing actions\nexpected of a character's role, also called \"Role Actions\"."
+      "<DBAF43F0>": "Performing Role Acts fills the Talent Arts gauge.\nA Role Act is an action suited to one's own role."
     },
     {
       "$id": 63,
       "<8C7DD24D>": "<25C072E4>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Noah's role in this battle is as an Attacker. Using Edge\nThrust from behind an enemy is what is expected of an\nAttacker, so doing so will recharge Noah's Talent Art."
+      "<DBAF43F0>": "Noah's role is Attacker.\nUsing Thrust Edge from behind an enemy\ncounts as a Role Act."
     },
     {
       "$id": 64,
       "<8C7DD24D>": "<00F51F09>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Aggro"
+      "<DBAF43F0>": "Hate"
     },
     {
       "$id": 65,
       "<8C7DD24D>": "<6669D7DD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Accumulating aggro will draw an enemy's attention\ntoward you. Using strong attacks and healing Arts will\naccumulate a lot of aggro, so keep that in mind."
+      "<DBAF43F0>": "Building Hate (hatred) makes enemies more likely to target you.\nPowerful attacks and healing Arts generate a lot of Hate,\nso keep that in mind."
     },
     {
       "$id": 66,
       "<8C7DD24D>": "<E6D1E207>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If an ally is under attack and at risk of becoming\nincapacitated, a good tactic is to accumulate aggro\ntoward yourself so they can continue fighting."
+      "<DBAF43F0>": "Deliberately drawing Hate to protect an ally\nin danger from enemy attacks is also a valid tactic."
     },
     {
       "$id": 67,
@@ -444,7 +444,7 @@
       "$id": 72,
       "<8C7DD24D>": "<2C2A28D5>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A blue line indicates the enemy's target is a Defender.\nDefenders specialize in taking enemy attention and attacks,\nso they should do just fine in this situation."
+      "<DBAF43F0>": "Blue lines indicate that the targeted character is a Defender.\nSince Defenders specialize in defense,\nthey aren't in quite as much danger."
     },
     {
       "$id": 73,
@@ -456,19 +456,19 @@
       "$id": 74,
       "<8C7DD24D>": "<95B5DE38>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Landing certain Arts one after another in a set order is\ncalled a combo. Only Arts with special status effects can\nstart a combo."
+      "<DBAF43F0>": "Landing Arts in a set order is called a combo.\nOnly Arts with specific effects can form a combo."
     },
     {
       "$id": 75,
       "<8C7DD24D>": "<35EC813D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "For example, an Art that inflicts Break followed by an\nArt that inflicts Topple will topple an enemy. A longer\ncombo is Break > Topple > Daze > Burst."
+      "<DBAF43F0>": "For example, hit an enemy first with an Art that inflicts Break,\nthen with one that inflicts Down to put the enemy in Down.\nThe combo can continue as Break > Down > Stun > Burst."
     },
     {
       "$id": 76,
       "<8C7DD24D>": "<D4F55F5F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "The Combo Gauge"
+      "<DBAF43F0>": "Combo Time Limit"
     },
     {
       "$id": 77,
@@ -504,25 +504,25 @@
       "$id": 82,
       "<8C7DD24D>": "<DADD55B1>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Combos: Launch Attacks"
+      "<DBAF43F0>": "Combos: Rising Attacks"
     },
     {
       "$id": 83,
       "<8C7DD24D>": "<4C291411>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "While an enemy is Toppled, hit them with an Art that\nhas the Launch reaction. For the duration, all attacks will\nbe guaranteed to hit, as well as dealing greater damage."
+      "<DBAF43F0>": "While an enemy is in Down, hit them with an Art that\nhas the Rising reaction. For the duration, all attacks will\nbe guaranteed to hit, as well as dealing greater damage."
     },
     {
       "$id": 84,
       "<8C7DD24D>": "<FD65F2D6>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Combos: Daze Attacks"
+      "<DBAF43F0>": "Combos: Stun Attacks"
     },
     {
       "$id": 85,
       "<8C7DD24D>": "<1533A256>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "While an enemy is Toppled, hit them with an Art that\nhas the Daze reaction. For the duration, all attacks will\nbe guaranteed to hit and will not generate any aggro."
+      "<DBAF43F0>": "While an enemy is in Down, hit them with an Art that\nhas the Stun reaction. For the duration, all attacks will\nbe guaranteed to hit and will not generate any Hate."
     },
     {
       "$id": 86,
@@ -534,7 +534,7 @@
       "$id": 87,
       "<8C7DD24D>": "<B05D25E9>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "While an enemy is Launched, hit them with an Art that\nhas the Smash reaction to smash them back to the\nground, dealing massive damage."
+      "<DBAF43F0>": "While an enemy is in Rising, hit them with an Art that\nhas the Smash reaction to slam them back to the\nground, dealing massive damage."
     },
     {
       "$id": 88,
@@ -546,7 +546,7 @@
       "$id": 89,
       "<8C7DD24D>": "<33EA7952>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "While an enemy is Dazed, hit them with an Art that\nhas the Burst reaction to purge their rage status\nand increase the number of items they'll drop."
+      "<DBAF43F0>": "While an enemy is Stunned, hit them with an Art that\nhas the Burst reaction to purge their rage status\nand increase the number of items they'll drop."
     },
     {
       "$id": 90,
@@ -564,7 +564,7 @@
       "$id": 92,
       "<8C7DD24D>": "<56E6007B>",
       "<554EE944>": 0,
-      "<DBAF43F0>": "Attack the enemy from the side or back while a\nDefender has their attention. Being extra aware\nof your positioning in a battle is crucial."
+      "<DBAF43F0>": "While a Defender takes the enemy's attacks,\nuse Arts from its rear or side to deal damage.\nPay attention to your position when attacking."
     },
     {
       "$id": 93,
@@ -582,7 +582,7 @@
       "$id": 95,
       "<8C7DD24D>": "<60671F34>",
       "<554EE944>": 158,
-      "<DBAF43F0>": "Healers play an extremely important role as they can\nrestore hit points (HP), revive incapacitated allies and\nprovide various other means of support."
+      "<DBAF43F0>": "Healers play a vital role: They can restore HP and,\nabove all, revive incapacitated allies."
     },
     {
       "$id": 96,
@@ -594,19 +594,19 @@
       "$id": 97,
       "<8C7DD24D>": "<F252A9D4>",
       "<554EE944>": 158,
-      "<DBAF43F0>": "Mio takes the Defender role, and her class is Zephyr."
+      "<DBAF43F0>": "Mio takes the Defender role, and her class is Gale Warrior."
     },
     {
       "$id": 98,
       "<8C7DD24D>": "<8A80B81D>",
       "<554EE944>": 158,
-      "<DBAF43F0>": "Defenders draw an enemy's Aggro toward themselves\nto prevent their allies from being attacked. Use guard\nand evasion Arts to reduce the damage you take."
+      "<DBAF43F0>": "Draw enemy Hate to keep allies from being attacked,\nand use guard and evasion Arts to reduce the damage\nyou take."
     },
     {
       "$id": 99,
       "<8C7DD24D>": "<CF3C2AD6>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Arts Recharge Differences"
+      "<DBAF43F0>": "Arts Recast Differences"
     },
     {
       "$id": 100,
@@ -618,13 +618,13 @@
       "$id": 101,
       "<8C7DD24D>": "<38C178BE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Kevesi classes' Arts gauges fill over time.\nAgnian classes' Arts gauges fill by auto-attacking.\nNoah's team belongs to Keves, and Mio's, to Agnus."
+      "<DBAF43F0>": "Kevesi classes' Arts gauges fill over time.\nAgnian classes' Arts gauges fill when auto-attacks hit.\nNoah's team belongs to Keves, and Mio's, to Agnus."
     },
     {
       "$id": 102,
       "<8C7DD24D>": "<59770046>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "For Agnian classes, canceling auto-attacks into Arts will\nboost the recharge quicker. Use this to your advantage!"
+      "<DBAF43F0>": "For Agnian classes, canceling auto-attacks into Arts\nspeeds up gauge recharge. Make use of this!"
     },
     {
       "$id": 103,
@@ -684,13 +684,13 @@
       "$id": 112,
       "<8C7DD24D>": "<78737F49>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Performing combos, Art canceling, and Role Actions will\nfill up the chain gauge. Once the gauge is full, press [ML:icon icon=btn_plus ]\nto launch a Chain Attack."
+      "<DBAF43F0>": "Performing combos, Art canceling, and Role Acts will\nfill up the chain gauge. Once the gauge is full, press [ML:icon icon=btn_plus ]\nto launch a Chain Attack."
     },
     {
       "$id": 113,
       "<8C7DD24D>": "<FB25A86B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once a Chain Attack begins, Chain Order plates display\nshowing different orders for you to follow, allowing you\nto compare the plates' role icons with your party setup."
+      "<DBAF43F0>": "When a Chain Attack begins, Chain Order plates appear.\nCompare their role icons with your party composition\nto decide whose order to follow."
     },
     {
       "$id": 114,
@@ -708,13 +708,13 @@
       "$id": 116,
       "<8C7DD24D>": "<01482B87>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Each Chain Order requires three attacks. If each of the\nthree attacks correspond with the plate's role icons, and\nin the correct order, a Chain Art will be activated."
+      "<DBAF43F0>": "One Chain Attack set consists of three attacks. If all three\nattacks use roles matching the order, a Chain Art will\nactivate."
     },
     {
       "$id": 117,
       "<8C7DD24D>": "<0F4FD7E5>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once one order has finished, you will have the choice of\nselecting another order. You may sometimes be able to\nselect the same characters again in the next Chain Order."
+      "<DBAF43F0>": "When one Chain Attack set ends, some characters may\nbecome available to act again."
     },
     {
       "$id": 118,
@@ -726,7 +726,7 @@
       "$id": 119,
       "<8C7DD24D>": "<98CCA89A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If during a Chain Attack you complete orders from a pair\nof Ouroboros partners, an Ouroboros Order will become\navailable, allowing you to deal even bigger damage."
+      "<DBAF43F0>": "If during a Chain Attack you complete orders from both members\nof an Ouroboros pair, an Ouroboros Order will become\navailable, allowing you to deal even bigger damage."
     },
     {
       "$id": 120,
@@ -738,7 +738,7 @@
       "$id": 121,
       "<8C7DD24D>": "<DFABB0AA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Press [ML:icon icon=btn_left ] to have the character you're controlling\nInterlink with their partner. The Ouroboros form\nis both resilient and powerful."
+      "<DBAF43F0>": "Press [ML:icon icon=btn_left ] to have the character you're controlling\nInterlink with their partner. Once linked, the Ouroboros\nform boasts overwhelming combat power."
     },
     {
       "$id": 122,
@@ -780,7 +780,7 @@
       "$id": 128,
       "<8C7DD24D>": "<658971FD>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Ouroboros Switching"
+      "<DBAF43F0>": "Ouroboros Switch"
     },
     {
       "$id": 129,
@@ -798,7 +798,7 @@
       "$id": 131,
       "<8C7DD24D>": "<CADC0FB3>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Infinity Blade is Noah's unique Talent Art that he can\nequip regardless of his class. It lets him unsheathe\nLucky Seven to deal damage that bypasses defense."
+      "<DBAF43F0>": "Infinite Blade is Noah's unique Talent Art that he can\nequip regardless of his class. It lets him unsheathe\nLucky Seven to deal damage that bypasses defense."
     },
     {
       "$id": 132,
@@ -816,7 +816,7 @@
       "$id": 134,
       "<8C7DD24D>": "<9ADF2E19>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "\"Unlimited Sword\" unlocks Lucky Seven's power, briefly\npowering up all Arts."
+      "<DBAF43F0>": "\"Unlimited Sword\" unlocks Lucky Seven's power,\ntemporarily replacing all Arts with powerful Arts."
     },
     {
       "$id": 135,
@@ -828,7 +828,7 @@
       "$id": 136,
       "<8C7DD24D>": "<CECCD6DF>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Enemies with a rage threshold on their HP gauge will turn\nenraged when their HP drops below that threshold, raising\nattack and changing the behavior pattern. Be very careful!"
+      "<DBAF43F0>": "Enemies with a rage threshold on their HP gauge become\nenraged when their HP drops below it, boosting their attack\nand switching to more powerful actions. Be careful!"
     },
     {
       "$id": 137,
@@ -876,7 +876,7 @@
       "$id": 144,
       "<8C7DD24D>": "<B89D9D0D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Hold down [ML:icon icon=btn_zl ] to display the tactics palette.\nYou can then use [ML:icon icon=btn_key_pad ] to issue orders to your allies."
+      "<DBAF43F0>": "Hold down [ML:icon icon=btn_zl ] to display the tactics palette.\nSelect a tactic with [ML:icon icon=btn_key_pad ] to instruct your allies."
     },
     {
       "$id": 145,
@@ -894,13 +894,13 @@
       "$id": 147,
       "<8C7DD24D>": "<C5DB78C4>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Follow Leader / Disperse"
+      "<DBAF43F0>": "Gather / Disperse"
     },
     {
       "$id": 148,
       "<8C7DD24D>": "<4328802A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Hold [ML:icon icon=btn_zl ] and press [ML:icon icon=pad_down ] to order the party to gather around the\ncontrolled character. Press [ML:icon icon=btn_zl ] + [ML:icon icon=pad_down ] again to have the party\nscatter. (Members won't use Arts or attack while gathered.)"
+      "<DBAF43F0>": "Hold [ML:icon icon=btn_zl ] and press [ML:icon icon=pad_down ] to order the party to gather around the\ncontrolled character. Press [ML:icon icon=btn_zl ] + [ML:icon icon=pad_down ] again to have the party\nscatter. (Members won't use auto-attacks or Arts while gathered.)"
     },
     {
       "$id": 149,
@@ -918,13 +918,13 @@
       "$id": 151,
       "<8C7DD24D>": "<58BE39DB>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Training Drills"
+      "<DBAF43F0>": "Training"
     },
     {
       "$id": 152,
       "<8C7DD24D>": "<A40543B6>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can review previous tutorials by going to System >\nTraining Drills in the main menu. The drills will allow\nyou to go over anything you may have missed initially."
+      "<DBAF43F0>": "You can review combat in Main Menu > System > Training.\nIf there's anything you're unsure of, or you want to learn\nmore efficient ways to fight, try Training."
     },
     {
       "$id": 153,
@@ -948,7 +948,7 @@
       "$id": 156,
       "<8C7DD24D>": "<E8C755DA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Flash Fencer - Role: Attacker. Using buff Arts is\nadvised before deploying other Arts. Talent Art raises\nthe Attack power, so make sure to perform Role Actions."
+      "<DBAF43F0>": "Class: Flash Fencer - Role: Attacker. Combining Arts by\nbuffing yourself before using other Arts is powerful. Talent\nArts raise Attack power, so Role Acts are important."
     },
     {
       "$id": 157,
@@ -996,7 +996,7 @@
       "$id": 164,
       "<8C7DD24D>": "<B533D822>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Royal Summoner - Role: Attacker\nCommands three different elements. Use their Talent Art\nafter summoning elemental attacks for great damage."
+      "<DBAF43F0>": "Class: Royal Summoner - Role: Attacker\nControls three elements with different effects. Its Talent\nArt consumes elements to deal heavy damage."
     },
     {
       "$id": 165,
@@ -1008,7 +1008,7 @@
       "$id": 166,
       "<8C7DD24D>": "<812E1051>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Crusher - Role: Attacker. Has powerful solo attacks.\nCan nullify an enemy's guard with their Stance Art. Pivot\nto offense only after a Defender has the enemy's aggro."
+      "<DBAF43F0>": "Class: Crusher - Role: Attacker. A power type with heavy hits.\nTheir Stance Art can nullify an enemy's guard. Start attacking\nonly after a Defender has gained the enemy's Hate."
     },
     {
       "$id": 167,
@@ -1020,7 +1020,7 @@
       "$id": 168,
       "<8C7DD24D>": "<05B508DF>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Attack Knight - Role: Attacker\nDamage increases with each critical hit, but beware,\nas the damage bonus resets upon incapacitation."
+      "<DBAF43F0>": "Class: Attack Knight - Role: Attacker\nAttack increases with each critical hit. Beware: The\ndamage bonus resets upon incapacitation."
     },
     {
       "$id": 169,
@@ -1032,7 +1032,7 @@
       "$id": 170,
       "<8C7DD24D>": "<3F277F11>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Phantom Archer - Role: Attacker. Deals low damage to\nindividual targets, but excels at managing aggro. Work\nwith allies to make good use of the Art Follow-Up fields."
+      "<DBAF43F0>": "Class: Phantom Archer - Role: Attacker. Less effective at dealing\ndamage alone, but excels at managing Hate. Work\nwith allies to make good use of the Arts Follow-Up fields."
     },
     {
       "$id": 171,
@@ -1044,7 +1044,7 @@
       "$id": 172,
       "<8C7DD24D>": "<A9E72F6D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Warrior - Role: Attacker\nBecomes more powerful with each hit taken. Utilize\nself-damaging Arts to maintain high attack power."
+      "<DBAF43F0>": "Class: Soaring Warrior - Role: Attacker\nBecomes more powerful with each hit taken. Utilize\nself-damaging Arts to maintain high attack power."
     },
     {
       "$id": 173,
@@ -1068,7 +1068,7 @@
       "$id": 176,
       "<8C7DD24D>": "<67F6AD50>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Soulhacker - Role: Attacker\nCan acquire Arts and skills from unique monsters,\nallowing for a wide range of battle customization."
+      "<DBAF43F0>": "Class: Soul Hacker - Role: Attacker\nCan acquire Arts and skills from unique monsters,\nallowing for a wide range of battle customization."
     },
     {
       "$id": 177,
@@ -1080,7 +1080,7 @@
       "$id": 178,
       "<8C7DD24D>": "<2010B33C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "However, he's also mostly forgotten the various moves\nhe's obtained over the years, leaving him only with those\nArts and skills that he used most regularly."
+      "<DBAF43F0>": "However, he's also forgotten most of the moves\nhe's Soul Hacked, so he can only use the Arts\nand skills he prefers."
     },
     {
       "$id": 179,
@@ -1092,7 +1092,7 @@
       "$id": 180,
       "<8C7DD24D>": "<4694F425>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Medic Gunner - Role: Healer\nSpecializes in Field Arts. Their Talent Art can heal\nallies over a large area without accumulating aggro."
+      "<DBAF43F0>": "Class: Medic Gunner - Role: Healer\nSpecializes in healing and support with Field Arts.\nTheir Talent Art heals a wide area without building Hate."
     },
     {
       "$id": 181,
@@ -1128,7 +1128,7 @@
       "$id": 186,
       "<8C7DD24D>": "<95B6E87C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Strategist - Role: Healer\nPossesses Arts that heal allies and weaken enemies.\nA highly versatile class with many aces up their sleeve."
+      "<DBAF43F0>": "Class: Strategist - Role: Healer\nHas Arts that heal and lower enemy abilities.\nIts strength is versatility beyond mere healing."
     },
     {
       "$id": 187,
@@ -1140,7 +1140,7 @@
       "$id": 188,
       "<8C7DD24D>": "<D954CCA8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Alchemist - Role: Healer. Has both healing\nand offensive options. Aim to keep allies healed during\na combo with an Art that uses Armor Veil."
+      "<DBAF43F0>": "Class: World Refiner - Role: Healer. Has both healing\nand offensive options. Aim to keep allies healed during\na combo with an Art that uses Damage Armor."
     },
     {
       "$id": 189,
@@ -1152,7 +1152,7 @@
       "$id": 190,
       "<8C7DD24D>": "<067D9F9D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Aries - Role: Healer\nA unique Healer that applies random buffs to allies,\nand can strengthen the whole party with Arts."
+      "<DBAF43F0>": "Class: Star-Radiance Adept - Role: Healer\nA unique Healer that applies random buffs to allies,\nand can strengthen the whole party with Arts."
     },
     {
       "$id": 191,
@@ -1176,7 +1176,7 @@
       "$id": 194,
       "<8C7DD24D>": "<D0996572>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Life Shrine Maiden - Role: Healer. The strongest of the\nHealer classes, able to support the entire party. Heals\nallies while dealing defense-ignoring damage to enemies."
+      "<DBAF43F0>": "Class: Life Miko - Role: Healer. The strongest of the\nHealer classes, able to support the entire party. Heals\nallies while dealing defense-ignoring damage to enemies."
     },
     {
       "$id": 195,
@@ -1188,7 +1188,7 @@
       "$id": 196,
       "<8C7DD24D>": "<C3525D77>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Heavy Guard - Role: Defender\nUses attacks that build plenty of aggro, and can take\nmany hits, making this class perfect for defending allies."
+      "<DBAF43F0>": "Class: Heavy Guard - Role: Defender\nHas many ways to draw Hate and takes enemy attacks\nfor the whole party, making a powerful shield for allies."
     },
     {
       "$id": 197,
@@ -1212,7 +1212,7 @@
       "$id": 200,
       "<8C7DD24D>": "<3038D8C5>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Lone Exile - Role: Defender\nAccumulates heavy aggro through attacks. Can also\ncounterattack when an ally in range has been attacked."
+      "<DBAF43F0>": "Class: Lone Exile - Role: Defender\nAn offensive Defender who gains Hate by attacking enemies.\nCan also counterattack when a nearby ally is attacked."
     },
     {
       "$id": 201,
@@ -1224,7 +1224,7 @@
       "$id": 202,
       "<8C7DD24D>": "<DE5192D0>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Zephyr - Role: Defender. Excels in Evasion Arts,\nand can counter upon evading an enemy's attack. Can\nalso block and nullify attacks on nearby allies."
+      "<DBAF43F0>": "Class: Gale Warrior - Role: Defender. Excels at\nevasion and counters after evading attacks. Can also\nintercept and nullify attacks on nearby allies."
     },
     {
       "$id": 203,
@@ -1236,7 +1236,7 @@
       "$id": 204,
       "<8C7DD24D>": "<3BDEE118>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Lost Vanguard - Role: Defender. Protects allies\nby deploying fields. Specializes in countering enemy\nattacks, and can deal damage while guarding."
+      "<DBAF43F0>": "Class: Lost Vanguard - Role: Defender. Protects allies\nover a wide area by deploying a field. Specializes in\ncountering enemies and can deal damage while guarding."
     },
     {
       "$id": 205,
@@ -1260,13 +1260,13 @@
       "$id": 208,
       "<8C7DD24D>": "<831ECCE8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Earn enough Class Points (CP) through battle, and\nthe class's rank will increase. You can also obtain\nclass ranks by spending Nopon Coins."
+      "<DBAF43F0>": "Gaining Class EXP in battle raises your class rank.\nYou can also raise it by spending Nopon Coins."
     },
     {
       "$id": 209,
       "<8C7DD24D>": "<4EEC344A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Each class comes with one Art mastered from the start,\nbut to master the other Arts, skills, Talent Arts etc.,\nyou'll need to raise the class rank sufficiently."
+      "<DBAF43F0>": "Each class starts with one mastered Art.\nTo master the remaining Arts, skills, and Talent Arts,\nraise the class rank."
     },
     {
       "$id": 210,
@@ -1302,13 +1302,13 @@
       "$id": 215,
       "<8C7DD24D>": "<1A21F592>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Origin Shards"
+      "<DBAF43F0>": "Weapon Enhancement with Origin Shards"
     },
     {
       "$id": 216,
       "<8C7DD24D>": "<EAADF47B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Within the City, you'll find Samon's workshop.\nHand over Origin Shards to the legendary Nopon smiths,\nof whom there are seven, to improve your weapons."
+      "<DBAF43F0>": "Within the City, you'll find Samon's workshop.\nGive Origin Shards to the seven Nopon swordsmiths\nto enhance your weapons."
     },
     {
       "$id": 217,
@@ -1320,13 +1320,13 @@
       "$id": 218,
       "<8C7DD24D>": "<5C492BA0>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can set up a character's Arts by going to\nCharacters > Arts in the main menu."
+      "<DBAF43F0>": "You can change the Arts assigned to the Arts Palette\nfrom Characters > Arts in the main menu."
     },
     {
       "$id": 219,
       "<8C7DD24D>": "<1DA2F08C>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Equipping Accessories"
+      "<DBAF43F0>": "Equip Accessories"
     },
     {
       "$id": 220,
@@ -1344,13 +1344,13 @@
       "$id": 222,
       "<8C7DD24D>": "<D8A235C2>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Go to Characters > Class to change a character's class.\nEvery class has its quirks and characteristics, so be sure\nto play around with as many as you can."
+      "<DBAF43F0>": "Change classes via Characters > Class in the main menu.\nEach class has different characteristics, so try\nvarious classes."
     },
     {
       "$id": 223,
       "<8C7DD24D>": "<A1DC52AA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Upon winning a battle, you will receive Class Points (CP)\nthat will increase your Class Rank. The quickest way to\nincrease Class Rank is to continually use one class."
+      "<DBAF43F0>": "Accumulate CP earned from winning battles to raise\nyour class rank. Sticking with the same class is the\nquickest way to raise it."
     },
     {
       "$id": 224,
@@ -1386,13 +1386,13 @@
       "$id": 229,
       "<8C7DD24D>": "<46BEDA83>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "At rest spots, you can use items to craft gems. They\ncan have a number of beneficial effects for characters\nwhen equipped on them, so craft as many as you can!"
+      "<DBAF43F0>": "At some rest spots, you can use items for Gemcrafting.\nEquipping crafted gems gives characters an advantage\nin battle, so make gems whenever you can."
     },
     {
       "$id": 230,
       "<8C7DD24D>": "<1E713FFE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "At rest spots, you can use items to craft gems. They\ncan have a number of beneficial effects for characters\nwhen equipped on them, so craft as many as you can!"
+      "<DBAF43F0>": "At rest spots, you can use items for Gemcrafting.\nEquipping crafted gems gives characters an advantage\nin battle, so make gems whenever you can."
     },
     {
       "$id": 231,
@@ -1434,7 +1434,7 @@
       "$id": 237,
       "<8C7DD24D>": "<34F74784>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Go to Characters > Clothing in the main menu\nto change how the characters appear in-game.\nClass equipment unlocks for cosmetic use at rank 10."
+      "<DBAF43F0>": "Go to Characters > Fashion in the main menu\nto change how the characters appear in-game.\nClass outfits unlock for cosmetic use at class rank 10."
     },
     {
       "$id": 238,
@@ -1446,13 +1446,13 @@
       "$id": 239,
       "<8C7DD24D>": "<C9B01DAB>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Heroes"
+      "<DBAF43F0>": "Heroes Joining Temporarily"
     },
     {
       "$id": 240,
       "<8C7DD24D>": "<A3B783A3>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "There are special characters called Heroes who can\njoin the party. Heroes can travel with you, albeit in some\ncases only temporarily, and fight by your side."
+      "<DBAF43F0>": "Special characters who join the party are called Heroes.\nHeroes accompany you temporarily and fight by your side."
     },
     {
       "$id": 241,
@@ -1464,7 +1464,7 @@
       "$id": 242,
       "<8C7DD24D>": "<53A050FB>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Complete a Hero's Hero Quest to have them permanently\njoin the party. Deepen your affinity with a Hero to allow\nyour main party members free use of that Hero's class."
+      "<DBAF43F0>": "Complete a Hero Quest to officially recruit the Hero.\nCharacters with close ties to that Hero can then switch\nto the Hero's class."
     },
     {
       "$id": 243,
@@ -1506,13 +1506,13 @@
       "$id": 249,
       "<8C7DD24D>": "<4E718DF0>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Soldier Husks"
+      "<DBAF43F0>": "Soldier Remains"
     },
     {
       "$id": 250,
       "<8C7DD24D>": "<6557E725>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Noah is a Sender, a soldier who helps the fallen pass\non. Sending off any husks you find on the field will\nbuild your affinity with the colonies they belonged to."
+      "<DBAF43F0>": "Noah is a Sender, a soldier who helps the fallen pass\non. Sending off any Soldier's Remains you find on the field will\nbuild your affinity with the colonies they belonged to."
     },
     {
       "$id": 251,
@@ -1524,7 +1524,7 @@
       "$id": 252,
       "<8C7DD24D>": "<597D30AE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Collectibles are items you can pick up on the field. They\nare needed for completing quests and Collepedia\nCard requests."
+      "<DBAF43F0>": "Collectibles are items you can pick up in the field.\nYou need them to register Collepedia Cards\nand complete quests."
     },
     {
       "$id": 253,
@@ -1536,13 +1536,13 @@
       "$id": 254,
       "<8C7DD24D>": "<EF1C7218>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Supply containers, air-dropped from each army's HQ at\nthe Castles, contain many valuable items. It's always worth\nlooking out for the red smoke marking their landing sites."
+      "<DBAF43F0>": "Supply containers dropped from each faction's Castle\ncontain valuable items. Follow the red smoke rising\nfrom their landing sites to find them."
     },
     {
       "$id": 255,
       "<8C7DD24D>": "<2D8C973A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If the player character notices a supply drop nearby,\nyou can hold [ML:icon icon=btn_zr ] to check its location."
+      "<DBAF43F0>": "If there's a supply container near the player character,\nyou can check where it landed with [ML:icon icon=btn_zr ]."
     },
     {
       "$id": 256,
@@ -1554,7 +1554,7 @@
       "$id": 257,
       "<8C7DD24D>": "<64C24D7D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Enemies that are close together tend to attack in groups.\nIn such cases, press [ML:icon icon=btn_up ] to lure over a single enemy from\na group at a time, and gradually pick them off that way."
+      "<DBAF43F0>": "Enemies that are close together may attack in groups.\nPress [ML:icon icon=btn_up ] from a distance to lure over one enemy\nat a time and fight them individually."
     },
     {
       "$id": 258,
@@ -1578,19 +1578,19 @@
       "$id": 261,
       "<8C7DD24D>": "<D9406BE2>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Press [ML:icon icon=btn_a ] while near an ether channel to harvest its ether\ninto an ether cylinder."
+      "<DBAF43F0>": "Press [ML:icon icon=btn_a ] while near an ether channel to harvest its ether\ninto an Ether Cylinder."
     },
     {
       "$id": 262,
       "<8C7DD24D>": "<6175514E>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Fabricators"
+      "<DBAF43F0>": "Plants"
     },
     {
       "$id": 263,
       "<8C7DD24D>": "<B26C2F38>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Each Iron Giant God Hulk has a Fabricator nearby, which can be\nmade to manufacture collectibles by spending G. They\ncan make very rare and difficult-to-acquire items."
+      "<DBAF43F0>": "Plants near Decayed Iron Giant Gods can produce\ncollectibles in exchange for G. On very rare occasions,\nthey produce hard-to-acquire items."
     },
     {
       "$id": 264,
@@ -1614,7 +1614,7 @@
       "$id": 267,
       "<8C7DD24D>": "<B9D12633>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "All across Aionios, you will find \"[ML:icon icon=icon_info ]\" icons. Look\nnear them for info that could be useful on your\ntravels. Be sure to check any you happen to find."
+      "<DBAF43F0>": "All across Aionion, you will find [ML:icon icon=icon_info ] icons. Look\nnear [ML:icon icon=icon_info ] icons for information useful on your travels.\nBe sure to check any you find."
     },
     {
       "$id": 268,
@@ -1626,7 +1626,7 @@
       "$id": 269,
       "<8C7DD24D>": "<418CD699>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "After gathering info, go to a rest spot and select\n\"Discuss\" for a chance to discuss it. In some cases,\nthese discussions will trigger new quest developments."
+      "<DBAF43F0>": "After gathering info, select \"Discuss\" at a rest spot.\nYou can discuss the gathered info with your companions.\nSometimes this can lead to a quest."
     },
     {
       "$id": 270,
@@ -1638,7 +1638,7 @@
       "$id": 271,
       "<8C7DD24D>": "<3D13CB16>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In certain quests, characters will leave behind footprints\nthat can be followed. Pay close attention to the ground\nand follow where they lead."
+      "<DBAF43F0>": "In certain quests, you can track people by following\nthe footprints they leave. Look closely at the ground\nto find their tracks."
     },
     {
       "$id": 272,
@@ -1650,7 +1650,7 @@
       "$id": 273,
       "<8C7DD24D>": "<72FADCE8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "From Quests in the main menu, go to the Collepedia\nCard tab to check what someone needs. Helping them\nout will deepen your affinity, and give you rewards."
+      "<DBAF43F0>": "In the main menu, go to Quests > Collepedia Cards\nto see which collectibles colony residents need.\nCollecting them deepens affinity and earns rewards."
     },
     {
       "$id": 274,
@@ -1662,7 +1662,7 @@
       "$id": 275,
       "<8C7DD24D>": "<EC844AFD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "After gathering the required collectibles, go to\nQuests > Collepedia Cards in the main menu\nand hold [ML:icon icon=btn_a ] to register them and complete the quest."
+      "<DBAF43F0>": "After gathering the required collectibles, go to\nQuests > Collepedia Cards in the main menu\nand hold [ML:icon icon=btn_a ] to register them."
     },
     {
       "$id": 276,
@@ -1674,7 +1674,7 @@
       "$id": 277,
       "<8C7DD24D>": "<6D48076F>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "After Toppling an enemy, the combo route branches into\nthe Smash (damage-focused) and Burst (effect-focused)\nroutes. Use [ML:icon icon=btn_zl ] + [ML:icon icon=pad_left ] to direct your party down a route."
+      "<DBAF43F0>": "After putting an enemy in Down, the combo route branches into\nthe Smash (damage-focused) and Burst (effect-focused)\nroutes. Use [ML:icon icon=btn_zl ] + [ML:icon icon=pad_left ] to direct your party down a route."
     },
     {
       "$id": 278,
@@ -1698,7 +1698,7 @@
       "$id": 281,
       "<8C7DD24D>": "<1F555417>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Solving colony folks' problems will deepen your affinity\nwith them. This can be done by completing quests, filling\nCollepedia Card requests, etc."
+      "<DBAF43F0>": "Solving colony residents' problems deepens your bonds with them.\nComplete quests and collect Collepedia Cards to resolve problems\nand raise your Bonding Level."
     },
     {
       "$id": 282,
@@ -1710,7 +1710,7 @@
       "$id": 283,
       "<8C7DD24D>": "<FFD06B5D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can check how various people in a colony get along\nwith each other by using the Bonding Chart. It also shows\nyou a basic profile for each person."
+      "<DBAF43F0>": "The Bonding Chart shows conflicts between colonies\nand relationships between their residents. You can also\nview a brief profile for each resident."
     },
     {
       "$id": 284,
@@ -1734,7 +1734,7 @@
       "$id": 287,
       "<8C7DD24D>": "<BE639DC2>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Lucky monsters: Enemies that you'll be lucky to find out\non the field. They're as strong as normal monsters, but\nwill give out far better rewards when defeated."
+      "<DBAF43F0>": "Lucky monsters: Enemies you can find out in the field\nif you're lucky. They're as strong as normal monsters,\nbut you'll get good rewards for defeating them."
     },
     {
       "$id": 288,
@@ -1758,7 +1758,7 @@
       "$id": 291,
       "<8C7DD24D>": "<FD8EBE71>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Nopon Coins can be traded for items at Nopon Coin\nX-changes. They can also be used for Collepedia\nrequests, cooking, gem crafting, and leveling up classes."
+      "<DBAF43F0>": "Nopon Coins can be traded for items at Nopon Coin\nExchanges. They can also be used to register Collepedia\nCards, cook, craft gems, and level up classes."
     },
     {
       "$id": 292,
@@ -1776,13 +1776,13 @@
       "$id": 294,
       "<8C7DD24D>": "<2EB4B759>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Eating Manana's meals at a rest spot can temporarily\nincrease the EXP and rewards you receive from\nwinning battles."
+      "<DBAF43F0>": "Eating Manana's meals at a rest spot temporarily\nincreases EXP and rewards gained after battle."
     },
     {
       "$id": 295,
       "<8C7DD24D>": "<86C384CE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Some rest spots are canteens where you can order food.\nDoing so will help Manana come up with new recipes\nthat will offer new status effects, so get ordering!"
+      "<DBAF43F0>": "Some rest spots have canteens. Eating there\ninspires Manana to create new dishes. Try meals\nto discover new effects."
     },
     {
       "$id": 296,
@@ -1800,49 +1800,49 @@
       "$id": 298,
       "<8C7DD24D>": "<5AD24F2F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Wall Climbing"
+      "<DBAF43F0>": "Wall Climb"
     },
     {
       "$id": 299,
       "<8C7DD24D>": "<9D3186F0>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "This is a traversal skill that Rudi taught the party. It lets\nyou climb up walls even without the use of ladders."
+      "<DBAF43F0>": "This is a Field Skill that Rudi taught the party. It lets\nyou climb certain walls even without ladders."
     },
     {
       "$id": 300,
       "<8C7DD24D>": "<49A78073>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Rope Sliding"
+      "<DBAF43F0>": "Rope Slide"
     },
     {
       "$id": 301,
       "<8C7DD24D>": "<7757091C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "This is a traversal skill that Yuzuriha taught the party. It lets\nyou grind on ropes set up on the field, allowing you\nto descend smoothly and quickly from high places."
+      "<DBAF43F0>": "This is a Field Skill that Yuzuriha taught the party. It lets\nyou slide down from high places along ropes\nset up in the field."
     },
     {
       "$id": 302,
       "<8C7DD24D>": "<D4D41BED>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Scree Walking"
+      "<DBAF43F0>": "Sand Spike"
     },
     {
       "$id": 303,
       "<8C7DD24D>": "<07DB027E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "This is a traversal skill that Shidou taught the party.\nIt lets you move up certain slopes without sliding down."
+      "<DBAF43F0>": "This is a Field Skill that Shidou taught the party.\nIt lets you move without sliding on quicksand\nand similar terrain you couldn't travel up before."
     },
     {
       "$id": 304,
       "<8C7DD24D>": "<8B2FF801>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Hazard Neutralization"
+      "<DBAF43F0>": "Hazard Resist"
     },
     {
       "$id": 305,
       "<8C7DD24D>": "<D8FDBCDD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "This is a traversal skill that Nagiri taught the party.\nIt allows you to run over poisonous surfaces\nwithout taking damage."
+      "<DBAF43F0>": "This is a Field Skill that Nagiri taught the party.\nIt allows you to run over poisonous surfaces\nwithout taking damage."
     },
     {
       "$id": 306,
@@ -1860,7 +1860,7 @@
       "$id": 308,
       "<8C7DD24D>": "<ECDE1C0D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When the whole party has been incapacitated in battle,\nyou will return to the last Landmark you passed by."
+      "<DBAF43F0>": "If your entire party is incapacitated in battle,\nyou will respawn at a Landmark."
     },
     {
       "$id": 309,
@@ -1884,7 +1884,7 @@
       "$id": 312,
       "<8C7DD24D>": "<7CA0DD1D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The mini-map is displayed at the top right of the screen.\nIt displays the characters' immediate surroundings and\nquest destinations. Press [ML:icon icon=btn_r_stick_on ] to display a bigger map."
+      "<DBAF43F0>": "The mini-map is displayed at the top right of the screen.\nIt shows your surroundings and the quest destination.\nPress [ML:icon icon=btn_r_stick_on ] to switch to a full-screen map."
     },
     {
       "$id": 313,
@@ -1896,7 +1896,7 @@
       "$id": 314,
       "<8C7DD24D>": "<3E340ACD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Press [ML:icon icon=btn_a ] near the Boundary to board it. Accelerate with\n[ML:icon icon=btn_zr ], reverse with [ML:icon icon=btn_b ], and turn with [ML:icon icon=btn_l_stick ]. Hold [ML:icon icon=btn_a ] to\ndisembark anywhere, at any time."
+      "<DBAF43F0>": "Press [ML:icon icon=btn_a ] near the Boundary to board it. Accelerate with\n[ML:icon icon=btn_zr ], reverse with [ML:icon icon=btn_b ], and turn with [ML:icon icon=btn_l_stick ]. Hold [ML:icon icon=btn_a ] to\ndisembark anywhere."
     },
     {
       "$id": 315,
@@ -1932,13 +1932,13 @@
       "$id": 320,
       "<8C7DD24D>": "<FF64C78D>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Changing the Time"
+      "<DBAF43F0>": "Skip Time"
     },
     {
       "$id": 321,
       "<8C7DD24D>": "<42B453B3>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Go to System > Change Time in the main menu to\nchange the time of day to whenever you want it to be."
+      "<DBAF43F0>": "Go to System > Skip Time in the main menu to\nchange the time of day to whenever you want it to be."
     },
     {
       "$id": 322,
@@ -1950,13 +1950,13 @@
       "$id": 323,
       "<8C7DD24D>": "<13DF924E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "While navigating the map, you can place a custom\nmarker anywhere you want by pressing [ML:icon icon=btn_y ], making\nany favorite locations easier to find."
+      "<DBAF43F0>": "While viewing the map from Main Menu > Map,\nmove the cursor with [ML:icon icon=btn_l_stick ] and press [ML:icon icon=btn_y ]\nto place a marker wherever you like."
     },
     {
       "$id": 324,
       "<8C7DD24D>": "<438E211D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "An icon will be displayed on the field, guiding you to\nwhere the marker was set, so whenever there's a place\nyou want to go to, make sure to use this feature."
+      "<DBAF43F0>": "The marker remains visible while exploring the field,\nso use it to mark the place you want to go."
     },
     {
       "$id": 325,
@@ -1968,7 +1968,7 @@
       "$id": 326,
       "<8C7DD24D>": "<8952D4DD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Hold [ML:icon icon=btn_zl ] to bring up the Shortcut Palette. Pressing [ML:icon icon=btn_a ]/[ML:icon icon=btn_b ]/\n[ML:icon icon=btn_x ]/[ML:icon icon=btn_y ] while holding [ML:icon icon=btn_zl ] will give one-button access to\nuseful features."
+      "<DBAF43F0>": "Hold [ML:icon icon=btn_zl ] to bring up the Shortcut Palette at the bottom right.\nPressing [ML:icon icon=btn_a ]/[ML:icon icon=btn_b ]/[ML:icon icon=btn_x ]/[ML:icon icon=btn_y ] while holding [ML:icon icon=btn_zl ]\ngives quick access to assigned menu items."
     },
     {
       "$id": 327,
@@ -1998,7 +1998,7 @@
       "$id": 331,
       "<8C7DD24D>": "<50110684>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Certain Arts' effects will change based on your position\nrelative to an enemy. Optimizing your position will reap\npositive effects, like increased damage with back attacks."
+      "<DBAF43F0>": "Certain Arts' effects change based on your\nposition relative to an enemy. Use them from the\nright position to boost damage or apply special effects."
     },
     {
       "$id": 332,
@@ -2046,7 +2046,7 @@
       "$id": 339,
       "<8C7DD24D>": "<3EF1D61E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Your characters' stats will increase as the Fire Clock of Life\ngauge fills up, so try to keep the gauge filled up as much\nas possible to maintain the stat increases."
+      "<DBAF43F0>": "As the Fire Clock of Life gauge falls,\nyour characters' stats weaken. Fight\nto keep the gauge as full as possible."
     },
     {
       "$id": 340,
@@ -2058,7 +2058,7 @@
       "$id": 341,
       "<8C7DD24D>": "<A88A20CE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "An item that has a scales icon on it is a sell-only item.\nTheir only use is to be sold, so gather as many of them\nas you can to save lots of G for what you want to buy."
+      "<DBAF43F0>": "Items marked with a scales icon have no use other\nthan selling. Use them to fund the items you want."
     },
     {
       "$id": 342,
@@ -2070,7 +2070,7 @@
       "$id": 343,
       "<8C7DD24D>": "<F9EC85C3>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Eunie's Healing Ring casts a green healing aura\nthat remains on the ground. Characters standing\nwithin the aura will gradually recover HP."
+      "<DBAF43F0>": "Eunie's Healing Circle casts a green healing aura\nthat remains on the ground. Characters standing\nwithin the aura will gradually recover HP."
     },
     {
       "$id": 344,
@@ -2094,19 +2094,19 @@
       "$id": 347,
       "<8C7DD24D>": "<4BBE2FE6>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Rebooting Iron Giant God Hulks"
+      "<DBAF43F0>": "Rebooting Decayed Iron Giant Gods"
     },
     {
       "$id": 348,
       "<8C7DD24D>": "<BF281727>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Throughout Aionios, you will find decrepit Iron Giant God hulks\nlying around. They can be rebooted with the use of some\nether cylinders."
+      "<DBAF43F0>": "Throughout Aionion, you will find Decayed Iron Giant Gods\nlying around. They can be rebooted with the use of some\nEther Cylinders."
     },
     {
       "$id": 349,
       "<8C7DD24D>": "<62DC4BED>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A rebooted Iron Giant God can manufacture items with its\nFabricator. It will also have containers which conceal\nhard-to-get items, and can even be used as a rest spot."
+      "<DBAF43F0>": "Rebooting an Iron Giant God lets you make items at its Plant,\nobtain hard-to-get items from its containers,\nand use it as a rest spot."
     },
     {
       "$id": 350,
@@ -2142,7 +2142,7 @@
       "$id": 355,
       "<8C7DD24D>": "<B1A18338>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Across Aionios, you will find groups of enemies fighting\neach other. You can engage in these battles by choosing\na side to back up. Winning can result in special rewards."
+      "<DBAF43F0>": "Across Aionion, enemies sometimes fight each other.\nChoose a side to support before joining the battle.\nWin to receive special rewards."
     },
     {
       "$id": 356,
@@ -2172,7 +2172,7 @@
       "$id": 360,
       "<8C7DD24D>": "<4DACB89B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "As the threat level increases, so too will the number of\nsoldiers from each nation deployed on the field."
+      "<DBAF43F0>": "As the Warning Level increases, so too\nwill the number of soldiers from each\nnation deployed on the field."
     },
     {
       "$id": 361,
@@ -2214,13 +2214,13 @@
       "$id": 367,
       "<8C7DD24D>": "<9BE698CA>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Freedom from the Clock"
+      "<DBAF43F0>": "Freedom from the Fire Clock of Life"
     },
     {
       "$id": 368,
       "<8C7DD24D>": "<C6CB92DB>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "By gaining the power of Ouroboros, the party\nwere freed from the shackles of the Fire Clock of Life."
+      "<DBAF43F0>": "By gaining the power of Ouroboros, Noah and the others\nwere freed from the shackles of the Fire Clock of Life."
     },
     {
       "$id": 369,
@@ -2232,19 +2232,19 @@
       "$id": 370,
       "<8C7DD24D>": "<3C313A4F>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "On the Soul Tree screen, there are abilities that can be\nshared between Interlinking partners. Choose a slot, then\nset the ability you want to share between partners."
+      "<DBAF43F0>": "On the Soul Tree screen, you can share acquired abilities\nwith your Interlink partner. Choose a slot, then select\nthe partner's ability you want to share."
     },
     {
       "$id": 371,
       "<8C7DD24D>": "<63072188>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Discussing Info"
+      "<DBAF43F0>": "Info Collection Complete"
     },
     {
       "$id": 372,
       "<8C7DD24D>": "<34FD2394>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Listen to people's conversations on your travels to\nacquire info fragments. Once you find enough, they can\nbe discussed with fellow party members at rest spots."
+      "<DBAF43F0>": "Collect Info Pieces to complete information.\nSelect \"Discuss\" at a rest spot to talk about\nthe completed information with your allies."
     },
     {
       "$id": 373,
@@ -2256,7 +2256,7 @@
       "$id": 374,
       "<8C7DD24D>": "<9730DCBD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Destroying a colony's Fire Clock of Life will liberate them from\ntheir Consul's grasp. Doing so will deepen your affinity\nwith colony citizens and give you useful affinity bonuses."
+      "<DBAF43F0>": "Destroying a colony's Fire Clock of Life will liberate it from\nits Consul's grasp. Doing so will deepen your affinity with\nthe residents and give you useful affinity bonuses."
     },
     {
       "$id": 375,
@@ -2268,7 +2268,7 @@
       "$id": 376,
       "<8C7DD24D>": "<CE8FD38B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When enemies perform certain actions, you will see a\nred ! icon displayed: they might drop items or cause\nrare enemies to appear. It pays to stay observant!"
+      "<DBAF43F0>": "A red ! appears when enemies perform special actions.\nThey may drop items, or rare enemies may appear."
     },
     {
       "$id": 377,
@@ -2286,13 +2286,13 @@
       "$id": 379,
       "<8C7DD24D>": "<92B5ED7A>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Background Lineup"
+      "<DBAF43F0>": "Formation Change"
     },
     {
       "$id": 380,
       "<8C7DD24D>": "<167FFD07>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "On the Options screen, access \"Background Lineup\" to\nchange how characters will appear in the background of\nthe main menu."
+      "<DBAF43F0>": "On the Options screen, access \"Menu Formation Settings\" to\nchange how characters will appear in the background of\nthe main menu."
     },
     {
       "$id": 381,
@@ -2304,7 +2304,7 @@
       "$id": 382,
       "<8C7DD24D>": "<38A9B2FB>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In the main menu, you can go to Characters > Clothing\nto equip attachments, which can partially change\na character's appearance."
+      "<DBAF43F0>": "Under Menu > Characters > Fashion, you can also\nequip attachments that change only part of an outfit."
     },
     {
       "$id": 383,
@@ -2316,19 +2316,19 @@
       "$id": 384,
       "<8C7DD24D>": "<2D39BDAD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Items have different rarities. From high to low, they are:\nLegendary (purple), Rare (yellow) and Common (white).\nThe rarer the item, the harder it is to come by."
+      "<DBAF43F0>": "Items have different rarities. From high to low, they are:\nEpic (purple), Rare (yellow) and Common (white).\nThe rarer the item, the harder it is to come by."
     },
     {
       "$id": 385,
       "<8C7DD24D>": "<AC7F651B>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Unknown Trick Devices"
+      "<DBAF43F0>": "Mysterious Karakuri Device"
     },
     {
       "$id": 386,
       "<8C7DD24D>": "<5F86D605>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Some doors are fitted with special trick locks\nand will only open if you can solve their puzzle."
+      "<DBAF43F0>": "Special doors fitted with Mysterious Karakuri Devices\ncan be opened by solving their puzzles."
     },
     {
       "$id": 387,
@@ -2340,73 +2340,73 @@
       "$id": 388,
       "<8C7DD24D>": "<AC810A03>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Attackers' Role Actions"
+      "<DBAF43F0>": "Attackers' Role Acts"
     },
     {
       "$id": 389,
       "<8C7DD24D>": "<114EF3EA>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Attackers' Role Actions 2"
+      "<DBAF43F0>": "Attackers' Role Acts 2"
     },
     {
       "$id": 390,
       "<8C7DD24D>": "<E4E79450>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If you can meet the requirements for Arts that give\nbonus effects for positioning, your Talent Art icon will\nflash red, and your Talent Art gauge will charge up a lot."
+      "<DBAF43F0>": "Meet an Art's positioning requirements and\nthe Arts Palette will glow red around the edges.\nYour Talent Art gauge will fill substantially."
     },
     {
       "$id": 391,
       "<8C7DD24D>": "<64275239>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Actions that deal damage effectively, such as dealing\ncritical hits or participating in combos, also count as\nRole Actions, charging your Talent Art gauge bit by bit."
+      "<DBAF43F0>": "Actions that deal damage effectively, such as dealing\ncritical hits or participating in combos, also count as\nRole Acts, charging your Talent Art gauge bit by bit."
     },
     {
       "$id": 392,
       "<8C7DD24D>": "<0C16191D>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Healers' Role Actions"
+      "<DBAF43F0>": "Healers' Role Acts"
     },
     {
       "$id": 393,
       "<8C7DD24D>": "<94210F2B>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Healers' Role Actions 2"
+      "<DBAF43F0>": "Healers' Role Acts 2"
     },
     {
       "$id": 394,
       "<8C7DD24D>": "<0C59545A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Using Arts that place field effects on the battlefield\nwill cause the Talent Art icon to flash green, and your\nTalent Art gauge will charge up a lot."
+      "<DBAF43F0>": "Using Arts that place field effects makes the\nArts Palette glow green around the edges.\nYour Talent Art gauge will fill substantially."
     },
     {
       "$id": 395,
       "<8C7DD24D>": "<1A2F5F7D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Actions that support your allies, such as applying buffs,\nremoving debuffs, or raising fallen allies, also count as\nRole Actions, charging your Talent Art gauge bit by bit."
+      "<DBAF43F0>": "Actions that support your allies, such as applying buffs,\nremoving debuffs, or reviving fallen allies, also count as\nRole Acts and slightly fill your Talent Art gauge."
     },
     {
       "$id": 396,
       "<8C7DD24D>": "<EC33B079>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Defenders' Role Actions"
+      "<DBAF43F0>": "Defenders' Role Acts"
     },
     {
       "$id": 397,
       "<8C7DD24D>": "<2A97CA62>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Defenders' Role Actions 2"
+      "<DBAF43F0>": "Defenders' Role Acts 2"
     },
     {
       "$id": 398,
       "<8C7DD24D>": "<367DE427>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Whenever you draw enemy attention to yourself, your\nTalent Art icon will flash blue, and your Talent Art\ngauge will charge up a lot."
+      "<DBAF43F0>": "While you keep the enemy targeting you,\nthe area around the Arts Palette glows blue\nand the Talent Art gauge fills considerably."
     },
     {
       "$id": 399,
       "<8C7DD24D>": "<68333B23>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Actions which interfere with enemy attacks, like blocking,\nevading, or interrupting them with reactions, also count\nas Role Actions, charging your Talent Art gauge bit by bit."
+      "<DBAF43F0>": "Actions which interfere with enemy attacks, like blocking,\nevading, or interrupting them with reactions, also count\nas Role Acts, charging your Talent Art gauge bit by bit."
     },
     {
       "$id": 400,
@@ -2496,7 +2496,7 @@
       "$id": 414,
       "<8C7DD24D>": "<B789D612>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Press [ML:icon icon=btn_r_stick ] to temporarily sheathe your Blade and rapidly\nmove for a certain distance. You won't attack, but it has\nmany useful applications, e.g. when an ally needs reviving."
+      "<DBAF43F0>": "Press [ML:icon icon=btn_r_stick ] to temporarily sheathe your Blade and move\nrapidly for a fixed distance. You stop attacking, but this is useful\nin many situations, such as quickly reaching a fallen ally."
     },
     {
       "$id": 415,
@@ -2508,31 +2508,31 @@
       "$id": 416,
       "<8C7DD24D>": "<B7579794>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When Noah and the others spot something of interest,\nyou can hold [ML:icon icon=btn_zr ] to focus on that location. Something\nspecial is sure to happen there, so try and get near."
+      "<DBAF43F0>": "When Noah and the others spot something of interest,\npress [ML:icon icon=btn_zr ] to focus on that location. Something\nspecial will happen there, so try stopping by."
     },
     {
       "$id": 417,
       "<8C7DD24D>": "<2A2CE640>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When Matthew and the others spot something of interest,\nyou can hold [ML:icon icon=btn_zr ] to focus on that location. Something\nspecial is sure to happen there, so try and get near."
+      "<DBAF43F0>": "When Matthew and the others spot something of interest,\npress [ML:icon icon=btn_zr ] to focus on that location. Something\nspecial will happen there, so try stopping by."
     },
     {
       "$id": 418,
       "<8C7DD24D>": "<CAB814A7>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Fostering Classes"
+      "<DBAF43F0>": "Class Growth Tips"
     },
     {
       "$id": 419,
       "<8C7DD24D>": "<980C9058>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Fostering Classes 2"
+      "<DBAF43F0>": "Class Growth Tips 2"
     },
     {
       "$id": 420,
       "<8C7DD24D>": "<8C073A17>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Fostering Classes 3"
+      "<DBAF43F0>": "Class Growth Tips 3"
     },
     {
       "$id": 421,
@@ -2544,31 +2544,31 @@
       "$id": 422,
       "<8C7DD24D>": "<90F35AAD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Classes are graded on a scale of S>A>B>C>D in these\nareas: sword = offense, shield = defense, heart = healing,\nchess piece = difficulty of player control. Keep it in mind!"
+      "<DBAF43F0>": "Class attributes are rated S, A, B, C or D. Sword = offense,\nshield = defense, heart = healing, chess piece = tactics\n(difficulty of control). Use these when choosing a class."
     },
     {
       "$id": 423,
       "<8C7DD24D>": "<B08A1B6B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A character's compatibility with a class is also graded.\nUsing a compatible character increases the CP gain,\nmaking it grow faster, so keep this in mind as well."
+      "<DBAF43F0>": "Character-class compatibility is graded from S to D.\nHigher compatibility earns more class EXP and faster\ngrowth. Keep this in mind when choosing classes."
     },
     {
       "$id": 424,
       "<8C7DD24D>": "<F526CBD9>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Raising Allies"
+      "<DBAF43F0>": "Revival"
     },
     {
       "$id": 425,
       "<8C7DD24D>": "<39A4AE01>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Approach an incapacitated ally and hold down [ML:icon icon=btn_a ] to\nhelp them up and bring them back into the fray. This is\na special action that only Healers can perform."
+      "<DBAF43F0>": "Approach fallen allies and hold [ML:icon icon=btn_a ] to revive them\nand bring them back into battle.\nOnly Healers can perform this special action."
     },
     {
       "$id": 426,
       "<8C7DD24D>": "<C309299A>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Pluses of Freeing Colonies"
+      "<DBAF43F0>": "Benefits of Freeing Colonies"
     },
     {
       "$id": 427,
@@ -2592,7 +2592,7 @@
       "$id": 430,
       "<8C7DD24D>": "<1A5F88CA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can cancel auto-attacks into Arts,\nand Arts into Talent Arts. Doing this speeds up\nthe execution, letting you deal more damage quickly."
+      "<DBAF43F0>": "There are two types of cancel attack: auto-attacks into Arts,\nand Arts into Talent Arts. They let you deal damage\nrapidly in succession."
     },
     {
       "$id": 431,
@@ -2610,19 +2610,19 @@
       "$id": 433,
       "<8C7DD24D>": "<2F28F764>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "The Art of Flow"
+      "<DBAF43F0>": "Essence of Consecutive Strikes"
     },
     {
       "$id": 434,
       "<8C7DD24D>": "<A63D8489>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "With \"The Art of Flow\" taught to you by Yuzuriha, you can\ncancel Arts into other Arts without using Fusion Arts."
+      "<DBAF43F0>": "With \"Essence of Consecutive Strikes\" taught to you by Yuzuriha,\nyou can cancel Arts into other Arts without using Fusion Arts."
     },
     {
       "$id": 435,
       "<8C7DD24D>": "<C2D0DF78>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Successfully canceling fills the Chain Gauge slightly."
+      "<DBAF43F0>": "Successful cancel attacks increase the Chain Gauge."
     },
     {
       "$id": 436,
@@ -2634,7 +2634,7 @@
       "$id": 437,
       "<8C7DD24D>": "<77A40137>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A red warning symbol appearing above a character\nin combat indicates that they're in grave danger due to\nlow HP. Be sure to send healing their way quickly!"
+      "<DBAF43F0>": "A red exclamation mark above a party member indicates\ncritical condition. Their HP is dangerously low,\nso heal them quickly."
     },
     {
       "$id": 438,
@@ -2646,7 +2646,7 @@
       "$id": 439,
       "<8C7DD24D>": "<906459BA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If you become unable to act in battle by getting Toppled,\nLaunched or Dazed, try wiggling [ML:icon icon=btn_l_stick ] and pressing [ML:icon icon=btn_a ]/[ML:icon icon=btn_b ]/[ML:icon icon=btn_x ]/[ML:icon icon=btn_y ]\nquickly to hasten your recovery."
+      "<DBAF43F0>": "If Down, Rising or Stun prevents you from acting in battle,\nquickly move [ML:icon icon=btn_l_stick ] or repeatedly press [ML:icon icon=btn_a ]/[ML:icon icon=btn_b ]/[ML:icon icon=btn_x ]/[ML:icon icon=btn_y ]\nto hasten your recovery."
     },
     {
       "$id": 440,
@@ -2670,7 +2670,7 @@
       "$id": 443,
       "<8C7DD24D>": "<051E02DC>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "While in battle, nearby enemies can sometimes join the\nfight. For your convenience, the number of enemies in a\nbattle is displayed in the top-right of the screen."
+      "<DBAF43F0>": "Nearby enemies may join an ongoing battle.\nWatch the number of enemies in battle\ndisplayed at the top right of the screen."
     },
     {
       "$id": 444,
@@ -2700,19 +2700,19 @@
       "$id": 448,
       "<8C7DD24D>": "<B08F67D0>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Other characters can still acquire a Hero's class\nby fighting alongside that Hero or any party member\nwho has learned and set that class for themselves."
+      "<DBAF43F0>": "Party members other than the Class Inheritor can\nmake progress toward unlocking a class by repeatedly\nfighting with members or Heroes using that class."
     },
     {
       "$id": 449,
       "<8C7DD24D>": "<B0C09722>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can check how close each party member is to\ngaining a class from Characters > Class. Filling the\ncharacter's icon fully will unlock that character's class."
+      "<DBAF43F0>": "Check class acquisition progress under Characters > Class.\nOnce the gauge on a character icon fills up, you can\nacquire that character's class."
     },
     {
       "$id": 450,
       "<8C7DD24D>": "<F233DD14>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The more members you have using classes you want to\nlearn, the quicker you'll be able to teach them to the rest\nof the team, so take note of which classes you have set!"
+      "<DBAF43F0>": "The more party members use the class you want to learn,\nthe faster you can acquire that class. Keep this in mind\nwhen choosing classes for your party."
     },
     {
       "$id": 451,
@@ -2778,7 +2778,7 @@
       "$id": 461,
       "<8C7DD24D>": "<E4934D51>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Canceling an Art into an Art fills up the heat gauge, but it\nalso charges up the Talent Art gauge and allows the Art to\ncome out quicker, making it an efficient source of damage."
+      "<DBAF43F0>": "Canceling an Art into another Art increases the heat gauge,\nbut also charges the Talent Art gauge and lets you use Arts\nmore quickly, dealing damage to enemies more efficiently."
     },
     {
       "$id": 462,
@@ -2802,13 +2802,13 @@
       "$id": 465,
       "<8C7DD24D>": "<12B47403>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A Chain Attack is a special powerful technique that\nallows party members to take turns strategically\nperforming Arts."
+      "<DBAF43F0>": "A Chain Attack is a powerful finishing technique\nwhere party members work together to unleash\nArts in succession."
     },
     {
       "$id": 466,
       "<8C7DD24D>": "<5EA26358>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Performing combos, canceling into Arts and achieving\nRole Actions all help build up the Chain Attack gauge.\nOnce it's completely full, press [ML:icon icon=btn_plus ] to trigger the attack."
+      "<DBAF43F0>": "Performing combos, canceling Arts and achieving Role Acts\nfills the Chain Gauge. Once it's full, press [ML:icon icon=btn_plus ]\nto launch a Chain Attack."
     },
     {
       "$id": 467,
@@ -2820,7 +2820,7 @@
       "$id": 468,
       "<8C7DD24D>": "<3213D646>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Upon starting a Chain Attack, you will see three orders.\nYou can compare the completion bonuses to be gained by\ncompleting each order, and choose whose order to go with."
+      "<DBAF43F0>": "Upon starting a Chain Attack, you will see three orders.\nYou can compare the Complete Bonuses to be gained by\ncompleting each order, and choose whose order to go with."
     },
     {
       "$id": 469,
@@ -2838,7 +2838,7 @@
       "$id": 471,
       "<8C7DD24D>": "<880E9D85>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can maximize bonus TP gain by using characters\nwith the same affiliation or role as the order, or meeting\nother conditions, so try out all the different possibilities!"
+      "<DBAF43F0>": "You can earn bonus TP by meeting certain conditions,\nsuch as using characters with the same affiliation or role\nas the Order, so try different combinations!"
     },
     {
       "$id": 472,
@@ -2856,7 +2856,7 @@
       "$id": 474,
       "<8C7DD24D>": "<F26A76D2>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Party members can get another turn if you do well. You can\nchoose another order and keep the chain going if the chain\ngauge isn't empty and you still have members who can act."
+      "<DBAF43F0>": "Party members who have acted can return depending on the\norder's rating. As long as usable members and Chain Gauge\nremain, select the next order to continue the Chain Attack."
     },
     {
       "$id": 475,
@@ -2904,7 +2904,7 @@
       "$id": 482,
       "<8C7DD24D>": "<5D605C46>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In this situation only, selecting the Ouroboros Order will\nnot end the chain after the Ouroboros Chain Art, letting you\nchoose the order from the other one of the interlinking pair."
+      "<DBAF43F0>": "In this state, selecting the Ouroboros Order will not end\nthe Chain Attack after the Ouroboros Chain Art, letting you\nselect the Ouroboros Order of the Interlinking partner."
     },
     {
       "$id": 483,
@@ -2964,13 +2964,13 @@
       "$id": 492,
       "<8C7DD24D>": "<1866C83E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Using attacks that meet certain criteria, such as matching\nthe role or force (Keves/Agnus) of an order, will earn you\nTP bonuses, which appear over the character's head."
+      "<DBAF43F0>": "Attacks meeting certain criteria, such as matching\nthe role or force (Keves/Agnus) of an Order, add\nbonuses to the TP displayed above the character."
     },
     {
       "$id": 493,
       "<8C7DD24D>": "<0089A5D4>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "These bonuses come in varying sizes, so get creative\nand try out a combination of Arts and classes."
+      "<DBAF43F0>": "The bonus amount varies with the conditions, so try\ncombining various Arts and classes."
     },
     {
       "$id": 494,
@@ -2988,7 +2988,7 @@
       "$id": 496,
       "<8C7DD24D>": "<2FD4CAE5>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The higher your rating, the more party members will be\nreactivated at the end of the order. Try to earn as much\nTP as possible and aim for the top rating."
+      "<DBAF43F0>": "The higher your rating, the more party members will be\nreactivated at the end of the order. Manage your TP\ncarefully and aim for a high rating."
     },
     {
       "$id": 497,
@@ -3000,7 +3000,7 @@
       "$id": 498,
       "<8C7DD24D>": "<ABE77C92>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Each completed order not only raises your damage ratio,\nbut also grants you its particular completion bonus.\nEmbrace their unique tactical advantages!"
+      "<DBAF43F0>": "Each completed order increases the damage multiplier\nand grants its own Complete Bonus. These greatly affect\nthe course of battle, so make good use of them."
     },
     {
       "$id": 499,
@@ -3012,7 +3012,7 @@
       "$id": 500,
       "<8C7DD24D>": "<F5FBFE80>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Reduce an enemy's HP to 0 during a Chain Attack to initiate\nan Overkill. Extra damage is then converted to a KO Bonus\nthat confers special rewards at the end of the chain."
+      "<DBAF43F0>": "Reduce an enemy's HP to 0 during a Chain Attack to initiate\nan Overkill. Extra damage earns a KO Bonus,\nincreasing the rewards at the end of the Chain Attack."
     },
     {
       "$id": 501,
@@ -3042,7 +3042,7 @@
       "$id": 505,
       "<8C7DD24D>": "<D991B616>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When enemies become enraged, their attacks get stronger.\nYou can use [ML:icon icon=btn_zl ] + [ML:icon icon=pad_left ] to set the party on the Burst combo\nroute - completing the combo will purge the rage status."
+      "<DBAF43F0>": "Enraged enemies' attacks are very powerful. Use\n[ML:icon icon=btn_zl ] + [ML:icon icon=pad_left ] to set the Burst combo route.\nCompleting the combo temporarily removes rage status."
     },
     {
       "$id": 506,
@@ -3060,7 +3060,7 @@
       "$id": 508,
       "<8C7DD24D>": "<AB1A0580>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "The Screenshot Function"
+      "<DBAF43F0>": "Photo Mode"
     },
     {
       "$id": 509,
@@ -3078,7 +3078,7 @@
       "$id": 511,
       "<8C7DD24D>": "<254699E2>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "While confirming your current objective with [ML:icon icon=btn_y ], you can\npress [ML:icon icon=btn_plus ] to also check a map of the immediate vicinity of\nthe quest's objective."
+      "<DBAF43F0>": "While viewing the current objective with [ML:icon icon=btn_y ],\npress [ML:icon icon=btn_plus ] to view the map around the quest's destination."
     },
     {
       "$id": 512,
@@ -3102,7 +3102,7 @@
       "$id": 515,
       "<8C7DD24D>": "<DDE41109>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If you see a ★ by a character's name, it means they have\nsomething new to say. Talking to a person for the first time\nwill also increase your affinity with their colony."
+      "<DBAF43F0>": "A ★ next to a character's name in the field means they have\nsomething new to say. Talking to someone for the first time\nalso deepens your bond with their colony."
     },
     {
       "$id": 516,
@@ -3114,7 +3114,7 @@
       "$id": 517,
       "<8C7DD24D>": "<4752789D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When an enemy is toppled, you have the option of dazing\nthem, or instead launching them to continue the combo.\nThe full sequence is Break > Topple > Launch > Smash."
+      "<DBAF43F0>": "When an enemy is in Down, you can continue the combo\nwith either a Stun Art or a Rising Art.\nThe full sequence is Break > Down > Rising > Smash."
     },
     {
       "$id": 518,
@@ -3126,7 +3126,7 @@
       "$id": 519,
       "<8C7DD24D>": "<502A3E0D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "During a Chain Attack, healing and buffs are applied to the\nwhole party, and positional Arts always succeed. Master\nArts will also be automatically fused. Put this to good use!"
+      "<DBAF43F0>": "During a Chain Attack, healing and buffs apply\nto the whole party unconditionally, and positional\nArts don't require positioning. Master Arts are\nalso automatically fused, so use them actively!"
     },
     {
       "$id": 520,
@@ -3150,19 +3150,19 @@
       "$id": 523,
       "<8C7DD24D>": "<DC2AC91F>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Heroes possess special Chain Orders that don't consume\nthe Chain Gauge, so they're more than worth your time!"
+      "<DBAF43F0>": "Heroes have special Chain Orders that don't consume the Chain Gauge, so make good use of them."
     },
     {
       "$id": 524,
       "<8C7DD24D>": "<12D98DAF>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Using the Soulhacker Class"
+      "<DBAF43F0>": "Using the Soul Hacker Class"
     },
     {
       "$id": 525,
       "<8C7DD24D>": "<E4CE29FB>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The Soulhacker class cannot set Master Arts and Skills;\ninstead, they possess a special ability that lets them acquire\nArts and skills by defeating unique monsters."
+      "<DBAF43F0>": "The Soul Hacker class cannot set Master Arts and Skills;\ninstead, they possess a special ability that lets them acquire\nArts and skills by defeating unique monsters."
     },
     {
       "$id": 526,
@@ -3174,7 +3174,7 @@
       "$id": 527,
       "<8C7DD24D>": "<7C481946>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Soulhackers can change their role using the role skill.\nKeep your party formation in mind and switch between\ndifferent roles as needed."
+      "<DBAF43F0>": "Soul Hackers can change their role using the role skill.\nKeep your party formation in mind and switch between\ndifferent roles as needed."
     },
     {
       "$id": 528,
@@ -3210,13 +3210,13 @@
       "$id": 533,
       "<8C7DD24D>": "<F033B273>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You'll get to keep your full inventory as recorded in your\nsave data, but all key items will be reset, with the exception\nof Origin Shards, The Art of Flow and Nopon Coins."
+      "<DBAF43F0>": "You'll get to keep your full inventory as recorded in your\nsave data, but all key items will be reset, with the exception\nof Origin Shards, Essence of Consecutive Strikes and Nopon Coins."
     },
     {
       "$id": 534,
       "<8C7DD24D>": "<38187B3D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Unique Monsters that became graves will all be revived.\nBeat them again to see records from your first playthrough.\nObtained Soulhacker Arts and skills will all be kept intact."
+      "<DBAF43F0>": "All Unique Monsters that became graves will revive.\nWin again to confirm first-playthrough records carried over.\nFirst-playthrough Soul Hacker Arts and skills carry over."
     },
     {
       "$id": 535,
@@ -3246,13 +3246,13 @@
       "$id": 539,
       "<8C7DD24D>": "<CDAD4B39>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Hero Chain Perks"
+      "<DBAF43F0>": "Hero Chain"
     },
     {
       "$id": 540,
       "<8C7DD24D>": "<987E5F58>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Heroes don't gain any role perks during Chain Attacks,\nbut they do each have a Heroic Chain perk that bestows\nvarious effects if you meet the criteria."
+      "<DBAF43F0>": "Heroes don't gain any role perks during Chain Attacks,\nbut they do each have a Hero Chain perk that bestows\nvarious effects if you meet the criteria."
     },
     {
       "$id": 541,
@@ -3276,7 +3276,7 @@
       "$id": 544,
       "<8C7DD24D>": "<018E66AD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "These Arts grant a special effect that will last for a while.\nYou can tell the effect's duration by the ribbons of light\naround the character - it will continue until the light fades."
+      "<DBAF43F0>": "These Arts grant special effects for a while. The effects\nlast until the light surrounding the character fades."
     },
     {
       "$id": 545,
@@ -3294,25 +3294,25 @@
       "$id": 547,
       "<8C7DD24D>": "<E220D8EA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Arts and Talent Arts you mastered are performed with the\nweapon of the class they belong to, and will assume that\nclass's weapon's stats (Attack, Crit. Rate, Block Rate, etc.)."
+      "<DBAF43F0>": "Arts and Talent Arts you mastered are performed with the\nweapon of the class they belong to, and will assume that\nclass's weapon's stats (Attack, Crit. Rate, Guard Rate, etc.)."
     },
     {
       "$id": 548,
       "<8C7DD24D>": "<A0743CDC>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Pinning Items"
+      "<DBAF43F0>": "Recipe Check"
     },
     {
       "$id": 549,
       "<8C7DD24D>": "<6992D8F1>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When you come across a dish or gem you really want\nto make, you can press [ML:icon icon=btn_plus ] to pin its ingredients for easy\nreference. You can pin one dish and one gem recipe each."
+      "<DBAF43F0>": "When you come across a dish or gem you want to make,\npress [ML:icon icon=btn_plus ] to register it in Recipe Check.\nYou can register one dish and one gem recipe at a time."
     },
     {
       "$id": 550,
       "<8C7DD24D>": "<D0DD6B9A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can quickly check information on the pinned items,\nnecessary to make the selected recipes, by going to\nItems > Pinned Items in the main menu."
+      "<DBAF43F0>": "For dishes and gems registered in Recipe Check, you can\ncheck the items needed to make them from\nItems > Recipe Check in the main menu."
     },
     {
       "$id": 551,
@@ -3324,7 +3324,7 @@
       "$id": 552,
       "<8C7DD24D>": "<1D5C655A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "These can be equipped from Clothing > Attachments\nto give your weapon a very special appearance.\n(Usable class: Swordfighter only.)"
+      "<DBAF43F0>": "These can be equipped from Fashion > Attachments\nto give your weapon a very special appearance.\n(Usable class: Swordfighter only.)"
     },
     {
       "$id": 553,
@@ -3342,7 +3342,7 @@
       "$id": 555,
       "<8C7DD24D>": "<CF4BF863>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Defender: Increases own aggro value.\nAttacker: Deals damage to all enemies.\nHealer: Restores HP to entire party."
+      "<DBAF43F0>": "Defender: Increases own Hate value.\nAttacker: Deals damage to all enemies.\nHealer: Restores HP to entire party."
     },
     {
       "$id": 556,
@@ -3420,7 +3420,7 @@
       "$id": 568,
       "<8C7DD24D>": "<6ACE9EDC>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Terunii and Okinii's Nopon caravan, whom the party\nassisted, is staying at the Fornis region's Nabam Hills\nCamp. You can improve your DX Ether Cylinders there."
+      "<DBAF43F0>": "Terunii and Okinii's Nopon caravan, whom the party\nassisted, is staying at the Fornis Region's Nabam Hills\nCamp. You can improve your DX Ether Cylinders there."
     },
     {
       "$id": 569,
@@ -3456,7 +3456,7 @@
       "$id": 574,
       "<8C7DD24D>": "<0FCDD547>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Approaching the portal in the Land of Challenge\nand pressing [ML:icon icon=btn_a ] to interact with it will take you\nback to Aionios."
+      "<DBAF43F0>": "Approaching the portal in the Land of Challenge\nand pressing [ML:icon icon=btn_a ] to interact with it will take you\nback to Aionion."
     },
     {
       "$id": 575,
@@ -3480,13 +3480,13 @@
       "$id": 578,
       "<8C7DD24D>": "<551BE7ED>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In the Land of Challenge, you can test your skills by facing\na variety of challenges prepared by the Nopon Archsage."
+      "<DBAF43F0>": "In the Land of Challenge, you can test your skills by facing\na variety of challenges prepared by the Nopon Great Sage."
     },
     {
       "$id": 579,
       "<8C7DD24D>": "<28756B1D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Speak to the Archsage to see a list of challenges. Be sure to\ncheck any special rules that may apply in a given scenario.\nOnce you're ready, give whichever challenge you like a go!"
+      "<DBAF43F0>": "Speak to the Nopon Great Sage to see a list of challenges.\nThere are special challenges too, so check the rules.\nOnce you're ready, try any challenge you like."
     },
     {
       "$id": 580,
@@ -3498,55 +3498,55 @@
       "$id": 581,
       "<8C7DD24D>": "<84703329>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "There are three core differences between Challenge Battles\nand normal ones. One, the time of day will not change\nduring Challenge Battles. Two, you cannot use auto-battle."
+      "<DBAF43F0>": "Challenge Battles differ from normal battles in three ways:\n1) Time does not change. 2) Auto-battle cannot be used.\n3) Instant Death effects do not work on enemies."
     },
     {
       "$id": 582,
       "<8C7DD24D>": "<BBBDBE36>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Three, the instant KO effect will not work on enemies. When\ntackling the challenge on Hard, the following will also differ:\n - the \"Invincible\" buff will have no effect."
+      "<DBAF43F0>": "On Hard, Challenge Battles also differ in the following way:\n- The \"Invincible\" buff has no effect."
     },
     {
       "$id": 583,
       "<8C7DD24D>": "<5AE9C903>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Completing challenges will award you Noponstone.\nThe amount will differ based on achieved rank, difficulty\nand certain special conditions being met during the battle."
+      "<DBAF43F0>": "Clearing challenges awards Nopon Crystal.\nThe amount varies by clear rank and difficulty (Easy, Normal, Hard),\nand increases if you meet certain conditions during the challenge."
     },
     {
       "$id": 584,
       "<8C7DD24D>": "<8187A835>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "There's also a chance for challenges to be designated as\nbonus challenges, awarding more Noponstone than usual.\nUp to five challenges receive this designation at once."
+      "<DBAF43F0>": "A challenge may also enter a bonus state.\nBonus challenges award more Nopon Crystal.\nUp to five can be bonuses at once."
     },
     {
       "$id": 585,
       "<8C7DD24D>": "<A7D8562C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Additionally, achieving a certain rank in a challenge for the\nfirst time will award special items as a first-time reward."
+      "<DBAF43F0>": "The first time you clear a challenge at a certain rank,\nyou can also earn valuable items as a first-clear reward."
     },
     {
       "$id": 586,
       "<8C7DD24D>": "<6138D03A>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Cashing in Noponstone"
+      "<DBAF43F0>": "Nopon Crystal Exchange"
     },
     {
       "$id": 587,
       "<8C7DD24D>": "<D19DBE43>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The Noponstone you claim in Challenge Battles can be\ngiven to the Archsage's aides and pages in exchange for\nvarious rewards."
+      "<DBAF43F0>": "Nopon Crystal earned in Challenge Battles can be\ngiven to the Great Sage's aides or pages for\nvarious rewards."
     },
     {
       "$id": 588,
       "<8C7DD24D>": "<92996C6D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The Archsage's pages trade in rare items."
+      "<DBAF43F0>": "Give Nopon Crystal to the Great Sage's pages\nto obtain rare items."
     },
     {
       "$id": 589,
       "<8C7DD24D>": "<34CF83C7>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The Archsage's aides can enable you to raise characters'\nclass-acquisition levels in return for Noponstone."
+      "<DBAF43F0>": "Give Nopon Crystal to the Great Sage's aides to increase\nprogress toward acquiring classes."
     },
     {
       "$id": 590,
@@ -3558,7 +3558,7 @@
       "$id": 591,
       "<8C7DD24D>": "<70AFF685>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Noponic Champion - Role: Defender\nGains perks by evading attacks, rewarding skillful use of\nevasion Arts. Also becomes stronger after getting KO'd."
+      "<DBAF43F0>": "Class: Noponic Brave - Role: Defender\nGains perks by evading attacks, rewarding skillful use of\nevasion Arts. Also becomes stronger after getting KO'd."
     },
     {
       "$id": 592,
@@ -3600,7 +3600,7 @@
       "$id": 598,
       "<8C7DD24D>": "<B7F8E8BE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "At rest spots, Matia can craft accessories using\nEnigmatter, which can be traded for in the Land of\nChallenge, in the pages' shops."
+      "<DBAF43F0>": "At rest spots, Matia can craft accessories using\nUnknown Matter. Unknown Matter can be obtained\nin the Land of Challenge."
     },
     {
       "$id": 599,
@@ -3612,13 +3612,13 @@
       "$id": 600,
       "<8C7DD24D>": "<67B6A73C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "2) In addition to the special effect, four potential basic stat\nboosts will also be assigned. (Accessory type affects each\nboost's probability.)"
+      "<DBAF43F0>": "2) Along with the special effect, four basic stat boosts\nwill be applied. (Accessory type affects the likelihood\nof each boost.)"
     },
     {
       "$id": 601,
       "<8C7DD24D>": "<03C5992B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "3) The basic stats that can be boosted are Max HP,\nAttack, Healing Power, Dexterity, Agility, Critical Rate and\nBlock Rate. (Stacked boosts will confer reduced bonuses.)"
+      "<DBAF43F0>": "3) The basic stats that can be boosted are Max HP,\nAttack, Healing Power, Dexterity, Agility, Critical Rate and\nGuard Rate. (Stacked boosts will confer reduced bonuses.)"
     },
     {
       "$id": 602,
@@ -3636,13 +3636,13 @@
       "$id": 604,
       "<8C7DD24D>": "<65545ED4>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Crafted accessories have an Item Grade (IG) and can each\nbe enhanced to Item Grade V. Materials like Enigmatter are\nalso required for enhancement."
+      "<DBAF43F0>": "Crafted accessories have an Item Level (ILv), which can\nbe raised to V through enhancement. Materials such as\nUnknown Matter are also required for enhancement."
     },
     {
       "$id": 605,
       "<8C7DD24D>": "<14C799B7>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Raising the Item Grade will be beneficial, in that it\nwill both strengthen the accessory's special effect\nand enable stat boosts."
+      "<DBAF43F0>": "Raising the Item Level provides the following benefits:\n1. Strengthens the accessory's special effect.\n2. Enables stat boosts."
     },
     {
       "$id": 606,
@@ -3654,7 +3654,7 @@
       "$id": 607,
       "<8C7DD24D>": "<B7CEFF3C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You have space to craft up to a total of 300 accessories.\nThese cannot be sold, but you can dismantle ones that\nyou have no use for."
+      "<DBAF43F0>": "You can hold up to 300 crafted accessories.\nThey cannot be sold, but you can dismantle\nones you no longer need."
     },
     {
       "$id": 608,
@@ -3678,13 +3678,13 @@
       "$id": 611,
       "<8C7DD24D>": "<409C601F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Archsage's Gauntlet"
+      "<DBAF43F0>": "Great Sage's Gauntlet"
     },
     {
       "$id": 612,
       "<8C7DD24D>": "<CCD20D01>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "This mysterious space crafted by the Archsage's hand is\nknown as the Archsage's Gauntlet. The rules of battle here\ndiffer slightly to those governing Aionios."
+      "<DBAF43F0>": "The Great Sage's Gauntlet is a mysterious space created\nby the Great Sage. Here you can enjoy battles with rules\ndifferent from those in Aionion."
     },
     {
       "$id": 613,
@@ -3702,7 +3702,7 @@
       "$id": 615,
       "<8C7DD24D>": "<D6E7A616>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You start each Gauntlet run by picking one member of\nOuroboros. By recruiting Heroes from the shop between\nstages, you can assemble a party of up to seven strong."
+      "<DBAF43F0>": "You start each Gauntlet run by picking one of the six\nmain party members. By recruiting Heroes from the shop\nbetween stages, you can build a party of up to seven."
     },
     {
       "$id": 616,
@@ -3720,31 +3720,31 @@
       "$id": 618,
       "<8C7DD24D>": "<FF754C5A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The enemies and shop line-up for each stage will be chosen\nat random. Purchase the Heroes and Emblems that will best\nbenefit you and try to survive the Archsage's Gauntlet!"
+      "<DBAF43F0>": "The enemies and shop line-up for each stage are chosen\nat random. Purchase the Heroes and Emblems best suited\nto the situation and aim to fully clear the Great Sage's Gauntlet!"
     },
     {
       "$id": 619,
       "<8C7DD24D>": "<9799D298>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Launch Charge"
+      "<DBAF43F0>": "Rising Charge"
     },
     {
       "$id": 620,
       "<8C7DD24D>": "<613D9460>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "It's not possible to use Interlink in the Archsage's Gauntlet,\nbut to make up for this, you have the power to activate\nLaunch Charge by pressing [ML:icon icon=pad_left ]."
+      "<DBAF43F0>": "It's not possible to use Interlink in the Great Sage's Gauntlet,\nbut to make up for this, you can activate\nRising Charge by pressing [ML:icon icon=pad_left ]."
     },
     {
       "$id": 621,
       "<8C7DD24D>": "<92842BA4>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "By activating Launch Charge, you can send all enemies\ninto a launched state. The Launch Charge gauge rises as\nyou defeat enemies, and can store up to three charges."
+      "<DBAF43F0>": "Activating Rising Charge puts all enemies into Rising.\nThe Rising Charge gauge increases as you defeat enemies,\nand can store up to three charges."
     },
     {
       "$id": 622,
       "<8C7DD24D>": "<E7FEB2D2>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Using Launch Charge will also trigger Bonus Time,\nduring which your score will build up faster than usual.\nAttacks dealt to foes will also contribute to the score."
+      "<DBAF43F0>": "Using Rising Charge also starts Bonus Time. For its\nlimited duration, your score builds up faster, and\nattacks dealt to foes also contribute to the score."
     },
     {
       "$id": 623,
@@ -3756,7 +3756,7 @@
       "$id": 624,
       "<8C7DD24D>": "<C63FFE4F>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The Nopwatch is a feature unique to the Archsage's\nGauntlet. This gauge depletes over time, and when it\nruns out, your entire party will suffer negative penalties."
+      "<DBAF43F0>": "The Great Sage's Gauntlet has a Nopwatch.\nIts gauge depletes over time. When it runs out,\nthe entire party suffers penalties."
     },
     {
       "$id": 625,
@@ -3774,25 +3774,25 @@
       "$id": 627,
       "<8C7DD24D>": "<0DE93E5F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Events and Whimsy"
+      "<DBAF43F0>": "Happenings and Whimsy"
     },
     {
       "$id": 628,
       "<8C7DD24D>": "<06E65520>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "An event may occur at the start of a stage. Events can\nhave all sorts of positive or negative effects, from rare\nenemy spawns to extra enemy reinforcements."
+      "<DBAF43F0>": "A Happening may occur at the start of a stage. Happenings can\nhave all sorts of positive or negative effects, from rare\nenemy spawns to extra enemy reinforcements."
     },
     {
       "$id": 629,
       "<8C7DD24D>": "<25CE7CD8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Sometimes the Archsage's Whimsy will trigger when you've\nfinished shopping. You'll be forced to choose between two\noptions, which will confer one of many possible effects."
+      "<DBAF43F0>": "Sometimes the Great Sage's Whimsy will trigger when you've\nfinished shopping. You'll be forced to choose between two\noptions, which will confer one of many possible effects."
     },
     {
       "$id": 630,
       "<8C7DD24D>": "<84124890>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can also use a Shuffle Ticket to change up the\noptions that the Archsage's Whimsy offers."
+      "<DBAF43F0>": "You can also use a Shuffle Ticket to change up the\noptions that the Great Sage's Whimsy offers."
     },
     {
       "$id": 631,
@@ -3816,7 +3816,7 @@
       "$id": 634,
       "<8C7DD24D>": "<6144A7AD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You won't be able to enter the Gauntlet in Hard mode with\nLucky Seven Talent Arts set, at first. The Blue Page sells\nthe Lucky Seven License which makes it possible, however."
+      "<DBAF43F0>": "On Hard, you cannot use Lucky Seven in the Gauntlet.\nExchange Nopon Crystal for the Demonic Sword Use Permit\nto make it available."
     },
     {
       "$id": 635,
@@ -3828,7 +3828,7 @@
       "$id": 636,
       "<8C7DD24D>": "<08EA7A1F>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Emblems are items that will help to assist your full roster\nof allies. Purchase Emblems from the shop and their effect\nwill be present until the end of your Gauntlet run."
+      "<DBAF43F0>": "Emblems are special items that strengthen all allies.\nPurchase Emblems from the shop and their effects\nlast until the end of your current Gauntlet run."
     },
     {
       "$id": 637,
@@ -3846,13 +3846,13 @@
       "$id": 639,
       "<8C7DD24D>": "<B0C2E879>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The shop's line-up is determined at random, but the Heroes\nyou can recruit will be limited to Heroes you've allied with.\nTake on the Gauntlet after gathering plenty of Heroes."
+      "<DBAF43F0>": "The shop's line-up is determined at random, but the Heroes\nyou can recruit will be limited to Heroes you've allied with.\nTake on the Great Sage's Gauntlet after gathering plenty of Heroes."
     },
     {
       "$id": 640,
       "<8C7DD24D>": "<594F2EBC>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "What's more, if you purchase Emblems you've already\nacquired, that Emblem's effect will be further amplified.\nEmblems can be strengthened up to +5."
+      "<DBAF43F0>": "What's more, purchasing an Emblem you already own increases\nits enhancement value, making it more effective.\nEmblems can be strengthened up to +5."
     },
     {
       "$id": 641,
@@ -3900,19 +3900,19 @@
       "$id": 648,
       "<8C7DD24D>": "<AC968AFF>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "There are a number of ways to increase your score:\n1) Defeat enemies. 2) Inflict Topple, Burst or Smash\non enemies. 3) Defeat enemies with Chain Attacks."
+      "<DBAF43F0>": "There are a number of ways to increase your score:\n1) Defeat enemies. 2) Inflict Down, Burst or Smash\non enemies. 3) Defeat enemies with Chain Attacks."
     },
     {
       "$id": 649,
       "<8C7DD24D>": "<E16CCE7E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "4) Hit enemies with attacks during Bonus Time\n(use a Launch Charge to initiate). 5) Receive certain\nboons through the Archsage's Whimsy."
+      "<DBAF43F0>": "4) Hit enemies during the Rising Charge Bonus Time.\n5) Select certain Great Sage's Whimsy options."
     },
     {
       "$id": 650,
       "<8C7DD24D>": "<ED531194>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The following situations will add a multiplier to your score:\n1) When successive stages have been completed without\nletting any party members get KO'd. 2) During Bonus Time."
+      "<DBAF43F0>": "Your score also increases in the following situations:\n1) Clear consecutive stages without any party members\ngetting KO'd. 2) During Bonus Time."
     },
     {
       "$id": 651,
@@ -3930,37 +3930,37 @@
       "$id": 653,
       "<8C7DD24D>": "<92645A44>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Congratulations! It seems you achieved Rank S in the\nPro Gauntlet. But Stage 70 is not the real end-goal...\nIn the depths, the fight continues until you reach Stage 140!"
+      "<DBAF43F0>": "Congratulations! You've reached Rank S in the\nAdvanced Gauntlet. But Stage 70 isn't the real goal.\nThe fight continues into the depths, aiming for Stage 140!"
     },
     {
       "$id": 654,
       "<8C7DD24D>": "<8B4911B0>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "There are two differences from the battles up until now.\n1) Enemy attacks will deal irreducible extra damage.\n2) The \"Invincible\" buff will have no effect."
+      "<DBAF43F0>": "There are two differences from previous stages.\n1) Enemy attacks deal extra damage that cannot be reduced.\n2) The \"Invincible\" buff will have no effect."
     },
     {
       "$id": 655,
       "<8C7DD24D>": "<FC3F0044>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "This ramps up the challenge to even more dramatic heights,\nso be sure your party composition and Emblems are up to\nthe task that awaits you!"
+      "<DBAF43F0>": "This is a high-difficulty challenge, so strengthen your party\nand Emblems, then push yourself to your limits!"
     },
     {
       "$id": 656,
       "<8C7DD24D>": "<090B8431>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Cashing in Noponstone 2"
+      "<DBAF43F0>": "Nopon Crystal Exchange 2"
     },
     {
       "$id": 657,
       "<8C7DD24D>": "<EDC26FE2>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Aside from item exchange, you can unlock and\nstrengthen Emblems for use in the Archsage's Gauntlet\nfrom the blue Archsage's Page."
+      "<DBAF43F0>": "Aside from item exchange, you can unlock and\nstrengthen Emblems for use in the Great Sage's Gauntlet\nfrom the blue Great Sage's Page."
     },
     {
       "$id": 658,
       "<8C7DD24D>": "<6BB15D61>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When you acquire a locked Emblem in exchange for\nBlue Noponstone, that Emblem will be unlocked and\navailable for purchase from the Gauntlet shop thereafter."
+      "<DBAF43F0>": "Exchange Nopon Crystals for a locked Emblem to unlock it.\nIt will then appear in Gauntlet shops."
     },
     {
       "$id": 659,
@@ -3978,7 +3978,7 @@
       "$id": 661,
       "<8C7DD24D>": "<78372B64>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Class: Lapidarist - Role: Healer\nA combat healer who heals nearby allies on critical hits.\nCan also set fields that heal users' HP on Art use."
+      "<DBAF43F0>": "Class: Jewel Meister - Role: Healer\nA combat healer who heals nearby allies on critical hits.\nCan also set fields that heal users' HP on Art use."
     },
     {
       "$id": 662,
@@ -3990,25 +3990,25 @@
       "$id": 663,
       "<8C7DD24D>": "<6B823563>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Landing certain Arts one after another in a set order is\ncalled a combo. Only Arts with special status effects can\nstart a combo."
+      "<DBAF43F0>": "Landing Arts in a set order is called a combo.\nOnly Arts with specific effects can form a combo."
     },
     {
       "$id": 664,
       "<8C7DD24D>": "<6FF63CA9>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "For example, an Art that inflicts Break followed by an\nArt that inflicts Topple will topple an enemy. Arts can\ncarry the combo path through Break > Topple > Launch."
+      "<DBAF43F0>": "For example, hit an enemy first with an Art that inflicts Break,\nthen with one that inflicts Down to put the enemy in Down. Arts\ncan carry the combo path through Break > Down > Rising."
     },
     {
       "$id": 665,
       "<8C7DD24D>": "<F7D5A2B5>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Recharging Arts"
+      "<DBAF43F0>": "Arts Recast"
     },
     {
       "$id": 666,
       "<8C7DD24D>": "<CDAA203F>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, the mode of recharge for\nnormal Arts and the Ouroboros Power is fixed\nper character."
+      "<DBAF43F0>": "In A New Future, the mode of recharge for\nnormal Arts and the Ouroboros Power is fixed\nper character."
     },
     {
       "$id": 667,
@@ -4038,7 +4038,7 @@
       "$id": 671,
       "<8C7DD24D>": "<00790BA6>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Collectibles are items you pick up as you explore. You need\nthem for filling the Collepedia, finishing quests, cooking,\nconstruction, gemcrafting and upgrading your X-Reader."
+      "<DBAF43F0>": "Collectibles are items you can pick up in the field.\nYou need them to register Collepedia entries, clear quests,\ncook, use Field Crafting, craft gems and upgrade the X-Device."
     },
     {
       "$id": 672,
@@ -4050,7 +4050,7 @@
       "$id": 673,
       "<8C7DD24D>": "<D5A5BA33>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Cooking and eating food at rest spots will grant you\na temporary boost to the rewards you obtain from combat,\nsuch as experience points, loot, etc."
+      "<DBAF43F0>": "Eating a meal at a rest spot temporarily increases\nthe EXP and rewards you receive after battle."
     },
     {
       "$id": 674,
@@ -4068,25 +4068,25 @@
       "$id": 676,
       "<8C7DD24D>": "<7A1F1DDF>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Bororo Shop, you can trade in Nopon Medals for\nkey items which automatically grant Amulet Bonuses. You\ncan check their status in Party Skills > Amulet Bonuses."
+      "<DBAF43F0>": "In Buroro Shop, you can trade in Nopon Medals for\nkey items which automatically grant Amulet Bonuses. You\ncan check their status in Party Skills > Amulet Bonuses."
     },
     {
       "$id": 677,
       "<8C7DD24D>": "<051C17C9>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Performing Interventions"
+      "<DBAF43F0>": "Reinforcement"
     },
     {
       "$id": 678,
       "<8C7DD24D>": "<28C7972B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Across Aionios, you may encounter people and creatures\nmid-combat. Approach the skirmish to automatically\nsupport the weaker party. Win the battle to obtain spoils."
+      "<DBAF43F0>": "Across Aionion, enemies sometimes fight each other.\nApproaching the skirmish automatically puts you on\nthe weaker side. Win the battle to receive rewards."
     },
     {
       "$id": 679,
       "<8C7DD24D>": "<F9573F68>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Enraged enemies pack a much harder punch than normal.\nYou can temporarily purge the rage status by completing\na Burst combo, available via certain Union Combos."
+      "<DBAF43F0>": "Enraged enemies' attacks are very powerful.\nSuccessful Burst temporarily removes rage status.\nCertain Union Combos have the same effect."
     },
     {
       "$id": 680,
@@ -4104,7 +4104,7 @@
       "$id": 682,
       "<8C7DD24D>": "<E4682B8E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, leveling up isn't the only way to\nstrengthen Matthew and his crew. Accomplishing Bonding\nGoals and spending the Bonding Points they grant is another."
+      "<DBAF43F0>": "In A New Future, leveling up isn't the only way to\nstrengthen Matthew and his crew. Accomplishing Bonding\nGoals and spending the Bonding Points they grant is another."
     },
     {
       "$id": 683,
@@ -4116,7 +4116,7 @@
       "$id": 684,
       "<8C7DD24D>": "<11688520>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Exploration"
+      "<DBAF43F0>": "Explorer"
     },
     {
       "$id": 685,
@@ -4146,7 +4146,7 @@
       "$id": 689,
       "<8C7DD24D>": "<44502DAC>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Earn Bonding Points by viewing events that can occur at\nvarious locations in the world of Aionios. These let you\nlisten to the party's conversation while enjoying the view."
+      "<DBAF43F0>": "Earn Bonding Points by viewing events in different\nfield areas. Enjoy the unusual sights of Aionion\nand listen to the characters' conversations."
     },
     {
       "$id": 690,
@@ -4182,7 +4182,7 @@
       "$id": 695,
       "<8C7DD24D>": "<4909E9BE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Earn Bonding Points by meeting residents of the various\nareas of Aionios and completing Community Tasks."
+      "<DBAF43F0>": "Earn Bonding Points by meeting residents of the various\nareas of Aionion and completing Community Challenges."
     },
     {
       "$id": 696,
@@ -4194,25 +4194,25 @@
       "$id": 697,
       "<8C7DD24D>": "<ADDE273A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, the right side of the Arts palette\ncontains a character's normal Arts, while the left side is\nwhere you'll find their Ouroboros Powers."
+      "<DBAF43F0>": "In A New Future, the right side of the Arts palette\ncontains a character's normal Arts, while the left side is\nwhere you'll find their Ouroboros Powers."
     },
     {
       "$id": 698,
       "<8C7DD24D>": "<00E4E772>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Ouroboros Powers manifest themselves through\nspecial Arts, which are significantly more powerful\nthan normal Arts."
+      "<DBAF43F0>": "Ouroboros Powers are Arts that tap into the power\nof Ouroboros. Their effects are stronger than\nthose of normal Arts."
     },
     {
       "$id": 699,
       "<8C7DD24D>": "<2C7CB7D2>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Visions"
+      "<DBAF43F0>": "Vision"
     },
     {
       "$id": 700,
       "<8C7DD24D>": "<F965D8EA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A's Talent Art, Vision, has some special effects:\n1. Enemy attacks will not affect the party for a set time.\n2. The number of times you can use it per battle is limited."
+      "<DBAF43F0>": "A's Talent Art, Vision, has special effects:\n1. After using Vision, attacks on the party are nullified for a set time.\n2. Its uses per battle are limited."
     },
     {
       "$id": 701,
@@ -4224,7 +4224,7 @@
       "$id": 702,
       "<8C7DD24D>": "<00011917>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Like other Talent Arts, Vanishing End is also charged by\nperforming role actions. (In particular, using Light Field\nwill contribute to building the recharge.)"
+      "<DBAF43F0>": "Like other Talent Arts, Vanishing End is also charged by\nperforming Role Acts. (In particular, using Light Field\nwill contribute to building the recharge.)"
     },
     {
       "$id": 703,
@@ -4242,13 +4242,13 @@
       "$id": 705,
       "<8C7DD24D>": "<FD23DDF4>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, the art of fighting with the power of\nOuroboros hasn't been perfected yet, but using Fusion Arts\nsummons the power to create an Aura dealing extra attacks."
+      "<DBAF43F0>": "In A New Future, no way to fight in a physical Ouroboros\nform has been found yet. Fusion Arts draw out its power,\nwhich appears as an aura and delivers a follow-up attack."
     },
     {
       "$id": 706,
       "<8C7DD24D>": "<E351BF9B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The effects of the extra Ouroboros attacks will differ based\non the normal Art and Ouroboros Power combination. Find\nyour preferred pairing on the Arts customization screen."
+      "<DBAF43F0>": "The effects of the extra Ouroboros attacks vary with\nthe combination of normal Arts and Ouroboros Power.\nFind the optimal pairing on the Arts customization screen."
     },
     {
       "$id": 707,
@@ -4260,13 +4260,13 @@
       "$id": 708,
       "<8C7DD24D>": "<19B25704>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, two party characters are able\nto strike in unison to perform what's called a Special.\nA paired set of characters is called a \"Union pairing\"."
+      "<DBAF43F0>": "In A New Future, two party characters are able\nto strike in unison to perform what's called a Special.\nA paired set of characters is called a \"Union pairing\"."
     },
     {
       "$id": 709,
       "<8C7DD24D>": "<31A9F3C6>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Hitting a launched enemy with a Special will trigger\na Union Combo."
+      "<DBAF43F0>": "Hitting an enemy in Rising with a Special will trigger\na Union Combo."
     },
     {
       "$id": 710,
@@ -4284,7 +4284,7 @@
       "$id": 712,
       "<8C7DD24D>": "<B0D04434>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Union Combos differ depending on the specific pairing\nin terms of damage, area of effect, and more. Additionally,\nthey always inflict either Smash, Burst or Blowdown."
+      "<DBAF43F0>": "Union Combos differ depending on the specific pairing\nin terms of damage, area of effect, and more. Additionally,\nthey always inflict either Smash, Burst or Blow."
     },
     {
       "$id": 713,
@@ -4302,19 +4302,19 @@
       "$id": 715,
       "<8C7DD24D>": "<EE032968>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can now also use Chain Attacks in Future Redeemed.\nWhen the Chain Attack gauge is full, press [ML:icon icon=btn_plus ] to initiate it."
+      "<DBAF43F0>": "You can now also use Chain Attacks in A New Future.\nWhen the Chain Attack gauge is full, press [ML:icon icon=btn_plus ] to initiate it."
     },
     {
       "$id": 716,
       "<8C7DD24D>": "<B0E6D370>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Chain Attacks in Future Redeemed differ from the main\ngame in four ways: 1. Union Orders replace Ouroboros\nOrders. 2. Accessories can change completion bonuses."
+      "<DBAF43F0>": "Chain Attacks in A New Future differ from the main\ngame in four ways: 1. Union Orders replace Ouroboros\nOrders. 2. Accessories can change Complete Bonuses."
     },
     {
       "$id": 717,
       "<8C7DD24D>": "<68BD470C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "3. Accessories can set Heroic Chain effects.\n(If none are equipped, these will trigger based on role.)\n4. Each Union Combo used will raise the initial damage ratio."
+      "<DBAF43F0>": "3. Accessories can set Hero Chain effects.\n(If none are equipped, these will trigger based on role.)\n4. Each Union Combo used will raise the initial damage ratio."
     },
     {
       "$id": 718,
@@ -4368,7 +4368,7 @@
       "$id": 726,
       "<8C7DD24D>": "<C9E0C1A1>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Bonding Points are shared by the entire party. Furthermore,\nonly one tier of purchasable abilities will be available from\nthe start. Specific items are needed to unlock further tiers."
+      "<DBAF43F0>": "Bonding Points are shared by the entire party. Also, not all\nupgrades are available from the start. Special key items are\nrequired to unlock further upgrades."
     },
     {
       "$id": 727,
@@ -4380,13 +4380,13 @@
       "$id": 728,
       "<8C7DD24D>": "<FC3D5950>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Strengthening Weapons"
+      "<DBAF43F0>": "Weapon Enhancement"
     },
     {
       "$id": 729,
       "<8C7DD24D>": "<E6F4CF4F>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can strengthen your weapons at Riku's workshop in\nColony 9. This will require gold and materials that can be\nobtained as treasure, by defeating Unique Monsters, etc."
+      "<DBAF43F0>": "You can enhance weapons at Riku's workshop in Colony 9.\nIt costs money and materials. Materials can be found in\nchests or obtained from Unique Monsters around the world."
     },
     {
       "$id": 730,
@@ -4398,7 +4398,7 @@
       "$id": 731,
       "<8C7DD24D>": "<ACDA19DB>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, some enemies will use special Arts\nwhen they strike first, indicated with a special icon."
+      "<DBAF43F0>": "In A New Future, some enemies use special Arts when\nthey strike first. An icon is displayed while\nthey perform those special Arts."
     },
     {
       "$id": 732,
@@ -4416,13 +4416,13 @@
       "$id": 734,
       "<8C7DD24D>": "<B7A478A8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, some enemies will have increased\nattack and defense depending on how many enemies are in\nbattle, with a higher enemy count granting stronger buffs."
+      "<DBAF43F0>": "In A New Future, some enemies will have increased\nattack and defense depending on how many enemies are in\nbattle, with a higher enemy count granting stronger buffs."
     },
     {
       "$id": 735,
       "<8C7DD24D>": "<1DD68022>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The enemies benefiting from this effect will be marked with\nan icon. Try defeating other enemies first to weaken the\nspecial ones."
+      "<DBAF43F0>": "An icon is displayed for enemies with this enhancement.\nDefeat the other enemies before targeting\nthe special ones."
     },
     {
       "$id": 736,
@@ -4452,13 +4452,13 @@
       "$id": 740,
       "<8C7DD24D>": "<A277F780>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Additionally, Bonding Growth and weapon strengthening\nare not available to Na'el. You can, however, customize\nher accessories and gems like a normal party member."
+      "<DBAF43F0>": "Na'el has no Bonding Growth or Weapon Enhancement.\nAccessories and gems can be customized just like those\nof Matthew and the others."
     },
     {
       "$id": 741,
       "<8C7DD24D>": "<027B2040>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Use Bonding Points to grow"
+      "<DBAF43F0>": "Use Bonding Growth"
     },
     {
       "$id": 742,
@@ -4476,19 +4476,19 @@
       "$id": 744,
       "<8C7DD24D>": "<02D76A9F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Launch the enemy"
+      "<DBAF43F0>": "Put the enemy in Rising"
     },
     {
       "$id": 745,
       "<8C7DD24D>": "<9EB38612>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Press [ML:icon icon=pad_left ] vs launched foe"
+      "<DBAF43F0>": "Press [ML:icon icon=pad_left ] to use a Special on a foe in Rising"
     },
     {
       "$id": 746,
       "<8C7DD24D>": "<89B42EDD>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Let's move to the Bonding Growth screen.\nFirst, select \"Characters\"."
+      "<DBAF43F0>": "Let's move to the Bonding Growth screen.\nFirst, select a character."
     },
     {
       "$id": 747,
@@ -4506,7 +4506,7 @@
       "$id": 749,
       "<8C7DD24D>": "<E27D21C1>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You can buy more nodes if you have the Bonding Points.\nThe locked tiers can be opened by using unlock kits."
+      "<DBAF43F0>": "You can develop characters as long as you have Bonding Points.\nLocked factors can be acquired after using Unlock Kits."
     },
     {
       "$id": 750,
@@ -4530,19 +4530,19 @@
       "$id": 753,
       "<8C7DD24D>": "<627B3959>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, certain special key items called\nUnlock Kits can be used to unlock Art, accessory and gem\nslots and to raise Bonding-related character growth limits."
+      "<DBAF43F0>": "In A New Future, certain special key items called\nUnlock Kits can be used to unlock Art, accessory and gem\nslots and to raise Bonding-related character growth limits."
     },
     {
       "$id": 754,
       "<8C7DD24D>": "<49EFC718>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can obtain Unlock Kits from containers and relics\nfound across Aionios, or as quest completion rewards."
+      "<DBAF43F0>": "You can obtain Unlock Kits from containers and relics\nfound across Aionion, or as quest completion rewards."
     },
     {
       "$id": 755,
       "<8C7DD24D>": "<55171724>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The world contains enough Unlock Kits to fully unlock\nall your characters, so it's a good idea to use them as soon\nas you find them and keep getting stronger."
+      "<DBAF43F0>": "Eventually, you can obtain enough Unlock Kits for every\ncharacter. Explore the world, and use the Unlock Kits\nas you find them."
     },
     {
       "$id": 756,
@@ -4572,7 +4572,7 @@
       "$id": 760,
       "<8C7DD24D>": "<AC039C0E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If you're finding your enemies a bit too strong, you can try\ngaining a few experience levels, or spending Bonding Points.\nBe sure to look at what accessories you have equipped, too."
+      "<DBAF43F0>": "If you're struggling with strong enemies, level up\nand use Bonding Growth. Be sure to review your\nequipped accessories as well."
     },
     {
       "$id": 761,
@@ -4602,13 +4602,13 @@
       "$id": 765,
       "<8C7DD24D>": "<24F4E9AA>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Having trouble with a strong enemy? Try raising your level\nor spending Bonding Points. You can also take a look at the\nArts, gems and accessories you've got equipped."
+      "<DBAF43F0>": "If you're struggling with a strong enemy, level up and use\nBonding Growth. Explore the field for Unlock Kits as well, then\nreview your Arts, accessories, and gems."
     },
     {
       "$id": 766,
       "<8C7DD24D>": "<0BC14096>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Another option is to upgrade your weapons at Riku's\nworkshop. You'll find the necessary materials scattered\nall throughout Aionios."
+      "<DBAF43F0>": "You can also use Weapon Enhancement at Riku's workshop\nin Colony 9. The required materials can be found\nthroughout Aionion."
     },
     {
       "$id": 767,
@@ -4632,19 +4632,19 @@
       "$id": 770,
       "<8C7DD24D>": "<ACA64FCD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Monsters that are higher level than you will be displayed in\nyellow on the Enemypaedia screen. Those whose level is\nsignificantly higher than yours will be shown in red."
+      "<DBAF43F0>": "Monster names appear in yellow on the Enemypaedia\nscreen when there's a level gap, and in red when\nthe gap is even larger."
     },
     {
       "$id": 771,
       "<8C7DD24D>": "<843B28B9>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Capturing Enemy Territory"
+      "<DBAF43F0>": "Suppression"
     },
     {
       "$id": 772,
       "<8C7DD24D>": "<2840DC79>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Enemies occupy various locations throughout Aionios.\nApproach enemy territory to begin a capture operation.\nDefeating all occupying enemies will yield rewards."
+      "<DBAF43F0>": "Enemy outposts can be found throughout Aionion.\nApproach one to begin a Suppression operation.\nDefeat all enemies at the outpost to earn rewards."
     },
     {
       "$id": 773,
@@ -4692,7 +4692,7 @@
       "$id": 780,
       "<8C7DD24D>": "<A7B94D31>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If you're having a hard time beating him, return to Aionios\nto raise your level and make the most of Bonding Growth.\nYou can also review your Arts, accessories and gems."
+      "<DBAF43F0>": "If you still can't beat him, return to Aionion\nto level up and use Bonding Growth.\nReview your Arts, accessories and gems, too."
     },
     {
       "$id": 781,
@@ -4734,7 +4734,7 @@
       "$id": 787,
       "<8C7DD24D>": "<C846FE14>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "The last pairing will be composed of the two characters\nthat are not yet paired. Select Shulk to finish setting up."
+      "<DBAF43F0>": "Select two Unions and the third is set automatically.\nSelect Shulk to complete Union formation."
     },
     {
       "$id": 788,
@@ -4788,67 +4788,67 @@
       "$id": 796,
       "<8C7DD24D>": "<A502377F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Happy Camper Gear"
+      "<DBAF43F0>": "Exciting Camping Set"
     },
     {
       "$id": 797,
       "<8C7DD24D>": "<515F6376>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Now that you've obtained the Happy Camper Gear,\nyou'll be able to craft gems and cook at rest spots."
+      "<DBAF43F0>": "Now that you've obtained the Exciting Camping Set,\nyou'll be able to use Gemcrafting and cook at rest spots."
     },
     {
       "$id": 798,
       "<8C7DD24D>": "<23A10949>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Cooking - Combat Streaks"
+      "<DBAF43F0>": "Cooking - Consecutive Kill EXP Up"
     },
     {
       "$id": 799,
       "<8C7DD24D>": "<CB3C5529>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "A new meal effect has been added in Future Redeemed.\n\"Combat Streak EXP+\" will grant more experience points\nthe more enemies you can defeat without leaving combat."
+      "<DBAF43F0>": "A new meal effect has been added in A New Future.\n\"Consecutive Kill EXP Up\" will grant more experience points\nthe more enemies you can defeat without leaving combat."
     },
     {
       "$id": 800,
       "<8C7DD24D>": "<AF5E2C47>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Defeating 10 enemies in sequence grants the maximum\nbonus, and any enemies you beat beyond that will yield\nthe same bonus amount. It's a good way to grow quickly!"
+      "<DBAF43F0>": "Defeating 10 enemies in sequence grants the maximum\nbonus, which remains at its maximum for further kills.\nWhile the meal effect is active, keep battling to earn EXP."
     },
     {
       "$id": 801,
       "<8C7DD24D>": "<6590D225>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Adventuring in Aionios"
+      "<DBAF43F0>": "Adventuring in Aionion"
     },
     {
       "$id": 802,
       "<8C7DD24D>": "<E8D3FD6B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Aionios is a great big world, with strong monsters lurking in\nmost of its many corners. Be sure to explore it thoroughly\nand hit all the Bonding Goals you can!"
+      "<DBAF43F0>": "Aionion is vast, with many powerful monsters.\nExplore every corner of the map while\nusing Bonding Growth."
     },
     {
       "$id": 803,
       "<8C7DD24D>": "<3AE9E0F0>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Chain-Specific Accessories"
+      "<DBAF43F0>": "Chain Attack Accessories"
     },
     {
       "$id": 804,
       "<8C7DD24D>": "<3A0537C6>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Battle Manuals, Tactics Manuals and Strategy Manuals all\nbelong to a new type of accessory in Future Redeemed,\nand they all have abilities specific to Chain Attacks."
+      "<DBAF43F0>": "Tactics Manuals, Operations Manuals and Strategy Manuals\nare Chain Attack accessories added in A New Future."
     },
     {
       "$id": 805,
       "<8C7DD24D>": "<0D0D4AC8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "They go in their own special slot, and change the effects of\nthe completion bonus and Heroic Chain. They're also more\npotent than the default, so don't forget to tinker with them!"
+      "<DBAF43F0>": "They go in their own special slot, and change the effects of\nthe Complete Bonus and Hero Chain. They're also more\npotent than the default, so don't forget to equip them!"
     },
     {
       "$id": 806,
       "<8C7DD24D>": "<A89FB45A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Bear in mind that you cannot own multiple copies of the\nsame accessory, so have fun experimenting with all the\npossibilities that this feature opens up."
+      "<DBAF43F0>": "Bear in mind that you cannot own multiple copies of the\nsame accessory. Try different combinations of who\nequips which accessory."
     },
     {
       "$id": 807,
@@ -4884,7 +4884,7 @@
       "$id": 812,
       "<8C7DD24D>": "<50C8ECEF>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Bonding Goals are a key feature of Future Redeemed.\nAlways keep them in mind as you explore Aionios."
+      "<DBAF43F0>": "Bonding Goals are a key feature of A New Future.\nExplore Aionion and complete them."
     },
     {
       "$id": 813,
@@ -4956,13 +4956,13 @@
       "$id": 824,
       "<8C7DD24D>": "<FCD24DFF>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can repair structures that have ceased to function\nby using materials to get them working again."
+      "<DBAF43F0>": "\"Repair\" uses materials to restore function\nto structures that have stopped working."
     },
     {
       "$id": 825,
       "<8C7DD24D>": "<977F9E72>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can also use materials to construct new structures in\ndesignated spots. Do note that constructing things from\nscratch uses more materials than repairing existing ones."
+      "<DBAF43F0>": "\"Construct\" uses materials to build new structures\nin designated places.\nIt uses more materials than \"Repair\"."
     },
     {
       "$id": 826,
@@ -4974,7 +4974,7 @@
       "$id": 827,
       "<8C7DD24D>": "<061EB7B8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once repaired in the field,\npress the switch to travel vertically up or down."
+      "<DBAF43F0>": "Once repaired through Field Craft,\npress the switch to travel between floors."
     },
     {
       "$id": 828,
@@ -4986,7 +4986,7 @@
       "$id": 829,
       "<8C7DD24D>": "<8C7A3BE3>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once repaired or constructed in the field,\nthese can be climbed up or down."
+      "<DBAF43F0>": "Once repaired or built through Field Craft,\nyou can climb up or down the installed ladder."
     },
     {
       "$id": 830,
@@ -4998,7 +4998,7 @@
       "$id": 831,
       "<8C7DD24D>": "<118958CC>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once constructed in the field,\nthese structures project a rope made of ether which you\ncan then slide along to travel to higher or lower ground."
+      "<DBAF43F0>": "After using \"Construct\" in Field Craft,\nyou can slide along the structure's ether rope\nto travel to higher or lower ground."
     },
     {
       "$id": 832,
@@ -5010,31 +5010,31 @@
       "$id": 833,
       "<8C7DD24D>": "<CC88715D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once constructed in the field,\nthese structures project a rope of ether vertically,\nallowing you to move straight up or down them."
+      "<DBAF43F0>": "After using \"Construct\" in Field Craft,\nyou can slide along the structure's vertical ether rope\nto travel up or down."
     },
     {
       "$id": 834,
       "<8C7DD24D>": "<A8AC4863>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Ether Masts"
+      "<DBAF43F0>": "Ether Tower"
     },
     {
       "$id": 835,
       "<8C7DD24D>": "<7FF88102>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once constructed in the field,\nthese give you information about any undiscovered\npoints of interest within a certain area."
+      "<DBAF43F0>": "After repairing or crafting an Ether Tower through Field\nCrafting, you can obtain information on undiscovered\npoints of interest within a certain area."
     },
     {
       "$id": 836,
       "<8C7DD24D>": "<5228ABED>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "The X-Reader"
+      "<DBAF43F0>": "X-Device"
     },
     {
       "$id": 837,
       "<8C7DD24D>": "<478B022B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Matthew's handheld terminal is called the X-Reader.\nIt responds to signs of City survivor presence, notifying\nyou with sound and light."
+      "<DBAF43F0>": "Matthew's handheld terminal is called the X-Device.\nIt reacts when City survivors are nearby, indicating\ntheir locations with sound and light."
     },
     {
       "$id": 838,
@@ -5052,37 +5052,37 @@
       "$id": 840,
       "<8C7DD24D>": "<6673BE0A>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "As you get closer, the chime will become louder and\nmore frequent, so use those clues to find every last one\nof the City survivors."
+      "<DBAF43F0>": "As you get closer, the chime becomes louder\nand more frequent. Follow the sound to find\nthe City's survivors."
     },
     {
       "$id": 841,
       "<8C7DD24D>": "<76F1ECAD>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Upgrading the X-Reader"
+      "<DBAF43F0>": "Upgrading the X-Device"
     },
     {
       "$id": 842,
       "<8C7DD24D>": "<9F7AFDB8>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can upgrade your X-Reader at rest spots. The upgrade\nprocess requires materials, but the improved functions will\ncome in useful for exploration and combat."
+      "<DBAF43F0>": "You can upgrade your X-Device at rest spots. The upgrade\nprocess requires materials, but the improved functions will\ncome in useful for exploration and combat."
     },
     {
       "$id": 843,
       "<8C7DD24D>": "<6E951EFD>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In addition to scouting out City survivors, an upgraded\nX-Reader can provide information on undiscovered\nitems and treasures, analyze enemy data and more."
+      "<DBAF43F0>": "An upgraded X-Device can not only detect City survivors,\nbut also detect undiscovered points of interest\nand analyze enemy information."
     },
     {
       "$id": 844,
       "<8C7DD24D>": "<583BE3E8>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "X-Reader: Sense Analysis"
+      "<DBAF43F0>": "X-Device: Sense Analysis"
     },
     {
       "$id": 845,
       "<8C7DD24D>": "<98B31D5B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Your X-Reader is now able to detect and display\nenemies' sense types."
+      "<DBAF43F0>": "Your X-Device is now able to detect and display\nenemies' sense types."
     },
     {
       "$id": 846,
@@ -5094,37 +5094,37 @@
       "$id": 847,
       "<8C7DD24D>": "<85719EFF>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "X-Reader: Treasure Sensor"
+      "<DBAF43F0>": "X-Device: Treasure Sensor"
     },
     {
       "$id": 848,
       "<8C7DD24D>": "<28E67332>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Your X-Reader is now capable of detecting treasure\n(containers and relics), notifying you with sound\nand light."
+      "<DBAF43F0>": "Your X-Device can now detect treasure (containers\nand relics) and indicate their locations with sound\nand light."
     },
     {
       "$id": 849,
       "<8C7DD24D>": "<DF52C6A9>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "X-Reader: Key Item Sensor"
+      "<DBAF43F0>": "X-Device: Key Item Sensor"
     },
     {
       "$id": 850,
       "<8C7DD24D>": "<3D87A721>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Your X-Reader is now capable of detecting key items,\nnotifying you with sound and light."
+      "<DBAF43F0>": "Your X-Device can now detect key items and\nindicate their locations with sound and light."
     },
     {
       "$id": 851,
       "<8C7DD24D>": "<C54888DA>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "X-Reader: Weakness Sensor"
+      "<DBAF43F0>": "X-Device: Weakness Analysis"
     },
     {
       "$id": 852,
       "<8C7DD24D>": "<F5642E81>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Your X-Reader is now able to detect and display\ndata about enemies' weak points."
+      "<DBAF43F0>": "Your X-Device is now able to detect and display\ndata about enemies' weak points."
     },
     {
       "$id": 853,
@@ -5136,13 +5136,13 @@
       "$id": 854,
       "<8C7DD24D>": "<1AB1F11B>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "X-Reader: Arts Analysis"
+      "<DBAF43F0>": "X-Device: Arts Analysis"
     },
     {
       "$id": 855,
       "<8C7DD24D>": "<9A3BB9B0>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Your X-Reader displays information on your Arts to help\nkeep combat flowing smoothly. A special symbol will mark\nArts on the Arts Palette which are effective at a given time."
+      "<DBAF43F0>": "The X-Device displays information on Arts that give you\nan advantage in battle. An \"Effectiveness Sign\" appears\non effective Arts in the Arts Palette."
     },
     {
       "$id": 856,
@@ -5154,13 +5154,13 @@
       "$id": 857,
       "<8C7DD24D>": "<19FB915D>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You may discover locations in the world which can trigger\nan \"Bonding Scene\". These allow you to admire the scenery\nwhile your companions enjoy a little chat."
+      "<DBAF43F0>": "Bonding Scenes can be discovered at various locations\nin the world. There, you can enjoy conversations with\nyour companions while admiring the scenery."
     },
     {
       "$id": 858,
       "<8C7DD24D>": "<32332679>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can trigger an Bonding Scene by approaching its\nlocation and holding down [ML:icon icon=btn_zr ] to start it."
+      "<DBAF43F0>": "To start a Bonding Scene, approach its location and\npress [ML:icon icon=btn_zr ] to focus your gaze."
     },
     {
       "$id": 859,
@@ -5178,19 +5178,19 @@
       "$id": 861,
       "<8C7DD24D>": "<D8DA4BD5>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The Community screen lets you see a simple profile of\neach character registered there. You can also check the\ndetails of their Community Tasks."
+      "<DBAF43F0>": "The Community screen lets you see a simple profile of\neach character registered there. You can also check the\ndetails of their Community Challenges."
     },
     {
       "$id": 862,
       "<8C7DD24D>": "<D0C4595C>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If you can complete all the Community Tasks listed there,\nyou'll be granted the opportunity to deepen the affinity\nbetween Matthew's group and the other character."
+      "<DBAF43F0>": "Complete every Community Challenge listed\nthere to unlock a chance for Matthew's group\nto deepen their bond with each character."
     },
     {
       "$id": 863,
       "<8C7DD24D>": "<84C6D717>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Once you've unlocked the opportunity to deepen affinity,\nspeak to that character to strengthen your bond, changing\ntheir icon in Community and granting extra Bonding Points."
+      "<DBAF43F0>": "Once you've unlocked a chance to deepen\na bond, talk to that character. Their bond\nwith you will deepen, the Community icon\nwill change, and you'll earn more Bonding Points."
     },
     {
       "$id": 864,
@@ -5214,13 +5214,13 @@
       "$id": 867,
       "<8C7DD24D>": "<A7A1E33B>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Completing certain quests will cause changes to parts of\nColony 9."
+      "<DBAF43F0>": "Completing certain quests may cause changes to\nparts of Colony 9."
     },
     {
       "$id": 868,
       "<8C7DD24D>": "<731AEC00>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "When a part of Colony 9 changes, it will put new features\nat your disposal, sometimes allowing you to obtain special\nitems."
+      "<DBAF43F0>": "Changes to parts of Colony 9 unlock new features.\nYou may also obtain special items."
     },
     {
       "$id": 869,
@@ -5232,13 +5232,13 @@
       "$id": 870,
       "<8C7DD24D>": "<7A91DE57>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "If you happen to find any Nopon Medals on your travels\nacross the world, you can trade them at Bororo Shop\nin Colony 9 for some special reward items."
+      "<DBAF43F0>": "If you happen to find any Nopon Medals on your travels\nacross the world, you can trade them at Buroro Shop\nin Colony 9 for some special reward items."
     },
     {
       "$id": 871,
       "<8C7DD24D>": "<CF000BCE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "The items you can obtain at Bororo Shop have the\nability to increase the effects of your Amulet Bonuses."
+      "<DBAF43F0>": "The items you can obtain at Buroro Shop have the\nability to increase the effects of your Amulet Bonuses."
     },
     {
       "$id": 872,
@@ -5268,7 +5268,7 @@
       "$id": 876,
       "<8C7DD24D>": "<6EF021AE>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Through having obtained the Growth Reset Kit,\nyou can now reset your characters' Bonding Growth,\nrefunding any Bonding Points you may have spent."
+      "<DBAF43F0>": "With the Growth Reset Kit, you can reset your\ncharacters' Bonding Growth and reallocate\nany Bonding Points you have spent."
     },
     {
       "$id": 877,
@@ -5286,7 +5286,7 @@
       "$id": 879,
       "<8C7DD24D>": "<FD0F1E27>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Each item you collect from the \"Lessons in Union\" series\nempowers a particular Union pairing. A golden border\naround the icon indicates pairings that are empowered."
+      "<DBAF43F0>": "Each item you collect from the \"Union Secret Manual\" series\nempowers a particular Union pairing. A golden border\naround the icon indicates pairings that are empowered."
     },
     {
       "$id": 880,
@@ -5304,7 +5304,7 @@
       "$id": 882,
       "<8C7DD24D>": "<6C73B0BC>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "In Future Redeemed, people and places where a quest\nwill occur are marked with an icon."
+      "<DBAF43F0>": "In A New Future, people and places where a quest\nwill occur are marked with an icon."
     },
     {
       "$id": 883,
@@ -5328,7 +5328,7 @@
       "$id": 886,
       "<8C7DD24D>": "<66D8E501>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "Attacking enemy groups head-on is dangerous. It's usually\nbetter to lure away solitary enemies and defeat them solo.\nDon't forget to level up and cash in Bonding Growth, either."
+      "<DBAF43F0>": "Attacking enemy groups head-on is dangerous. Lure them\nfrom a distance and aim to defeat them one by one.\nLeveling up and Bonding Growth are important too."
     },
     {
       "$id": 887,
@@ -5340,7 +5340,7 @@
       "$id": 888,
       "<8C7DD24D>": "<B633E215>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "By obtaining the Celestial Compass, you've gained the\nability to control the weather when skip-traveling. To do so,\nuse [ML:icon icon=btn_zl ] and [ML:icon icon=btn_zr ] when selecting a destination to travel to."
+      "<DBAF43F0>": "Obtaining the Celestial Compass lets you control the weather.\nWhen choosing a landmark for Skip Travel,\nuse [ML:icon icon=btn_zl ] and [ML:icon icon=btn_zr ] to select the weather."
     },
     {
       "$id": 889,
@@ -5370,19 +5370,19 @@
       "$id": 893,
       "<8C7DD24D>": "<3B4E3A8E>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "These can be equipped from Clothing > Attachments\nto give your weapon a very special appearance.\n(Usable class: Swordfighter only.)"
+      "<DBAF43F0>": "These can be equipped from Fashion > Attachments\nto give your weapon a very special appearance.\n(Usable class: Swordfighter only.)"
     },
     {
       "$id": 894,
       "<8C7DD24D>": "<90190A30>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can now equip special outfits in the Clothing menu.\n(Noah: two pieces, Lanz and Eunie: one piece each.)"
+      "<DBAF43F0>": "You can now equip special outfits in the Fashion menu.\n(Noah: two outfits, Lanz and Eunie: one each.)"
     },
     {
       "$id": 895,
       "<8C7DD24D>": "<DEB20FB6>",
       "<554EE944>": 148,
-      "<DBAF43F0>": "You can now equip special outfits in the Clothing menu.\n(Mio: two pieces, Sena and Taion: one piece each.)"
+      "<DBAF43F0>": "You can now equip special outfits in the Fashion menu.\n(Mio: two outfits, Sena and Taion: one each.)"
     },
     {
       "$id": 896,
@@ -5424,7 +5424,7 @@
       "$id": 902,
       "<8C7DD24D>": "<5C840310>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "\"Bronze Temple Guard\""
+      "<DBAF43F0>": "Select \"Bronze Temple Guard\""
     },
     {
       "$id": 903,
@@ -5442,7 +5442,7 @@
       "$id": 905,
       "<8C7DD24D>": "<7060BDAA>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Go ahead and select the item you want. Purchased\naccessories can be sold back at the same price."
+      "<DBAF43F0>": "Select the item you want to buy. Accessories sell for the same\nprice they cost, so if you buy one by mistake, sell it back."
     },
     {
       "$id": 906,
@@ -5454,7 +5454,7 @@
       "$id": 907,
       "<8C7DD24D>": "<3135E259>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Now that you have the Bronze Temple Guard,\nyou can exit the shop."
+      "<DBAF43F0>": "Once you've bought the Bronze Temple Guard, exit the shop."
     },
     {
       "$id": 908,
@@ -5466,7 +5466,7 @@
       "$id": 909,
       "<8C7DD24D>": "<293E3E05>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Equip your equipment"
+      "<DBAF43F0>": "Try equipping gear"
     },
     {
       "$id": 910,
@@ -5514,19 +5514,19 @@
       "$id": 917,
       "<8C7DD24D>": "<017E47F4>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "To customize your characters, first select \"Characters\"\nwith [ML:icon icon=pad_up_down ], then press [ML:icon icon=btn_a ]."
+      "<DBAF43F0>": "To customize your characters, first select \"Party\"\nwith [ML:icon icon=pad_up_down ], then press [ML:icon icon=btn_a ]."
     },
     {
       "$id": 918,
       "<8C7DD24D>": "<195AC09D>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Accessories are pieces of gear\nthat characters need to equip."
+      "<DBAF43F0>": "Accessories are pieces of gear\nthat characters can equip."
     },
     {
       "$id": 919,
       "<8C7DD24D>": "<133A3FF5>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select \"Characters\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select a character / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 920,
@@ -5580,7 +5580,7 @@
       "$id": 928,
       "<8C7DD24D>": "<C69C6808>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Check Roald's request"
+      "<DBAF43F0>": "Check Roar's request"
     },
     {
       "$id": 929,
@@ -5604,7 +5604,7 @@
       "$id": 932,
       "<8C7DD24D>": "<96F7CBB7>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Check Roald's request"
+      "<DBAF43F0>": "Check Roar's request"
     },
     {
       "$id": 933,
@@ -5670,7 +5670,7 @@
       "$id": 943,
       "<8C7DD24D>": "<81B3E202>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Use Forward Post Camp"
+      "<DBAF43F0>": "Use Vanguard Camp"
     },
     {
       "$id": 944,
@@ -5694,7 +5694,7 @@
       "$id": 947,
       "<8C7DD24D>": "<FADFE394>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "To check on Roald's request, you must access his\nCollepedia Card inside the Quests menu."
+      "<DBAF43F0>": "To check on Roar's request, you must access his\nCollepedia Card inside the Quests menu."
     },
     {
       "$id": 948,
@@ -5706,7 +5706,7 @@
       "$id": 949,
       "<8C7DD24D>": "<DD6F4C78>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "In Quests, you can check different types of quests.\nNavigate over to the Collepedia Cards tab."
+      "<DBAF43F0>": "The Quests section contains various quest-related information.\nCheck the Collepedia Cards."
     },
     {
       "$id": 950,
@@ -5718,13 +5718,13 @@
       "$id": 951,
       "<8C7DD24D>": "<A222125B>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You can check what items Roald wants in the\n\"Item List\"."
+      "<DBAF43F0>": "You can check what items Roar wants in the\n\"Wish List\"."
     },
     {
       "$id": 952,
       "<8C7DD24D>": "<F0967F83>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Check Roald's Collepedia Card."
+      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Check Roar's Collepedia Card."
     },
     {
       "$id": 953,
@@ -5736,13 +5736,13 @@
       "$id": 954,
       "<8C7DD24D>": "<4B6D53DB>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You can check how many of the necessary items\nyou've collected by viewing the relevant card."
+      "<DBAF43F0>": "Check the relevant Collepedia Card to see which items you've collected."
     },
     {
       "$id": 955,
       "<8C7DD24D>": "<44033FE0>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Exit the menu once you have finished checking\nRoald's Collepedia Card."
+      "<DBAF43F0>": "Exit the menu once you have finished checking\nRoar's Collepedia Card."
     },
     {
       "$id": 956,
@@ -5754,13 +5754,13 @@
       "$id": 957,
       "<8C7DD24D>": "<BCF439EC>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Exit the menu now that you have finished registering\nthe collectibles on Roald's Collepedia Card."
+      "<DBAF43F0>": "Exit the menu now that you have finished registering\nthe collectibles on Roar's Collepedia Card."
     },
     {
       "$id": 958,
       "<8C7DD24D>": "<8C178B1D>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "The Item List shows you've got all the items needed\nfor the request. Let's register those items now."
+      "<DBAF43F0>": "The Wish List shows you've got all the items needed\nfor the request. Let's register those items now."
     },
     {
       "$id": 959,
@@ -5826,7 +5826,7 @@
       "$id": 969,
       "<8C7DD24D>": "<7DCF6881>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Once you've set Air Slash, you can leave the menu."
+      "<DBAF43F0>": "Once you've set Air Slash, exit the menu."
     },
     {
       "$id": 970,
@@ -5856,7 +5856,7 @@
       "$id": 974,
       "<8C7DD24D>": "<5EF9A17E>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Now, select the level you want. Once you run out\nof bonus EXP, you cannot level up any further."
+      "<DBAF43F0>": "Select the level you want to reach.\nYou can't select a level you don't have enough Bonus EXP for."
     },
     {
       "$id": 975,
@@ -5928,19 +5928,19 @@
       "$id": 986,
       "<8C7DD24D>": "<D0156864>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "A list of available classes is displayed on the right\nside of the screen. Assign Noah the \"Zephyr\" class."
+      "<DBAF43F0>": "A list of available classes is displayed on the right\nside of the screen. Assign Noah the \"Gale Warrior\" class."
     },
     {
       "$id": 987,
       "<8C7DD24D>": "<A6E0466B>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=btn_key_pad ]: Select \"Zephyr\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=btn_key_pad ]: Select \"Gale Warrior\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 988,
       "<8C7DD24D>": "<29860108>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Now that Noah's Class has been switched to\nZephyr, let's set up his Master Arts."
+      "<DBAF43F0>": "Now that you've finished changing Classes,\nlet's set up your Master Arts."
     },
     {
       "$id": 989,
@@ -6090,13 +6090,13 @@
       "$id": 1013,
       "<8C7DD24D>": "<CAF27FAA>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Let's set \"Dark Banner\" to Taion's Master Arts."
+      "<DBAF43F0>": "Let's set \"Dark Shroud\" to Taion's Master Arts."
     },
     {
       "$id": 1014,
       "<8C7DD24D>": "<154A16EB>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Taion / [ML:icon icon=pad_up_down ]: \"Dark Banner\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Taion / [ML:icon icon=pad_up_down ]: \"Dark Shroud\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1015,
@@ -6156,37 +6156,37 @@
       "$id": 1024,
       "<8C7DD24D>": "<DA5682F1>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Go ahead and set the Swordfighter skill \"Cypher Edge\"."
+      "<DBAF43F0>": "Go ahead and set the Swordfighter skill \"Finishing Sword\"."
     },
     {
       "$id": 1025,
       "<8C7DD24D>": "<E00BCAA4>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select \"Cypher Edge\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select \"Finishing Sword\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1026,
       "<8C7DD24D>": "<C6C03CA8>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Let's set \"Split-Second Counter\" to Mio's Master Skills."
+      "<DBAF43F0>": "Let's set \"Go no Sen\" to Mio's Master Skills."
     },
     {
       "$id": 1027,
       "<8C7DD24D>": "<86B464CA>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Mio / [ML:icon icon=btn_key_pad ]: \"Split-Second Counter\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Mio / [ML:icon icon=btn_key_pad ]: \"Go no Sen\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1028,
       "<8C7DD24D>": "<FF849C3C>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Let's set \"Ninja Healer\" to Eunie's Master Skills."
+      "<DBAF43F0>": "Let's set \"Hidden Healing\" to Eunie's Master Skills."
     },
     {
       "$id": 1029,
       "<8C7DD24D>": "<83234B7D>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Eunie / [ML:icon icon=btn_key_pad ]: \"Ninja Healer\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Eunie / [ML:icon icon=btn_key_pad ]: \"Hidden Healing\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1030,
@@ -6204,13 +6204,13 @@
       "$id": 1032,
       "<8C7DD24D>": "<B1AD801A>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Let's set \"Defensive Soul\" to Lanz's Master Skills."
+      "<DBAF43F0>": "Let's set \"Defense Demon\" to Lanz's Master Skills."
     },
     {
       "$id": 1033,
       "<8C7DD24D>": "<5563084B>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Lanz / [ML:icon icon=btn_key_pad ]: \"Defensive Soul\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select Lanz / [ML:icon icon=btn_key_pad ]: \"Defense Demon\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1034,
@@ -6252,7 +6252,7 @@
       "$id": 1040,
       "<8C7DD24D>": "<E11DC5A2>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Access Lake Rezzento Camp"
+      "<DBAF43F0>": "Access Lake Resento Camp"
     },
     {
       "$id": 1041,
@@ -6270,7 +6270,7 @@
       "$id": 1043,
       "<8C7DD24D>": "<B2BAD5F7>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Meals you can make are listed here, with the required\ningredients on the right. Select Manana's Battle Soup."
+      "<DBAF43F0>": "Meals you can make are on the left and\nrequired ingredients on the right. Select\nManana's Homemade Field Soup."
     },
     {
       "$id": 1044,
@@ -6282,43 +6282,43 @@
       "$id": 1045,
       "<8C7DD24D>": "<8F3254D9>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Manana's cooking can temporarily improve the party's\nexperience and G gain, item-gathering efficiency, etc."
+      "<DBAF43F0>": "Meals can increase EXP and G earned after battle\nor the number of collectible items obtained."
     },
     {
       "$id": 1046,
       "<8C7DD24D>": "<E8C61324>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Craft a gem"
+      "<DBAF43F0>": "Try Gemcrafting"
     },
     {
       "$id": 1047,
       "<8C7DD24D>": "<E8375BD2>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Access Lake Rezzento Camp"
+      "<DBAF43F0>": "Access Lake Resento Camp"
     },
     {
       "$id": 1048,
       "<8C7DD24D>": "<290A6127>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "In the Craft Gems menu, you can use the items\nyou have gathered to craft gems."
+      "<DBAF43F0>": "In the Gemcrafting menu, you can use the items\nyou have gathered to make gems."
     },
     {
       "$id": 1049,
       "<8C7DD24D>": "<B5FAA020>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_left_right ]: Select \"Craft Gems\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=pad_left_right ]: Select \"Gemcrafting\"\n[ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1050,
       "<8C7DD24D>": "<7D4B23E9>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "A gem can only be crafted once you've gathered all the\nnecessary materials. For now, try crafting Ironclad I."
+      "<DBAF43F0>": "A gem can be crafted once you've gathered all the necessary\nmaterials. Here, select Body of Steel I."
     },
     {
       "$id": 1051,
       "<8C7DD24D>": "<F193F7FA>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=btn_key_pad ]: Select \"Ironclad I\" / Hold [ML:icon icon=btn_a ]: Begin crafting"
+      "<DBAF43F0>": "[ML:icon icon=btn_key_pad ]: Select \"Body of Steel I\" / Hold [ML:icon icon=btn_a ]: Begin crafting"
     },
     {
       "$id": 1052,
@@ -6348,13 +6348,13 @@
       "$id": 1056,
       "<8C7DD24D>": "<690B8FFC>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Gems can be equipped to each character.\nSelect \"Characters\" now."
+      "<DBAF43F0>": "Gems are equipped per character. Select a character."
     },
     {
       "$id": 1057,
       "<8C7DD24D>": "<44E2D0A5>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select \"Characters\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select a character / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1058,
@@ -6372,7 +6372,7 @@
       "$id": 1060,
       "<8C7DD24D>": "<DD35B2A2>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Select a gem slot. You only have one now, but as you\nlevel up, you can unlock a maximum of three slots."
+      "<DBAF43F0>": "Select a gem slot. As you level up, you can\nunlock a maximum of three slots."
     },
     {
       "$id": 1061,
@@ -6414,7 +6414,7 @@
       "$id": 1067,
       "<8C7DD24D>": "<26303E5B>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "In \"Discuss\", you can talk with the party about the\ndifferent info fragments that you have gathered."
+      "<DBAF43F0>": "Different discussions become available under \"Discuss\",\ndepending on the Info Pieces you have collected."
     },
     {
       "$id": 1068,
@@ -6438,7 +6438,7 @@
       "$id": 1071,
       "<8C7DD24D>": "<48D5A792>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Discussing different info fragments can further quests,\nlike the issues at Colony 4 you just talked about."
+      "<DBAF43F0>": "As with Colony 4's problems we just discussed,\nsome discussions can develop into quests."
     },
     {
       "$id": 1072,
@@ -6468,7 +6468,7 @@
       "$id": 1076,
       "<8C7DD24D>": "<74C4A9E3>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select \"Characters\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select a character / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1077,
@@ -6564,7 +6564,7 @@
       "$id": 1092,
       "<8C7DD24D>": "<49935BA2>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Completing an Order will activate a Chain Art. There\nwill be Chain Orders so long as there're characters to\nselect. Complete Orders to restore some characters."
+      "<DBAF43F0>": "Successfully completing all Orders will activate a Chain Art. There\nwill be Chain Orders so long as there're characters to\nselect. Complete Orders to restore some characters."
     },
     {
       "$id": 1093,
@@ -6594,7 +6594,7 @@
       "$id": 1097,
       "<8C7DD24D>": "<A9CDE0B3>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Ino gets stronger through the use of Ino Rise.\nFirst, select Characters."
+      "<DBAF43F0>": "Ino gets stronger through the use of Ino Rise.\nFirst, select a character."
     },
     {
       "$id": 1098,
@@ -6648,25 +6648,25 @@
       "$id": 1106,
       "<8C7DD24D>": "<559BA142>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You can use Enigmatter in the Craft Accessories\nmenu to craft special accessories."
+      "<DBAF43F0>": "You can use Unknown Matter in the Accessory Crafting\nmenu to craft special accessories."
     },
     {
       "$id": 1107,
       "<8C7DD24D>": "<AB351300>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_left_right ]: Select \"Craft Accessories\" / [ML:icon icon=btn_a ]: Confirm"
+      "<DBAF43F0>": "[ML:icon icon=pad_left_right ]: Select \"Accessory Crafting\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1108,
       "<8C7DD24D>": "<82C0F851>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "The type of accessory will affect what special effect it\nwill be more likely to confer. Select the Enigmatter Ring."
+      "<DBAF43F0>": "The type of accessory will affect what special effect it\nwill be more likely to confer. Select the Unknown Matter Ring."
     },
     {
       "$id": 1109,
       "<8C7DD24D>": "<7D6A92EE>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select \"Enigmatter Ring\" / Hold [ML:icon icon=btn_a ]: Craft"
+      "<DBAF43F0>": "[ML:icon icon=pad_up_down ]: Select \"Unknown Matter Ring\" / [ML:icon icon=btn_a ]: Confirm"
     },
     {
       "$id": 1110,
@@ -6678,7 +6678,7 @@
       "$id": 1111,
       "<8C7DD24D>": "<47AAB1E4>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Enhance"
+      "<DBAF43F0>": "[ML:icon icon=btn_r ]: Select enhancement"
     },
     {
       "$id": 1112,
@@ -6804,7 +6804,7 @@
       "$id": 1132,
       "<8C7DD24D>": "<899A35FF>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Deploying an Ouroboros Chain Art will\nautomatically end the Chain Attack."
+      "<DBAF43F0>": "When an Ouroboros Chain activates, the Chain Attack ends automatically."
     },
     {
       "$id": 1133,
@@ -6816,31 +6816,31 @@
       "$id": 1134,
       "<8C7DD24D>": "<EC1ED33A>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Using the Swordfighter Talent Art \"Exceed Buster\"\nwhile an enemy is dazed will deal great damage."
+      "<DBAF43F0>": "Using the Swordfighter Talent Art \"Exceed Buster\"\nwhile an enemy is Stunned will deal great damage."
     },
     {
       "$id": 1135,
       "<8C7DD24D>": "<67136EAC>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Drawing High Aggro"
+      "<DBAF43F0>": "Build Hate to Draw Enemy Attention"
     },
     {
       "$id": 1136,
       "<8C7DD24D>": "<57546BB1>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "If you're not building aggro fast enough, you can use\na Taunt Art to shift enemy attention back to you."
+      "<DBAF43F0>": "If your Hate drops too low, enemies may stop\ntargeting you. Use a Taunt Art to regain their attention."
     },
     {
       "$id": 1137,
       "<8C7DD24D>": "<F6653DB6>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Raise, Then Heal"
+      "<DBAF43F0>": "Revive, Then Heal"
     },
     {
       "$id": 1138,
       "<8C7DD24D>": "<9A97E898>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Raised allies have low HP, making them easy targets.\nHeal them quickly with healing Arts or a field effect."
+      "<DBAF43F0>": "Right after being revived, allies have low HP and are near death.\nHeal them with healing Arts or field Arts."
     },
     {
       "$id": 1139,
@@ -6882,7 +6882,7 @@
       "$id": 1145,
       "<8C7DD24D>": "<AD3607D3>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "During a Chain Attack, all positioning requirements are\nlifted. You can inflict Break on enemies for bonus TP."
+      "<DBAF43F0>": "During a Chain Attack, positioning requirements\nfor Arts are lifted. Inflict Break on an enemy\nto earn bonus TP."
     },
     {
       "$id": 1146,
@@ -6924,7 +6924,7 @@
       "$id": 1152,
       "<8C7DD24D>": "<24AC8436>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "[ML:icon icon=pad_left_right ]: Select Eunie / [ML:icon icon=btn_b ]: Use \"Power Ring\""
+      "<DBAF43F0>": "[ML:icon icon=pad_left_right ]: Select Eunie / [ML:icon icon=btn_b ]: Use \"Power Circle\""
     },
     {
       "$id": 1153,
@@ -6960,7 +6960,7 @@
       "$id": 1158,
       "<8C7DD24D>": "<13E4DD7A>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Follow the on-screen prompts and select the\nindicated Art to complete your training."
+      "<DBAF43F0>": "If you don't select the indicated Art,\nthe training will fail. Follow the prompt\nand choose who acts and which Art to use."
     },
     {
       "$id": 1159,
@@ -7008,7 +7008,7 @@
       "$id": 1166,
       "<8C7DD24D>": "<FABFC661>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "To complete this training, you must achieve 100%\non two Orders, initiating an Ouroboros Order."
+      "<DBAF43F0>": "Complete both Orders at 100% or higher,\nor no Ouroboros Order will trigger and\nthe training will fail."
     },
     {
       "$id": 1167,
@@ -7050,7 +7050,7 @@
       "$id": 1173,
       "<8C7DD24D>": "<8EC3330E>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Watch that the combo gauge doesn't run out and\ntry to continue the combo within the allotted time."
+      "<DBAF43F0>": "You failed to continue the combo within the time limit.\nKeep an eye on how much is left in the combo gauge\nand try to keep the combo going."
     },
     {
       "$id": 1174,
@@ -7062,7 +7062,7 @@
       "$id": 1175,
       "<8C7DD24D>": "<5CAB9F04>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Don't let the heat gauge build up too high - the\nInterlink will be canceled if you take too long."
+      "<DBAF43F0>": "The Interlink ended because it exceeded its limit.\nWatch the Heat Gauge and act quickly."
     },
     {
       "$id": 1176,
@@ -7074,7 +7074,7 @@
       "$id": 1177,
       "<8C7DD24D>": "<A1A0137D>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Follow the on-screen prompts and select the\nindicated Art to complete your training."
+      "<DBAF43F0>": "If you don't select the indicated Art,\nthe training will fail. Follow the prompt\nand choose who acts and which Art to use."
     },
     {
       "$id": 1178,
@@ -7098,7 +7098,7 @@
       "$id": 1181,
       "<8C7DD24D>": "<AE8886C3>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Follow the on-screen prompts and select the\nOuroboros Order to complete your training."
+      "<DBAF43F0>": "Training failed because you did not select an Ouroboros\nOrder. Follow the instructions and select one."
     },
     {
       "$id": 1182,
@@ -7116,7 +7116,7 @@
       "$id": 1184,
       "<8C7DD24D>": "<7564B89C>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Stay on your Toes"
+      "<DBAF43F0>": "Act Quickly"
     },
     {
       "$id": 1185,
@@ -7134,7 +7134,7 @@
       "$id": 1187,
       "<8C7DD24D>": "<6F6B4E72>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "You can use [ML:icon icon=btn_minus ] to open the training drill menu. From\nthere, you may choose to give up on or retry the drill."
+      "<DBAF43F0>": "You can use [ML:icon icon=btn_minus ] to open the Training menu. From\nthere, you may choose to give up on or retry the drill."
     },
     {
       "$id": 1188,
@@ -7194,19 +7194,19 @@
       "$id": 1197,
       "<8C7DD24D>": "<586FDB17>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\\[Summary\\] Fundamentals of Battle"
+      "<DBAF43F0>": "\\[Basic Summary\\] Fundamentals of Battle"
     },
     {
       "$id": 1198,
       "<8C7DD24D>": "<C7B515B3>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\\[Summary\\] Arts Effects and Positioning"
+      "<DBAF43F0>": "\\[Basic Summary\\] Arts Effects and Positioning"
     },
     {
       "$id": 1199,
       "<8C7DD24D>": "<685B0E57>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\\[Summary\\] Two Types of Arts"
+      "<DBAF43F0>": "\\[Basic Summary\\] Make Use of Both Types of Arts"
     },
     {
       "$id": 1200,
@@ -7248,7 +7248,7 @@
       "$id": 1206,
       "<8C7DD24D>": "<131A3799>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\\[Summary\\] Mastering Ouroboros"
+      "<DBAF43F0>": "\\[Advanced Summary\\] Mastering Ouroboros"
     },
     {
       "$id": 1207,
@@ -7302,7 +7302,7 @@
       "$id": 1215,
       "<8C7DD24D>": "<BFE82AC5>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Raise fallen allies"
+      "<DBAF43F0>": "Revive fallen allies"
     },
     {
       "$id": 1216,
@@ -7314,19 +7314,19 @@
       "$id": 1217,
       "<8C7DD24D>": "<C889B820>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Bring enemies to the ground\nby inflicting Topple"
+      "<DBAF43F0>": "Bring enemies to the ground\nby inflicting Down"
     },
     {
       "$id": 1218,
       "<8C7DD24D>": "<5A972DA2>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Stun enemies by inflicting Daze"
+      "<DBAF43F0>": "Stun enemies by inflicting Stun"
     },
     {
       "$id": 1219,
       "<8C7DD24D>": "<E8B5BF03>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Knock enemies airborne\nwith Launch"
+      "<DBAF43F0>": "Knock enemies airborne\nwith Rising"
     },
     {
       "$id": 1220,
@@ -7422,7 +7422,7 @@
       "$id": 1235,
       "<8C7DD24D>": "<C14BB9A9>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "[ML:icon icon=btn_zl ]+[ML:icon icon=pad_down ]: Choose\n\"Follow Leader\""
+      "<DBAF43F0>": "[ML:icon icon=btn_zl ]+[ML:icon icon=pad_down ]: Choose\n\"Gather\""
     },
     {
       "$id": 1236,
@@ -7446,7 +7446,7 @@
       "$id": 1239,
       "<8C7DD24D>": "<6E9FFD1B>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Hold [ML:icon icon=btn_a ]: Help Lanz up"
+      "<DBAF43F0>": "Hold [ML:icon icon=btn_a ]: Revive Lanz"
     },
     {
       "$id": 1240,
@@ -7458,7 +7458,7 @@
       "$id": 1241,
       "<8C7DD24D>": "<819B6A47>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Wait for Lanz to inflict\nTopple"
+      "<DBAF43F0>": "Wait for Lanz to inflict\nDown"
     },
     {
       "$id": 1242,
@@ -7470,13 +7470,13 @@
       "$id": 1243,
       "<8C7DD24D>": "<456214AE>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Wait for Sena to inflict\nLaunch"
+      "<DBAF43F0>": "Wait for Sena to inflict\nRising"
     },
     {
       "$id": 1244,
       "<8C7DD24D>": "<B5BE5B21>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Wait for Eunie to inflict\nDaze"
+      "<DBAF43F0>": "Wait for Eunie to inflict\nStun"
     },
     {
       "$id": 1245,
@@ -7512,7 +7512,7 @@
       "$id": 1250,
       "<8C7DD24D>": "<ACF12450>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Use Mega Spinning Edge"
+      "<DBAF43F0>": "Use Mega Spin Edge"
     },
     {
       "$id": 1251,
@@ -7614,7 +7614,7 @@
       "$id": 1267,
       "<8C7DD24D>": "<5500B674>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Continue accumulating\naggro"
+      "<DBAF43F0>": "Keep Building Hate"
     },
     {
       "$id": 1268,
@@ -7638,7 +7638,7 @@
       "$id": 1271,
       "<8C7DD24D>": "<84F20047>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Hold [ML:icon icon=btn_a ]: Help Noah up"
+      "<DBAF43F0>": "Hold [ML:icon icon=btn_a ]: Revive Noah"
     },
     {
       "$id": 1272,
@@ -7656,7 +7656,7 @@
       "$id": 1274,
       "<8C7DD24D>": "<376CF1D1>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Use Healing Ring to recover"
+      "<DBAF43F0>": "Use Healing Circle to recover"
     },
     {
       "$id": 1275,
@@ -7680,7 +7680,7 @@
       "$id": 1278,
       "<8C7DD24D>": "<69414BBA>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Two Types of Arts"
+      "<DBAF43F0>": "Use Both Types of Arts"
     },
     {
       "$id": 1279,
@@ -7722,7 +7722,7 @@
       "$id": 1285,
       "<8C7DD24D>": "<207EF922>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Help up your ally"
+      "<DBAF43F0>": "Revive your ally"
     },
     {
       "$id": 1286,
@@ -7734,7 +7734,7 @@
       "$id": 1287,
       "<8C7DD24D>": "<1D39581F>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Continue the combo\nall the way to Launch"
+      "<DBAF43F0>": "Continue the combo\nall the way to Rising"
     },
     {
       "$id": 1288,
@@ -7746,7 +7746,7 @@
       "$id": 1289,
       "<8C7DD24D>": "<0151DBD0>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Continue the combo\nall the way to Daze"
+      "<DBAF43F0>": "Continue the combo\nall the way to Stun"
     },
     {
       "$id": 1290,
@@ -7794,13 +7794,13 @@
       "$id": 1297,
       "<8C7DD24D>": "<876010A3>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Order your allies to\nfollow the leader"
+      "<DBAF43F0>": "Order your allies to\ngather"
     },
     {
       "$id": 1298,
       "<8C7DD24D>": "<B44B6E1F>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Using your full assnal"
+      "<DBAF43F0>": "Mastering Various Techniques"
     },
     {
       "$id": 1299,
@@ -7812,7 +7812,7 @@
       "$id": 1300,
       "<8C7DD24D>": "<F15DC0A0>",
       "<554EE944>": 44,
-      "<DBAF43F0>": "Continue the combo\nall the way to Topple"
+      "<DBAF43F0>": "Continue the combo\nall the way to Down"
     },
     {
       "$id": 1301,

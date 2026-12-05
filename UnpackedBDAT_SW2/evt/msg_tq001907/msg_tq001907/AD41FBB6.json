@@ -1,0 +1,654 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<0D36301A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:line len=1 ]Sheesh, they've started."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C61C66CC>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Levnis repair parts[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<66802B53>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We have them, but no way to transport them.\nThe official route is a long way around, too."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<081A47C0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "No, there's a colony that can serve as a relay."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<96922DFA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We can supply Ether Cylinders."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<EF34222B>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Make it last for two days,\nwe'll make it in time for sure."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<1B13BF0F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Speed comes first. Arrange\nfor the lighter items first."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<810501B7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:line len=1 ]I've sent the list. I'll inform them too."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<EE3F49B0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Amazing[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<C26899FC>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "They seem so used to it."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<C0CDFD76>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "They're not ordinary soldiers."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<D7A1EB8A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "It's as if... they're all officers[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<7BB4C545>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Reading the tide of battle from the supplies."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<C2B00AD2>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "There are no empty top-down orders."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<EA26C7AA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We fight in the smallest teams possible\nto achieve the greatest results."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<858D26CB>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Even in all of Aionion[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<ED8D26B7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I think we're the only ones who use\nCollepedia Cards this effectively."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<BDC6FFB9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Collepedia Cards? From the Iris?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<8B43B462>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Yes."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<C732257F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We know what's needed now."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<79E1A45C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "And we can help people without\nhaving to think twice about it."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<AA6469DF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "But the soldiers' awareness and\nskill level can't be so easily[ML:line len=1 ]"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<6CDB8C3D>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "If you're of service, you gain confidence."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<130EB641>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Confidence fosters a soldier's pride[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<D7485B10>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Pride contributes to unity and productivity,"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<B407B654>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "and leads the colony to victory."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<5F63E485>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:line len=1 ]See?"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<71CC0CDD>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "As a result, we can also devote some of our\nefforts to research that looks far into the future."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<57B1F1CA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Far into the future[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<82618032>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Well, I am the one who proposed it."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<4A37CCEA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I'd know that much."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<7F128D0D>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "So, the Collepedia Cards were your idea?"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<8627DEFC>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "The Castle developed them."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<E63D096F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I merely made a request through the Consul."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<22BFD9B6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You made a deal with the Castle?"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<1A3C43A4>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Is that even possible[ML:line len=1 ]?"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<78667892>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I didn't do it because I could."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<5D16ED11>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I had no choice."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<2B6AC735>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "If you only do the same as those around you,"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<0EC249B6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "you'll only get the same results."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<83C5E9C9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Merely following the [System:Ruby rt=rules ]textbook[/System:Ruby]\ncan't be called a strategy."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<8489A77A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "That's why I called it 'old-fashioned'."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<B24338E8>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You're not angry this time?"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<1CD4FC02>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I realized that's not what really matters."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<8A46A963>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We fight to avoid losing what matters.\nI'm sure you and I see the same thing."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<7E82EBC6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I'm only guessing, but something\nmust have changed you."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<4613064A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:line len=1 ]Thanks to the previous commander."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<925E4B9C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "He was the type to rely on\nbrute force, just like him."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<1A8D7C69>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "That must have been tough."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<0A5F50C9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I understand completely."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<EEC7DDD2>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "What did you say, you bastard?"
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<11A75FCB>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "So that we can all live on, no matter what happens[ML:line len=1 ]"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<D7A251DF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "That's the foundation of the colony."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<997358E7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I feel like I understand a little\nof what Niina is thinking."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<95F83183>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Do you think I could be of any help?"
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<55AFCFE1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "That doesn't matter."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<B2D9E3C3>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I don't want to judge people by\nwhat I stand to gain or lose."
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<7B169FBA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<4103B86C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Let's head back soon."
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<BE894DE1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We still have things to do."
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<5C04C3ED>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:line len=1 ]You're right."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<2AECE7D7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Time is finite."
+    }
+  ]
+}

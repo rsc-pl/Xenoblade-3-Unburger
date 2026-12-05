@@ -1,0 +1,114 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<87DD77C8>",
+      "<ACF3531A>": "xZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Squad Leader Maxie, where is Jeremy?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<DC248783>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Laszlo? I heard you were\ndetained by Bolearis..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<96000B78>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll talk about the details\nlater. For now, could you just\ntell us where Jeremy is?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<658389BF>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Jeremy is on patrol duty with Yorde.\n...It seems to be an urgent situation."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<1674800B>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Flauren!"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<7FDE7237>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Take them to Route 3C and rendezvous\nwith Jeremy's group immediately."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<95AEAE66>",
+      "<ACF3531A>": "uZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Understood!"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<CC2915F4>",
+      "<ACF3531A>": "uZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yorde and the others are in the\nDana Desert area. It's a bit of\na walk, but please bear with me."
+    }
+  ]
+}

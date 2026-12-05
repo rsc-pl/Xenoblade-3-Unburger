@@ -1,0 +1,366 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05330100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 2,
+      "label": "ev05330100_0011",
+      "style": 124,
+      "name": "[ML:undisp ]Haaah!"
+    },
+    {
+      "$id": 3,
+      "label": "ev05330100_0012",
+      "style": 124,
+      "name": "[ML:undisp ]Ugh!"
+    },
+    {
+      "$id": 4,
+      "label": "ev05330100_0013",
+      "style": 124,
+      "name": "[ML:undisp ]Oraa!"
+    },
+    {
+      "$id": 5,
+      "label": "ev05330100_0014",
+      "style": 124,
+      "name": "[ML:undisp ]Guh!"
+    },
+    {
+      "$id": 6,
+      "label": "ev05330100_0015",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 7,
+      "label": "ev05330100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Uryaaaaa!!"
+    },
+    {
+      "$id": 8,
+      "label": "ev05330100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]Gah!"
+    },
+    {
+      "$id": 9,
+      "label": "ev05330100_0040",
+      "style": 124,
+      "name": "[ML:undisp ]Heh!"
+    },
+    {
+      "$id": 10,
+      "label": "ev05330100_0043",
+      "style": 124,
+      "name": "How's that for a blow with my whole weight behind it?"
+    },
+    {
+      "$id": 11,
+      "label": "ev05330100_0046",
+      "style": 124,
+      "name": "You big oaf!"
+    },
+    {
+      "$id": 12,
+      "label": "ev05330100_0047",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05330100_0048",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05330100_0050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?!"
+    },
+    {
+      "$id": 15,
+      "label": "ev05330100_0060",
+      "style": 124,
+      "name": "This glow[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev05330100_0070",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05330100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh![ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05330100_0090",
+      "style": 124,
+      "name": "Be careful!"
+    },
+    {
+      "$id": 19,
+      "label": "ev05330100_0095",
+      "style": 124,
+      "name": "If you let her appearance fool you,\nyou will get seriously hurt, Noah!"
+    },
+    {
+      "$id": 20,
+      "label": "ev05330100_0100",
+      "style": 124,
+      "name": "Yeah[ML:line len=1 ] she's the real deal."
+    },
+    {
+      "$id": 21,
+      "label": "ev05330100_0110",
+      "style": 124,
+      "name": "Of course she is."
+    },
+    {
+      "$id": 22,
+      "label": "ev05330100_0111",
+      "style": 124,
+      "name": "Ghondor is Monica-san's daughter, after all."
+    },
+    {
+      "$id": 23,
+      "label": "ev05330100_0120",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?!"
+    },
+    {
+      "$id": 24,
+      "label": "ev05330100_0130",
+      "style": 124,
+      "name": "\"Daughter\"[ML:line len=1] That means..."
+    },
+    {
+      "$id": 25,
+      "label": "ev05330100_0135",
+      "style": 124,
+      "name": "she's a human born from Monica?"
+    },
+    {
+      "$id": 26,
+      "label": "ev05330100_0140",
+      "style": 124,
+      "name": "Like that baby?"
+    },
+    {
+      "$id": 27,
+      "label": "ev05330100_0150",
+      "style": 124,
+      "name": "That's about it."
+    },
+    {
+      "$id": 28,
+      "label": "ev05330100_0151",
+      "style": 124,
+      "name": "On top of that, she's the top Ouroboros candidate."
+    },
+    {
+      "$id": 29,
+      "label": "ev05330100_0155",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev05330100_0160",
+      "style": 124,
+      "name": "My word[ML:line len=1 ]"
+    },
+    {
+      "$id": 31,
+      "label": "ev05330100_0170",
+      "style": 124,
+      "name": "No wonder[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev05330100_0175",
+      "style": 124,
+      "name": "Actually, now it makes sense."
+    },
+    {
+      "$id": 33,
+      "label": "ev05330100_0180",
+      "style": 124,
+      "name": "Hey! What are you whispering about over there?"
+    },
+    {
+      "$id": 34,
+      "label": "ev05330100_0190",
+      "style": 124,
+      "name": "If you've got something to say, spit it out!"
+    },
+    {
+      "$id": 35,
+      "label": "ev05330100_0200",
+      "style": 124,
+      "name": "I do."
+    },
+    {
+      "$id": 36,
+      "label": "ev05330100_0210",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 37,
+      "label": "ev05330100_0220",
+      "style": 124,
+      "name": "That there's no point in us fighting here."
+    },
+    {
+      "$id": 38,
+      "label": "ev05330100_0230",
+      "style": 124,
+      "name": "The hell there isn't!"
+    },
+    {
+      "$id": 39,
+      "label": "ev05330100_0240",
+      "style": 124,
+      "name": "Why?"
+    },
+    {
+      "$id": 40,
+      "label": "ev05330100_0250",
+      "style": 124,
+      "name": "Because you lot just don't get it!"
+    },
+    {
+      "$id": 41,
+      "label": "ev05330100_0260",
+      "style": 124,
+      "name": "You mean about \"destroying the now\"?"
+    },
+    {
+      "$id": 42,
+      "label": "ev05330100_0270",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 43,
+      "label": "ev05330100_0280",
+      "style": 124,
+      "name": "Then tell us what it means."
+    },
+    {
+      "$id": 44,
+      "label": "ev05330100_0290",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]Tch."
+    },
+    {
+      "$id": 45,
+      "label": "ev05330100_0300",
+      "style": 124,
+      "name": "You said \"its proper state,\" didn't you[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev05330100_0310",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] I did."
+    },
+    {
+      "$id": 47,
+      "label": "ev05330100_0320",
+      "style": 124,
+      "name": "I don't know anything about your\n\"just cause\" or whatever, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 48,
+      "label": "ev05330100_0330",
+      "style": 124,
+      "name": "...in the name of that cause..."
+    },
+    {
+      "$id": 49,
+      "label": "ev05330100_0333",
+      "style": 124,
+      "name": "...do you have any idea how many lives have disappeared?"
+    },
+    {
+      "$id": 50,
+      "label": "ev05330100_0336",
+      "style": 124,
+      "name": "Do you bastards even know what you're saying?!"
+    },
+    {
+      "$id": 51,
+      "label": "ev05330100_0340",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 52,
+      "label": "ev05330100_0350",
+      "style": 124,
+      "name": "That's enough, all of you!"
+    },
+    {
+      "$id": 53,
+      "label": "ev05330100_0355",
+      "style": 124,
+      "name": "Everyone, on your knees! Hands behind your heads!"
+    },
+    {
+      "$id": 54,
+      "label": "ev05330100_0360",
+      "style": 124,
+      "name": "Anyone who doesn't comply is heading straight to solitary!"
+    },
+    {
+      "$id": 55,
+      "label": "ev05330100_0370",
+      "style": 124,
+      "name": "We are in the middle of a mission."
+    },
+    {
+      "$id": 56,
+      "label": "ev05330100_0375",
+      "style": 124,
+      "name": "Everyone, sheathe your Blades."
+    },
+    {
+      "$id": 57,
+      "label": "ev05330100_0380",
+      "style": 124,
+      "name": "For now... let us do as he says."
+    },
+    {
+      "$id": 58,
+      "label": "ev05330100_0390",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line ]"
+    }
+  ]
+}

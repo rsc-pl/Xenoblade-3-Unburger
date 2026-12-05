@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<7B55302C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<D3EE6D65>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...This is a tool for killing people."
+      "<DBAF43F0>": "[ML:line len=1]This is a tool for killing people."
     },
     {
       "$id": 6,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<582A0E21>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<8549C919>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Oh..."
+      "<DBAF43F0>": "[ML:undisp ]Oh[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<F6D30628>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hey... don't just..."
+      "<DBAF43F0>": "Hey[ML:line len=1] don't just[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<BAD427B5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Well..."
+      "<DBAF43F0>": "Well[ML:line len=1]"
     },
     {
       "$id": 17,
@@ -126,19 +126,19 @@
       "$id": 19,
       "<8C7DD24D>": "<27FC13B2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Um..."
+      "<DBAF43F0>": "Um[ML:line len=1]"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<923B018B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Earlier..."
+      "<DBAF43F0>": "Earlier[ML:line len=1]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<C4C82954>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]?"
     },
     {
       "$id": 22,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<E3ADCF83>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<EA2A0429>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<F5727B79>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your arm..."
+      "<DBAF43F0>": "Your arm[ML:line len=1]"
     },
     {
       "$id": 31,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<1A8F1107>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... what is it, mo?"
+      "<DBAF43F0>": "But[ML:line len=1] what is it, mo?"
     },
     {
       "$id": 34,
@@ -234,25 +234,25 @@
       "$id": 37,
       "<8C7DD24D>": "<3BD9CB9A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That means it is bad, mo!"
+      "<DBAF43F0>": "So you're saying it's bad, mo!"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<886CBBD7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku made it from whatever materials were\non hand! Do not be so demanding, mo!"
+      "<DBAF43F0>": "I made it from whatever materials were\non hand! Do not be so demanding, mo!"
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<0BE34D02>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 40,
       "<8C7DD24D>": "<C87DDD9B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Um..."
+      "<DBAF43F0>": "Um[ML:line len=1]"
     },
     {
       "$id": 41,
@@ -264,7 +264,7 @@
       "$id": 42,
       "<8C7DD24D>": "<1EB24B5F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Just as I thought."
+      "<DBAF43F0>": "[ML:line len=1]Just as I thought."
     },
     {
       "$id": 43,
@@ -282,7 +282,7 @@
       "$id": 45,
       "<8C7DD24D>": "<C9534B78>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I think I have a part with the right thickness..."
+      "<DBAF43F0>": "I think I have a part with the right thickness[ML:line len=1]"
     }
   ]
 }

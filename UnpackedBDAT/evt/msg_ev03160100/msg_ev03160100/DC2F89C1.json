@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<FB63E357>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "She was the one who taught me how to plan\nstrategies... and how to use [System:Ruby rt=these things ]Mondo[/System:Ruby]."
+      "<DBAF43F0>": "[ML:line len=1]She was the one who taught me how to plan\nstrategies... and how to use [System:Ruby rt=these things ]Mondo[/System:Ruby]."
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<842AE396>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<883A1320>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sorry..."
+      "<DBAF43F0>": "Sorry[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -42,31 +42,31 @@
       "$id": 5,
       "<8C7DD24D>": "<68199FEC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But why did she give that picture... to me?"
+      "<DBAF43F0>": "But why did she give that picture... to me[ML:line len=1 ]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<7CCB91DB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Maybe she wanted to entrust that wish to you."
+      "<DBAF43F0>": "Maybe she wanted to pass on her feelings to you."
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<834A373D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Entrust... her wish?"
+      "<DBAF43F0>": "Pass on... her feelings[ML:line len=1 ]?"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<0375B9EF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... that kind of thing happens."
+      "<DBAF43F0>": "Yeah... that kind of thing happens[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<781EA750>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Noah...?"
+      "<DBAF43F0>": "Noah[ML:line len=1]?"
     }
   ]
 }

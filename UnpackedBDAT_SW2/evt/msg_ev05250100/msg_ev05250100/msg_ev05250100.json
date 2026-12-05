@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05250100_0010",
+      "style": 124,
+      "name": "\"Someone you admire,\" huh[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05250100_0020",
+      "style": 124,
+      "name": "I couldn't have made it this far without Mio-chan."
+    },
+    {
+      "$id": 3,
+      "label": "ev05250100_0030",
+      "style": 124,
+      "name": "And after meeting all of you, I've started\nto understand the true meaning of life."
+    },
+    {
+      "$id": 4,
+      "label": "ev05250100_0040",
+      "style": 124,
+      "name": "A life that returns to nature[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05250100_0050",
+      "style": 124,
+      "name": "I never even thought about it before,\nbut it's amazing, isn't it?"
+    },
+    {
+      "$id": 6,
+      "label": "ev05250100_0060",
+      "style": 124,
+      "name": "What is \"nature\"?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05250100_0070",
+      "style": 124,
+      "name": "Huh?!"
+    },
+    {
+      "$id": 8,
+      "label": "ev05250100_0080",
+      "style": 124,
+      "name": "Swinging your Blade around when you can't even\nwin... aren't you an idiot?"
+    },
+    {
+      "$id": 9,
+      "label": "ev05250100_0090",
+      "style": 124,
+      "name": "It would be far better to be killed\nand enter the circle of life."
+    },
+    {
+      "$id": 10,
+      "label": "ev05250100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05250100_0110",
+      "style": 124,
+      "name": "[ML:line len=1]Just kidding."
+    },
+    {
+      "$id": 12,
+      "label": "ev05250100_0115",
+      "style": 124,
+      "name": "Did I surprise you?"
+    },
+    {
+      "$id": 13,
+      "label": "ev05250100_0120",
+      "style": 124,
+      "name": "Y-Yeah, of course I was surprised!"
+    },
+    {
+      "$id": 14,
+      "label": "ev05250100_0125",
+      "style": 124,
+      "name": "When you suddenly say something like that..."
+    },
+    {
+      "$id": 15,
+      "label": "ev05250100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh..."
+    },
+    {
+      "$id": 16,
+      "label": "ev05250100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]Ahahaha[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05250100_0150",
+      "style": 124,
+      "name": "Hey. Is it fun, trying so hard just to be acknowledged?"
+    },
+    {
+      "$id": 18,
+      "label": "ev05250100_0160",
+      "style": 124,
+      "name": "Huh?!"
+    },
+    {
+      "$id": 19,
+      "label": "ev05250100_0170",
+      "style": 124,
+      "name": "Why would you... say something like that[ML:line len=1 ]"
+    },
+    {
+      "$id": 20,
+      "label": "ev05250100_0180",
+      "style": 124,
+      "name": "You[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev05250100_0185",
+      "style": 124,
+      "name": "Because you're the same as me."
+    },
+    {
+      "$id": 22,
+      "label": "ev05250100_0190",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Oh, are you finished already?\nYou could still be resting..."
+      "<DBAF43F0>": "Oh, are you ready already?\nYou can rest a little longer[ML:line ]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Commander Shidou, there is something\nI would like to discuss with you."
+      "<DBAF43F0>": "Commander Shidou, I'd like\nto speak with you again."
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then, shall we relocate? That\nshould be more convenient for you."
+      "<DBAF43F0>": "Then shall we move somewhere else?\nThat should be more convenient for you as well."
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I just recently found a \"good\nspot\" nearby. Let's go there."
+      "<DBAF43F0>": "I've found a \"nice spot\" nearby.\nLet's go there."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "W-wait, Commander! There's\nno need to go that far..."
+      "<DBAF43F0>": "W-wait, Commander! There's\nno need to go that far[ML:line ]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's a place with a very fine\nview. The quiet and calm\natmosphere is also exceptional."
+      "<DBAF43F0>": "It has a wonderful view, you see. The quiet,\npeaceful atmosphere there is especially lovely."
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...This is bad. This is a\nvery bad turn of events..."
+      "<DBAF43F0>": "...This is bad. I really don't\nlike where this is going..."
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I would like to head there right\naway, but unfortunately, I have\nsome remaining work to do..."
+      "<DBAF43F0>": "I'd like to head there right away, but I'm afraid\nI have some unfinished business to attend to..."
     },
     {
       "$id": 16,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "[ML:line ]They were very excellent\nsoldiers. One could even say\nthey were the pride of Agnus."
+      "<DBAF43F0>": "[ML:line ]They were exceptionally capable soldiers.\nYou might even call them the pride of Agnus."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And now they are traitors... People\nare a mystery, are they not?"
+      "<DBAF43F0>": "And now they're traitors... You never\nreally know people, do you?"
     },
     {
       "$id": 20,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As for their treatment, I would\nask that you leave it all to me."
+      "<DBAF43F0>": "As for what to do with them, I would ask\nthat you leave it entirely to me."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For I cannot overlook an existence\nthat brings harm to this world."
+      "<DBAF43F0>": "After all, I cannot overlook those\nwho would do harm to this world."
     }
   ]
 }

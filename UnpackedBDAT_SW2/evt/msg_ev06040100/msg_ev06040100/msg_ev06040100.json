@@ -1,0 +1,96 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06040100_0010",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 2,
+      "label": "ev06040100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev06040100_0030",
+      "style": 124,
+      "name": "Morning."
+    },
+    {
+      "$id": 4,
+      "label": "ev06040100_0035",
+      "style": 124,
+      "name": "You could have slept a little longer."
+    },
+    {
+      "$id": 5,
+      "label": "ev06040100_0040",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] Morning[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06040100_0050",
+      "style": 124,
+      "name": "Want some?"
+    },
+    {
+      "$id": 7,
+      "label": "ev06040100_0060",
+      "style": 124,
+      "name": "Oh, right[ML:line len=1] You don't like eating right after waking up, do you?"
+    },
+    {
+      "$id": 8,
+      "label": "ev06040100_0070",
+      "style": 124,
+      "name": "No, I'll take some."
+    },
+    {
+      "$id": 9,
+      "label": "ev06040100_0080",
+      "style": 124,
+      "name": "Tomorrow's finally the decisive\nbattle with Moebius, isn't it?"
+    },
+    {
+      "$id": 10,
+      "label": "ev06040100_0090",
+      "style": 124,
+      "name": "Our long journey will finally come to an end[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev06040100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev06040100_0110",
+      "style": 124,
+      "name": "It's okay. We still have three whole days, remember?"
+    },
+    {
+      "$id": 13,
+      "label": "ev06040100_0120",
+      "style": 124,
+      "name": "With that much time, we'll be all right."
+    }
+  ]
+}

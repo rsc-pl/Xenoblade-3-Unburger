@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<193193EF>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "The X-Reader can detect treasure\n(containers and relics), notifying you\nwith sound and light."
+      "<DBAF43F0>": "The X-Device can now detect treasure\n(containers and relics) and indicate\ntheir locations with sound and light."
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<A3CDFE8E>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "The X-Reader can detect key items,\nnotifying you with sound and light."
+      "<DBAF43F0>": "The X-Device can now detect key items\nand indicate their locations with\nsound and light."
     },
     {
       "$id": 5,
@@ -48,19 +48,19 @@
       "$id": 6,
       "<8C7DD24D>": "<6C803EF0>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "The X-Reader can detect and display\nenemies' sense types."
+      "<DBAF43F0>": "The X-Device can detect and display\nenemies' sense types."
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<44BEB2C9>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Weakness Sensor"
+      "<DBAF43F0>": "Weakness Analysis"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<78C50562>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "The X-Reader can detect and display\ndata about enemies' weak points."
+      "<DBAF43F0>": "The X-Device can detect and display\ndata about enemies' weak points."
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<ECA64C13>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "The X-Reader can help keep combat\nflowing smoothly, displaying Art info\nand marking which Arts are effective."
+      "<DBAF43F0>": "The X-Device displays Art information to\nhelp in battle. An \"Effectiveness Sign\"\nappears on effective Arts."
     }
   ]
 }

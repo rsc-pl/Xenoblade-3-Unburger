@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04020100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]Who are you?"
+    },
+    {
+      "$id": 2,
+      "label": "ev04020100_0013",
+      "style": 124,
+      "name": "A guard[ML:line len=1]?"
+    },
+    {
+      "$id": 3,
+      "label": "ev04020100_0016",
+      "style": 124,
+      "name": "No, it would seem not."
+    },
+    {
+      "$id": 4,
+      "label": "ev04020100_0020",
+      "style": 124,
+      "name": "I see[ML:line len=1] Kamunabi the Crimson Flame."
+    },
+    {
+      "$id": 5,
+      "label": "ev04020100_0025",
+      "style": 124,
+      "name": "It seems you live up to your name[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev04020100_0030",
+      "style": 124,
+      "name": "A Consul[ML:line len=1]?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04020100_0040",
+      "style": 124,
+      "name": "No[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev04020100_0043",
+      "style": 124,
+      "name": "You're[ML:line len=1]!?"
+    }
+  ]
+}

@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<0CAA3FD0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's like those 15 years were a lie."
+      "<DBAF43F0>": "It's hard to believe what happened 15 years ago."
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<56B9DECB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Like they happened in the distant past..."
+      "<DBAF43F0>": "It feels like it was so long ago[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<62061553>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The soldiers are still fighting, you know?"
+      "<DBAF43F0>": "The soldiers are fighting, you know?"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<7DEB4683>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I..."
+      "<DBAF43F0>": "As for me[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<E9E6F9DA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I know that the soldiers of both armies are our roots."
+      "<DBAF43F0>": "I know we come from soldiers in both armies."
     },
     {
       "$id": 15,
@@ -120,13 +120,13 @@
       "$id": 18,
       "<8C7DD24D>": "<CA76738C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Coexistence? You can't be serious..."
+      "<DBAF43F0>": "Coexistence? You can't be serious[ML:line len=1]"
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<4A7BDE8D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "As long as neither side interferes with the\nother, fighting will not break out."
+      "<DBAF43F0>": "As long as both sides leave each other alone, there won't be any fighting."
     },
     {
       "$id": 20,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<54B2CB52>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...I can't afford to think about anything else."
+      "<DBAF43F0>": "[ML:line len=1]I can't afford to think about anything else."
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<E7E32F5B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     }
   ]
 }

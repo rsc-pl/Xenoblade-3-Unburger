@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<FED6E80C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why are you all cooking out here?"
+      "<DBAF43F0>": "Why are you going out of your way to cook here?"
     },
     {
       "$id": 3,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<2E040C6F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "My bad..."
+      "<DBAF43F0>": "Sorry about that[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<C071E47E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-That is why we..."
+      "<DBAF43F0>": "Th-That is why we[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -102,13 +102,13 @@
       "$id": 15,
       "<8C7DD24D>": "<41D91DA0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku is getting pumped uuuup, mo!"
+      "<DBAF43F0>": "I'm getting pumped uuuup, mo!"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<7C7898E2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmph. Nopon really are carefree."
+      "<DBAF43F0>": "Hah[ML:line len=1]\nNopon sure have it easy."
     },
     {
       "$id": 17,
@@ -120,19 +120,19 @@
       "$id": 18,
       "<8C7DD24D>": "<B2CBC435>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How can you be so normal about this?"
+      "<DBAF43F0>": "What about you?\nHow can you act like nothing happened?"
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<53E62A1C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It was Joran!"
+      "<DBAF43F0>": "It was Joran, wasn't it?"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<B0370F68>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He was there, looking just like he did back then..."
+      "<DBAF43F0>": "He was there, looking just like he did back then[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<916E21BA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 24,
@@ -216,13 +216,13 @@
       "$id": 34,
       "<8C7DD24D>": "<21BC6158>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I..."
+      "<DBAF43F0>": "I[ML:line len=1]"
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<22C420EB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For me..."
+      "<DBAF43F0>": "For me[ML:line ]"
     },
     {
       "$id": 36,
@@ -234,31 +234,31 @@
       "$id": 37,
       "<8C7DD24D>": "<11C2FBFA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<341D0D0A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There shouldn't have been any life,\nand yet... the motes still rose."
+      "<DBAF43F0>": "There shouldn't have been any life,\nand yet... the motes still rose[ML:line len=1 ]"
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<4AA512D9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If that is the case, then it has to mean..."
+      "<DBAF43F0>": "If that is the case, then it has to mean[ML:line len=1]"
     },
     {
       "$id": 40,
       "<8C7DD24D>": "<2FA45186>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The dead feel nothing."
+      "<DBAF43F0>": "[ML:line len=1]The dead feel nothing."
     },
     {
       "$id": 41,
       "<8C7DD24D>": "<7B42D299>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They say nothing."
+      "<DBAF43F0>": "They say nothing[ML:line len=1]"
     },
     {
       "$id": 42,
@@ -276,13 +276,13 @@
       "$id": 44,
       "<8C7DD24D>": "<BB77A31C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That is why I..."
+      "<DBAF43F0>": "That is why I[ML:line len=1]"
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<282DB89B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Lanz... we're still alive."
+      "<DBAF43F0>": "Lanz... we're still alive[ML:line len=1]"
     },
     {
       "$id": 46,
@@ -306,31 +306,31 @@
       "$id": 49,
       "<8C7DD24D>": "<1B9C0E1D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]"
     },
     {
       "$id": 50,
       "<8C7DD24D>": "<13FE65D2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Heh... close, but not quite."
+      "<DBAF43F0>": "Heh... close, but not quite[ML:line len=1]"
     },
     {
       "$id": 51,
       "<8C7DD24D>": "<A95C01A1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Tch... Read the room, will you?"
+      "<DBAF43F0>": "Tch[ML:line len=1 ] Learn to give people\nsome space, will you?"
     },
     {
       "$id": 52,
       "<8C7DD24D>": "<B9B611D3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No way. I was there too, you know."
+      "<DBAF43F0>": "No way[ML:line len=1] I was there too, you know."
     },
     {
       "$id": 53,
       "<8C7DD24D>": "<974F8857>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!?"
     },
     {
       "$id": 54,
@@ -342,7 +342,7 @@
       "$id": 55,
       "<8C7DD24D>": "<49CBD040>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That guy... always showing us his back, isn't he?"
+      "<DBAF43F0>": "[ML:line len=1]We're always looking at his back, aren't we?"
     },
     {
       "$id": 56,
@@ -360,13 +360,13 @@
       "$id": 58,
       "<8C7DD24D>": "<59B1B7C7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Being left behind... is rough."
+      "<DBAF43F0>": "Being left behind[ML:line len=1] is rough."
     },
     {
       "$id": 59,
       "<8C7DD24D>": "<6140A06D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah, I know. But..."
+      "<DBAF43F0>": "Yeah, I know. But[ML:line len=1]"
     },
     {
       "$id": 60,
@@ -378,7 +378,7 @@
       "$id": 61,
       "<8C7DD24D>": "<63ADD93C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Right..."
+      "<DBAF43F0>": "Right[ML:line len=1]"
     },
     {
       "$id": 62,

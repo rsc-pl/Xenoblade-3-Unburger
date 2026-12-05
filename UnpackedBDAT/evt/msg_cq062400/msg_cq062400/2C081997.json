@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Since my sister isn't here, I have to do my best."
+      "<DBAF43F0>": "I have to work hard to make up\nfor my older sister not being here."
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-Yes..."
+      "<DBAF43F0>": "Y-Yes[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Huh..."
+      "<DBAF43F0>": "Huh[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because..."
+      "<DBAF43F0>": "Because[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Father loves Shania the most when she's\ndoing what she loves with all her heart."
+      "<DBAF43F0>": "I love seeing you giving your all\nto something you love, Shania."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Father..."
+      "<DBAF43F0>": "Dad[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Come on..."
+      "<DBAF43F0>": "Come on[ML:line len=1]"
     }
   ]
 }

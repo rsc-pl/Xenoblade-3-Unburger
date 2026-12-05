@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "About what to do next... We can't just\nleave Kamunabi and the others like this."
+      "<DBAF43F0>": "About what to do next[ML:line len=1 ] We can't just\nleave Kamunabi and the others like this."
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even when they regain consciousness, they\ncan't return to their old colonies."
+      "<DBAF43F0>": "Even when they regain consciousness[ML:line len=1 ] they\ncan't return to their old colonies."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Should we try consulting Travis?"
+      "<DBAF43F0>": "Why don't we talk to Travis\nabout it?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If they're in the City, they\nwon't have to worry about running\ninto any former comrades..."
+      "<DBAF43F0>": "If they're in the City, they\nwon't have to worry about running\ninto any former allies[ML:line len=1 ]..."
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Yeah? What is it, kids?"
+      "<DBAF43F0>": "[ML:line len=1 ]...Yeah? What is it, kids?"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Actually, there's something\nwe'd like to discuss..."
+      "<DBAF43F0>": "Actually, there's something\nwe'd like to discuss[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...So another piece of insane technology\njust had to show up, huh...?"
+      "<DBAF43F0>": "[ML:line len=1 ]...So another piece of insane technology\njust had to show up, huh...?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We destroyed their Fire Clock\nof Life, so I don't think their\ncolony is a concern..."
+      "<DBAF43F0>": "We destroyed their Fire Clock of Life,\nso I don't think we need to worry\nabout their colony[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There's a squad on a\nscavenger mission nearby."
+      "<DBAF43F0>": "There's a squad on a\ncapture mission nearby."
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're planning to head\nfor the Cloudkeep now."
+      "<DBAF43F0>": "We're planning to head\nfor the Sky Fortress now."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Roger that..."
+      "<DBAF43F0>": "Roger that[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Ah, I'm sorry. That was\na strange thing to say."
+      "<DBAF43F0>": "[ML:line len=1 ]...Ah, I'm sorry. That was\na strange thing to say."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We've come this far. We have\nto hurry to the Cloudkeep."
+      "<DBAF43F0>": "We've come this far. We have\nto hurry to the Sky Fortress."
     }
   ]
 }

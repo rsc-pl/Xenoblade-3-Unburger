@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The sound of the waves... it's pleasant."
+      "<DBAF43F0>": "The sound of the waves[ML:line ] is soothing."
     },
     {
       "$id": 2,
@@ -78,7 +78,7 @@
       "<2B51649C>": 12599425,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's right... Spending time just looking at the\nsea was something I never could have imagined."
+      "<DBAF43F0>": "Yeah... I'd never have imagined spending\ntime just looking out at the sea."
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 14696577,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Sometimes... maybe time like this is a good thing."
+      "<DBAF43F0>": "Maybe it's nice to spend some\ntime like this once in a while."
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 17409,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A communication...?"
+      "<DBAF43F0>": "A transmission[ML:line ]?"
     },
     {
       "$id": 11,
@@ -178,7 +178,7 @@
       "<2B51649C>": 268451969,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Of course, when you have time is fine. I\nwouldn't want to interfere with your journey."
+      "<DBAF43F0>": "Of course, come when you have time.\nI wouldn't want to interrupt your journey."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes... I understand. I'll be sure to head over."
+      "<DBAF43F0>": "Yes[ML:line ] I understand.\nI'll be sure to head over."
     },
     {
       "$id": 17,
@@ -228,7 +228,7 @@
       "<2B51649C>": 14696577,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see... When we get a chance, let's go to Lambda."
+      "<DBAF43F0>": "I see[ML:line ] When we get a chance,\nlet's go to Lambda too."
     }
   ]
 }

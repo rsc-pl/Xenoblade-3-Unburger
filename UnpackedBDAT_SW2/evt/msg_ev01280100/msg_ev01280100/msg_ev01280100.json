@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01280100_0010",
+      "style": 124,
+      "name": "Whew, Riku is tired, mo."
+    },
+    {
+      "$id": 2,
+      "label": "ev01280100_0015",
+      "style": 124,
+      "name": "I want to take a bath soon, mo."
+    },
+    {
+      "$id": 3,
+      "label": "ev01280100_0020",
+      "style": 124,
+      "name": "Must be nice being a Nopon."
+    },
+    {
+      "$id": 4,
+      "label": "ev01280100_0030",
+      "style": 124,
+      "name": "We're almost at the Colony. Just a little further[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev01280100_0035",
+      "style": 124,
+      "name": "Oh?"
+    },
+    {
+      "$id": 6,
+      "label": "ev01280100_0040",
+      "style": 124,
+      "name": "Look, our comrades!"
+    },
+    {
+      "$id": 7,
+      "label": "ev01280100_0050",
+      "style": 124,
+      "name": "Hey! It's me!"
+    },
+    {
+      "$id": 8,
+      "label": "ev01280100_0055",
+      "style": 124,
+      "name": "It's Lanz from Special Op[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev01280100_0060",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 10,
+      "label": "ev01280100_0070",
+      "style": 124,
+      "name": "H-Hey, stop!"
+    },
+    {
+      "$id": 11,
+      "label": "ev01280100_0075",
+      "style": 124,
+      "name": "We're allies! From Colony 9[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev01280100_0080",
+      "style": 124,
+      "name": "They can't hear you, Lanz!"
+    },
+    {
+      "$id": 13,
+      "label": "ev01280100_0090",
+      "style": 124,
+      "name": "Those guys[ML:line len=1] don't they recognize us?"
+    },
+    {
+      "$id": 14,
+      "label": "ev01280100_0100",
+      "style": 124,
+      "name": "What should we do, Noah?"
+    },
+    {
+      "$id": 15,
+      "label": "ev01280100_0110",
+      "style": 124,
+      "name": "Noah!"
+    },
+    {
+      "$id": 16,
+      "label": "ev01280100_0120",
+      "style": 124,
+      "name": "For now... we have no choice but to fight back."
+    },
+    {
+      "$id": 17,
+      "label": "ev01280100_0130",
+      "style": 124,
+      "name": "Fight back? Are you serious?"
+    },
+    {
+      "$id": 18,
+      "label": "ev01280100_0140",
+      "style": 124,
+      "name": "Without killing them, of course."
+    },
+    {
+      "$id": 19,
+      "label": "ev01280100_0150",
+      "style": 124,
+      "name": "You're asking for the impossible."
+    },
+    {
+      "$id": 20,
+      "label": "ev01280100_0160",
+      "style": 124,
+      "name": "That is asking a lot, mo."
+    },
+    {
+      "$id": 21,
+      "label": "ev01280100_0170",
+      "style": 124,
+      "name": "Complain later. Here they come!"
+    }
+  ]
+}

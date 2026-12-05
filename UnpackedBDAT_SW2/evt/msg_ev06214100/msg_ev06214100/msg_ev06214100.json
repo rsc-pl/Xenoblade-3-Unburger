@@ -1,0 +1,192 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06214100_0010",
+      "style": 124,
+      "name": "No[ML:line len=1 ] the City[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06214100_0020",
+      "style": 124,
+      "name": "Damn it[ML:line len=1] It's my fault."
+    },
+    {
+      "$id": 3,
+      "label": "ev06214100_0030",
+      "style": 124,
+      "name": "I let my guard down, thinking they had no options left[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06214100_0040",
+      "style": 124,
+      "name": "It's alright[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06214100_0050",
+      "style": 124,
+      "name": "Mio?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06214100_0060",
+      "style": 124,
+      "name": "They're the City's Levnises, mo!"
+    },
+    {
+      "$id": 7,
+      "label": "ev06214100_0070",
+      "style": 124,
+      "name": "Who's that[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev06214100_0080",
+      "style": 124,
+      "name": "HEY!"
+    },
+    {
+      "$id": 9,
+      "label": "ev06214100_0085",
+      "style": 124,
+      "name": "You bastards!"
+    },
+    {
+      "$id": 10,
+      "label": "ev06214100_0090",
+      "style": 124,
+      "name": "That voice... Ghondor?!"
+    },
+    {
+      "$id": 11,
+      "label": "ev06214100_0100",
+      "style": 124,
+      "name": "We're baaack!"
+    },
+    {
+      "$id": 12,
+      "label": "ev06214100_0110",
+      "style": 124,
+      "name": "Ghondor, you're safe!"
+    },
+    {
+      "$id": 13,
+      "label": "ev06214100_0120",
+      "style": 124,
+      "name": "That's my line[ML:line len=1 ] Wait..."
+    },
+    {
+      "$id": 14,
+      "label": "ev06214100_0121",
+      "style": 124,
+      "name": "looks like it worked out for you."
+    },
+    {
+      "$id": 15,
+      "label": "ev06214100_0130",
+      "style": 124,
+      "name": "Could it be[ML:line len=1]?"
+    },
+    {
+      "$id": 16,
+      "label": "ev06214100_0140",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 17,
+      "label": "ev06214100_0145",
+      "style": 124,
+      "name": "If she hadn't told us,\nwe'd have been in serious trouble."
+    },
+    {
+      "$id": 18,
+      "label": "ev06214100_0150",
+      "style": 124,
+      "name": "I see[ML:line len=1 ] so Mio[ML:line len=1 ]"
+    },
+    {
+      "$id": 19,
+      "label": "ev06214100_0160",
+      "style": 124,
+      "name": "What about Monica-san and the others?"
+    },
+    {
+      "$id": 20,
+      "label": "ev06214100_0170",
+      "style": 124,
+      "name": "No need to worry about them, either."
+    },
+    {
+      "$id": 21,
+      "label": "ev06214100_0175",
+      "style": 124,
+      "name": "The City's current position is here."
+    },
+    {
+      "$id": 22,
+      "label": "ev06214100_0180",
+      "style": 124,
+      "name": "Beneath the surface?! How did you get all the way there?"
+    },
+    {
+      "$id": 23,
+      "label": "ev06214100_0190",
+      "style": 124,
+      "name": "The City itself is one massive Iron Giant God."
+    },
+    {
+      "$id": 24,
+      "label": "ev06214100_0200",
+      "style": 124,
+      "name": "It can move anywhere in the world if we want it to."
+    },
+    {
+      "$id": 25,
+      "label": "ev06214100_0210",
+      "style": 124,
+      "name": "I had no idea[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev06214100_0220",
+      "style": 124,
+      "name": "I thought it was just a huge Colony."
+    },
+    {
+      "$id": 27,
+      "label": "ev06214100_0230",
+      "style": 124,
+      "name": "The only ones who know that fact..."
+    },
+    {
+      "$id": 28,
+      "label": "ev06214100_0235",
+      "style": 124,
+      "name": "are me, that bitch, and a handful of others."
+    },
+    {
+      "$id": 29,
+      "label": "ev06214100_0240",
+      "style": 124,
+      "name": "'Cause you never know when a traitor might show up."
+    }
+  ]
+}

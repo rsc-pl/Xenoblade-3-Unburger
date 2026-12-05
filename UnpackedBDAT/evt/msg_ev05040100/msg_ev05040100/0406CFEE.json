@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<FD4C9429>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A sound..."
+      "<DBAF43F0>": "A sound[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<9F98FB7F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-What is that sound!?"
+      "<DBAF43F0>": "Wh-What is that sound[ML:line len=1 ]!?"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<2A2A0962>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-These people..."
+      "<DBAF43F0>": "Th-These people[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<A1935DA2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Those Levnises..."
+      "<DBAF43F0>": "Those Levnises[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<AFD58917>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They're the ones that attacked the Castle."
+      "<DBAF43F0>": "That's the one that attacked the Castle."
     },
     {
       "$id": 11,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<4B8E7AD3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...So that means?"
+      "<DBAF43F0>": "[ML:line len=1]So that means?"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<5C160572>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 14,
@@ -150,13 +150,13 @@
       "$id": 23,
       "<8C7DD24D>": "<3A6D7629>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm his daughter."
+      "<DBAF43F0>": "I'm Guernica's daughter."
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<F3E904A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Daughter?"
+      "<DBAF43F0>": "[ML:line len=1 ]Daughter?"
     },
     {
       "$id": 25,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<7528CD9D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-?!"
+      "<DBAF43F0>": "Wh-[ML:line len=1]?!"
     },
     {
       "$id": 30,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<41A3C7CA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 33,

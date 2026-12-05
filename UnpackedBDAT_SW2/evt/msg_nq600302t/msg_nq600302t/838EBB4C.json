@@ -1,0 +1,124 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<49493F3E>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, there it is!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<F46943BC>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now then, the next message is..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<4CC096CD>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"One ascension, four flights.\nThe guiding ray of light leads\nto the land of beginnings.\""
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<89043E47>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems to be another\nclue about a location."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<F4686BE8>",
+      "<ACF3531A>": "c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A ray of light... like\na beam of light...?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<833BD62D>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Could it be we're just...\nbeing given the runaround?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<EE487D62>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't say that. In these situations,\nthe one who has the most fun wins."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<22A5F825>",
+      "<ACF3531A>": "b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, it's hard to imagine that someone\nwould go to such elaborate lengths for\nthis to end up being meaningless."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<BE733B9A>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Exactly! Just like A said. So, let's\nstick with it a little longer."
+    }
+  ]
+}

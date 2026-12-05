@@ -1,0 +1,816 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04390100_0010",
+      "style": 124,
+      "name": "The Annihilator has started moving, mo!"
+    },
+    {
+      "$id": 2,
+      "label": "ev04390100_0020",
+      "style": 124,
+      "name": "This is bad, Noah, mo!"
+    },
+    {
+      "$id": 3,
+      "label": "ev04390100_0030",
+      "style": 124,
+      "name": "I know!"
+    },
+    {
+      "$id": 4,
+      "label": "ev04390100_0040",
+      "style": 124,
+      "name": "Come on, then!"
+    },
+    {
+      "$id": 5,
+      "label": "ev04390100_0042",
+      "style": 124,
+      "name": "Hah!"
+    },
+    {
+      "$id": 6,
+      "label": "ev04390100_0045",
+      "style": 124,
+      "name": "[ML:undisp ]Guah!"
+    },
+    {
+      "$id": 7,
+      "label": "ev04390100_0050",
+      "style": 124,
+      "name": "If we don't destroy it fast[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev04390100_0051",
+      "style": 124,
+      "name": "...the Colony..."
+    },
+    {
+      "$id": 9,
+      "label": "ev04390100_0053",
+      "style": 124,
+      "name": "...is gonna be turned to cinders!"
+    },
+    {
+      "$id": 10,
+      "label": "ev04390100_0052",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh!"
+    },
+    {
+      "$id": 11,
+      "label": "ev04390100_0054",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 12,
+      "label": "ev04390100_0056",
+      "style": 124,
+      "name": "[ML:undisp ]Hraah!"
+    },
+    {
+      "$id": 13,
+      "label": "ev04390100_0058",
+      "style": 124,
+      "name": "[ML:undisp ]Kyaaah!"
+    },
+    {
+      "$id": 14,
+      "label": "ev04390100_0062",
+      "style": 124,
+      "name": "Eunie! What's wrong, Eunie!?"
+    },
+    {
+      "$id": 15,
+      "label": "ev04390100_0064",
+      "style": 124,
+      "name": "[ML:undisp ]Uh[ML:line len=1]!"
+    },
+    {
+      "$id": 16,
+      "label": "ev04390100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Waah!"
+    },
+    {
+      "$id": 17,
+      "label": "ev04390100_0100",
+      "style": 124,
+      "name": "Eunie, behind you!"
+    },
+    {
+      "$id": 18,
+      "label": "ev04390100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Eh!?"
+    },
+    {
+      "$id": 19,
+      "label": "ev04390100_0110",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 20,
+      "label": "ev04390100_0120",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph!"
+    },
+    {
+      "$id": 21,
+      "label": "ev04390100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaah!"
+    },
+    {
+      "$id": 22,
+      "label": "ev04390100_0150",
+      "style": 124,
+      "name": "What's the matter, Eunie!? You're too slow!"
+    },
+    {
+      "$id": 23,
+      "label": "ev04390100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]hah[ML:line len=1] hah[ML:line len=1] hah[ML:line len=1] hah[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev04390100_0170",
+      "style": 124,
+      "name": "[ML:line len=1]Hey, you."
+    },
+    {
+      "$id": 25,
+      "label": "ev04390100_0175",
+      "style": 124,
+      "name": "We've \"met before,\" haven't we?"
+    },
+    {
+      "$id": 26,
+      "label": "ev04390100_0180",
+      "style": 124,
+      "name": "Wh-What?"
+    },
+    {
+      "$id": 27,
+      "label": "ev04390100_0190",
+      "style": 124,
+      "name": "Heh-heh... Those eyes."
+    },
+    {
+      "$id": 28,
+      "label": "ev04390100_0200",
+      "style": 124,
+      "name": "You're scared, aren't you? Of me?"
+    },
+    {
+      "$id": 29,
+      "label": "ev04390100_0205",
+      "style": 124,
+      "name": "I can tell, y'know?"
+    },
+    {
+      "$id": 30,
+      "label": "ev04390100_0210",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh kuh..."
+    },
+    {
+      "$id": 31,
+      "label": "ev04390100_0215",
+      "style": 124,
+      "name": "I'll kill you as many times as it takes."
+    },
+    {
+      "$id": 32,
+      "label": "ev04390100_0220",
+      "style": 124,
+      "name": "[ML:undisp ]Hih[ML:line len=1]!"
+    },
+    {
+      "$id": 33,
+      "label": "ev04390100_0230",
+      "style": 124,
+      "name": "Switch with me! I'll handle this!"
+    },
+    {
+      "$id": 34,
+      "label": "ev04390100_0240",
+      "style": 124,
+      "name": "Go, Mondo!"
+    },
+    {
+      "$id": 35,
+      "label": "ev04390100_0250",
+      "style": 124,
+      "name": "[ML:undisp ]Heh!"
+    },
+    {
+      "$id": 36,
+      "label": "ev04390100_0260",
+      "style": 124,
+      "name": "You won't hit me!"
+    },
+    {
+      "$id": 37,
+      "label": "ev04390100_0270",
+      "style": 124,
+      "name": "Are you sure about that[ML:line len=1]?"
+    },
+    {
+      "$id": 38,
+      "label": "ev04390100_0280",
+      "style": 124,
+      "name": "What?"
+    },
+    {
+      "$id": 39,
+      "label": "ev04390100_0290",
+      "style": 124,
+      "name": "Bind."
+    },
+    {
+      "$id": 40,
+      "label": "ev04390100_0310",
+      "style": 124,
+      "name": "Scatter."
+    },
+    {
+      "$id": 41,
+      "label": "ev04390100_0320",
+      "style": 124,
+      "name": "Did we get him!?"
+    },
+    {
+      "$id": 42,
+      "label": "ev04390100_0330",
+      "style": 124,
+      "name": "No[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev04390100_0335",
+      "style": 124,
+      "name": "[ML:undisp ]Wha-!?"
+    },
+    {
+      "$id": 44,
+      "label": "ev04390100_0340",
+      "style": 124,
+      "name": "[ML:undisp ]Gwah!"
+    },
+    {
+      "$id": 45,
+      "label": "ev04390100_0350",
+      "style": 124,
+      "name": "Joran, huh[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev04390100_0360",
+      "style": 124,
+      "name": "Too bad for you."
+    },
+    {
+      "$id": 47,
+      "label": "ev04390100_0365",
+      "style": 124,
+      "name": "You'll have to do something about me first."
+    },
+    {
+      "$id": 48,
+      "label": "ev04390100_0370",
+      "style": 124,
+      "name": "You don't stand a chance, you know?"
+    },
+    {
+      "$id": 49,
+      "label": "ev04390100_0375",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh..."
+    },
+    {
+      "$id": 50,
+      "label": "ev04390100_0380",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]"
+    },
+    {
+      "$id": 51,
+      "label": "ev04390100_0390",
+      "style": 124,
+      "name": "[ML:line len=1]Then we'll just go for the other one!"
+    },
+    {
+      "$id": 52,
+      "label": "ev04390100_0400",
+      "style": 124,
+      "name": "Mio-chan! Keep that one pinned!"
+    },
+    {
+      "$id": 53,
+      "label": "ev04390100_0410",
+      "style": 124,
+      "name": "Got it!"
+    },
+    {
+      "$id": 54,
+      "label": "ev04390100_0420",
+      "style": 124,
+      "name": "[ML:undisp ]Aah!"
+    },
+    {
+      "$id": 55,
+      "label": "ev04390100_0430",
+      "style": 124,
+      "name": "This protrusion isn't just for decoration."
+    },
+    {
+      "$id": 56,
+      "label": "ev04390100_0435",
+      "style": 124,
+      "name": "It can detect even the slightest air current."
+    },
+    {
+      "$id": 57,
+      "label": "ev04390100_0437",
+      "style": 124,
+      "name": "A sensor, so to speak."
+    },
+    {
+      "$id": 58,
+      "label": "ev04390100_0440",
+      "style": 124,
+      "name": "Even without seeing you with my own eyes..."
+    },
+    {
+      "$id": 59,
+      "label": "ev04390100_0442",
+      "style": 124,
+      "name": "...I can read your movements like they're in the palm of my hand!"
+    },
+    {
+      "$id": 60,
+      "label": "ev04390100_0445",
+      "style": 124,
+      "name": "[ML:undisp ]U-[ML:line len=1]Uuuuh..."
+    },
+    {
+      "$id": 61,
+      "label": "ev04390100_0450",
+      "style": 124,
+      "name": "The Annihilator?!"
+    },
+    {
+      "$id": 62,
+      "label": "ev04390100_0453",
+      "style": 124,
+      "name": "[ML:undisp ]Guuuh..."
+    },
+    {
+      "$id": 63,
+      "label": "ev04390100_0456",
+      "style": 124,
+      "name": "[ML:undisp ]hah... hah... hah[ML:line len=1]"
+    },
+    {
+      "$id": 64,
+      "label": "ev04390100_0459",
+      "style": 124,
+      "name": "[ML:undisp ]Gah!"
+    },
+    {
+      "$id": 65,
+      "label": "ev04390100_0460",
+      "style": 124,
+      "name": "Eunie, what are you doing? Move!"
+    },
+    {
+      "$id": 66,
+      "label": "ev04390100_0470",
+      "style": 124,
+      "name": "If you can't move, I'll take over[ML:line len=1 ]"
+    },
+    {
+      "$id": 67,
+      "label": "ev04390100_0480",
+      "style": 124,
+      "name": "Taion[ML:line len=1]"
+    },
+    {
+      "$id": 68,
+      "label": "ev04390100_0490",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 69,
+      "label": "ev04390100_0495",
+      "style": 124,
+      "name": "[ML:undisp ]Guaaah!"
+    },
+    {
+      "$id": 70,
+      "label": "ev04390100_0500",
+      "style": 124,
+      "name": "[ML:undisp ]hah[ML:line len=1] hah[ML:line len=1] hah[ML:line len=1]"
+    },
+    {
+      "$id": 71,
+      "label": "ev04390100_0505",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 72,
+      "label": "ev04390100_0510",
+      "style": 124,
+      "name": "[ML:undisp ]Uh![ML:line len=1]"
+    },
+    {
+      "$id": 73,
+      "label": "ev04390100_0520",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaaaah!"
+    },
+    {
+      "$id": 74,
+      "label": "ev04390100_0525",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 75,
+      "label": "ev04390100_0533",
+      "style": 124,
+      "name": "[ML:undisp ]Uh!?"
+    },
+    {
+      "$id": 76,
+      "label": "ev04390100_0536",
+      "style": 124,
+      "name": "[ML:undisp ]Uh... uuuuh!"
+    },
+    {
+      "$id": 77,
+      "label": "ev04390100_0540",
+      "style": 124,
+      "name": "Getting desperate?"
+    },
+    {
+      "$id": 78,
+      "label": "ev04390100_0530",
+      "style": 124,
+      "name": "Eunie!?"
+    },
+    {
+      "$id": 79,
+      "label": "ev04390100_0550",
+      "style": 124,
+      "name": "[ML:undisp ]Kukuku..."
+    },
+    {
+      "$id": 80,
+      "label": "ev04390100_0555",
+      "style": 124,
+      "name": "Or have you realized you're about to die?"
+    },
+    {
+      "$id": 81,
+      "label": "ev04390100_0560",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaaaaaaaah!!"
+    },
+    {
+      "$id": 82,
+      "label": "ev04390100_0565",
+      "style": 124,
+      "name": "[ML:undisp ]Tch!"
+    },
+    {
+      "$id": 83,
+      "label": "ev04390100_0570",
+      "style": 124,
+      "name": "I told you, didn't I?"
+    },
+    {
+      "$id": 84,
+      "label": "ev04390100_0575",
+      "style": 124,
+      "name": "I can read the air currents."
+    },
+    {
+      "$id": 85,
+      "label": "ev04390100_0580",
+      "style": 124,
+      "name": "[ML:undisp ]Hah[ML:line len=1 ]"
+    },
+    {
+      "$id": 86,
+      "label": "ev04390100_0590",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 87,
+      "label": "ev04390100_0600",
+      "style": 124,
+      "name": "You can only read the area right around you, can't you?"
+    },
+    {
+      "$id": 88,
+      "label": "ev04390100_0610",
+      "style": 124,
+      "name": "What did you say?"
+    },
+    {
+      "$id": 89,
+      "label": "ev04390100_0620",
+      "style": 124,
+      "name": "Looks like if I put a little distance between us...\nyou can't tell, can you?"
+    },
+    {
+      "$id": 90,
+      "label": "ev04390100_0630",
+      "style": 124,
+      "name": "An illusion!?"
+    },
+    {
+      "$id": 91,
+      "label": "ev04390100_0640",
+      "style": 124,
+      "name": "Exactly."
+    },
+    {
+      "$id": 92,
+      "label": "ev04390100_0650",
+      "style": 124,
+      "name": "Scatter."
+    },
+    {
+      "$id": 93,
+      "label": "ev04390100_0660",
+      "style": 124,
+      "name": "You...!"
+    },
+    {
+      "$id": 94,
+      "label": "ev04390100_0663",
+      "style": 124,
+      "name": "You were planning that from the start!?"
+    },
+    {
+      "$id": 95,
+      "label": "ev04390100_0666",
+      "style": 124,
+      "name": "[ML:undisp ]Guuu..."
+    },
+    {
+      "$id": 96,
+      "label": "ev04390100_0670",
+      "style": 124,
+      "name": "You underestimated me, didn't you?"
+    },
+    {
+      "$id": 97,
+      "label": "ev04390100_0680",
+      "style": 124,
+      "name": "You were so convinced I was scared that you\nmissed the change in the situation."
+    },
+    {
+      "$id": 98,
+      "label": "ev04390100_0690",
+      "style": 124,
+      "name": "Yeah, I was scared. But[ML:line len=1]"
+    },
+    {
+      "$id": 99,
+      "label": "ev04390100_0695",
+      "style": 124,
+      "name": "...I'm not going to give up."
+    },
+    {
+      "$id": 100,
+      "label": "ev04390100_0700",
+      "style": 124,
+      "name": "[ML:undisp ]Guhk!"
+    },
+    {
+      "$id": 101,
+      "label": "ev04390100_0705",
+      "style": 124,
+      "name": "[ML:undisp ]Gaaaaah!"
+    },
+    {
+      "$id": 102,
+      "label": "ev04390100_0710",
+      "style": 124,
+      "name": "Like hell I'll let you run!"
+    },
+    {
+      "$id": 103,
+      "label": "ev04390100_0715",
+      "style": 124,
+      "name": "[ML:undisp ]Gobooh!"
+    },
+    {
+      "$id": 104,
+      "label": "ev04390100_0720",
+      "style": 124,
+      "name": "Eunie!"
+    },
+    {
+      "$id": 105,
+      "label": "ev04390100_0730",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 106,
+      "label": "ev04390100_0740",
+      "style": 124,
+      "name": "[ML:undisp ]Gaah!"
+    },
+    {
+      "$id": 107,
+      "label": "ev04390100_0750",
+      "style": 124,
+      "name": "J-J! Separate!"
+    },
+    {
+      "$id": 108,
+      "label": "ev04390100_0760",
+      "style": 124,
+      "name": "G-Got i[ML:line len=1]"
+    },
+    {
+      "$id": 109,
+      "label": "ev04390100_0770",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 110,
+      "label": "ev04390100_0771",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 111,
+      "label": "ev04390100_0772",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 112,
+      "label": "ev04390100_0773",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 113,
+      "label": "ev04390100_0774",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 114,
+      "label": "ev04390100_0775",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 115,
+      "label": "ev04390100_0780",
+      "style": 124,
+      "name": "Did we get him[ML:line len=1]"
+    },
+    {
+      "$id": 116,
+      "label": "ev04390100_0790",
+      "style": 124,
+      "name": "No[ML:line len=1] the piece of Mondo I shot into him[ML:line len=1]"
+    },
+    {
+      "$id": 117,
+      "label": "ev04390100_0800",
+      "style": 124,
+      "name": "There's no sign it's vanished."
+    },
+    {
+      "$id": 118,
+      "label": "ev04390100_0805",
+      "style": 124,
+      "name": "He probably escaped."
+    },
+    {
+      "$id": 119,
+      "label": "ev04390100_0810",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 120,
+      "label": "ev04390100_0820",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 121,
+      "label": "ev04390100_0830",
+      "style": 124,
+      "name": "Eunie, have you met him before?"
+    },
+    {
+      "$id": 122,
+      "label": "ev04390100_0840",
+      "style": 124,
+      "name": "Before we became Ouroboros, I mean."
+    },
+    {
+      "$id": 123,
+      "label": "ev04390100_0850",
+      "style": 124,
+      "name": "I don't know[ML:line len=1]"
+    },
+    {
+      "$id": 124,
+      "label": "ev04390100_0860",
+      "style": 124,
+      "name": "I don't know... but my body remembers."
+    },
+    {
+      "$id": 125,
+      "label": "ev04390100_0865",
+      "style": 124,
+      "name": "Him... those claws[ML:line len=1]"
+    },
+    {
+      "$id": 126,
+      "label": "ev04390100_0870",
+      "style": 124,
+      "name": "Why do Moebius even exist[ML:line len=1 ]"
+    },
+    {
+      "$id": 127,
+      "label": "ev04390100_0875",
+      "style": 124,
+      "name": "It might be related to that."
+    },
+    {
+      "$id": 128,
+      "label": "ev04390100_0880",
+      "style": 124,
+      "name": "[ML:line len=1]Then I want to know."
+    },
+    {
+      "$id": 129,
+      "label": "ev04390100_0890",
+      "style": 124,
+      "name": "I want to know and break free[ML:line len=1]"
+    },
+    {
+      "$id": 130,
+      "label": "ev04390100_0895",
+      "style": 124,
+      "name": "...from this feeling that clings to me[ML:line len=1 ]"
+    },
+    {
+      "$id": 131,
+      "label": "ev04390100_0900",
+      "style": 124,
+      "name": "Eunie[ML:line len=1]"
+    },
+    {
+      "$id": 132,
+      "label": "ev04390100_0910",
+      "style": 124,
+      "name": "We can think about it later. Right\nnow, escaping from here comes first."
+    },
+    {
+      "$id": 133,
+      "label": "ev04390100_0920",
+      "style": 124,
+      "name": "You're right. We may have destroyed the Annihilator,\nbut that doesn't mean the Castle has been liberated."
+    }
+  ]
+}

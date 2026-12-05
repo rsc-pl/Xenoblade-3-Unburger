@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07125100_0010",
+      "style": 124,
+      "name": "We are about to enter the Central Great Sea, mo."
+    },
+    {
+      "$id": 2,
+      "label": "ev07125100_0020",
+      "style": 124,
+      "name": "Noah, activate the deception device, mo."
+    },
+    {
+      "$id": 3,
+      "label": "ev07125100_0030",
+      "style": 124,
+      "name": "Roger."
+    },
+    {
+      "$id": 4,
+      "label": "ev07125100_0040",
+      "style": 124,
+      "name": "Deception device working\nnormally. No problems here."
+    },
+    {
+      "$id": 5,
+      "label": "ev07125100_0050",
+      "style": 124,
+      "name": "Are we really going to be okay? They won't open fire\nthe second we get close, will they?"
+    },
+    {
+      "$id": 6,
+      "label": "ev07125100_0060",
+      "style": 124,
+      "name": "I just hope my being here isn't holding everyone back[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "label": "ev07125100_0070",
+      "style": 124,
+      "name": "If that happens, we'll deal with it then, mo."
+    },
+    {
+      "$id": 8,
+      "label": "ev07125100_0080",
+      "style": 124,
+      "name": "Well, we are small, so I doubt\nstray shots will hit us, mo."
+    },
+    {
+      "$id": 9,
+      "label": "ev07125100_0090",
+      "style": 124,
+      "name": "Riku, you're making things up again[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "label": "ev07125100_0100",
+      "style": 124,
+      "name": "If the worst should happen,\nwe'll draw their attention this way."
+    },
+    {
+      "$id": 11,
+      "label": "ev07125100_0110",
+      "style": 124,
+      "name": "Well, rest easy, as if you were\naboard a big ship."
+    },
+    {
+      "$id": 12,
+      "label": "ev07125100_0120",
+      "style": 124,
+      "name": "But... this ship's pretty small[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev07125100_0130",
+      "style": 124,
+      "name": "We've come this far."
+    },
+    {
+      "$id": 14,
+      "label": "ev07125100_0135",
+      "style": 124,
+      "name": "Whatever happens, happens. Isn't that enough?"
+    },
+    {
+      "$id": 15,
+      "label": "ev07125100_0140",
+      "style": 124,
+      "name": "Honestly, you[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07125100_0150",
+      "style": 124,
+      "name": "Then here we go, mo!"
+    },
+    {
+      "$id": 17,
+      "label": "ev07125100_0155",
+      "style": 124,
+      "name": "Engine at full power!"
+    },
+    {
+      "$id": 18,
+      "label": "ev07125100_0160",
+      "style": 124,
+      "name": "We'll drop ju~st a little, so\nhold on tight, mo!"
+    },
+    {
+      "$id": 19,
+      "label": "ev07125100_0170",
+      "style": 124,
+      "name": "D-Drop?!"
+    },
+    {
+      "$id": 20,
+      "label": "ev07125100_0180",
+      "style": 124,
+      "name": "Mo mo mo!?"
+    },
+    {
+      "$id": 21,
+      "label": "ev07125100_0181",
+      "style": 124,
+      "name": "You never said anything about this[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev07125100_0182",
+      "style": 124,
+      "name": "Mo moooooh!"
+    }
+  ]
+}

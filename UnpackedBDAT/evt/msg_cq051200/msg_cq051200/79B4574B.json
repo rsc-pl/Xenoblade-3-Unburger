@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guh..."
+      "<DBAF43F0>": "[ML:undisp ]Guh[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch..."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why don't you finish them off? Your\nlife won't increase otherwise."
+      "<DBAF43F0>": "Why aren't you finishing them off?\nI won't get any more life that way!"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Finish them off. If you kill them, it increases. My life."
+      "<DBAF43F0>": "Finish them off."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Consul-sama will give it to\nme from that Fire Clock of Life."
+      "<DBAF43F0>": "Kill them. That's how I get more life."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "..."
+      "<DBAF43F0>": "Consul-sama gives it to me from that Fire Clock of Life."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The color is different..."
+      "<DBAF43F0>": "The color is different[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "No matter how many you killed, it\nwouldn't become \"[System:Ruby rt=my ]my own life[/System:Ruby]\"."
+      "<DBAF43F0>": "No matter how many I killed, their lives never became\n\"[System:Ruby rt=alone ]my[/System:Ruby] life\"."
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Only those who survive get to become great."
+      "<DBAF43F0>": "Only the survivors get to rise through the ranks."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Gessel..."
+      "<DBAF43F0>": "Gessel[ML:line len=1]"
     },
     {
       "$id": 18,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-You...!?"
+      "<DBAF43F0>": "Y-You[ML:line len=1]!?"
     },
     {
       "$id": 21,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Do not falter!"
+      "<DBAF43F0>": "Don't panic!"
     },
     {
       "$id": 30,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch!"
+      "<DBAF43F0>": "[ML:undisp ]Ngh!"
     },
     {
       "$id": 33,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch!"
+      "<DBAF43F0>": "[ML:undisp ]Ngh!"
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-You..."
+      "<DBAF43F0>": "Y-You[ML:line len=1]"
     },
     {
       "$id": 36,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "So you were here after all..."
+      "<DBAF43F0>": "So you were here after all[ML:line len=1]"
     },
     {
       "$id": 38,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "They're practically a package deal with the Iron Giant Gods."
+      "<DBAF43F0>": "Consuls practically come as a package deal\nwith Iron Giant Gods."
     },
     {
       "$id": 39,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "My mistake for neglecting my search."
+      "<DBAF43F0>": "My mistake for neglecting reconnaissance."
     },
     {
       "$id": 41,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "A woman..."
+      "<DBAF43F0>": "A woman[ML:line len=1]"
     },
     {
       "$id": 42,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "My dear children that I have painstakingly raised."
+      "<DBAF43F0>": "They're my dear children, whom I've raised with great care."
     },
     {
       "$id": 44,
@@ -478,7 +478,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "so they'll have to reap many more lives for me from now on."
+      "<DBAF43F0>": "so I need them to reap many more lives\nfor me from now on."
     },
     {
       "$id": 46,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "So..."
+      "<DBAF43F0>": "So[ML:line len=1]"
     },
     {
       "$id": 48,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I will personally erase you all."
+      "<DBAF43F0>": "I'll wipe every last one of you out myself."
     }
   ]
 }

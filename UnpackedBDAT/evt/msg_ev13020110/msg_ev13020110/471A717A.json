@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<F47745C9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Whew..."
+      "<DBAF43F0>": "[ML:undisp ]Whew[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<56E4AAB7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Heh..."
+      "<DBAF43F0>": "[ML:undisp ]Heh[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -72,13 +72,13 @@
       "$id": 10,
       "<8C7DD24D>": "<61121D05>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...There seems to be more to this, Sensei."
+      "<DBAF43F0>": "[ML:line len=1]There seems to be more to this, Sensei."
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<8EA06FA7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Among the Moebius..."
+      "<DBAF43F0>": "Among the Moebius[ML:line len=1]"
     },
     {
       "$id": 12,

@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<03CC1DC4>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Fabricator"
+      "<DBAF43F0>": "Plant"
     },
     {
       "$id": 4,
@@ -42,13 +42,13 @@
       "$id": 5,
       "<8C7DD24D>": "<25DCDF85>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Soldier's Husk"
+      "<DBAF43F0>": "Soldier's Remains"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<5F148709>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Soldiers' Husks"
+      "<DBAF43F0>": "Soldiers' Remains"
     },
     {
       "$id": 7,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<D7359963>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Named Grave"
+      "<DBAF43F0>": "Named One's Grave"
     },
     {
       "$id": 12,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<1B2DD0C3>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Unknown Device"
+      "<DBAF43F0>": "Mysterious Karakuri Device"
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<EBF5EB0C>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Iron Giant God Hulk"
+      "<DBAF43F0>": "Decayed Iron Giant God"
     },
     {
       "$id": 17,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<C307C17B>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Point of Interest"
+      "<DBAF43F0>": "Access Point"
     },
     {
       "$id": 22,
@@ -180,13 +180,13 @@
       "$id": 28,
       "<8C7DD24D>": "<906A38EF>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Ether Mast"
+      "<DBAF43F0>": "Ether Tower"
     },
     {
       "$id": 29,
       "<8C7DD24D>": "<2404A1C1>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Upgrade Weapons"
+      "<DBAF43F0>": "Weapon Enhancement"
     },
     {
       "$id": 30,

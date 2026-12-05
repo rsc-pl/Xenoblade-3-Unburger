@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Hmph. Quite the coincidence that I\nshould hear that name from your mouth."
+      "<DBAF43F0>": "...Hmph. One surprise after another. I never\nthought I'd hear that name from your mouth."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So you do know each other.\nWhat's your relationship?"
+      "<DBAF43F0>": "So you do know each other.\nHow do you know him?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...This is Tsoren. All squads, cease\nyour missions and assemble immediately."
+      "<DBAF43F0>": "[ML:line ]This is Tsoren. All squads, cease\nyour missions and assemble immediately."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "He ignored me..."
+      "<DBAF43F0>": "You're just going to ignore me...?"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Yes, no problem. Izel and\nClad have also acknowledged.\nThat's the arrangement."
+      "<DBAF43F0>": "[ML:line ]Yes, no problem. Izel and Clad\nhave already agreed. That's the arrangement."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That's right, it's a summons\nfrom her. If you're late, you'll\nbe left behind... Hurry!"
+      "<DBAF43F0>": "[ML:line ]Yes, they're the one who called us.\nIf you're late, I'll leave you behind... Hurry!"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, that communication just now..."
+      "<DBAF43F0>": "Hey, that call just now[ML:line ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Gahaha! Came as fast as I could,\njust like you said! Captain Tsor!"
+      "<DBAF43F0>": "Hyah-ha! I came as fast as I could,\njust like you said! Captain Tson!!"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're from the Clad unit...!\nWhat are you doing here?"
+      "<DBAF43F0>": "You're from Team Clad...!\nWhat are you doing here?"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With a special summons from Tsoren, it's\nonly natural that \"we\" respond, right?"
+      "<DBAF43F0>": "With a special summons from Tsoren-san, it's\nonly natural that \"we\" respond, right?"
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...What does that mean? You're soldiers\nfrom Izel's unit, aren't you?"
+      "<DBAF43F0>": "...What does that mean? You're soldiers\nfrom Team Izel, aren't you?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Oh, didn't I mention? Me, Hexen,\nand Jack were originally..."
+      "<DBAF43F0>": "Oh, didn't I mention? Hexen, Jack,\nand I were originally[ML:line ]"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Fort O'Virbus, you say? I'm looking\nforward to what's in store for us."
+      "<DBAF43F0>": "Orvirbus Fortress, you say? I'm looking\nforward to what's in store for us."
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wh-What was that...?\nWhat's about to happen?"
+      "<DBAF43F0>": "Wh-What...? What's\nabout to happen?"
     },
     {
       "$id": 21,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Should we go and\nsee what's going on?"
+      "<DBAF43F0>": "...Should we at least go and\nsee what's going on?"
     }
   ]
 }

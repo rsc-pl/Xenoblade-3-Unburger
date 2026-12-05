@@ -1,0 +1,544 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<A2F01E91>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Dammit! Even with all of us, we\ncan't seem to break through!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<80C96834>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I knew he was formidable,\nbut not to this extent..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<62B2807D>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You all seem to have obtained a\npower greater than ever before."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<BF0CE3FE>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, that very power is the root of\ncalamity. So much so that it threatens\nthe lives of others and even your own[ML:line ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<808B8AD3>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "N-no, that's a\nmisunderstanding! We[ML:line ]"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<68506ED1>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, this is not a matter\nlimited to just you all."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<6D514B89>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Power is, in essence, a \"vortex\"\nthat surrounds this world."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<DA2B89BF>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The vortex will eventually become\na raging torrent, and mercilessly\nswallow the lives of people..."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<CCDA31A8>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You know the situation in Colony Gamma.\nYou should understand what those words mean."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<05A38B66>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That is..."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<C1EF7778>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mio, what about you?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<1F4B52DA>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Was it this power known\nas Ouroboros that drove you to rebel?"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<5E57CB32>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Have you too become nothing more\nthan a part of the \"vortex\"?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<391CEC33>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]! That's not true!"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<87CDE644>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What part of it do you say is wrong?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<DA577CEA>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...We became Ouroboros through\nan unexpected coincidence."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<0E417AE5>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even so, I thought that with this power,\nnew possibilities would open up."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<81B9B9B8>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm... What possibilities?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<FF94FFC5>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To live in this world[ML:line ] A new way to use our lives..."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<9961C24A>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's hard to put into words,\nbut that's what our power is for."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<87E456FF>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]That much I'm certain of."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<855D445E>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That is sophistry."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<A4D3B485>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even so, we[ML:line ] have no choice\nbut to move forward."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<81448018>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To follow a path that does not\nforsake life is our[ML:line ] \"hope.\""
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<E157690E>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<03D37296>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<E7A5EC62>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Hmm. It seems I was mistaken."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<8C2E3071>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 536887425,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eh?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<C7693942>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just as you have heard."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<9820DE17>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In my judgment, they\nare no traitors."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<175A5355>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Therefore, under my authority\nas commander, I rule that they\ndo not deserve punishment."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<7A9BFE73>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is that acceptable, Consul?"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<74D9BB1F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]! A Consul!?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<A5386BD5>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah...!"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<3831F15B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That bastard...! So that's\nwhere you were hiding!"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<1ACE54AA>",
+      "<ACF3531A>": "sW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...No matter how many fine words you say,\nOuroboros will eventually destroy\nthe world."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<E4DAB46F>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That too is merely one possibility."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<C28AE20C>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But people change[ML:line ]\nI trust their will."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<FE6F2F3E>",
+      "<ACF3531A>": "sW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You used to[ML:line ]"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<BC2E7C4D>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, I had neither will nor resolve.\nI am filled with nothing but shame."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<7B016959>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even so, I'm sure they'll take\na different path from mine."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<7CCCA077>",
+      "<ACF3531A>": "sW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...So you'll go, no matter what?"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<3BBAABB7>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You gave me a chance to start over.\nI owe you a debt I can never repay."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<1B511DAA>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's precisely why I'd like\nyou to let me settle this your way."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<19620BDC>",
+      "<ACF3531A>": "sW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Understood."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<8E6447D7>",
+      "<ACF3531A>": "sW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then I'll question you and\nthose traitors once more."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<799B72C8>",
+      "<ACF3531A>": "tW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "With my power as Moebius[ML:line ]!"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<426A6819>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Commander Shidou...!"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<85E5E7A9>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now is the time to show your will."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<2AB05011>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let us prove it together.\nThat at the end of that power's\npath, there is light[ML:line ]"
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<4EACF06E>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Yes!"
+    }
+  ]
+}

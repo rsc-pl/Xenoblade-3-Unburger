@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems the ship\nwas able to depart."
+      "<DBAF43F0>": "Looks like the ship\nmanaged to set sail."
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's true. Now, about the\nproblems at Agnus Castle..."
+      "<DBAF43F0>": "That's true. That just leaves\nthe problems at Agnus Castle[ML:line ]..."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...A communication is coming in."
+      "<DBAF43F0>": "[ML:line ]We're receiving a call."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What?! O-Okay... I'll send\nsoldiers immediately. Over."
+      "<DBAF43F0>": "What?! O-Okay[ML:line ]... I'll send\nsoldiers immediately. Goodbye."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It was a communication from a\nsoldier at the port. They've\nlost contact with the ship..."
+      "<DBAF43F0>": "A soldier at the port called to say\nthey've lost contact with the ship[ML:line ]..."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wh-...!"
+      "<DBAF43F0>": "Wh-[ML:line ]!"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I was about to send soldiers from here\nto quickly assess the situation..."
+      "<DBAF43F0>": "We were about to send soldiers\nto assess the situation quickly[ML:line ]"
     },
     {
       "$id": 12,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Understood. I'll\nbe counting on you."
+      "<DBAF43F0>": "[ML:line ]...Understood. I'll\nbe counting on you."
     },
     {
       "$id": 14,

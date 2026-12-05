@@ -1,0 +1,552 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03290100_0010",
+      "style": 124,
+      "name": "Seriously, you just won't go down!"
+    },
+    {
+      "$id": 2,
+      "label": "ev03290100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaah!"
+    },
+    {
+      "$id": 3,
+      "label": "ev03290100_0021",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaah!"
+    },
+    {
+      "$id": 4,
+      "label": "ev03290100_0022",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaah!"
+    },
+    {
+      "$id": 5,
+      "label": "ev03290100_0023",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaah!"
+    },
+    {
+      "$id": 6,
+      "label": "ev03290100_0024",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaah!"
+    },
+    {
+      "$id": 7,
+      "label": "ev03290100_0025",
+      "style": 124,
+      "name": "[ML:undisp ]Ugh!"
+    },
+    {
+      "$id": 8,
+      "label": "ev03290100_0026",
+      "style": 124,
+      "name": "[ML:undisp ]Mo!"
+    },
+    {
+      "$id": 9,
+      "label": "ev03290100_0027",
+      "style": 124,
+      "name": "[ML:undisp ]Momo!"
+    },
+    {
+      "$id": 10,
+      "label": "ev03290100_0028",
+      "style": 124,
+      "name": "[ML:undisp ](Dodge ad-lib)"
+    },
+    {
+      "$id": 11,
+      "label": "ev03290100_0029",
+      "style": 124,
+      "name": "[ML:undisp ](Dodge ad-lib)"
+    },
+    {
+      "$id": 12,
+      "label": "ev03290100_0030",
+      "style": 124,
+      "name": "[ML:undisp ](Dodge ad-lib)"
+    },
+    {
+      "$id": 13,
+      "label": "ev03290100_0031",
+      "style": 124,
+      "name": "[ML:undisp ](Defending ad-lib)"
+    },
+    {
+      "$id": 14,
+      "label": "ev03290100_0035",
+      "style": 124,
+      "name": "Commander Isurugi[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev03290100_0040",
+      "style": 124,
+      "name": "Please[ML:line len=1] please, stop this!"
+    },
+    {
+      "$id": 16,
+      "label": "ev03290100_0045",
+      "style": 124,
+      "name": "Taion..."
+    },
+    {
+      "$id": 17,
+      "label": "ev03290100_0047",
+      "style": 124,
+      "name": "[ML:undisp ](Dodge ad-lib)"
+    },
+    {
+      "$id": 18,
+      "label": "ev03290100_0048",
+      "style": 124,
+      "name": "[ML:undisp ](Leap ad-lib)"
+    },
+    {
+      "$id": 19,
+      "label": "ev03290100_7010",
+      "style": 124,
+      "name": "[ML:undisp ]If Joran hadn't used his power back there,\nyou'd have been the first one down!"
+    },
+    {
+      "$id": 20,
+      "label": "ev03290100_7020",
+      "style": 124,
+      "name": "[ML:undisp ]You okay, Eunie?"
+    },
+    {
+      "$id": 21,
+      "label": "ev03290100_7030",
+      "style": 124,
+      "name": "[ML:undisp ]I wanted to start it with a win."
+    },
+    {
+      "$id": 22,
+      "label": "ev03290100_7040",
+      "style": 124,
+      "name": "[ML:undisp ]We're gonna miss the Coming-of-Age Ceremony."
+    },
+    {
+      "$id": 23,
+      "label": "ev03290100_7050",
+      "style": 124,
+      "name": "[ML:undisp ]I hear this is the first one they've had here?"
+    },
+    {
+      "$id": 24,
+      "label": "ev03290100_7060",
+      "style": 124,
+      "name": "[ML:undisp ]Eunie!"
+    },
+    {
+      "$id": 25,
+      "label": "ev03290100_7070",
+      "style": 124,
+      "name": "[ML:undisp ]No good... Look! Up there!"
+    },
+    {
+      "$id": 26,
+      "label": "ev03290100_7080",
+      "style": 124,
+      "name": "[ML:undisp ]What is this[ML:line ]?"
+    },
+    {
+      "$id": 27,
+      "label": "ev03290100_7090",
+      "style": 124,
+      "name": "[ML:undisp ]It's a Safroge."
+    },
+    {
+      "$id": 28,
+      "label": "ev03290100_7100",
+      "style": 124,
+      "name": "[ML:undisp ]Why are you showing this picture to me?"
+    },
+    {
+      "$id": 29,
+      "label": "ev03290100_7110",
+      "style": 124,
+      "name": "[ML:undisp ]My remaining time is limited, but..."
+    },
+    {
+      "$id": 30,
+      "label": "ev03290100_7120",
+      "style": 124,
+      "name": "[ML:undisp ]Someday[ML:line ]"
+    },
+    {
+      "$id": 31,
+      "label": "ev03290100_0060",
+      "style": 124,
+      "name": "What!?"
+    },
+    {
+      "$id": 32,
+      "label": "ev03290100_0070",
+      "style": 124,
+      "name": "Wh-Which one..."
+    },
+    {
+      "$id": 33,
+      "label": "ev03290100_0075",
+      "style": 124,
+      "name": "is the real one!?"
+    },
+    {
+      "$id": 34,
+      "label": "ev03290100_0080",
+      "style": 124,
+      "name": "This one!?"
+    },
+    {
+      "$id": 35,
+      "label": "ev03290100_0090",
+      "style": 124,
+      "name": "Or this one!?"
+    },
+    {
+      "$id": 36,
+      "label": "ev03290100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 37,
+      "label": "ev03290100_0110",
+      "style": 124,
+      "name": "A-an illusion?!"
+    },
+    {
+      "$id": 38,
+      "label": "ev03290100_0120",
+      "style": 124,
+      "name": "M[ML:line len=1] making a fool of me..."
+    },
+    {
+      "$id": 39,
+      "label": "ev03290100_0130",
+      "style": 124,
+      "name": "Damn it! If that's how it is..."
+    },
+    {
+      "$id": 40,
+      "label": "ev03290100_0140",
+      "style": 124,
+      "name": "I'll blow everything away, phantoms and all!"
+    },
+    {
+      "$id": 41,
+      "label": "ev03290100_0150",
+      "style": 124,
+      "name": "Th-That thing is..."
+    },
+    {
+      "$id": 42,
+      "label": "ev03290100_0155",
+      "style": 124,
+      "name": "Even I can't block it all[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev03290100_0160",
+      "style": 124,
+      "name": "Taion was able to become Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev03290100_0170",
+      "style": 124,
+      "name": "So can I[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev03290100_0180",
+      "style": 124,
+      "name": "Lanz, with me!"
+    },
+    {
+      "$id": 46,
+      "label": "ev03290100_0190",
+      "style": 124,
+      "name": "What!?"
+    },
+    {
+      "$id": 47,
+      "label": "ev03290100_0200",
+      "style": 124,
+      "name": "Just do it! Hurry!"
+    },
+    {
+      "$id": 48,
+      "label": "ev03290100_0210",
+      "style": 124,
+      "name": "This is the end!"
+    },
+    {
+      "$id": 49,
+      "label": "ev03290100_0215",
+      "style": 124,
+      "name": "Taion!"
+    },
+    {
+      "$id": 50,
+      "label": "ev03290100_0230",
+      "style": 124,
+      "name": "Taion... and everyone else[ML:line len=1 ]"
+    },
+    {
+      "$id": 51,
+      "label": "ev03290100_0233",
+      "style": 124,
+      "name": "Someone like you..."
+    },
+    {
+      "$id": 52,
+      "label": "ev03290100_0236",
+      "style": 124,
+      "name": "I'll never let you do it!"
+    },
+    {
+      "$id": 53,
+      "label": "ev03290100_7130",
+      "style": 124,
+      "name": "[ML:undisp ]Sharp instincts, Lanz."
+    },
+    {
+      "$id": 54,
+      "label": "ev03290100_7140",
+      "style": 124,
+      "name": "[ML:undisp ]Why are you stopping me!?"
+    },
+    {
+      "$id": 55,
+      "label": "ev03290100_7150",
+      "style": 124,
+      "name": "[ML:undisp ]If he hadn't butted in..."
+    },
+    {
+      "$id": 56,
+      "label": "ev03290100_7160",
+      "style": 124,
+      "name": "[ML:undisp ]Joran wanted to protect you!"
+    },
+    {
+      "$id": 57,
+      "label": "ev03290100_7170",
+      "style": 124,
+      "name": "[ML:undisp ]That's enough!"
+    },
+    {
+      "$id": 58,
+      "label": "ev03290100_7180",
+      "style": 124,
+      "name": "[ML:undisp ]Stop fighting[ML:line ]"
+    },
+    {
+      "$id": 59,
+      "label": "ev03290100_7190",
+      "style": 124,
+      "name": "[ML:undisp ]Hey, why a hammer?"
+    },
+    {
+      "$id": 60,
+      "label": "ev03290100_7200",
+      "style": 124,
+      "name": "[ML:undisp ]It's useless if you can't hit anything."
+    },
+    {
+      "$id": 61,
+      "label": "ev03290100_7210",
+      "style": 124,
+      "name": "[ML:undisp ]I'm Mio, from the third term."
+    },
+    {
+      "$id": 62,
+      "label": "ev03290100_7220",
+      "style": 124,
+      "name": "[ML:undisp ]So I guess... this is our first time meeting?"
+    },
+    {
+      "$id": 63,
+      "label": "ev03290100_0240",
+      "style": 124,
+      "name": "[ML:undisp ]Hraaaagh!!"
+    },
+    {
+      "$id": 64,
+      "label": "ev03290100_0245",
+      "style": 124,
+      "name": "[ML:undisp ]Uooooh...![ML:line len=1]"
+    },
+    {
+      "$id": 65,
+      "label": "ev03290100_0247",
+      "style": 124,
+      "name": "[ML:undisp ]Hraaaagh!!"
+    },
+    {
+      "$id": 66,
+      "label": "ev03290100_0250",
+      "style": 124,
+      "name": "N-No... Impossible[ML:line len=1]!?"
+    },
+    {
+      "$id": 67,
+      "label": "ev03290100_0260",
+      "style": 124,
+      "name": "Let's destroy the Fire Clock of Life."
+    },
+    {
+      "$id": 68,
+      "label": "ev03290100_0270",
+      "style": 124,
+      "name": "[ML:line len=1]If sparks fall on you, brush them away."
+    },
+    {
+      "$id": 69,
+      "label": "ev03290100_0280",
+      "style": 124,
+      "name": "When a situation is hopeless, know when to give up."
+    },
+    {
+      "$id": 70,
+      "label": "ev03290100_0290",
+      "style": 124,
+      "name": "Consider your best options[ML:line len=1]"
+    },
+    {
+      "$id": 71,
+      "label": "ev03290100_0300",
+      "style": 124,
+      "name": "and give it your all."
+    },
+    {
+      "$id": 72,
+      "label": "ev03290100_7230",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line ]The dead feel nothing."
+    },
+    {
+      "$id": 73,
+      "label": "ev03290100_7240",
+      "style": 124,
+      "name": "[ML:undisp ]They say nothing[ML:line ]"
+    },
+    {
+      "$id": 74,
+      "label": "ev03290100_7250",
+      "style": 124,
+      "name": "[ML:undisp ]To me[ML:line ]"
+    },
+    {
+      "$id": 75,
+      "label": "ev03290100_7260",
+      "style": 124,
+      "name": "[ML:undisp ]...it looked like he was crying[ML:line ]"
+    },
+    {
+      "$id": 76,
+      "label": "ev03290100_7270",
+      "style": 124,
+      "name": "[ML:undisp ]Don't cry, Lanz."
+    },
+    {
+      "$id": 77,
+      "label": "ev03290100_7280",
+      "style": 124,
+      "name": "[ML:undisp ]Crying won't change a thing!"
+    },
+    {
+      "$id": 78,
+      "label": "ev03290100_7290",
+      "style": 124,
+      "name": "[ML:undisp ]And to live, you have no choice but to fight, mo."
+    },
+    {
+      "$id": 79,
+      "label": "ev03290100_7300",
+      "style": 124,
+      "name": "[ML:undisp ]My training scores... should have been better than anyone's."
+    },
+    {
+      "$id": 80,
+      "label": "ev03290100_7310",
+      "style": 124,
+      "name": "[ML:undisp ]No matter how earnestly I play..."
+    },
+    {
+      "$id": 81,
+      "label": "ev03290100_7320",
+      "style": 124,
+      "name": "[ML:undisp ]...no one is even watching."
+    },
+    {
+      "$id": 82,
+      "label": "ev03290100_7330",
+      "style": 124,
+      "name": "[ML:undisp ]Mio, are you here because you want someone to see you?"
+    },
+    {
+      "$id": 83,
+      "label": "ev03290100_7340",
+      "style": 124,
+      "name": "[ML:undisp ]The sheet music is not what is important."
+    },
+    {
+      "$id": 84,
+      "label": "ev03290100_7350",
+      "style": 124,
+      "name": "[ML:undisp ]It's the feelings you put into the melody."
+    },
+    {
+      "$id": 85,
+      "label": "ev03290100_7360",
+      "style": 124,
+      "name": "[ML:undisp ]Are you a Sender..."
+    },
+    {
+      "$id": 86,
+      "label": "ev03290100_7370",
+      "style": 124,
+      "name": "[ML:undisp ]...because you want someone to praise you?"
+    },
+    {
+      "$id": 87,
+      "label": "ev03290100_0310",
+      "style": 124,
+      "name": "Finish it in one shot!"
+    },
+    {
+      "$id": 88,
+      "label": "ev03290100_0320",
+      "style": 124,
+      "name": "That's the plan!"
+    },
+    {
+      "$id": 89,
+      "label": "ev03290100_0330",
+      "style": 124,
+      "name": "[ML:undisp ]Hyaaaaaah!!"
+    }
+  ]
+}

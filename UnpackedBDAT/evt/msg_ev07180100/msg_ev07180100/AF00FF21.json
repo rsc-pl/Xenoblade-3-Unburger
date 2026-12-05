@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<EB88349A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is awful..."
+      "<DBAF43F0>": "This is awful[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -30,13 +30,13 @@
       "$id": 3,
       "<8C7DD24D>": "<283A6244>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That includes Colonies we haven't even liberated..."
+      "<DBAF43F0>": "That includes Colonies we haven't even liberated[ML:line len=1 ]"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<F5811CF6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Are they firing at everything in sight?"
+      "<DBAF43F0>": "Are they firing at everything in sight[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<D0D4796E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They took down one of our ships, but..."
+      "<DBAF43F0>": "They took down one of our ships, but[ML:line len=1 ]"
     },
     {
       "$id": 11,

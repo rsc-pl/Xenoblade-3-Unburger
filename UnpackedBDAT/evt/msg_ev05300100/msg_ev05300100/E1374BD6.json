@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<1120EE1B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Today is another fine morning..."
+      "<DBAF43F0>": "Today is another fine morning[ML:line len=1 ]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<1834AFB9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "is what I would like to say, but I am short on sleep."
+      "<DBAF43F0>": "Or so I'd say, but I barely slept."
     },
     {
       "$id": 4,
@@ -60,25 +60,25 @@
       "$id": 8,
       "<8C7DD24D>": "<210D06E4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...that I couldn't sleep a wink last night."
+      "<DBAF43F0>": "...that I couldn't sleep well last night either."
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<9CF0E2FA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That guy... he looks way too happy about this."
+      "<DBAF43F0>": "That guy... he looks way too happy about this[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<2B94F236>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<F2B0C89C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes, an example is necessary."
+      "<DBAF43F0>": "Yes, we must make an example of them."
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<0D617F46>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is your final home."
+      "<DBAF43F0>": "This is your final resting place."
     },
     {
       "$id": 14,
@@ -102,13 +102,13 @@
       "$id": 15,
       "<8C7DD24D>": "<E15AE4E1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hahahahahaha!"
+      "<DBAF43F0>": "[ML:undisp ]Hahahahahaha![ML:line len=1]"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<99F6E9FB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1]"
     },
     {
       "$id": 17,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<2D237C72>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's not like he's gonna live that much longer either."
+      "<DBAF43F0>": "It's not like you're going to live\nmuch longer yourself, either."
     },
     {
       "$id": 20,

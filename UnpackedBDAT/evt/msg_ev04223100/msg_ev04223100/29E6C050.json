@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<8202F512>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is this...?"
+      "<DBAF43F0>": "What is this[ML:line len=1]?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<9C03B42A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Commander, does that mean..."
+      "<DBAF43F0>": "Commander, does that mean[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<95713F10>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "B-But, then that means against the Castle..."
+      "<DBAF43F0>": "B-But that would mean going up against the Castle[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<2886A373>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And about Noah and the others..."
+      "<DBAF43F0>": "And about Noah and the others[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<18458337>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Commander..."
+      "<DBAF43F0>": "Commander[ML:line len=1]"
     }
   ]
 }

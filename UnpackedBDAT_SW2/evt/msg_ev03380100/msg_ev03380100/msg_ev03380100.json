@@ -1,0 +1,156 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03380100_0010",
+      "style": 124,
+      "name": "Dead, dead!"
+    },
+    {
+      "$id": 2,
+      "label": "ev03380100_0020",
+      "style": 124,
+      "name": "See?[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev03380100_0030",
+      "style": 124,
+      "name": "Aah, those last words were great,\nweren't they? \"Seigai... I'm sorry\"[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev03380100_0040",
+      "style": 124,
+      "name": "What? \"Sorry\"? Why apologize?\nThat's what I don't get."
+    },
+    {
+      "$id": 5,
+      "label": "ev03380100_0050",
+      "style": 124,
+      "name": "Tch. Useless pawns."
+    },
+    {
+      "$id": 6,
+      "label": "ev03380100_0060",
+      "style": 124,
+      "name": "Well then, I'll take it."
+    },
+    {
+      "$id": 7,
+      "label": "ev03380100_0070",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh!"
+    },
+    {
+      "$id": 8,
+      "label": "ev03380100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev03380100_0090",
+      "style": 124,
+      "name": "It makes me sick[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev03380100_0095",
+      "style": 124,
+      "name": "...is what you want to say, isn't it, N?"
+    },
+    {
+      "$id": 11,
+      "label": "ev03380100_0100",
+      "style": 124,
+      "name": "Is there nothing here but vulgar pleasure?"
+    },
+    {
+      "$id": 12,
+      "label": "ev03380100_0110",
+      "style": 124,
+      "name": "Hmph[ML:line len=1] I cannot blame you for feeling that way."
+    },
+    {
+      "$id": 13,
+      "label": "ev03380100_0115",
+      "style": 124,
+      "name": "[ML:line len=1]But nothing is wasted, either."
+    },
+    {
+      "$id": 14,
+      "label": "ev03380100_0120",
+      "style": 124,
+      "name": "What do you mean?"
+    },
+    {
+      "$id": 15,
+      "label": "ev03380100_0130",
+      "style": 124,
+      "name": "Pleasure and grief, encounters and\npartings... at root, they are the same[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev03380100_0135",
+      "style": 124,
+      "name": "What matters is accepting existence itself."
+    },
+    {
+      "$id": 17,
+      "label": "ev03380100_0140",
+      "style": 124,
+      "name": "You would have me toy with these people?"
+    },
+    {
+      "$id": 18,
+      "label": "ev03380100_0150",
+      "style": 124,
+      "name": "Nothing in this world is without purpose."
+    },
+    {
+      "$id": 19,
+      "label": "ev03380100_0155",
+      "style": 124,
+      "name": "Everything sprouts from [System:Ruby rt=the one thought ]a single thought[/System:Ruby]."
+    },
+    {
+      "$id": 20,
+      "label": "ev03380100_0160",
+      "style": 124,
+      "name": "Their being here is proof in itself."
+    },
+    {
+      "$id": 21,
+      "label": "ev03380100_0170",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev03380100_0180",
+      "style": 124,
+      "name": "I do not ask you to understand it."
+    },
+    {
+      "$id": 23,
+      "label": "ev03380100_0185",
+      "style": 124,
+      "name": "It is enough for you to remain as you are[ML:line len=1]"
+    }
+  ]
+}

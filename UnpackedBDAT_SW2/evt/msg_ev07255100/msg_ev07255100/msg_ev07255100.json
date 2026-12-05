@@ -1,0 +1,60 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07255100_0010",
+      "style": 124,
+      "name": "Wielder of the Sword of the End."
+    },
+    {
+      "$id": 2,
+      "label": "ev07255100_0030",
+      "style": 124,
+      "name": "The eternal now is about to be severed."
+    },
+    {
+      "$id": 3,
+      "label": "ev07255100_0040",
+      "style": 124,
+      "name": "You can do it, can you not?"
+    },
+    {
+      "$id": 4,
+      "label": "ev07255100_0050",
+      "style": 124,
+      "name": "You can cut down those who press onward into despair."
+    },
+    {
+      "$id": 5,
+      "label": "ev07255100_0060",
+      "style": 124,
+      "name": "You who desire eternity more than anyone else."
+    },
+    {
+      "$id": 6,
+      "label": "ev07255100_0080",
+      "style": 124,
+      "name": "Come, take it in hand."
+    },
+    {
+      "$id": 7,
+      "label": "ev07255100_0090",
+      "style": 124,
+      "name": "For the eternal now that you desire."
+    }
+  ]
+}

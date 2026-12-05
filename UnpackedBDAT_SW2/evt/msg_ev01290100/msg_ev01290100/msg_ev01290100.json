@@ -1,0 +1,72 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01290100_0010",
+      "style": 124,
+      "name": "Dammit! What the hell is this?! We're your allies!"
+    },
+    {
+      "$id": 2,
+      "label": "ev01290100_0020",
+      "style": 124,
+      "name": "There's no end to them, Noah!"
+    },
+    {
+      "$id": 3,
+      "label": "ev01290100_9090",
+      "style": 124,
+      "name": "\"With this, 'the world is now your enemy.'\""
+    },
+    {
+      "$id": 4,
+      "label": "ev01290100_9100",
+      "style": 124,
+      "name": "\"Where those lives of yours will end up...\""
+    },
+    {
+      "$id": 5,
+      "label": "ev01290100_9105",
+      "style": 124,
+      "name": "\"...I'm looking forward to 'watching.'\""
+    },
+    {
+      "$id": 6,
+      "label": "ev01290100_0030",
+      "style": 124,
+      "name": "The world[ML:line len=1] is our enemy[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev01290100_0040",
+      "style": 124,
+      "name": "Huh? What was that?"
+    },
+    {
+      "$id": 8,
+      "label": "ev01290100_0050",
+      "style": 124,
+      "name": "It seems the closer we get to the Colony,\nthe tighter we're being surrounded."
+    },
+    {
+      "$id": 9,
+      "label": "ev01290100_0060",
+      "style": 124,
+      "name": "We have no choice. Let's fall back to our previous position."
+    }
+  ]
+}

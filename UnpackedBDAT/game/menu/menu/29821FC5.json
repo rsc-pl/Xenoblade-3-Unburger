@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<63211103>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Art Mastered"
+      "<DBAF43F0>": "Master Arts"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<700E03B9>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Skill Mastered"
+      "<DBAF43F0>": "Master Skill"
     },
     {
       "$id": 3,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<EB6A8FDF>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Once the Clothing menu is unlocked, rewards can be\nused by going to Characters > Clothing."
+      "<DBAF43F0>": "Once the Fashion menu is unlocked, rewards can be\nused by going to Characters > Fashion."
     },
     {
       "$id": 20,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<347898B3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Time After"
+      "<DBAF43F0>": "New Time"
     },
     {
       "$id": 29,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<228C52A5>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Reduced by damage; characters fall when this hits 0."
+      "<DBAF43F0>": "Decreases when hit. At 0, the character is incapacitated."
     },
     {
       "$id": 39,
@@ -312,7 +312,7 @@
       "$id": 50,
       "<8C7DD24D>": "<8893EF2A>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Class Points"
+      "<DBAF43F0>": "Class EXP"
     },
     {
       "$id": 51,
@@ -354,7 +354,7 @@
       "$id": 57,
       "<8C7DD24D>": "<BC60F4B8>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "You can receive a little reward by scanning\nany amiibo you might have to hand.\n(Up to three amiibo can be scanned per day.)"
+      "<DBAF43F0>": "You can receive a little reward by scanning\nany amiibo you might have to hand.\n(You can receive amiibo bonuses from up to three amiibo per day.)"
     },
     {
       "$id": 58,
@@ -366,13 +366,13 @@
       "$id": 59,
       "<8C7DD24D>": "<191AD44D>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Once the Clothing menu is unlocked, rewards can be\nused by going to Characters > Clothing > Attachments."
+      "<DBAF43F0>": "Once the Fashion menu is unlocked, rewards can be\nused by going to Characters > Fashion > Attachments."
     },
     {
       "$id": 60,
       "<8C7DD24D>": "<D604A266>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You've reached the limit of amiibo you can\nscan today. Feel free to try again tomorrow!"
+      "<DBAF43F0>": "You've reached today's limit for receiving amiibo bonuses.\nTry again tomorrow!"
     },
     {
       "$id": 61,
@@ -408,7 +408,7 @@
       "$id": 66,
       "<8C7DD24D>": "<2E1219BB>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "You cannot go further."
+      "<DBAF43F0>": "You cannot go any further."
     },
     {
       "$id": 67,
@@ -534,7 +534,7 @@
       "$id": 87,
       "<8C7DD24D>": "<E57E5ABD>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Future Redeemed"
+      "<DBAF43F0>": "New Feature"
     }
   ]
 }

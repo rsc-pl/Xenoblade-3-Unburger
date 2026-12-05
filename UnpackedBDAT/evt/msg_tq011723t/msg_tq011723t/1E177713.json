@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Infected with Black Rot?\nAnd have you taken measures?"
+      "<DBAF43F0>": "[ML:line len=1 ]They've caught Black Rot?\nHave you done anything to treat it?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We've pulled out all the\ndiscolored stalks. I don't\nknow if this will stop it, but..."
+      "<DBAF43F0>": "We've pulled up all the discolored\nplants. I don't know if that'll\nstop it, though..."
     },
     {
       "$id": 3,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A guard? We've been\ndoing patrols, but..."
+      "<DBAF43F0>": "Guards? We do patrol\nthe fields, but..."
     },
     {
       "$id": 7,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In any case, I will make my\npreparations and head to Colony 9."
+      "<DBAF43F0>": "Anyway, I'll get ready\nand head to Colony 9 myself."
     }
   ]
 }

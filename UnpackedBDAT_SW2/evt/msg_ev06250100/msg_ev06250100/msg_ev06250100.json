@@ -1,0 +1,492 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06250100_0010",
+      "style": 124,
+      "name": "The Sky Fortress?"
+    },
+    {
+      "$id": 2,
+      "label": "ev06250100_0020",
+      "style": 124,
+      "name": "Yes. The place where the Queen of Agnus sleeps."
+    },
+    {
+      "$id": 3,
+      "label": "ev06250100_0030",
+      "style": 124,
+      "name": "This is the key that'll get us there."
+    },
+    {
+      "$id": 4,
+      "label": "ev06250100_9010",
+      "style": 124,
+      "name": "Even if you throw yourself in,"
+    },
+    {
+      "$id": 5,
+      "label": "ev06250100_9015",
+      "style": 124,
+      "name": "you cannot disappear[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06250100_9020",
+      "style": 124,
+      "name": "That is the fate of a Moebius."
+    },
+    {
+      "$id": 7,
+      "label": "ev06250100_9025",
+      "style": 124,
+      "name": "You should know that."
+    },
+    {
+      "$id": 8,
+      "label": "ev06250100_9030",
+      "style": 124,
+      "name": "You are[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev06250100_9040",
+      "style": 124,
+      "name": "We met once before, back when you were human."
+    },
+    {
+      "$id": 10,
+      "label": "ev06250100_9050",
+      "style": 124,
+      "name": "Your[ML:line len=1] Majesty..."
+    },
+    {
+      "$id": 11,
+      "label": "ev06250100_9060",
+      "style": 124,
+      "name": "I will now enter a long sleep."
+    },
+    {
+      "$id": 12,
+      "label": "ev06250100_9070",
+      "style": 124,
+      "name": "To escape from Z's grasp[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06250100_9080",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06250100_9090",
+      "style": 124,
+      "name": "Take this[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev06250100_9100",
+      "style": 124,
+      "name": "When I awaken once more,"
+    },
+    {
+      "$id": 16,
+      "label": "ev06250100_9105",
+      "style": 124,
+      "name": "that will be when the world changes."
+    },
+    {
+      "$id": 17,
+      "label": "ev06250100_9110",
+      "style": 124,
+      "name": "Until then, please..."
+    },
+    {
+      "$id": 18,
+      "label": "ev06250100_9115",
+      "style": 124,
+      "name": "entrust it to the ones meant to carry it."
+    },
+    {
+      "$id": 19,
+      "label": "ev06250100_9120",
+      "style": 124,
+      "name": "The ones meant to carry it?"
+    },
+    {
+      "$id": 20,
+      "label": "ev06250100_9130",
+      "style": 124,
+      "name": "They will surely appear before you."
+    },
+    {
+      "$id": 21,
+      "label": "ev06250100_9140",
+      "style": 124,
+      "name": "Why me?"
+    },
+    {
+      "$id": 22,
+      "label": "ev06250100_9150",
+      "style": 124,
+      "name": "Because you[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev06250100_9155",
+      "style": 124,
+      "name": "No. You two, I'm sure[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev06250100_9160",
+      "style": 124,
+      "name": "your \"true selves\"..."
+    },
+    {
+      "$id": 25,
+      "label": "ev06250100_9165",
+      "style": 124,
+      "name": "you should be able to meet them[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev06250100_0040",
+      "style": 124,
+      "name": "Our true selves, huh[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev06250100_0050",
+      "style": 124,
+      "name": "Still, I didn't expect it to be here."
+    },
+    {
+      "$id": 28,
+      "label": "ev06250100_0060",
+      "style": 124,
+      "name": "It's right near Gamma and 9."
+    },
+    {
+      "$id": 29,
+      "label": "ev06250100_0070",
+      "style": 124,
+      "name": "Why haven't they detected it before now?"
+    },
+    {
+      "$id": 30,
+      "label": "ev06250100_0080",
+      "style": 124,
+      "name": "The area around the fortress is thick with Black Fog."
+    },
+    {
+      "$id": 31,
+      "label": "ev06250100_0085",
+      "style": 124,
+      "name": "The fortress itself is also optically shielded."
+    },
+    {
+      "$id": 32,
+      "label": "ev06250100_0090",
+      "style": 124,
+      "name": "That's why."
+    },
+    {
+      "$id": 33,
+      "label": "ev06250100_0100",
+      "style": 124,
+      "name": "That came from M-san's memories too?"
+    },
+    {
+      "$id": 34,
+      "label": "ev06250100_0110",
+      "style": 124,
+      "name": "Yes. It's something I inherited from her."
+    },
+    {
+      "$id": 35,
+      "label": "ev06250100_0120",
+      "style": 124,
+      "name": "I see."
+    },
+    {
+      "$id": 36,
+      "label": "ev06250100_0130",
+      "style": 124,
+      "name": "Ghondor, you knew M?"
+    },
+    {
+      "$id": 37,
+      "label": "ev06250100_0140",
+      "style": 124,
+      "name": "Yeah. I've known her for a long time."
+    },
+    {
+      "$id": 38,
+      "label": "ev06250100_0150",
+      "style": 124,
+      "name": "M was the one who entrusted that to me."
+    },
+    {
+      "$id": 39,
+      "label": "ev06250100_0160",
+      "style": 124,
+      "name": "She said you all were the last hope."
+    },
+    {
+      "$id": 40,
+      "label": "ev06250100_0165",
+      "style": 124,
+      "name": "That she wanted us to lend you our strength."
+    },
+    {
+      "$id": 41,
+      "label": "ev06250100_0170",
+      "style": 124,
+      "name": "For an unfathomably long time..."
+    },
+    {
+      "$id": 42,
+      "label": "ev06250100_0175",
+      "style": 124,
+      "name": "she must have stayed true to the Queen's words all this time."
+    },
+    {
+      "$id": 43,
+      "label": "ev06250100_0180",
+      "style": 124,
+      "name": "So you were waiting for us too?"
+    },
+    {
+      "$id": 44,
+      "label": "ev06250100_0185",
+      "style": 124,
+      "name": "You deliberately stayed there?"
+    },
+    {
+      "$id": 45,
+      "label": "ev06250100_0190",
+      "style": 124,
+      "name": "Pretty much."
+    },
+    {
+      "$id": 46,
+      "label": "ev06250100_0200",
+      "style": 124,
+      "name": "What was that about \"a thousand lives\"[ML:line len=1]?"
+    },
+    {
+      "$id": 47,
+      "label": "ev06250100_0210",
+      "style": 124,
+      "name": "It sounded cool, didn't it?"
+    },
+    {
+      "$id": 48,
+      "label": "ev06250100_0220",
+      "style": 124,
+      "name": "What the hell? What a letdown."
+    },
+    {
+      "$id": 49,
+      "label": "ev06250100_0230",
+      "style": 124,
+      "name": "What'd you say?!"
+    },
+    {
+      "$id": 50,
+      "label": "ev06250100_0240",
+      "style": 124,
+      "name": "Let's head out once we're ready."
+    },
+    {
+      "$id": 51,
+      "label": "ev06250100_0245",
+      "style": 124,
+      "name": "Moebius still exists."
+    },
+    {
+      "$id": 52,
+      "label": "ev06250100_0250",
+      "style": 124,
+      "name": "Just because we don't have to worry about Mio's\nlife anymore doesn't mean we can take our time."
+    },
+    {
+      "$id": 53,
+      "label": "ev06250100_0260",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 54,
+      "label": "ev06250100_0270",
+      "style": 124,
+      "name": "Yes, you're right."
+    },
+    {
+      "$id": 55,
+      "label": "ev06250100_0275",
+      "style": 124,
+      "name": "Hey, everyone[ML:line len=1 ]"
+    },
+    {
+      "$id": 56,
+      "label": "ev06250100_0280",
+      "style": 124,
+      "name": "[ML:undisp ]Hm?"
+    },
+    {
+      "$id": 57,
+      "label": "ev06250100_0281",
+      "style": 124,
+      "name": "[ML:undisp ]Hm?"
+    },
+    {
+      "$id": 58,
+      "label": "ev06250100_0282",
+      "style": 124,
+      "name": "[ML:undisp ]Hm?"
+    },
+    {
+      "$id": 59,
+      "label": "ev06250100_0283",
+      "style": 124,
+      "name": "[ML:undisp ]Hm?"
+    },
+    {
+      "$id": 60,
+      "label": "ev06250100_0284",
+      "style": 124,
+      "name": "[ML:undisp ]Hm?"
+    },
+    {
+      "$id": 61,
+      "label": "ev06250100_0310",
+      "style": 124,
+      "name": "Actually, besides the fortress, there is somewhere I absolutely have to go."
+    },
+    {
+      "$id": 62,
+      "label": "ev06250100_0313",
+      "style": 124,
+      "name": "\"Absolutely have to\"[ML:line len=1]"
+    },
+    {
+      "$id": 63,
+      "label": "ev06250100_0316",
+      "style": 124,
+      "name": "For you to put it that strongly..."
+    },
+    {
+      "$id": 64,
+      "label": "ev06250100_0319",
+      "style": 124,
+      "name": "is it that important?"
+    },
+    {
+      "$id": 65,
+      "label": "ev06250100_0330",
+      "style": 124,
+      "name": "Colony Omega."
+    },
+    {
+      "$id": 66,
+      "label": "ev06250100_0340",
+      "style": 124,
+      "name": "Omega...?"
+    },
+    {
+      "$id": 67,
+      "label": "ev06250100_0345",
+      "style": 124,
+      "name": "Don't tell me[ML:line len=1] it's still there?!"
+    },
+    {
+      "$id": 68,
+      "label": "ev06250100_0350",
+      "style": 124,
+      "name": "The Colony where I spent time with Miyabi..."
+    },
+    {
+      "$id": 69,
+      "label": "ev06250100_0355",
+      "style": 124,
+      "name": "It's a Colony controlled by Moebius Y."
+    },
+    {
+      "$id": 70,
+      "label": "ev06250100_0360",
+      "style": 124,
+      "name": "My other self told me."
+    },
+    {
+      "$id": 71,
+      "label": "ev06250100_0365",
+      "style": 124,
+      "name": "Miyabi is there[ML:line len=1]"
+    },
+    {
+      "$id": 72,
+      "label": "ev06250100_0370",
+      "style": 124,
+      "name": "Miyabi... She was a Sender, like you?"
+    },
+    {
+      "$id": 73,
+      "label": "ev06250100_0380",
+      "style": 124,
+      "name": "I'll leave the choice to you, Noah.\nIt's fine if you prioritize the fortress."
+    },
+    {
+      "$id": 74,
+      "label": "ev06250100_0390",
+      "style": 124,
+      "name": "This is my problem."
+    },
+    {
+      "$id": 75,
+      "label": "ev06250100_0400",
+      "style": 124,
+      "name": "Alright. I understand."
+    },
+    {
+      "$id": 76,
+      "label": "ev06250100_0410",
+      "style": 124,
+      "name": "Let's go to Omega."
+    },
+    {
+      "$id": 77,
+      "label": "ev06250100_0420",
+      "style": 124,
+      "name": "If you say you absolutely have to go, Mio,"
+    },
+    {
+      "$id": 78,
+      "label": "ev06250100_0425",
+      "style": 124,
+      "name": "then that's what we should do now."
+    },
+    {
+      "$id": 79,
+      "label": "ev06250100_0440",
+      "style": 124,
+      "name": "Thank you, Noah."
+    }
+  ]
+}

@@ -18,49 +18,49 @@
       "$id": 1,
       "<8C7DD24D>": "<A06ADF79>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<562057EB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<50AC5AED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<6D86C323>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<A42F66E2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Grunt of surprise)"
+      "<DBAF43F0>": "[ML:undisp ](Surprised ad-lib)"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<47391D29>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<36AB4BD8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<C2F96B78>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I have a question."
+      "<DBAF43F0>": "I have a question[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<71D61146>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I..."
+      "<DBAF43F0>": "I[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -96,13 +96,13 @@
       "$id": 14,
       "<8C7DD24D>": "<707B4D68>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"If you can defeat us\"..."
+      "<DBAF43F0>": "\"If you can defeat us\"[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<BD59C99A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...you will come to know on your own."
+      "<DBAF43F0>": "you will find out for yourselves."
     },
     {
       "$id": 16,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<6F8B2F6F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If that's the case..."
+      "<DBAF43F0>": "If that's the case[ML:line len=1]"
     },
     {
       "$id": 24,

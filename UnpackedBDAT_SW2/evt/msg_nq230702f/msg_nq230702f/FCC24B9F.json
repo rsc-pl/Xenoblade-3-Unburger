@@ -1,0 +1,264 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<E3F94C8C>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, if it isn't you all. Thanks\nfor delivering the message."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<B0954105>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But what's the matter? You've come rushing\nhere in such a state... Something's clearly wrong."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<E474860D>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Um..."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<97E954E2>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We called them over like you asked,\nbut... are you sure about this?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<DD2E5A9F>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hm? What do you mean,\n\"will it be all right\"[ML:line ]"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<97535EB1>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Ah, I see! So that's\nit. Now I understand."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<A0AB2613>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems they know you all\npretty well."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<D47F65AD>",
+      "<ACF3531A>": "fe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Is that supposed to be\nsarcasm? How pathetic."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<4AF1BB10>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't worry. Your concerns are\nentirely reasonable, but[ML:line ]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<9EEC34C5>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've called Tsoren and the others\nhere to undertake a certain job."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<00500A63>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A job...?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<1F5A7F9D>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Guard's vanguard, its First Unit[ML:line ]\n\"Antares Squad.\""
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<EB9686D1>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "An important job that\nonly \"they\" can do."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<029F577D>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Huh? What did you just say?"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<A92A800E>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wait. By \"they\", you mean[ML:line ]"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<0C802464>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, no! That can't be right! They're\nsoldiers from Colony 11, aren't they?!"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<539EECDF>",
+      "<ACF3531A>": "le1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, I forgot to mention earlier,\nbut we were originally part\nof the Castle's Guard."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<DA9B1361>",
+      "<ACF3531A>": "le1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Officially, we belong to Colony 11, but\neven now we sometimes take personal requests\nfrom the Captain of the Guard."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<0BB65577>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I know it's hard to believe,\nbut it's true. They were among\nthe most elite in the Guard."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<5F58B5F8>",
+      "<ACF3531A>": "ke1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right. If things were\ndifferent, we might have even been\nyour superior officers, you know?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<CA165688>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll just pretend I didn't hear that...\nSo, what's this 'job' you mentioned?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<32CD4A57>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh... right. I was just about\nto explain it to everyone."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<26B74D0A>",
+      "<ACF3531A>": "ve1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm... let's move somewhere else.\nFollow me."
+    }
+  ]
+}

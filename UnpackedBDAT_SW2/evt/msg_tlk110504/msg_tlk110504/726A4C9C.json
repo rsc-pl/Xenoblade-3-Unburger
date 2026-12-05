@@ -1,0 +1,74 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<103BB070>",
+      "<ACF3531A>": "bX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At first, it was for the colony.\nBut I wonder when it changed[ML:line ]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C1B12EEA>",
+      "<ACF3531A>": "bX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Before I knew it, it was all to protect\nCamilla. That's all I could think about."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<1993321B>",
+      "<ACF3531A>": "bX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It was the same when I left the\ncolony. Hey, have I gone crazy...?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<151C678E>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You haven't changed at\nall, Fox. Don't worry."
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05180100_0010",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05180100_0015",
+      "style": 124,
+      "name": "Infiltrating Agnus Castle, then."
+    },
+    {
+      "$id": 3,
+      "label": "ev05180100_0020",
+      "style": 124,
+      "name": "Another rather difficult operation."
+    },
+    {
+      "$id": 4,
+      "label": "ev05180100_0030",
+      "style": 124,
+      "name": "So this person who knows the true Queen's location[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05180100_0040",
+      "style": 124,
+      "name": "...uh, who was it again?"
+    },
+    {
+      "$id": 6,
+      "label": "ev05180100_0050",
+      "style": 124,
+      "name": "Someone named Ghondor."
+    },
+    {
+      "$id": 7,
+      "label": "ev05180100_0060",
+      "style": 124,
+      "name": "Ah, right, her."
+    },
+    {
+      "$id": 8,
+      "label": "ev05180100_0070",
+      "style": 124,
+      "name": "So basically, we just need to bust that\nGhondor out of a prison in the Castle, right?"
+    },
+    {
+      "$id": 9,
+      "label": "ev05180100_0080",
+      "style": 124,
+      "name": "Yes. They do not kill those of us they capture right away."
+    },
+    {
+      "$id": 10,
+      "label": "ev05180100_0090",
+      "style": 124,
+      "name": "They imprison us in the detention\nfacility beneath the Castle."
+    },
+    {
+      "$id": 11,
+      "label": "ev05180100_0100",
+      "style": 124,
+      "name": "Are they being used as a labor force?"
+    },
+    {
+      "$id": 12,
+      "label": "ev05180100_0110",
+      "style": 124,
+      "name": "That's a secondary purpose."
+    },
+    {
+      "$id": 13,
+      "label": "ev05180100_0115",
+      "style": 124,
+      "name": "Their main purpose is to make an example of us."
+    },
+    {
+      "$id": 14,
+      "label": "ev05180100_0120",
+      "style": 124,
+      "name": "An example?"
+    },
+    {
+      "$id": 15,
+      "label": "ev05180100_0130",
+      "style": 124,
+      "name": "Once a year, on the Day of the Eclipse[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev05180100_0140",
+      "style": 124,
+      "name": "...they execute those they have captured at a place\non the southern edge of the Castle called \"Hope's Hill.\""
+    },
+    {
+      "$id": 17,
+      "label": "ev05180100_0150",
+      "style": 124,
+      "name": "And they project the entire spectacle into the sky."
+    },
+    {
+      "$id": 18,
+      "label": "ev05180100_0160",
+      "style": 124,
+      "name": "So they're making an example of them."
+    },
+    {
+      "$id": 19,
+      "label": "ev05180100_0170",
+      "style": 124,
+      "name": "To show that we are powerless."
+    },
+    {
+      "$id": 20,
+      "label": "ev05180100_0180",
+      "style": 124,
+      "name": "The execution spot is called \"Hope's Hill\"?"
+    },
+    {
+      "$id": 21,
+      "label": "ev05180100_0185",
+      "style": 124,
+      "name": "That's takin' a sick joke too far."
+    },
+    {
+      "$id": 22,
+      "label": "ev05180100_0190",
+      "style": 124,
+      "name": "Until the next Eclipse[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev05180100_0195",
+      "style": 124,
+      "name": "about one month."
+    },
+    {
+      "$id": 24,
+      "label": "ev05180100_0200",
+      "style": 124,
+      "name": "Before then, we must make contact\nwith our captured comrades..."
+    },
+    {
+      "$id": 25,
+      "label": "ev05180100_0205",
+      "style": 124,
+      "name": "...and obtain information\nregarding the Queen's location."
+    },
+    {
+      "$id": 26,
+      "label": "ev05180100_0210",
+      "style": 124,
+      "name": "One month[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05180100_0220",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev05180100_0230",
+      "style": 124,
+      "name": "Well, we've gotta do it, right?"
+    },
+    {
+      "$id": 29,
+      "label": "ev05180100_0240",
+      "style": 124,
+      "name": "So let's get it done, yeah?"
+    },
+    {
+      "$id": 30,
+      "label": "ev05180100_0250",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] Let's do it as fast as we can."
+    },
+    {
+      "$id": 31,
+      "label": "ev05180100_0255",
+      "style": 124,
+      "name": "We can't afford to waste a single day."
+    },
+    {
+      "$id": 32,
+      "label": "ev05180100_0260",
+      "style": 124,
+      "name": "Assuming we manage to infiltrate successfully..."
+    },
+    {
+      "$id": 33,
+      "label": "ev05180100_0265",
+      "style": 124,
+      "name": "will that thing be okay?"
+    },
+    {
+      "$id": 34,
+      "label": "ev05180100_0270",
+      "style": 124,
+      "name": "Eunie, what \"thing\"?"
+    },
+    {
+      "$id": 35,
+      "label": "ev05180100_0280",
+      "style": 124,
+      "name": "That red thing of Moebius's."
+    },
+    {
+      "$id": 36,
+      "label": "ev05180100_0290",
+      "style": 124,
+      "name": "Oh, that."
+    },
+    {
+      "$id": 37,
+      "label": "ev05180100_0300",
+      "style": 124,
+      "name": "The eyepatches I gave you earlier..."
+    },
+    {
+      "$id": 38,
+      "label": "ev05180100_0305",
+      "style": 124,
+      "name": "...have a special metal embedded in them."
+    },
+    {
+      "$id": 39,
+      "label": "ev05180100_0310",
+      "style": 124,
+      "name": "With those, they will not be able\nto tell that you are Ouroboros."
+    },
+    {
+      "$id": 40,
+      "label": "ev05180100_0320",
+      "style": 124,
+      "name": "What do we do after we get the information?"
+    },
+    {
+      "$id": 41,
+      "label": "ev05180100_0325",
+      "style": 124,
+      "name": "How do we escape?"
+    },
+    {
+      "$id": 42,
+      "label": "ev05180100_0330",
+      "style": 124,
+      "name": "You are the ones who destroyed\nthe Kevesi Annihilator."
+    },
+    {
+      "$id": 43,
+      "label": "ev05180100_0340",
+      "style": 124,
+      "name": "If it is only escape, that should be no trouble for you."
+    },
+    {
+      "$id": 44,
+      "label": "ev05180100_0350",
+      "style": 124,
+      "name": "We'll be fine. I'm talkin' about your people."
+    },
+    {
+      "$id": 45,
+      "label": "ev05180100_0360",
+      "style": 124,
+      "name": "Do not concern yourselves with us."
+    },
+    {
+      "$id": 46,
+      "label": "ev05180100_0365",
+      "style": 124,
+      "name": "We are prepared."
+    },
+    {
+      "$id": 47,
+      "label": "ev05180100_0370",
+      "style": 124,
+      "name": "And we're supposed to just accept that?"
+    },
+    {
+      "$id": 48,
+      "label": "ev05180100_0380",
+      "style": 124,
+      "name": "That's the kind of operation this is."
+    },
+    {
+      "$id": 49,
+      "label": "ev05180100_0390",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 50,
+      "label": "ev05180100_0400",
+      "style": 124,
+      "name": "I'm telling you to brace yourselves, too."
+    },
+    {
+      "$id": 51,
+      "label": "ev05180100_0410",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 52,
+      "label": "ev05180100_0415",
+      "style": 124,
+      "name": "Understood."
+    },
+    {
+      "$id": 53,
+      "label": "ev05180100_0420",
+      "style": 124,
+      "name": "[ML:undisp ]?!"
+    },
+    {
+      "$id": 54,
+      "label": "ev05180100_0430",
+      "style": 124,
+      "name": "But... we will hang on until the very last moment."
+    },
+    {
+      "$id": 55,
+      "label": "ev05180100_0440",
+      "style": 124,
+      "name": "Is that acceptable?"
+    },
+    {
+      "$id": 56,
+      "label": "ev05180100_0450",
+      "style": 124,
+      "name": "There is no need to wait until the \"very last moment.\""
+    },
+    {
+      "$id": 57,
+      "label": "ev05180100_0455",
+      "style": 124,
+      "name": "A little earlier is fine."
+    },
+    {
+      "$id": 58,
+      "label": "ev05180100_0460",
+      "style": 124,
+      "name": "I've left getting us to and into the Castle\nto Samon, a Nopon from the Engineering Bureau."
+    },
+    {
+      "$id": 59,
+      "label": "ev05180100_0470",
+      "style": 124,
+      "name": "Please hear the details from him."
+    }
+  ]
+}

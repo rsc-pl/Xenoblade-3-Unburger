@@ -1,0 +1,1524 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01220100_0010",
+      "style": 124,
+      "name": "To see \"young ones\" like these\ngrinding each other's lives away[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev01220100_0020",
+      "style": 124,
+      "name": "And I..."
+    },
+    {
+      "$id": 3,
+      "label": "ev01220100_0025",
+      "style": 124,
+      "name": "...I'm the one taking even those lives from them[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev01220100_0040",
+      "style": 124,
+      "name": "[ML:line len=1]!? In the shadows!?"
+    },
+    {
+      "$id": 5,
+      "label": "ev01220100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]Hyaah!"
+    },
+    {
+      "$id": 6,
+      "label": "ev01220100_0045",
+      "style": 124,
+      "name": "That swing[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev01220100_0050",
+      "style": 124,
+      "name": "...is way too slow!"
+    },
+    {
+      "$id": 8,
+      "label": "ev01220100_0060",
+      "style": 124,
+      "name": "[ML:undisp ]Guoh!"
+    },
+    {
+      "$id": 9,
+      "label": "ev01220100_0070",
+      "style": 124,
+      "name": "He stopped it!?"
+    },
+    {
+      "$id": 10,
+      "label": "ev01220100_0075",
+      "style": 124,
+      "name": "Impossible..."
+    },
+    {
+      "$id": 11,
+      "label": "ev01220100_0080",
+      "style": 124,
+      "name": "[ML:line len=1 ]Ow! For someone so small, you've\ngot some monstrous strength."
+    },
+    {
+      "$id": 12,
+      "label": "ev01220100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Tch!"
+    },
+    {
+      "$id": 13,
+      "label": "ev01220100_0095",
+      "style": 124,
+      "name": "How many of those damn papers does he have?!"
+    },
+    {
+      "$id": 14,
+      "label": "ev01220100_0100",
+      "style": 124,
+      "name": "There is no escape for you."
+    },
+    {
+      "$id": 15,
+      "label": "ev01220100_0110",
+      "style": 124,
+      "name": "My \"Mondo\"[ML:line len=1] will track\nyour presence wherever you go."
+    },
+    {
+      "$id": 16,
+      "label": "ev01220100_0120",
+      "style": 124,
+      "name": "\"Presence\"[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev01220100_0125",
+      "style": 124,
+      "name": "You're so damn persistent!"
+    },
+    {
+      "$id": 18,
+      "label": "ev01220100_0130",
+      "style": 124,
+      "name": "What!? She countered my Mondo... with a move like that[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev01220100_0140",
+      "style": 124,
+      "name": "How'd you like that, you persistent bastard!"
+    },
+    {
+      "$id": 20,
+      "label": "ev01220100_0150",
+      "style": 124,
+      "name": "[ML:undisp ]Haa... Haa[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev01220100_0160",
+      "style": 124,
+      "name": "These guys are tough[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev01220100_0170",
+      "style": 124,
+      "name": "It annoys me to admit it, but I agree."
+    },
+    {
+      "$id": 23,
+      "label": "ev01220100_0180",
+      "style": 124,
+      "name": "They're no ordinary soldiers."
+    },
+    {
+      "$id": 24,
+      "label": "ev01220100_0190",
+      "style": 124,
+      "name": "That uniform... Aren't they Special Ops?"
+    },
+    {
+      "$id": 25,
+      "label": "ev01220100_0200",
+      "style": 124,
+      "name": "No wonder they've got a Sender with 'em."
+    },
+    {
+      "$id": 26,
+      "label": "ev01220100_0210",
+      "style": 124,
+      "name": "Well, on that front..."
+    },
+    {
+      "$id": 27,
+      "label": "ev01220100_0213",
+      "style": 124,
+      "name": "...we're the same."
+    },
+    {
+      "$id": 28,
+      "label": "ev01220100_0216",
+      "style": 124,
+      "name": "What?!"
+    },
+    {
+      "$id": 29,
+      "label": "ev01220100_0230",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]!"
+    },
+    {
+      "$id": 30,
+      "label": "ev01220100_0240",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 31,
+      "label": "ev01220100_0250",
+      "style": 124,
+      "name": "[ML:undisp ]Tch!"
+    },
+    {
+      "$id": 32,
+      "label": "ev01220100_0260",
+      "style": 124,
+      "name": "Such incredible reaction speed..."
+    },
+    {
+      "$id": 33,
+      "label": "ev01220100_0270",
+      "style": 124,
+      "name": "My attacks... they won't connect[ML:line len=1] Tsa!"
+    },
+    {
+      "$id": 34,
+      "label": "ev01220100_0280",
+      "style": 124,
+      "name": "[ML:undisp ]Tch!"
+    },
+    {
+      "$id": 35,
+      "label": "ev01220100_0290",
+      "style": 124,
+      "name": "[ML:line len=1 ]What... is this sound?"
+    },
+    {
+      "$id": 36,
+      "label": "ev01220100_0300",
+      "style": 124,
+      "name": "(Her movements are fast[ML:line len=1])"
+    },
+    {
+      "$id": 37,
+      "label": "ev01220100_0305",
+      "style": 124,
+      "name": "(But her movements are actually quite simple.)"
+    },
+    {
+      "$id": 38,
+      "label": "ev01220100_0310",
+      "style": 124,
+      "name": "(It's almost... like some kind of rhythm[ML:line len=1 ])"
+    },
+    {
+      "$id": 39,
+      "label": "ev01220100_0320",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 40,
+      "label": "ev01220100_0330",
+      "style": 124,
+      "name": "(The Agnian Sender's melody?)"
+    },
+    {
+      "$id": 41,
+      "label": "ev01220100_0340",
+      "style": 124,
+      "name": "(If it is, I've heard it before[ML:line len=1])"
+    },
+    {
+      "$id": 42,
+      "label": "ev01220100_0350",
+      "style": 124,
+      "name": "(One, two, three, four[ML:line len=1])"
+    },
+    {
+      "$id": 43,
+      "label": "ev01220100_0355",
+      "style": 124,
+      "name": "(One, two, three...!)"
+    },
+    {
+      "$id": 44,
+      "label": "ev01220100_0357",
+      "style": 124,
+      "name": "[ML:undisp ](Surprised ad-lib)"
+    },
+    {
+      "$id": 45,
+      "label": "ev01220100_0360",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!?"
+    },
+    {
+      "$id": 46,
+      "label": "ev01220100_0370",
+      "style": 124,
+      "name": "He's not looking at me!?"
+    },
+    {
+      "$id": 47,
+      "label": "ev01220100_0380",
+      "style": 124,
+      "name": "(One, two, three, four[ML:line len=1] one, two[ML:line len=1])"
+    },
+    {
+      "$id": 48,
+      "label": "ev01220100_0390",
+      "style": 124,
+      "name": "There!"
+    },
+    {
+      "$id": 49,
+      "label": "ev01220100_0400",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 50,
+      "label": "ev01220100_0410",
+      "style": 124,
+      "name": "He hit me!?"
+    },
+    {
+      "$id": 51,
+      "label": "ev01220100_0420",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh!"
+    },
+    {
+      "$id": 52,
+      "label": "ev01220100_0430",
+      "style": 124,
+      "name": "[ML:undisp ]Haaaaah!"
+    },
+    {
+      "$id": 53,
+      "label": "ev01220100_0440",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]!"
+    },
+    {
+      "$id": 54,
+      "label": "ev01220100_0450",
+      "style": 124,
+      "name": "[ML:undisp ]Tsuh[ML:line len=1]!"
+    },
+    {
+      "$id": 55,
+      "label": "ev01220100_0455",
+      "style": 124,
+      "name": "You[ML:line len=1]"
+    },
+    {
+      "$id": 56,
+      "label": "ev01220100_0460",
+      "style": 124,
+      "name": "[ML:undisp ]Guh!"
+    },
+    {
+      "$id": 57,
+      "label": "ev01220100_0470",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!?"
+    },
+    {
+      "$id": 58,
+      "label": "ev01220100_0480",
+      "style": 124,
+      "name": "(The sound[ML:line len=1])"
+    },
+    {
+      "$id": 59,
+      "label": "ev01220100_0485",
+      "style": 124,
+      "name": "(Has the fighting stopped?)"
+    },
+    {
+      "$id": 60,
+      "label": "ev01220100_0490",
+      "style": 124,
+      "name": "(When did that happen[ML:line len=1]?)"
+    },
+    {
+      "$id": 61,
+      "label": "ev01220100_0500",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev01220100_0501",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 63,
+      "label": "ev01220100_0502",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 64,
+      "label": "ev01220100_0503",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 65,
+      "label": "ev01220100_0504",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 66,
+      "label": "ev01220100_0505",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 67,
+      "label": "ev01220100_0510",
+      "style": 124,
+      "name": "(If this keeps up, one side will go down.)"
+    },
+    {
+      "$id": 68,
+      "label": "ev01220100_0520",
+      "style": 124,
+      "name": "(No[ML:line len=1] maybe both of us will be[ML:line len=1])"
+    },
+    {
+      "$id": 69,
+      "label": "ev01220100_0530",
+      "style": 124,
+      "name": "(Something about this [System:Ruby rt=place ]battlefield[/System:Ruby] feels\nwrong. This is no time to be fighting.)"
+    },
+    {
+      "$id": 70,
+      "label": "ev01220100_0540",
+      "style": 124,
+      "name": "(We have to run[ML:line len=1])"
+    },
+    {
+      "$id": 71,
+      "label": "ev01220100_0550",
+      "style": 124,
+      "name": "(Run?)"
+    },
+    {
+      "$id": 72,
+      "label": "ev01220100_0555",
+      "style": 124,
+      "name": "(Did I really just say that?)"
+    },
+    {
+      "$id": 73,
+      "label": "ev01220100_0560",
+      "style": 124,
+      "name": "(Why[ML:line len=1])"
+    },
+    {
+      "$id": 74,
+      "label": "ev01220100_0565",
+      "style": 124,
+      "name": "(No time to think.)"
+    },
+    {
+      "$id": 75,
+      "label": "ev01220100_0570",
+      "style": 124,
+      "name": "(It's just a gut feeling.)"
+    },
+    {
+      "$id": 76,
+      "label": "ev01220100_0580",
+      "style": 124,
+      "name": "(But[ML:line len=1] I know this one's real.)"
+    },
+    {
+      "$id": 77,
+      "label": "ev01220100_0590",
+      "style": 124,
+      "name": "(The Agnian Sender[ML:line len=1])"
+    },
+    {
+      "$id": 78,
+      "label": "ev01220100_0595",
+      "style": 124,
+      "name": "(Can I[ML:line len=1 ] get through to her?)"
+    },
+    {
+      "$id": 79,
+      "label": "ev01220100_0600",
+      "style": 124,
+      "name": "You're the Agnian Sender, right?"
+    },
+    {
+      "$id": 80,
+      "label": "ev01220100_0610",
+      "style": 124,
+      "name": "What!?"
+    },
+    {
+      "$id": 81,
+      "label": "ev01220100_0620",
+      "style": 124,
+      "name": "You're a Sender, so why do you fight?"
+    },
+    {
+      "$id": 82,
+      "label": "ev01220100_0630",
+      "style": 124,
+      "name": "Why raise your sword against us?"
+    },
+    {
+      "$id": 83,
+      "label": "ev01220100_0635",
+      "style": 124,
+      "name": "You're one to talk."
+    },
+    {
+      "$id": 84,
+      "label": "ev01220100_0640",
+      "style": 124,
+      "name": "Getting scared now?"
+    },
+    {
+      "$id": 85,
+      "label": "ev01220100_0645",
+      "style": 124,
+      "name": "Too late for that."
+    },
+    {
+      "$id": 86,
+      "label": "ev01220100_0650",
+      "style": 124,
+      "name": "I'm not scared."
+    },
+    {
+      "$id": 87,
+      "label": "ev01220100_0660",
+      "style": 124,
+      "name": "You should understand."
+    },
+    {
+      "$id": 88,
+      "label": "ev01220100_0665",
+      "style": 124,
+      "name": "The sound that flows through this battlefield."
+    },
+    {
+      "$id": 89,
+      "label": "ev01220100_0670",
+      "style": 124,
+      "name": "I fight because there is an enemy to defeat."
+    },
+    {
+      "$id": 90,
+      "label": "ev01220100_0675",
+      "style": 124,
+      "name": "I won't let you escape!"
+    },
+    {
+      "$id": 91,
+      "label": "ev01220100_0680",
+      "style": 124,
+      "name": "(Kuh[ML:line len=1] Dammit, not like this[ML:line len=1])"
+    },
+    {
+      "$id": 92,
+      "label": "ev01220100_0690",
+      "style": 124,
+      "name": "Is that Agnus's answer?"
+    },
+    {
+      "$id": 93,
+      "label": "ev01220100_0695",
+      "style": 124,
+      "name": "No matter what happens..."
+    },
+    {
+      "$id": 94,
+      "label": "ev01220100_0700",
+      "style": 124,
+      "name": "That's why[ML:line len=1]"
+    },
+    {
+      "$id": 95,
+      "label": "ev01220100_0705",
+      "style": 124,
+      "name": "...I said you're one to talk."
+    },
+    {
+      "$id": 96,
+      "label": "ev01220100_0710",
+      "style": 124,
+      "name": "(Is there really no choice but to defeat her[ML:line len=1]?)"
+    },
+    {
+      "$id": 97,
+      "label": "ev01220100_0720",
+      "style": 124,
+      "name": "(But those movements of hers[ML:line len=1])"
+    },
+    {
+      "$id": 98,
+      "label": "ev01220100_0725",
+      "style": 124,
+      "name": "(If I lose focus for even a second, I'm finished.)"
+    },
+    {
+      "$id": 99,
+      "label": "ev01220100_0730",
+      "style": 124,
+      "name": "(The Kevesi Sender[ML:line len=1])"
+    },
+    {
+      "$id": 100,
+      "label": "ev01220100_0735",
+      "style": 124,
+      "name": "(I'd heard they were just for show,\nbut he's something else entirely.)"
+    },
+    {
+      "$id": 101,
+      "label": "ev01220100_0740",
+      "style": 124,
+      "name": "(And that sword... there's something strange about it[ML:line len=1])"
+    },
+    {
+      "$id": 102,
+      "label": "ev01220100_0750",
+      "style": 124,
+      "name": "Th-That's[ML:line len=1 ]"
+    },
+    {
+      "$id": 103,
+      "label": "ev01220100_0760",
+      "style": 124,
+      "name": "So that's it[ML:line len=1]"
+    },
+    {
+      "$id": 104,
+      "label": "ev01220100_0765",
+      "style": 124,
+      "name": "So this is why it fell in a place like this."
+    },
+    {
+      "$id": 105,
+      "label": "ev01220100_0770",
+      "style": 124,
+      "name": "Heh."
+    },
+    {
+      "$id": 106,
+      "label": "ev01220100_0773",
+      "style": 124,
+      "name": "If this is what you call fate[ML:line len=1]"
+    },
+    {
+      "$id": 107,
+      "label": "ev01220100_0776",
+      "style": 124,
+      "name": "...fine by me."
+    },
+    {
+      "$id": 108,
+      "label": "ev01220100_0780",
+      "style": 124,
+      "name": "I, Guernica Vandham..."
+    },
+    {
+      "$id": 109,
+      "label": "ev01220100_0785",
+      "style": 124,
+      "name": "...will go along with it!"
+    },
+    {
+      "$id": 110,
+      "label": "ev01220100_0790",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 111,
+      "label": "ev01220100_0800",
+      "style": 124,
+      "name": "What!?"
+    },
+    {
+      "$id": 112,
+      "label": "ev01220100_0810",
+      "style": 124,
+      "name": "You lot! Why are you fighting?"
+    },
+    {
+      "$id": 113,
+      "label": "ev01220100_0815",
+      "style": 124,
+      "name": "Fighting each other!?"
+    },
+    {
+      "$id": 114,
+      "label": "ev01220100_0820",
+      "style": 124,
+      "name": "This guy... What's he talking about?"
+    },
+    {
+      "$id": 115,
+      "label": "ev01220100_0830",
+      "style": 124,
+      "name": "Answer me!"
+    },
+    {
+      "$id": 116,
+      "label": "ev01220100_0832",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 117,
+      "label": "ev01220100_0835",
+      "style": 124,
+      "name": "Why!?"
+    },
+    {
+      "$id": 118,
+      "label": "ev01220100_0840",
+      "style": 124,
+      "name": "Why? Because the enemy's right in front of us!"
+    },
+    {
+      "$id": 119,
+      "label": "ev01220100_0850",
+      "style": 124,
+      "name": "Don't you[ML:line len=1]"
+    },
+    {
+      "$id": 120,
+      "label": "ev01220100_0855",
+      "style": 124,
+      "name": "...interfere!"
+    },
+    {
+      "$id": 121,
+      "label": "ev01220100_0860",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 122,
+      "label": "ev01220100_0870",
+      "style": 124,
+      "name": "Open your damn eyes!"
+    },
+    {
+      "$id": 123,
+      "label": "ev01220100_0880",
+      "style": 124,
+      "name": "Your objective is that thing over there, isn't it?"
+    },
+    {
+      "$id": 124,
+      "label": "ev01220100_0890",
+      "style": 124,
+      "name": "It's me!"
+    },
+    {
+      "$id": 125,
+      "label": "ev01220100_0895",
+      "style": 124,
+      "name": "And you're fighting because they're \"the enemy\"?"
+    },
+    {
+      "$id": 126,
+      "label": "ev01220100_0900",
+      "style": 124,
+      "name": "This so-called \"enemy\"[ML:line len=1]"
+    },
+    {
+      "$id": 127,
+      "label": "ev01220100_0910",
+      "style": 124,
+      "name": "Who in the hell..."
+    },
+    {
+      "$id": 128,
+      "label": "ev01220100_0915",
+      "style": 124,
+      "name": "...decided that for you!?"
+    },
+    {
+      "$id": 129,
+      "label": "ev01220100_0920",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 130,
+      "label": "ev01220100_0921",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 131,
+      "label": "ev01220100_0922",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 132,
+      "label": "ev01220100_0923",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 133,
+      "label": "ev01220100_0924",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 134,
+      "label": "ev01220100_0925",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 135,
+      "label": "ev01220100_0930",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 136,
+      "label": "ev01220100_0940",
+      "style": 124,
+      "name": "Well? Are you really okay with that?"
+    },
+    {
+      "$id": 137,
+      "label": "ev01220100_0950",
+      "style": 124,
+      "name": "Are you really...?"
+    },
+    {
+      "$id": 138,
+      "label": "ev01220100_0970",
+      "style": 124,
+      "name": "Of course we are."
+    },
+    {
+      "$id": 139,
+      "label": "ev01220100_0980",
+      "style": 124,
+      "name": "The lives of so many of our comrades have been lost..."
+    },
+    {
+      "$id": 140,
+      "label": "ev01220100_0985",
+      "style": 124,
+      "name": "...at the hands of [System:Ruby rt=these guys ]Keves[/System:Ruby]."
+    },
+    {
+      "$id": 141,
+      "label": "ev01220100_0990",
+      "style": 124,
+      "name": "I could throw those exact words right back in your face!"
+    },
+    {
+      "$id": 142,
+      "label": "ev01220100_1000",
+      "style": 124,
+      "name": "We've been through it, too[ML:line len=1]"
+    },
+    {
+      "$id": 143,
+      "label": "ev01220100_1010",
+      "style": 124,
+      "name": "We've lost, and lost[ML:line len=1]"
+    },
+    {
+      "$id": 144,
+      "label": "ev01220100_1015",
+      "style": 124,
+      "name": "...and had so many things stolen from us!"
+    },
+    {
+      "$id": 145,
+      "label": "ev01220100_1020",
+      "style": 124,
+      "name": "A little payback isn't going to make me feel any better."
+    },
+    {
+      "$id": 146,
+      "label": "ev01220100_1030",
+      "style": 124,
+      "name": "Maxing out the Fire Clock of Life in my eye\ndoesn't fill the hole they left behind!"
+    },
+    {
+      "$id": 147,
+      "label": "ev01220100_1040",
+      "style": 124,
+      "name": "That's why[ML:line len=1]"
+    },
+    {
+      "$id": 148,
+      "label": "ev01220100_1050",
+      "style": 124,
+      "name": "It's not like we're fighting because we want to."
+    },
+    {
+      "$id": 149,
+      "label": "ev01220100_1060",
+      "style": 124,
+      "name": "Noah[ML:line len=1]?"
+    },
+    {
+      "$id": 150,
+      "label": "ev01220100_1070",
+      "style": 124,
+      "name": "[ML:line len=1]Our chance to live tomorrow is right in\nfront of us. That's why we have to fight."
+    },
+    {
+      "$id": 151,
+      "label": "ev01220100_1080",
+      "style": 124,
+      "name": "Losing, and having things taken from us...\nthat's just the consequence of it all."
+    },
+    {
+      "$id": 152,
+      "label": "ev01220100_1090",
+      "style": 124,
+      "name": "We[ML:line len=1]"
+    },
+    {
+      "$id": 153,
+      "label": "ev01220100_1100",
+      "style": 124,
+      "name": "...have no choice but to fight to survive!"
+    },
+    {
+      "$id": 154,
+      "label": "ev01220100_1110",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 155,
+      "label": "ev01220100_1120",
+      "style": 124,
+      "name": "If someone decided this for us, then tell me who!"
+    },
+    {
+      "$id": 156,
+      "label": "ev01220100_1130",
+      "style": 124,
+      "name": "Tell me about them, and where to find them!"
+    },
+    {
+      "$id": 157,
+      "label": "ev01220100_1140",
+      "style": 124,
+      "name": "And what if I told you... I know?"
+    },
+    {
+      "$id": 158,
+      "label": "ev01220100_1150",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 159,
+      "label": "ev01220100_1160",
+      "style": 124,
+      "name": "A Sender, huh[ML:line len=1 ]"
+    },
+    {
+      "$id": 160,
+      "label": "ev01220100_1170",
+      "style": 124,
+      "name": "Maybe I can entrust this to you after all[ML:line len=1]"
+    },
+    {
+      "$id": 161,
+      "label": "ev01220100_1180",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 162,
+      "label": "ev01220100_1190",
+      "style": 124,
+      "name": "Listen, and listen well[ML:line len=1]"
+    },
+    {
+      "$id": 163,
+      "label": "ev01220100_1195",
+      "style": 124,
+      "name": "Your real enemy is[ML:line len=1]"
+    },
+    {
+      "$id": 164,
+      "label": "ev01220100_1197",
+      "style": 124,
+      "name": "(Damage ad-lib)"
+    },
+    {
+      "$id": 165,
+      "label": "ev01220100_1200",
+      "style": 124,
+      "name": "[ML:undisp ]Guhaah!!"
+    },
+    {
+      "$id": 166,
+      "label": "ev01220100_1210",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 167,
+      "label": "ev01220100_1215",
+      "style": 124,
+      "name": "Mumba?"
+    },
+    {
+      "$id": 168,
+      "label": "ev01220100_1220",
+      "style": 124,
+      "name": "N-Noah[ML:line len=1]"
+    },
+    {
+      "$id": 169,
+      "label": "ev01220100_1230",
+      "style": 124,
+      "name": "I... let my guard[ML:line len=1]"
+    },
+    {
+      "$id": 170,
+      "label": "ev01220100_1235",
+      "style": 124,
+      "name": "...down[ML:line len=1]"
+    },
+    {
+      "$id": 171,
+      "label": "ev01220100_1240",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 172,
+      "label": "ev01220100_1245",
+      "style": 124,
+      "name": "H-Help me[ML:line len=1]"
+    },
+    {
+      "$id": 173,
+      "label": "ev01220100_1250",
+      "style": 124,
+      "name": "My Blade[ML:line len=1 ] What's happening!?"
+    },
+    {
+      "$id": 174,
+      "label": "ev01220100_1253",
+      "style": 124,
+      "name": "[ML:undisp ]Uuh[ML:line len=1] uh[ML:line len=1]"
+    },
+    {
+      "$id": 175,
+      "label": "ev01220100_1256",
+      "style": 124,
+      "name": "[ML:undisp ]Uh[ML:line len=1] uuh[ML:line len=1]"
+    },
+    {
+      "$id": 176,
+      "label": "ev01220100_1260",
+      "style": 124,
+      "name": "Mumba!"
+    },
+    {
+      "$id": 177,
+      "label": "ev01220100_1270",
+      "style": 124,
+      "name": "Hakuto!"
+    },
+    {
+      "$id": 178,
+      "label": "ev01220100_1280",
+      "style": 124,
+      "name": "Wh-What is that thing[ML:line len=1 ]"
+    },
+    {
+      "$id": 179,
+      "label": "ev01220100_1290",
+      "style": 124,
+      "name": "There aren't any creatures like that around[ML:line len=1]"
+    },
+    {
+      "$id": 180,
+      "label": "ev01220100_1300",
+      "style": 124,
+      "name": "[ML:line len=1]Eunie!"
+    },
+    {
+      "$id": 181,
+      "label": "ev01220100_1310",
+      "style": 124,
+      "name": "Eunie, what is it?"
+    },
+    {
+      "$id": 182,
+      "label": "ev01220100_1320",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 183,
+      "label": "ev01220100_1330",
+      "style": 124,
+      "name": "You've seen that guy before?"
+    },
+    {
+      "$id": 184,
+      "label": "ev01220100_1340",
+      "style": 124,
+      "name": "N-No, of course I haven't!"
+    },
+    {
+      "$id": 185,
+      "label": "ev01220100_1350",
+      "style": 124,
+      "name": "What about you, Noah?!"
+    },
+    {
+      "$id": 186,
+      "label": "ev01220100_1360",
+      "style": 124,
+      "name": "Same here."
+    },
+    {
+      "$id": 187,
+      "label": "ev01220100_1370",
+      "style": 124,
+      "name": "That's no creature... It's something else entirely."
+    },
+    {
+      "$id": 188,
+      "label": "ev01220100_1380",
+      "style": 124,
+      "name": "Hey, hey[ML:line len=1]"
+    },
+    {
+      "$id": 189,
+      "label": "ev01220100_1385",
+      "style": 124,
+      "name": "Don't you go ending things there."
+    },
+    {
+      "$id": 190,
+      "label": "ev01220100_1390",
+      "style": 124,
+      "name": "Hurry up and get back to killing each other."
+    },
+    {
+      "$id": 191,
+      "label": "ev01220100_1395",
+      "style": 124,
+      "name": "That's what you exist for, isn't it?"
+    },
+    {
+      "$id": 192,
+      "label": "ev01220100_1400",
+      "style": 124,
+      "name": "I-It talked..."
+    },
+    {
+      "$id": 193,
+      "label": "ev01220100_1410",
+      "style": 124,
+      "name": "M-Moebius[ML:line len=1]"
+    },
+    {
+      "$id": 194,
+      "label": "ev01220100_1420",
+      "style": 124,
+      "name": "What's the matter?"
+    },
+    {
+      "$id": 195,
+      "label": "ev01220100_1425",
+      "style": 124,
+      "name": "Can't bring yourselves to fight because\nyou're worried about these things?"
+    },
+    {
+      "$id": 196,
+      "label": "ev01220100_1430",
+      "style": 124,
+      "name": "Guess it can't be helped."
+    },
+    {
+      "$id": 197,
+      "label": "ev01220100_1435",
+      "style": 124,
+      "name": "Well then[ML:line len=1]"
+    },
+    {
+      "$id": 198,
+      "label": "ev01220100_1440",
+      "style": 124,
+      "name": "[ML:undisp ]Gwah!"
+    },
+    {
+      "$id": 199,
+      "label": "ev01220100_1450",
+      "style": 124,
+      "name": "[ML:undisp ]Gah!"
+    },
+    {
+      "$id": 200,
+      "label": "ev01220100_1460",
+      "style": 124,
+      "name": "Mumba!"
+    },
+    {
+      "$id": 201,
+      "label": "ev01220100_1470",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 202,
+      "label": "ev01220100_1480",
+      "style": 124,
+      "name": "Y-You bastard[ML:line len=1]"
+    },
+    {
+      "$id": 203,
+      "label": "ev01220100_1490",
+      "style": 124,
+      "name": "Ah, this is great. Just wonderful[ML:line len=1 ]"
+    },
+    {
+      "$id": 204,
+      "label": "ev01220100_1500",
+      "style": 124,
+      "name": "Two armies, killing each other\nover a single little stone."
+    },
+    {
+      "$id": 205,
+      "label": "ev01220100_1510",
+      "style": 124,
+      "name": "Now... what you're after is right before your eyes."
+    },
+    {
+      "$id": 206,
+      "label": "ev01220100_1520",
+      "style": 124,
+      "name": "Go on, try and take it."
+    },
+    {
+      "$id": 207,
+      "label": "ev01220100_1530",
+      "style": 124,
+      "name": "And just before you get your\nhands on it, I'll kill you myself."
+    },
+    {
+      "$id": 208,
+      "label": "ev01220100_1540",
+      "style": 124,
+      "name": "Isn't it exquisite?"
+    },
+    {
+      "$id": 209,
+      "label": "ev01220100_1545",
+      "style": 124,
+      "name": "It will taste absolutely delicious..."
+    },
+    {
+      "$id": 210,
+      "label": "ev01220100_1550",
+      "style": 124,
+      "name": "...the life from that very moment."
+    },
+    {
+      "$id": 211,
+      "label": "ev01220100_1560",
+      "style": 124,
+      "name": "Y-You bastard...!"
+    },
+    {
+      "$id": 212,
+      "label": "ev01220100_1580",
+      "style": 124,
+      "name": "Wait, Lanz, Eunie!"
+    },
+    {
+      "$id": 213,
+      "label": "ev01220100_1570",
+      "style": 124,
+      "name": "How dare you do that to Hakuto!"
+    },
+    {
+      "$id": 214,
+      "label": "ev01220100_1590",
+      "style": 124,
+      "name": "Mio-chan!"
+    },
+    {
+      "$id": 215,
+      "label": "ev01220100_1600",
+      "style": 124,
+      "name": "Dammit!"
+    },
+    {
+      "$id": 216,
+      "label": "ev01220100_1605",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 217,
+      "label": "ev01220100_1610",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 218,
+      "label": "ev01220100_1620",
+      "style": 124,
+      "name": "[ML:undisp ]Oryaaaaah!"
+    },
+    {
+      "$id": 219,
+      "label": "ev01220100_1630",
+      "style": 124,
+      "name": "Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 220,
+      "label": "ev01220100_1635",
+      "style": 124,
+      "name": "Heh... Well, of course..."
+    },
+    {
+      "$id": 221,
+      "label": "ev01220100_1640",
+      "style": 124,
+      "name": "That's all[ML:line len=1]"
+    },
+    {
+      "$id": 222,
+      "label": "ev01220100_1643",
+      "style": 124,
+      "name": "...you *can* do[ML:line len=1]"
+    },
+    {
+      "$id": 223,
+      "label": "ev01220100_1646",
+      "style": 124,
+      "name": "...isn't it?"
+    },
+    {
+      "$id": 224,
+      "label": "ev01220100_1650",
+      "style": 124,
+      "name": "[ML:undisp ]Guh[ML:line len=1]!"
+    },
+    {
+      "$id": 225,
+      "label": "ev01220100_1655",
+      "style": 124,
+      "name": "You bastard[ML:line len=1]"
+    },
+    {
+      "$id": 226,
+      "label": "ev01220100_1660",
+      "style": 124,
+      "name": "Such monstrous strength[ML:line len=1 ]"
+    },
+    {
+      "$id": 227,
+      "label": "ev01220100_1670",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 228,
+      "label": "ev01220100_1680",
+      "style": 124,
+      "name": "How could I"
+    },
+    {
+      "$id": 229,
+      "label": "ev01220100_1685",
+      "style": 124,
+      "name": "stop here?!"
+    },
+    {
+      "$id": 230,
+      "label": "ev01220100_1690",
+      "style": 124,
+      "name": "[ML:undisp ]Guhaah!!"
+    },
+    {
+      "$id": 231,
+      "label": "ev01220100_1700",
+      "style": 124,
+      "name": "[ML:undisp ]Guh...![ML:line len=1]"
+    },
+    {
+      "$id": 232,
+      "label": "ev01220100_1705",
+      "style": 124,
+      "name": "[ML:undisp ]Kuku[ML:line len=1]"
+    },
+    {
+      "$id": 233,
+      "label": "ev01220100_1710",
+      "style": 124,
+      "name": "S-Stop it[ML:line len=1]"
+    },
+    {
+      "$id": 234,
+      "label": "ev01220100_1720",
+      "style": 124,
+      "name": "Stop it!!"
+    },
+    {
+      "$id": 235,
+      "label": "ev01220100_1721",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 236,
+      "label": "ev01220100_1722",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 237,
+      "label": "ev01220100_1723",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 238,
+      "label": "ev01220100_1724",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 239,
+      "label": "ev01220100_1725",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 240,
+      "label": "ev01220100_1727",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 241,
+      "label": "ev01220100_1726",
+      "style": 124,
+      "name": "[ML:undisp ](Attack ad-lib)"
+    },
+    {
+      "$id": 242,
+      "label": "ev01220100_1730",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 243,
+      "label": "ev01220100_1740",
+      "style": 124,
+      "name": "[ML:undisp ]Tch![ML:line len=1]"
+    },
+    {
+      "$id": 244,
+      "label": "ev01220100_1750",
+      "style": 124,
+      "name": "You're nothing but a soldier."
+    },
+    {
+      "$id": 245,
+      "label": "ev01220100_1760",
+      "style": 124,
+      "name": "Don't get"
+    },
+    {
+      "$id": 246,
+      "label": "ev01220100_1765",
+      "style": 124,
+      "name": "cocky!"
+    },
+    {
+      "$id": 247,
+      "label": "ev01220100_1770",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!? Uwaah!"
+    },
+    {
+      "$id": 248,
+      "label": "ev01220100_1780",
+      "style": 124,
+      "name": "Noah!"
+    },
+    {
+      "$id": 249,
+      "label": "ev01220100_1790",
+      "style": 124,
+      "name": "Are you that eager to die?"
+    },
+    {
+      "$id": 250,
+      "label": "ev01220100_1800",
+      "style": 124,
+      "name": "Fine, I'll move you up in the queue."
+    },
+    {
+      "$id": 251,
+      "label": "ev01220100_1805",
+      "style": 124,
+      "name": "Aah!?"
+    }
+  ]
+}

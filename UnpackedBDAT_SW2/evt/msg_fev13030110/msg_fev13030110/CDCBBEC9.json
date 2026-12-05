@@ -1,0 +1,174 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<898417A0>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright, we're here. It's\nsafe here, for now."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<40E4686A>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You can use the tent over there.\nI had it prepared for you."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<C37721ED>",
+      "<ACF3531A>": "b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, we'll gladly make use of it."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<4A398627>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Phew... It's been a while since I've\nslept with a roof over my head."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<59079DC9>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<9BD74055>",
+      "<ACF3531A>": "c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<E26D36AB>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've explained the situation\nto the others here. It's not\nlike they're going to eat you."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<628C929A>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...And you think I'd believe\nyou just because you say that?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<A870F766>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just eat something and calm down.\nYou're hungry, aren't you?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<994868F2>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Not particularly..."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<D21244F5>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<E39038BE>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You should rest for now.\nWe will stand watch."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<1B5C0E46>",
+      "<ACF3531A>": "vp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We leave for our base in the morning.\nMake sure you're fully rested."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<DFFB8881>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "See you then."
+    }
+  ]
+}

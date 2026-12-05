@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07335100_0010",
+      "style": 124,
+      "name": "C'mon, c'mon, you bastards!"
+    },
+    {
+      "$id": 2,
+      "label": "ev07335100_0020",
+      "style": 124,
+      "name": "Now's our chance to show them Colony 4's pride!"
+    },
+    {
+      "$id": 3,
+      "label": "ev07335100_0025",
+      "style": 124,
+      "name": "What the hell are you dawdling for?!"
+    },
+    {
+      "$id": 4,
+      "label": "ev07335100_0030",
+      "style": 124,
+      "name": "Hurry up and move out!"
+    },
+    {
+      "$id": 5,
+      "label": "ev07335100_0040",
+      "style": 124,
+      "name": "S-Sorry! The engine's ancient, and\ngetting it started[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev07335100_0050",
+      "style": 124,
+      "name": "Then punch it!\nKick it!"
+    },
+    {
+      "$id": 7,
+      "label": "ev07335100_0060",
+      "style": 124,
+      "name": "A machine like this'll work somehow if\nyou just put some fighting spirit into it!"
+    },
+    {
+      "$id": 8,
+      "label": "ev07335100_0070",
+      "style": 124,
+      "name": "Th-That's insane!\nThis is precision machinery!"
+    },
+    {
+      "$id": 9,
+      "label": "ev07335100_0080",
+      "style": 124,
+      "name": "The hell do you mean, \"precision\"?!"
+    },
+    {
+      "$id": 10,
+      "label": "ev07335100_0090",
+      "style": 124,
+      "name": "Like this, and this..."
+    },
+    {
+      "$id": 11,
+      "label": "ev07335100_0095",
+      "style": 124,
+      "name": "If you give it a little encouragement like this[ML:line len=1 ]"
+    },
+    {
+      "$id": 12,
+      "label": "ev07335100_0100",
+      "style": 124,
+      "name": "No, like I said, kicking it won't[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev07335100_0110",
+      "style": 124,
+      "name": "See? Look!\nIt's moving, isn't it?"
+    },
+    {
+      "$id": 14,
+      "label": "ev07335100_0120",
+      "style": 124,
+      "name": "Seriously[ML:line len=1 ]"
+    },
+    {
+      "$id": 15,
+      "label": "ev07335100_0130",
+      "style": 124,
+      "name": "Alright!"
+    },
+    {
+      "$id": 16,
+      "label": "ev07335100_0135",
+      "style": 124,
+      "name": "Then put some spirit into it and move out, you bastards!"
+    },
+    {
+      "$id": 17,
+      "label": "ev07335100_0140",
+      "style": 124,
+      "name": "Yeah!"
+    },
+    {
+      "$id": 18,
+      "label": "ev07335100_0150",
+      "style": 124,
+      "name": "These lives we got from them..."
+    },
+    {
+      "$id": 19,
+      "label": "ev07335100_0155",
+      "style": 124,
+      "name": "Now's the time to make this life shine for all it's worth!"
+    },
+    {
+      "$id": 20,
+      "label": "ev07335100_0160",
+      "style": 124,
+      "name": "Both wheels, full speed!"
+    },
+    {
+      "$id": 21,
+      "label": "ev07335100_0165",
+      "style": 124,
+      "name": "Don't fall behind the other Colonies!"
+    }
+  ]
+}

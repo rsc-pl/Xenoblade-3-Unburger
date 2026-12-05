@@ -30,13 +30,13 @@
       "$id": 3,
       "<8C7DD24D>": "<C5AFE113>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I thought you would be plotting how to destroy your cell."
+      "<DBAF43F0>": "I thought you'd be plotting a way to break out of your cell."
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<8A8BE766>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<69FF66A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...What did you come here for?"
+      "<DBAF43F0>": "[ML:line len=1]What did you come here for?"
     },
     {
       "$id": 7,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<EABF2B20>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh..."
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<3E8A43A1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see... So you still haven't given up hope."
+      "<DBAF43F0>": "I see[ML:line len=1] So you still haven't given up hope."
     },
     {
       "$id": 14,
@@ -120,13 +120,13 @@
       "$id": 18,
       "<8C7DD24D>": "<59EC22F2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmph... Quick on the uptake. That helps."
+      "<DBAF43F0>": "Heh[ML:line len=1] I'm glad you catch on quickly."
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<5EE90B97>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In one month, on the day of the Eclipse,\nthat woman's life will reach its appointed time."
+      "<DBAF43F0>": "In one month[ML:line len=1] on the day of the Eclipse,\nthat woman's life will reach its appointed time."
     },
     {
       "$id": 20,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<27EFA83A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh..."
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]"
     },
     {
       "$id": 24,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<34A59F07>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 27,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<0B0B99C6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The life of one who reaches the Coming-of-Age Ceremony..."
+      "<DBAF43F0>": "The life of one who reaches the Coming-of-Age Ceremony[ML:line len=1]"
     },
     {
       "$id": 30,
@@ -204,19 +204,19 @@
       "$id": 32,
       "<8C7DD24D>": "<E1DA46A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guhaah!"
+      "<DBAF43F0>": "[ML:undisp ]Guhaah![ML:line len=1]"
     },
     {
       "$id": 33,
       "<8C7DD24D>": "<F05FB025>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kukuku... Powerless, aren't you."
+      "<DBAF43F0>": "Heh heh heh[ML:line len=1] Powerless, aren't you?"
     },
     {
       "$id": 34,
       "<8C7DD24D>": "<D2D155B7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Comically so."
+      "<DBAF43F0>": "Laughably so[ML:line len=1 ]"
     },
     {
       "$id": 35,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<19098330>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You can't even bend simple iron bars like these."
+      "<DBAF43F0>": "You can't even bend\na simple iron bar like this."
     },
     {
       "$id": 37,
@@ -240,13 +240,13 @@
       "$id": 38,
       "<8C7DD24D>": "<ABC8A7BD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guh!"
+      "<DBAF43F0>": "[ML:undisp ]Guh![ML:line len=1]"
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<26703691>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Are you frustrated? Humiliated?"
+      "<DBAF43F0>": "Does it frustrate you? Does it sting?"
     },
     {
       "$id": 40,
@@ -270,7 +270,7 @@
       "$id": 43,
       "<8C7DD24D>": "<4036C176>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are the defeated."
+      "<DBAF43F0>": "You're the ones who lost."
     }
   ]
 }

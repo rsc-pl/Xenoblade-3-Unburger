@@ -1,0 +1,614 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<CAE35C75>",
+      "<ACF3531A>": "bX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, you didn't run\naway this time."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<0FBE4118>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<1F4254CE>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I'll take it from here.\nEveryone, please step outside."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<4F9A90AD>",
+      "<ACF3531A>": "hX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Calm down, Kaitz."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7016C396>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I am always calm."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<09E4F259>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What of the Agnians' movements?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<46DD1806>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right now, they're forming\nup on Incurable Plains."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<A831DE4A>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The fact that they're no\nlonger hiding is concerning."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<57ECE32B>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Either they're confident they\ncan overwhelm us with numbers,\nor it's a diversion[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<D7B8E8AE>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]or maybe they're just idiots\nmaking it look like one. Hahaha!"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<94504B46>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm not in the mood\nto laugh at jokes."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<7EA246E8>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It just makes me want to joke."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<AA6B768F>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we had food, we could have held\nout in a battle of attrition. If only\nyou had permitted us to plunder[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<7FC82B20>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I told you no. The cost\nin lives would be too high."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<D4952A66>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then what are we supposed to do? Everyone's\non edge from hunger and anxiety."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<10B14749>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At this rate, we'll just\nself-destruct either way."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<1CFBAA85>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Then we just need to get rid of\nthe very reason to fight."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<16A40383>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh!?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<8291CD23>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Specifically?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<48BB4BA4>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we destroy the Fire Clock of\nLife, the situation will change."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<13F86821>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Destroy it[ML:line len=1 ]?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<DE6A4C87>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, no, what are you\nsaying? Are you stupid?"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<21D5D07C>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Kaitz is the stupid one, mo."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<6B3E6B87>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's why they make fun of you as\nthe wimpy runner-up Holder, mo."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<068913B8>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Riku! Y-you're talking about\nsomething I'm sensitive about...!!"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<9BEC5157>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's a wonder you were able\nto come back at all! How did\nyou get on Zeon's good side?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<38B8E54D>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo-mo! I wasn't trying to butter him up[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<753508AE>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're a nuisance! I'm sick\nof my comrades dying, of being\nbetrayed! I've had enough!"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<38BEDE28>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We feel the same way. That's why...\nwe want to do everything we can."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<514C13A8>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's why we came back."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<AC2402C6>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Who would believe such a story?"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<8C9CF12D>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You don't need to believe it.\nBut they're worth making use of."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<31B78005>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You too... Are you siding\nwith them in the end?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<9B66476D>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Not me, your lieutenant,\nbut Noah again?"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<299BD284>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's not it."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<5A7AB597>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've been trying so\nhard...!! ...Damn it!"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<FFBE4EEE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sorry, I've confused you."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<3899612F>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I thought you'd be smirking,\nthinking your plan was working."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<C94E794C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If that'll put you at ease, I'll do it."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<911D69D3>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But it's not that simple, is\nit? People's feelings..."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<575D11C9>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...No matter how you feel,\npeople will be suspicious of you."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<9C98270A>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That is all I can say."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<AF91A3C2>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Either way is fine, but\ncould you tell us soon?"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<C68C9BA7>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This usefulness of theirs\nyou keep talking about."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<531EB75A>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Let's get back on topic."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<F3A7AE89>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Though we have the terrain advantage,\nour reserves and forces are limited.\nThat's likely their aim."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<A01109F2>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's precisely where\nyou come in as our vanguard."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<A8DA5CC7>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "An unexpected enemy breaks their will\nto fight... You'll use that as an opening."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<245AE01D>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A mixed force of Agnus and Keves...\nIf they rampage on the front lines,\nit will cause confusion."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<B2DE4A54>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then we should just act on our own."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<582F2CBE>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "With a leash around our necks, it's\njust too hard to do anything."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<5AA0403A>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems you are mistaken[ML:line len=1 ]"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<77399839>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have not forgiven the traitors. Do\nnot forget that I am \"watching\" you."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<AC0CDD5F>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I understand, Commander."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<CC801F7B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That idiot..."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<C747C77B>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Those two are fine as they are."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<89950212>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I will send the target coordinates\nto your Iris. We will begin the\noperation immediately."
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<3253895D>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Understood."
+    }
+  ]
+}

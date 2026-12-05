@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<B9997DD7>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Pinned Items"
+      "<DBAF43F0>": "Recipe Check"
     },
     {
       "$id": 16,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<F0AFAA4C>",
       "<554EE944>": 5,
-      "<DBAF43F0>": "Legendary"
+      "<DBAF43F0>": "Epic"
     },
     {
       "$id": 25,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<6A285428>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Crafting Materials"
+      "<DBAF43F0>": "Gemcrafting Materials"
     },
     {
       "$id": 30,
@@ -270,7 +270,7 @@
       "$id": 43,
       "<8C7DD24D>": "<D80BF0C1>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Clothing"
+      "<DBAF43F0>": "Fashion"
     },
     {
       "$id": 44,
@@ -354,7 +354,7 @@
       "$id": 57,
       "<8C7DD24D>": "<CDA6220C>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Archsage's Whimsy!"
+      "<DBAF43F0>": "Great Sage's Whimsy!"
     },
     {
       "$id": 58,
@@ -390,7 +390,7 @@
       "$id": 63,
       "<8C7DD24D>": "<E9CBD729>",
       "<554EE944>": 21,
-      "<DBAF43F0>": "Appears in Gauntlet shop once acquired."
+      "<DBAF43F0>": "Exchanging for it unlocks it\nin Gauntlet shops."
     },
     {
       "$id": 64,
@@ -420,19 +420,19 @@
       "$id": 68,
       "<8C7DD24D>": "<C8C04026>",
       "<554EE944>": 9,
-      "<DBAF43F0>": "Currently Pinned"
+      "<DBAF43F0>": "Recipe Check Active"
     },
     {
       "$id": 69,
       "<8C7DD24D>": "<0921EB2F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "For X-Reader"
+      "<DBAF43F0>": "X-Device Upgrade Materials"
     },
     {
       "$id": 70,
       "<8C7DD24D>": "<A51CE306>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "For Weapon"
+      "<DBAF43F0>": "Weapon Enhancement Materials"
     },
     {
       "$id": 71,

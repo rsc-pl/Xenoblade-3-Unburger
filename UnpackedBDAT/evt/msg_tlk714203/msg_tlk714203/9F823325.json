@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, no, I won't be fooled... You're\ntrying to deceive me and make me\na monster's meal, aren't you?"
+      "<DBAF43F0>": "No, no, I won't be fooled[ML:line ] You're\ntrying to deceive me and make me\na monster's meal, aren't you?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What do we have to gain\nby lying to you..."
+      "<DBAF43F0>": "What do we have to gain\nby lying to you[ML:line ]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Mmm... So it really exists... I'd like\nto go there once before I die..."
+      "<DBAF43F0>": "Mmm[ML:line ] So it really exists[ML:line ] I'd like\nto go there once before I die[ML:line ]"
     }
   ]
 }

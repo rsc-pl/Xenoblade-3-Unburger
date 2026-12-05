@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah...!"
+      "<DBAF43F0>": "Ah[ML:line len=1 ]!"
     },
     {
       "$id": 3,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "How are you feeling? Does\nyour body hurt anywhere?"
+      "<DBAF43F0>": "How are you feeling?\nDoes it hurt anywhere?"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Actually, well... I wanted\nto apologize to you..."
+      "<DBAF43F0>": "Actually, well... I wanted\nto apologize to you[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "At that time, I did not\nthink you were inside..."
+      "<DBAF43F0>": "At that time, I did not\nthink you were inside[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Um, are you okay?"
+      "<DBAF43F0>": "[ML:line len=1 ]Um, are you okay?"
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So, if you do not mind, could\nyou tell me about yourself?"
+      "<DBAF43F0>": "So, if you don't mind, I thought I'd\nask you to tell me about yourself."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "S-Sorry! That was hard to understand,\nwasn't it? Um... first of all..."
+      "<DBAF43F0>": "S-sorry! That wasn't very clear. Um... first of all[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Keves... Agnus..."
+      "<DBAF43F0>": "Keves... Agnus[ML:line len=1 ]"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Right, right. You know\nthem, of course, right?"
+      "<DBAF43F0>": "Right, right. Of course\nyou know about those, right?"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Affirmative. However, there is a\ndiscrepancy in your question."
+      "<DBAF43F0>": "Affirmative. But your question\nis based on a misunderstanding."
     },
     {
       "$id": 23,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Number Seven's affiliation does not\nfall into either of those categories."
+      "<DBAF43F0>": "Number Seven belongs\nto neither of those groups."
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Neither... Then you're..."
+      "<DBAF43F0>": "Neither... Then you're[ML:line len=1 ]"
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Under Moebius command, special combat\nmobile unit. Codename... \"Colony 0.\""
+      "<DBAF43F0>": "Under Moebius command, special combat\nmobile unit. Codename[ML:line len=1 ] \"Colony 0.\""
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! You know about Moebius?"
+      "<DBAF43F0>": "[ML:line len=1 ]! You know about Moebius?"
     },
     {
       "$id": 28,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then, the reason you\nattacked us was..."
+      "<DBAF43F0>": "Then, is that why\nyou attacked us too...?"
     },
     {
       "$id": 30,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The soldiers of Colony 0, including\nNumber Seven, are under orders\nto eliminate Ouroboros."
+      "<DBAF43F0>": "Number Seven and the soldiers of Colony 0\nunder her command have been assigned\na mission to eliminate Ouroboros."
     },
     {
       "$id": 31,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So this girl is our enemy after\nall... I-I have to tell everyone...!"
+      "<DBAF43F0>": "So this girl is our enemy after\nall[ML:line len=1 ] I-I have to tell everyone...!"
     },
     {
       "$id": 33,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This girl attacked us... But\nwhy, then, does she seem so..."
+      "<DBAF43F0>": "This girl attacked us... But\nwhy, then, does she seem so[ML:line len=1 ]"
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Th-The things you just said\nseemed really important. Was\nit not a bad idea to tell me?"
+      "<DBAF43F0>": "Th-That sounded really important.\nWasn't it a bad idea to tell me?"
     },
     {
       "$id": 36,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, by the way, I have not\nintroduced myself yet!"
+      "<DBAF43F0>": "Oh, right! I haven't\nintroduced myself yet!"
     },
     {
       "$id": 39,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wait, then what is this 'Number\nSeven' you have been saying?"
+      "<DBAF43F0>": "Wait, then what is this 'Number\nSeven' you have been saying[ML:line len=1 ]"
     },
     {
       "$id": 45,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Therefore, the history of individual\ninformation registered in the growth\nmodules is also discarded at birth."
+      "<DBAF43F0>": "So the records of our individual data\nregistered in the growth modules\nare also erased at birth."
     },
     {
       "$id": 48,
@@ -528,7 +528,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "W-Wait! What you just said...\nDon't you think it's strange?"
+      "<DBAF43F0>": "W-Wait! What you just said[ML:line len=1 ]\nDon't you think it's strange?"
     },
     {
       "$id": 51,
@@ -538,7 +538,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I do not understand the intent\nof your question. I request you\nsupplement the information."
+      "<DBAF43F0>": "I cannot determine the intent\nof your question. Please provide\nadditional information."
     },
     {
       "$id": 52,
@@ -558,7 +558,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Do you not hate being called like\nthat? You are just like us..."
+      "<DBAF43F0>": "Doesn't being called that bother you?\nYou're just like us[ML:line len=1 ]"
     },
     {
       "$id": 54,
@@ -588,7 +588,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I request you\nsupplement the informa[ML:line len=1]"
+      "<DBAF43F0>": "Please provide additional informa[ML:line len=1 ]"
     },
     {
       "$id": 57,
@@ -598,7 +598,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!"
+      "<DBAF43F0>": "[ML:line len=1 ]!"
     },
     {
       "$id": 58,
@@ -618,7 +618,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Did you find anything out?\n...Hey, you look pale."
+      "<DBAF43F0>": "Did you find anything out?\n[ML:line len=1 ]Hey, you look pale."
     },
     {
       "$id": 60,

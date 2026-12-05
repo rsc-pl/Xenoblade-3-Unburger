@@ -1,0 +1,528 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07050100_0010",
+      "style": 124,
+      "name": "Look there[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07050100_0020",
+      "style": 124,
+      "name": "Origin lies at the bottom of that great vortex in the sea."
+    },
+    {
+      "$id": 3,
+      "label": "ev07050100_0030",
+      "style": 124,
+      "name": "What?!"
+    },
+    {
+      "$id": 4,
+      "label": "ev07050100_0035",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev07050100_0040",
+      "style": 124,
+      "name": "At the bottom of that sea,\nwhere none can approach,"
+    },
+    {
+      "$id": 6,
+      "label": "ev07050100_0045",
+      "style": 124,
+      "name": "Z controls the world."
+    },
+    {
+      "$id": 7,
+      "label": "ev07050100_0050",
+      "style": 124,
+      "name": "Does that mean... Her Majesty the Queen of Keves is there too?"
+    },
+    {
+      "$id": 8,
+      "label": "ev07050100_0060",
+      "style": 124,
+      "name": "You've got to be kidding me[ML:line len=1 ]"
+    },
+    {
+      "$id": 9,
+      "label": "ev07050100_0070",
+      "style": 124,
+      "name": "Even if we want to save the Queen of Keves,"
+    },
+    {
+      "$id": 10,
+      "label": "ev07050100_0075",
+      "style": 124,
+      "name": "how are we supposed to get there?"
+    },
+    {
+      "$id": 11,
+      "label": "ev07050100_0080",
+      "style": 124,
+      "name": "We'd be torn to shreds just getting close."
+    },
+    {
+      "$id": 12,
+      "label": "ev07050100_0090",
+      "style": 124,
+      "name": "But hey, Her Majesty should know, right?"
+    },
+    {
+      "$id": 13,
+      "label": "ev07050100_0095",
+      "style": 124,
+      "name": "A way to get there."
+    },
+    {
+      "$id": 14,
+      "label": "ev07050100_0100",
+      "style": 124,
+      "name": "After all, she is the very person who made\nthis \"Origin\" thing."
+    },
+    {
+      "$id": 15,
+      "label": "ev07050100_0110",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07050100_0120",
+      "style": 124,
+      "name": "Well[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "label": "ev07050100_0125",
+      "style": 124,
+      "name": "Even I... do not know[ML:line len=1 ]"
+    },
+    {
+      "$id": 18,
+      "label": "ev07050100_0130",
+      "style": 124,
+      "name": "B-but you're Queen-sama, right?"
+    },
+    {
+      "$id": 19,
+      "label": "ev07050100_0135",
+      "style": 124,
+      "name": "How can you not know something like that?!"
+    },
+    {
+      "$id": 20,
+      "label": "ev07050100_0140",
+      "style": 124,
+      "name": "Seriously[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "label": "ev07050100_0150",
+      "style": 124,
+      "name": "How can this be?"
+    },
+    {
+      "$id": 22,
+      "label": "ev07050100_0155",
+      "style": 124,
+      "name": "I cannot help but feel disappointed."
+    },
+    {
+      "$id": 23,
+      "label": "ev07050100_0160",
+      "style": 124,
+      "name": "W-Well[ML:line len=1 ]"
+    },
+    {
+      "$id": 24,
+      "label": "ev07050100_0165",
+      "style": 124,
+      "name": "Well, what do you expect me to do about that[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "label": "ev07050100_0170",
+      "style": 124,
+      "name": "You guys, that's going too far."
+    },
+    {
+      "$id": 26,
+      "label": "ev07050100_0180",
+      "style": 124,
+      "name": "Huh? Wait a second."
+    },
+    {
+      "$id": 27,
+      "label": "ev07050100_0190",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 28,
+      "label": "ev07050100_0200",
+      "style": 124,
+      "name": "Mio, you can use Moebius powers, can't you?"
+    },
+    {
+      "$id": 29,
+      "label": "ev07050100_0210",
+      "style": 124,
+      "name": "Huh? Uh, um[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev07050100_0220",
+      "style": 124,
+      "name": "Then can't we get there that way? You know, whoosh!"
+    },
+    {
+      "$id": 31,
+      "label": "ev07050100_0230",
+      "style": 124,
+      "name": "They did it all the time."
+    },
+    {
+      "$id": 32,
+      "label": "ev07050100_0240",
+      "style": 124,
+      "name": "Actually[ML:line len=1 ]"
+    },
+    {
+      "$id": 33,
+      "label": "ev07050100_0250",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 34,
+      "label": "ev07050100_0260",
+      "style": 124,
+      "name": "I can't use them... right now[ML:line len=1 ]"
+    },
+    {
+      "$id": 35,
+      "label": "ev07050100_0265",
+      "style": 124,
+      "name": "The Moebius powers."
+    },
+    {
+      "$id": 36,
+      "label": "ev07050100_0270",
+      "style": 124,
+      "name": "What?"
+    },
+    {
+      "$id": 37,
+      "label": "ev07050100_0280",
+      "style": 124,
+      "name": "I noticed it right after we liberated the Castle."
+    },
+    {
+      "$id": 38,
+      "label": "ev07050100_0290",
+      "style": 124,
+      "name": "I don't know why either. It was just so sudden."
+    },
+    {
+      "$id": 39,
+      "label": "ev07050100_0300",
+      "style": 124,
+      "name": "Aaaah!"
+    },
+    {
+      "$id": 40,
+      "label": "ev07050100_0305",
+      "style": 124,
+      "name": "Don't tell me... when you said to ask\nthe Queen directly, you meant[ML:line len=1 ]"
+    },
+    {
+      "$id": 41,
+      "label": "ev07050100_0310",
+      "style": 124,
+      "name": "S-Sorry[ML:line len=1 ] Eunie."
+    },
+    {
+      "$id": 42,
+      "label": "ev07050100_0320",
+      "style": 124,
+      "name": "You[ML:line len=1 ]"
+    },
+    {
+      "$id": 43,
+      "label": "ev07050100_0330",
+      "style": 124,
+      "name": "It is likely Z's doing."
+    },
+    {
+      "$id": 44,
+      "label": "ev07050100_0340",
+      "style": 124,
+      "name": "What?"
+    },
+    {
+      "$id": 45,
+      "label": "ev07050100_0350",
+      "style": 124,
+      "name": "The power of Moebius also exists\nwithin the flow of this world's laws."
+    },
+    {
+      "$id": 46,
+      "label": "ev07050100_0360",
+      "style": 124,
+      "name": "What is permitted, and what is not,"
+    },
+    {
+      "$id": 47,
+      "label": "ev07050100_0365",
+      "style": 124,
+      "name": "depends on Z's designs."
+    },
+    {
+      "$id": 48,
+      "label": "ev07050100_0370",
+      "style": 124,
+      "name": "As for Origin, only a select\nfew Moebius know of its existence."
+    },
+    {
+      "$id": 49,
+      "label": "ev07050100_0380",
+      "style": 124,
+      "name": "But we were able to use our Ouroboros powers[ML:line len=1 ]"
+    },
+    {
+      "$id": 50,
+      "label": "ev07050100_0390",
+      "style": 124,
+      "name": "The power you now possess is, so to\nspeak, a power from outside the flow."
+    },
+    {
+      "$id": 51,
+      "label": "ev07050100_0395",
+      "style": 124,
+      "name": "Not even Z can interfere with power from outside."
+    },
+    {
+      "$id": 52,
+      "label": "ev07050100_0400",
+      "style": 124,
+      "name": "That is precisely why you are our hope."
+    },
+    {
+      "$id": 53,
+      "label": "ev07050100_0410",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 54,
+      "label": "ev07050100_0420",
+      "style": 124,
+      "name": "Still, this is a real problem."
+    },
+    {
+      "$id": 55,
+      "label": "ev07050100_0425",
+      "style": 124,
+      "name": "Knowing where it is doesn't help\nif we don't know how to get there."
+    },
+    {
+      "$id": 56,
+      "label": "ev07050100_0430",
+      "style": 124,
+      "name": "So the problem is that vortex[ML:line len=1 ], huh?"
+    },
+    {
+      "$id": 57,
+      "label": "ev07050100_0435",
+      "style": 124,
+      "name": "[ML:undisp ]Gasps in realization"
+    },
+    {
+      "$id": 58,
+      "label": "ev07050100_0440",
+      "style": 124,
+      "name": "Samon-san[ML:line len=1 ]"
+    },
+    {
+      "$id": 59,
+      "label": "ev07050100_0450",
+      "style": 124,
+      "name": "Samon-san... you mean the Nopon from the City?"
+    },
+    {
+      "$id": 60,
+      "label": "ev07050100_0460",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 61,
+      "label": "ev07050100_0470",
+      "style": 124,
+      "name": "Didn't he mention something?"
+    },
+    {
+      "$id": 62,
+      "label": "ev07050100_0475",
+      "style": 124,
+      "name": "About a ship that could break\nthrough the great sea vortex."
+    },
+    {
+      "$id": 63,
+      "label": "ev07050100_9010",
+      "style": 124,
+      "name": "The ultimate... ship?"
+    },
+    {
+      "$id": 64,
+      "label": "ev07050100_9020",
+      "style": 124,
+      "name": "That's right, mo!"
+    },
+    {
+      "$id": 65,
+      "label": "ev07050100_9030",
+      "style": 124,
+      "name": "An amazing, never-before-seen ship that can charge\nright through the great sea vortex, mo!"
+    },
+    {
+      "$id": 66,
+      "label": "ev07050100_9040",
+      "style": 124,
+      "name": "It is still under construction, but I will\ndefinitely complete it one day, mo!"
+    },
+    {
+      "$id": 67,
+      "label": "ev07050100_9050",
+      "style": 124,
+      "name": "It is a man's dream, mo!"
+    },
+    {
+      "$id": 68,
+      "label": "ev07050100_0480",
+      "style": 124,
+      "name": "He definitely said that."
+    },
+    {
+      "$id": 69,
+      "label": "ev07050100_0485",
+      "style": 124,
+      "name": "Something about a ship that could break through the vortex."
+    },
+    {
+      "$id": 70,
+      "label": "ev07050100_0490",
+      "style": 124,
+      "name": "No, he was in the middle of building it, wasn't he?"
+    },
+    {
+      "$id": 71,
+      "label": "ev07050100_0500",
+      "style": 124,
+      "name": "Wasn't it still in the design phase?"
+    },
+    {
+      "$id": 72,
+      "label": "ev07050100_0510",
+      "style": 124,
+      "name": "In any case, Samon-san was really\nfired up talking about that ship."
+    },
+    {
+      "$id": 73,
+      "label": "ev07050100_0520",
+      "style": 124,
+      "name": "[ML:line len=1 ]Which means..."
+    },
+    {
+      "$id": 74,
+      "label": "ev07050100_0530",
+      "style": 124,
+      "name": "there is a way to get to Origin."
+    },
+    {
+      "$id": 75,
+      "label": "ev07050100_0540",
+      "style": 124,
+      "name": "Let's go to the City."
+    },
+    {
+      "$id": 76,
+      "label": "ev07050100_0550",
+      "style": 124,
+      "name": "Right."
+    },
+    {
+      "$id": 77,
+      "label": "ev07050100_0560",
+      "style": 124,
+      "name": "There's a glimmer of hope now!"
+    },
+    {
+      "$id": 78,
+      "label": "ev07050100_0570",
+      "style": 124,
+      "name": "It was worth coming all this way."
+    },
+    {
+      "$id": 79,
+      "label": "ev07050100_0580",
+      "style": 124,
+      "name": "Let's hurry."
+    },
+    {
+      "$id": 80,
+      "label": "ev07050100_0590",
+      "style": 124,
+      "name": "I doubt Moebius will just stand by and watch."
+    },
+    {
+      "$id": 81,
+      "label": "ev07050100_0600",
+      "style": 124,
+      "name": "Right."
+    },
+    {
+      "$id": 82,
+      "label": "ev07050100_0610",
+      "style": 124,
+      "name": "Queen-sama."
+    },
+    {
+      "$id": 83,
+      "label": "ev07050100_0620",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 84,
+      "label": "ev07050100_0630",
+      "style": 124,
+      "name": "Thank you. Looks like we'll manage somehow."
+    },
+    {
+      "$id": 85,
+      "label": "ev07050100_0640",
+      "style": 124,
+      "name": "Uh, oh... right[ML:line len=1 ]"
+    }
+  ]
+}

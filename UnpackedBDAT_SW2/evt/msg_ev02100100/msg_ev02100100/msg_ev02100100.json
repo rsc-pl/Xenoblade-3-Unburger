@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02100100_0010",
+      "style": 124,
+      "name": "So cooold!"
+    },
+    {
+      "$id": 2,
+      "label": "ev02100100_0020",
+      "style": 124,
+      "name": "This feels amazing!"
+    },
+    {
+      "$id": 3,
+      "label": "ev02100100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]Uoooryaaah!"
+    },
+    {
+      "$id": 4,
+      "label": "ev02100100_0040",
+      "style": 124,
+      "name": "Alright[ML:line len=1] then..."
+    },
+    {
+      "$id": 5,
+      "label": "ev02100100_0045",
+      "style": 124,
+      "name": "Guess I'll join in."
+    },
+    {
+      "$id": 6,
+      "label": "ev02100100_0050",
+      "style": 124,
+      "name": "Lanz, you too?"
+    },
+    {
+      "$id": 7,
+      "label": "ev02100100_0060",
+      "style": 124,
+      "name": "Might as well, since we're here."
+    },
+    {
+      "$id": 8,
+      "label": "ev02100100_0063",
+      "style": 124,
+      "name": "[ML:undisp ](Diving ad-lib)"
+    },
+    {
+      "$id": 9,
+      "label": "ev02100100_0065",
+      "style": 124,
+      "name": "Eeh!?"
+    },
+    {
+      "$id": 10,
+      "label": "ev02100100_0070",
+      "style": 124,
+      "name": "[ML:undisp ]Kyah!"
+    },
+    {
+      "$id": 11,
+      "label": "ev02100100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 12,
+      "label": "ev02100100_0085",
+      "style": 124,
+      "name": "[ML:undisp ]Phaaaah..."
+    },
+    {
+      "$id": 13,
+      "label": "ev02100100_0090",
+      "style": 124,
+      "name": "You big idiot!"
+    },
+    {
+      "$id": 14,
+      "label": "ev02100100_0093",
+      "style": 124,
+      "name": "[ML:undisp ]Phaaaah..."
+    },
+    {
+      "$id": 15,
+      "label": "ev02100100_0096",
+      "style": 124,
+      "name": "Think about your size!"
+    },
+    {
+      "$id": 16,
+      "label": "ev02100100_0100",
+      "style": 124,
+      "name": "Hah?"
+    },
+    {
+      "$id": 17,
+      "label": "ev02100100_0110",
+      "style": 124,
+      "name": "You're soaked either way, so what's the difference?"
+    },
+    {
+      "$id": 18,
+      "label": "ev02100100_0120",
+      "style": 124,
+      "name": "This isn't about what difference it makes!"
+    },
+    {
+      "$id": 19,
+      "label": "ev02100100_0130",
+      "style": 124,
+      "name": "I got water in my ear[ML:line len=1]"
+    }
+  ]
+}

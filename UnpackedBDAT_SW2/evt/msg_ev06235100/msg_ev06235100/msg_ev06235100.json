@@ -1,0 +1,228 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06235100_0010",
+      "style": 124,
+      "name": "Phew[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06235100_0020",
+      "style": 124,
+      "name": "Feels like we've finished one big job."
+    },
+    {
+      "$id": 3,
+      "label": "ev06235100_0030",
+      "style": 124,
+      "name": "Yes. Now they should be able to begin repairs."
+    },
+    {
+      "$id": 4,
+      "label": "ev06235100_0040",
+      "style": 124,
+      "name": "That's not what I meant."
+    },
+    {
+      "$id": 5,
+      "label": "ev06235100_0045",
+      "style": 124,
+      "name": "I mean this. This whole thing."
+    },
+    {
+      "$id": 6,
+      "label": "ev06235100_0050",
+      "style": 124,
+      "name": "You mean Mio[ML:line len=1 ]?"
+    },
+    {
+      "$id": 7,
+      "label": "ev06235100_0060",
+      "style": 124,
+      "name": "That's when I realized all over again\njust how powerless I was."
+    },
+    {
+      "$id": 8,
+      "label": "ev06235100_0070",
+      "style": 124,
+      "name": "There was nothing I could do."
+    },
+    {
+      "$id": 9,
+      "label": "ev06235100_0080",
+      "style": 124,
+      "name": "But we managed somehow, didn't we?"
+    },
+    {
+      "$id": 10,
+      "label": "ev06235100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Heh[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev06235100_0095",
+      "style": 124,
+      "name": "Because all of you were there."
+    },
+    {
+      "$id": 12,
+      "label": "ev06235100_0100",
+      "style": 124,
+      "name": "[ML:undisp ]Whoa..."
+    },
+    {
+      "$id": 13,
+      "label": "ev06235100_0110",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 14,
+      "label": "ev06235100_0120",
+      "style": 124,
+      "name": "So you can say things like that."
+    },
+    {
+      "$id": 15,
+      "label": "ev06235100_0130",
+      "style": 124,
+      "name": "[ML:line len=1]Of course I can."
+    },
+    {
+      "$id": 16,
+      "label": "ev06235100_0135",
+      "style": 124,
+      "name": "What do you take me for?"
+    },
+    {
+      "$id": 17,
+      "label": "ev06235100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh..."
+    },
+    {
+      "$id": 18,
+      "label": "ev06235100_0150",
+      "style": 124,
+      "name": "\"Wanting to find meaning in our meeting\"[ML:line len=1 ] huh?"
+    },
+    {
+      "$id": 19,
+      "label": "ev06235100_0160",
+      "style": 124,
+      "name": "What's that?"
+    },
+    {
+      "$id": 20,
+      "label": "ev06235100_0170",
+      "style": 124,
+      "name": "Something Noah said before."
+    },
+    {
+      "$id": 21,
+      "label": "ev06235100_0180",
+      "style": 124,
+      "name": "Did you find it?"
+    },
+    {
+      "$id": 22,
+      "label": "ev06235100_0190",
+      "style": 124,
+      "name": "One of our wishes came true[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev06235100_0200",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev06235100_0210",
+      "style": 124,
+      "name": "But we're still only halfway."
+    },
+    {
+      "$id": 25,
+      "label": "ev06235100_0215",
+      "style": 124,
+      "name": "We haven't reached the end yet."
+    },
+    {
+      "$id": 26,
+      "label": "ev06235100_0220",
+      "style": 124,
+      "name": "Can't let our guard down."
+    },
+    {
+      "$id": 27,
+      "label": "ev06235100_0230",
+      "style": 124,
+      "name": "I see it as a kind of grace period."
+    },
+    {
+      "$id": 28,
+      "label": "ev06235100_0240",
+      "style": 124,
+      "name": "Well, I'm sure it'll work out somehow."
+    },
+    {
+      "$id": 29,
+      "label": "ev06235100_0250",
+      "style": 124,
+      "name": "You've gotten awfully optimistic, Eunie."
+    },
+    {
+      "$id": 30,
+      "label": "ev06235100_0260",
+      "style": 124,
+      "name": "I thought you were more the \"delicate type.\""
+    },
+    {
+      "$id": 31,
+      "label": "ev06235100_0270",
+      "style": 124,
+      "name": "That's 'cause I've got someone reliable[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev06235100_0275",
+      "style": 124,
+      "name": "by my side now."
+    },
+    {
+      "$id": 33,
+      "label": "ev06235100_0280",
+      "style": 124,
+      "name": "[ML:undisp ]?!"
+    },
+    {
+      "$id": 34,
+      "label": "ev06235100_0285",
+      "style": 124,
+      "name": "Wh-Who would that be[ML:line len=1]?"
+    },
+    {
+      "$id": 35,
+      "label": "ev06235100_0290",
+      "style": 124,
+      "name": "I'm not telling."
+    }
+  ]
+}

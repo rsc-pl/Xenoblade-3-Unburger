@@ -1,0 +1,914 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<D39ED885>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Tell me."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<5375B753>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Why did you become Moebius?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<466EDA97>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Why did you make that choice?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<5DD9C6EB>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "To meet you, Noah."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<5EFB0937>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Me?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<F5CC12BB>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You wish to change this world."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<51A91182>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Yes."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<AE105E40>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Do you want to change things because you're\ndissatisfied with the way they are now?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<F553BFFC>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I want to change it because the way things are now is wrong."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<6263ECFC>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "That is all."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<8B65980E>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I see[ML:line ]"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<E1472F64>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "An insatiable desire, then."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<73E33741>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Desire?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<ED6B8F15>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You all strive to do better[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<97CCC3F0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "and wish to reach ever higher."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<8EEA5510>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Is it wrong to wish for that?"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<B61F64FA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "It is not wrong."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<0D4DD939>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "For that is the essence of being human."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<166AF7AB>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "But you do not know."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<3AB37249>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You need to know."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<F6AC3DEE>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Know what?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<314E2879>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "To know what is enough."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<A3A69FE0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "To know what is enough?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<5DE0831E>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You're trying to reach a horizon\naccessible only to the powerful."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<8CEB5407>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Yours are words only the strong\ncan speak[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<504ADA7C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "The logic of the victor."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<39AEFC7F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "A bird can never understand the feelings of a worm."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<BC794AAF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Then what are the powerless to do?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<6B95FFC4>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Will you leave them behind?"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<2E60A282>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Will you pass judgment on all that\nthey are and simply end them?"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<B29F3C25>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "That is what Moebius has done."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<A92A19CF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Noah, what you are trying to do is the same."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<E086D2E4>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Do you truly believe that by releasing\nOrigin, the world will be reborn?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<0B87DB9D>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You should have heard it from the Queen of Agnus."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<7D161CB3>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "The fate of the world."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<EBFB12B9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Are you saying the Queen is lying?"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<C1BC6964>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "She probably isn't lying."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<5BC47977>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Then[ML:line len=1 ]"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<4DF97EB7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "But there is no proof, either."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<3AE2924F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<856000E6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "What if[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<6AA926DF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "what if the world does not regenerate as the Queen says,"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<4E9FF861>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "but simply vanishes?"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<48CE1ADD>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "What[ML:line len=1]?"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<81BA2193>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "What if it all turns out to be a fantasy?"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<1B0E69A7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Will you let sweet words persuade\nyou to gamble with your lives?"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<47E043EC>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Who will take responsibility for that?"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<1369761B>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Th-That's[ML:line len=1]"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<26A0DEFB>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I[ML:line len=1]"
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<81BCA8C0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "still think that's all right."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<7A540606>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Oh[ML:line len=1]"
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<66349DF1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "It's your smile, Crys."
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<98BEBBB7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I understand now."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<38FED69A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Why you smiled at that moment."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<A9237C00>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "\"This is enough for me[ML:line len=1]\""
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<7B335701>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I understand what those words meant."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<D4F93AE5>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "You asked me if I would still go on."
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<BC3C04C6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Now, I will give you my answer."
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<91A91305>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Let me hear it."
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<DDBCE37A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I will go on, no matter how far."
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<296935C9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "To cherish that final moment."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<9BB7507F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "The final moment?"
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<1B88BCBF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "When that final moment comes, if I can\nlook back on my life and smile[ML:line len=1 ]"
+    },
+    {
+      "$id": 64,
+      "<8C7DD24D>": "<5E98C270>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "then that... will be enough[ML:line len=1]"
+    },
+    {
+      "$id": 65,
+      "<8C7DD24D>": "<49D50841>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 66,
+      "<8C7DD24D>": "<F75882FF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "So that we can smile in the end, we all\nmake choices within our own lives."
+    },
+    {
+      "$id": 67,
+      "<8C7DD24D>": "<28CB6E1E>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We choose our future selves."
+    },
+    {
+      "$id": 68,
+      "<8C7DD24D>": "<F922D0E0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "But[ML:line len=1 ] when people can't choose,\nthey begin to break down."
+    },
+    {
+      "$id": 69,
+      "<8C7DD24D>": "<51C8F0AD>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "They struggle, they suffer, they\nflail about in a fog with no answer."
+    },
+    {
+      "$id": 70,
+      "<8C7DD24D>": "<DF4E3C28>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "A world that offers no answers is wrong."
+    },
+    {
+      "$id": 71,
+      "<8C7DD24D>": "<B840B80A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "If this world only offers contrived deaths[ML:line len=1]"
+    },
+    {
+      "$id": 72,
+      "<8C7DD24D>": "<B63A314B>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "then it would be better if it didn't exist at all."
+    },
+    {
+      "$id": 73,
+      "<8C7DD24D>": "<10EE6077>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Are you saying you'll take the world down with you?"
+    },
+    {
+      "$id": 74,
+      "<8C7DD24D>": "<18B3B3FC>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I[ML:line len=1]"
+    },
+    {
+      "$id": 75,
+      "<8C7DD24D>": "<8DC5A73D>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I want to cut down this world that Moebius created."
+    },
+    {
+      "$id": 76,
+      "<8C7DD24D>": "<5CCF3AE3>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Regardless of the consequences?"
+    },
+    {
+      "$id": 77,
+      "<8C7DD24D>": "<E4A6D100>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Yes[ML:line len=1]"
+    },
+    {
+      "$id": 78,
+      "<8C7DD24D>": "<9A56E729>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Otherwise the Queen\nwouldn't have told us all that."
+    },
+    {
+      "$id": 79,
+      "<8C7DD24D>": "<F6A798B1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I suppose everything is just as it is[ML:line len=1 ]"
+    },
+    {
+      "$id": 80,
+      "<8C7DD24D>": "<FDC42F1F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "There's only so much we can do."
+    },
+    {
+      "$id": 81,
+      "<8C7DD24D>": "<E21006A4>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "But the desire to believe\nin that slim possibility is real."
+    },
+    {
+      "$id": 82,
+      "<8C7DD24D>": "<B91F4D8E>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "That feeling, just as it is[ML:line len=1]"
+    },
+    {
+      "$id": 83,
+      "<8C7DD24D>": "<72B74CD5>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I will believe in it."
+    },
+    {
+      "$id": 84,
+      "<8C7DD24D>": "<3B28AA47>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:line len=1]...Noah."
+    },
+    {
+      "$id": 85,
+      "<8C7DD24D>": "<A9B44566>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Your melody... I have certainly received it."
+    },
+    {
+      "$id": 86,
+      "<8C7DD24D>": "<03753BDF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Then show me."
+    },
+    {
+      "$id": 87,
+      "<8C7DD24D>": "<F0A62F0C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Your resolve."
+    },
+    {
+      "$id": 88,
+      "<8C7DD24D>": "<48704D79>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Your smile."
+    }
+  ]
+}

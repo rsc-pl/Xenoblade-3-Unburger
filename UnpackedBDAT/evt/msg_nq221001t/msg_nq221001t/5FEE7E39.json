@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Are you going to the Rite\nof Bountiful Hunting?"
+      "<DBAF43F0>": "Are you going to take part\nin this Hunt of Plenty thing?"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Who on earth told you that...\nAh, Yuzuriha is here."
+      "<DBAF43F0>": "Who on earth told you that?[ML:line len=1 ]\nAh, Yuzuriha was there."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The lower level is a dangerous place. Is\nthere any need to push yourself now?"
+      "<DBAF43F0>": "The lower level's dangerous, you know.\nDo you really need to risk it now?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "......Good grief. You all too."
+      "<DBAF43F0>": "...Good grief, you too?"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's something that has been inherited.\nFor the sake of the comrades who died\nthat way too, I must succeed."
+      "<DBAF43F0>": "It's something we've inherited.\nFor the sake of the comrades who died\nthat way, too, I have to see it succeed."
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even though that Consul is gone, our\ncolony is not rich. We need the supplies."
+      "<DBAF43F0>": "That Consul may be gone, but we're not exactly\na wealthy colony. We still need supplies."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In that case, we can..."
+      "<DBAF43F0>": "Then we can[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, I'm off to hunt. Nasori\nhas asked me for something."
+      "<DBAF43F0>": "Well, I'm off hunting.\nNasori asked me to get something."
     },
     {
       "$id": 14,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We missed our chance to ask\nwhere he went just now."
+      "<DBAF43F0>": "But we forgot to ask him\nwhere he was going just now."
     },
     {
       "$id": 18,

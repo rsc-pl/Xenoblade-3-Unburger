@@ -162,13 +162,13 @@
       "$id": 25,
       "<8C7DD24D>": "<656F2B99>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Whew..."
+      "<DBAF43F0>": "[ML:undisp ]Whew[ML:line ]"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<F6DC3864>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Whew..."
+      "<DBAF43F0>": "[ML:undisp ]Whew[ML:line ]"
     },
     {
       "$id": 27,
@@ -198,7 +198,7 @@
       "$id": 31,
       "<8C7DD24D>": "<07E59C52>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Come."
+      "<DBAF43F0>": "Come[ML:line ]"
     }
   ]
 }

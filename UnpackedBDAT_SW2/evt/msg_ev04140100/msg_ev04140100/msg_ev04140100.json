@@ -1,0 +1,396 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04140100_0010",
+      "style": 124,
+      "name": "Aah! All the food's gone!"
+    },
+    {
+      "$id": 2,
+      "label": "ev04140100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 3,
+      "label": "ev04140100_0030",
+      "style": 124,
+      "name": "What? What's wrong?"
+    },
+    {
+      "$id": 4,
+      "label": "ev04140100_0040",
+      "style": 124,
+      "name": "What's gone?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04140100_0050",
+      "style": 124,
+      "name": "Something about the food[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev04140100_0060",
+      "style": 124,
+      "name": "What? No way! For real?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04140100_0070",
+      "style": 124,
+      "name": "Are you sure you didn't leave it somewhere else, mo?"
+    },
+    {
+      "$id": 8,
+      "label": "ev04140100_0080",
+      "style": 124,
+      "name": "No, I'm sure I left it right here!"
+    },
+    {
+      "$id": 9,
+      "label": "ev04140100_0090",
+      "style": 124,
+      "name": "Indeed. I checked before going to sleep too."
+    },
+    {
+      "$id": 10,
+      "label": "ev04140100_0100",
+      "style": 124,
+      "name": "You don't think someone ate it all?"
+    },
+    {
+      "$id": 11,
+      "label": "ev04140100_0110",
+      "style": 124,
+      "name": "No way[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev04140100_0113",
+      "style": 124,
+      "name": "Mofuu[ML:line ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev04140100_0116",
+      "style": 124,
+      "name": "I couldn't have eaten Riku's share too, mooo[ML:line ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev04140100_0120",
+      "style": 124,
+      "name": "This is awful, mo!\nIt's a false accusation, mo!"
+    },
+    {
+      "$id": 15,
+      "label": "ev04140100_0130",
+      "style": 124,
+      "name": "Even Manana would not do something so disgraceful, mo!"
+    },
+    {
+      "$id": 16,
+      "label": "ev04140100_0140",
+      "style": 124,
+      "name": "Okay, okay, I get it! Just calm down a little."
+    },
+    {
+      "$id": 17,
+      "label": "ev04140100_0150",
+      "style": 124,
+      "name": "I can't possibly calm down, mo!"
+    },
+    {
+      "$id": 18,
+      "label": "ev04140100_0160",
+      "style": 124,
+      "name": "My dignity and honor are at stake, mo!"
+    },
+    {
+      "$id": 19,
+      "label": "ev04140100_0161",
+      "style": 124,
+      "name": "Besides[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev04140100_0170",
+      "style": 124,
+      "name": "no matter how big an eater Manana is,\nthere's no way she could eat it all in one night."
+    },
+    {
+      "$id": 21,
+      "label": "ev04140100_0180",
+      "style": 124,
+      "name": "Then who did?"
+    },
+    {
+      "$id": 22,
+      "label": "ev04140100_0190",
+      "style": 124,
+      "name": "Hmmm[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev04140100_0200",
+      "style": 124,
+      "name": "Hey! Look at this!"
+    },
+    {
+      "$id": 24,
+      "label": "ev04140100_0210",
+      "style": 124,
+      "name": "[ML:line len=1 ]A feather? What kind of feather is it?"
+    },
+    {
+      "$id": 25,
+      "label": "ev04140100_0220",
+      "style": 124,
+      "name": "There are footprints here too."
+    },
+    {
+      "$id": 26,
+      "label": "ev04140100_0230",
+      "style": 124,
+      "name": "These footprints[ML:line len=1] could they be from a Tirkin!?"
+    },
+    {
+      "$id": 27,
+      "label": "ev04140100_0240",
+      "style": 124,
+      "name": "Ah! That's it! This is from a Tirkin!"
+    },
+    {
+      "$id": 28,
+      "label": "ev04140100_0250",
+      "style": 124,
+      "name": "So the Tirkins took the food?"
+    },
+    {
+      "$id": 29,
+      "label": "ev04140100_0260",
+      "style": 124,
+      "name": "[ML:undisp ]Why suspect Manana, mo?"
+    },
+    {
+      "$id": 30,
+      "label": "ev04140100_0270",
+      "style": 124,
+      "name": "[ML:undisp ]Didn't anyone consider the possibility\nthat Riku ate it, mo?"
+    },
+    {
+      "$id": 31,
+      "label": "ev04140100_0280",
+      "style": 124,
+      "name": "[ML:undisp ]No way it was Riku. This guy's a pretty small eater."
+    },
+    {
+      "$id": 32,
+      "label": "ev04140100_0290",
+      "style": 124,
+      "name": "[ML:undisp ]Right?"
+    },
+    {
+      "$id": 33,
+      "label": "ev04140100_0300",
+      "style": 124,
+      "name": "[ML:undisp ]Indeed, mo. Riku's policy is\nnot to consume excess calories, mo."
+    },
+    {
+      "$id": 34,
+      "label": "ev04140100_0310",
+      "style": 124,
+      "name": "[ML:undisp ]He is different from Manana, mo."
+    },
+    {
+      "$id": 35,
+      "label": "ev04140100_0320",
+      "style": 124,
+      "name": "[ML:undisp ]Momo!"
+    },
+    {
+      "$id": 36,
+      "label": "ev04140100_0330",
+      "style": 124,
+      "name": "[ML:undisp ]Wh-What does that mean!? Are\nyou saying Manana is fat, mo!?"
+    },
+    {
+      "$id": 37,
+      "label": "ev04140100_0340",
+      "style": 124,
+      "name": "[ML:undisp ]No one said anything like that!"
+    },
+    {
+      "$id": 38,
+      "label": "ev04140100_0350",
+      "style": 124,
+      "name": "[ML:undisp ]No, you did, mo!"
+    },
+    {
+      "$id": 39,
+      "label": "ev04140100_0360",
+      "style": 124,
+      "name": "[ML:undisp ]You definitely said Manana was\nextremely fat, mo!"
+    },
+    {
+      "$id": 40,
+      "label": "ev04140100_0370",
+      "style": 124,
+      "name": "[ML:undisp ]I said I'm sorry already!"
+    },
+    {
+      "$id": 41,
+      "label": "ev04140100_0380",
+      "style": 124,
+      "name": "I won't forgive you just because you apologized, mo!"
+    },
+    {
+      "$id": 42,
+      "label": "ev04140100_0390",
+      "style": 124,
+      "name": "Manana's dignity and honor have been deeply wounded, mo!"
+    },
+    {
+      "$id": 43,
+      "label": "ev04140100_0400",
+      "style": 124,
+      "name": "Come on, try to cheer up[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev04140100_0410",
+      "style": 124,
+      "name": "[ML:undisp ]Even ten thousand Sweet-Sweet Wieners\nwouldn't cheer me up, mo!"
+    },
+    {
+      "$id": 45,
+      "label": "ev04140100_0420",
+      "style": 124,
+      "name": "[ML:undisp ]Ten thousand!? They'd spoil before\nyou could eat them all!"
+    },
+    {
+      "$id": 46,
+      "label": "ev04140100_0430",
+      "style": 124,
+      "name": "Manana's mood aside, the food situation is serious."
+    },
+    {
+      "$id": 47,
+      "label": "ev04140100_0440",
+      "style": 124,
+      "name": "We'll have to gather more."
+    },
+    {
+      "$id": 48,
+      "label": "ev04140100_0450",
+      "style": 124,
+      "name": "Agreed."
+    },
+    {
+      "$id": 49,
+      "label": "ev04140100_0460",
+      "style": 124,
+      "name": "Luckily, this area is rich in natural resources.\nWe might be able to manage."
+    },
+    {
+      "$id": 50,
+      "label": "ev04140100_0470",
+      "style": 124,
+      "name": "Then let's not waste any time."
+    },
+    {
+      "$id": 51,
+      "label": "ev04140100_0480",
+      "style": 124,
+      "name": "Right."
+    },
+    {
+      "$id": 52,
+      "label": "ev04140100_0490",
+      "style": 124,
+      "name": "Okay."
+    },
+    {
+      "$id": 53,
+      "label": "ev04140100_0500",
+      "style": 124,
+      "name": "[ML:undisp ]That's not necessarily true, mo!"
+    },
+    {
+      "$id": 54,
+      "label": "ev04140100_0501",
+      "style": 124,
+      "name": "[ML:undisp ]Manana could eat 1,000 a day, mo!"
+    },
+    {
+      "$id": 55,
+      "label": "ev04140100_0510",
+      "style": 124,
+      "name": "[ML:undisp ]The best-before date is 15 days,\nso that's plenty of time, mo!"
+    },
+    {
+      "$id": 56,
+      "label": "ev04140100_0520",
+      "style": 124,
+      "name": "[ML:undisp ]What the hell is a \"best-before date\"?"
+    },
+    {
+      "$id": 57,
+      "label": "ev04140100_0530",
+      "style": 124,
+      "name": "You're eating way too much, mo."
+    },
+    {
+      "$id": 58,
+      "label": "ev04140100_0535",
+      "style": 124,
+      "name": "You really, seriously will get fat, mo."
+    },
+    {
+      "$id": 59,
+      "label": "ev04140100_0540",
+      "style": 124,
+      "name": "Mo-mo!"
+    },
+    {
+      "$id": 60,
+      "label": "ev04140100_0541",
+      "style": 124,
+      "name": "D-Did you just say I'm fat again, mo!?"
+    },
+    {
+      "$id": 61,
+      "label": "ev04140100_0550",
+      "style": 124,
+      "name": "I didn't, mo."
+    },
+    {
+      "$id": 62,
+      "label": "ev04140100_0560",
+      "style": 124,
+      "name": "No, you did, mo!"
+    },
+    {
+      "$id": 63,
+      "label": "ev04140100_0570",
+      "style": 124,
+      "name": "This time, I absolutely won't forgive you, mooo!"
+    }
+  ]
+}

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is Kite here? I want to talk."
+      "<DBAF43F0>": "Is Kaitz here? I want to talk."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Kite? He's not here."
+      "<DBAF43F0>": "Kaitz-san? He's not here."
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm sorry, but I don't want to talk any\nmore with \"outsiders of Colony 9.\""
+      "<DBAF43F0>": "Sorry, but I don't want to talk any more\nwith \"Colony 9 outsiders.\""
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Kite is further in, isn't\nhe? I want to talk."
+      "<DBAF43F0>": "Kaitz is further in, isn't\nhe? I want to talk."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Kite."
+      "<DBAF43F0>": "Kaitz"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Why are you all here...?"
+      "<DBAF43F0>": "Why are you all here[ML:line len=1 ]?"
     },
     {
       "$id": 12,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We need results! Results that\nshow we can survive our own way!"
+      "<DBAF43F0>": "We need results! Proof that we can\nsurvive by doing things our way!"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What will change by repeating that\ncycle? It'll just be the taker and\nthe taken swapping places."
+      "<DBAF43F0>": "What changes if we keep doing that?\nThe ones who take and the ones who are\nrobbed will just switch places."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Just getting by for now is\nmeaningless. That won't solve\nthe root of the problem."
+      "<DBAF43F0>": "Just scraping by for now won't do. That\nwon't solve the root of the problem."
     },
     {
       "$id": 20,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You don't understand our feelings,\nNoah. Do you think such naive\nidealism can unite Colony 9...?"
+      "<DBAF43F0>": "You don't understand how we feel, Noah.\nPretty words like that won't bring\nColony 9 together..."
     },
     {
       "$id": 22,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wha..."
+      "<DBAF43F0>": "Wha[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I can't do it alone. I\nneed your strength, Kite."
+      "<DBAF43F0>": "I can't do it alone. I\nneed your strength, Kaitz."
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...You're unfair. You don't\neven acknowledge me..."
+      "<DBAF43F0>": "...That's unfair. You don't even\nacknowledge me[ML:line len=1 ]"
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "H-help..."
+      "<DBAF43F0>": "H-help[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's bad, Kite! Agnian\nsoldiers are attacking!"
+      "<DBAF43F0>": "We're in trouble, Kaitz!\nAgnus soldiers are attacking us!"
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Why now of all times... Damn it!!"
+      "<DBAF43F0>": "Why now of all times[ML:line len=1 ] Damn it!!"
     },
     {
       "$id": 32,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You guys..."
+      "<DBAF43F0>": "You guys[ML:line len=1 ]"
     },
     {
       "$id": 34,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We are comrades of Colony 9."
+      "<DBAF43F0>": "We're all comrades from Colony 9."
     },
     {
       "$id": 35,
@@ -398,7 +398,7 @@
       "<2B51649C>": 268451969,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Tch."
+      "<DBAF43F0>": "...!"
     },
     {
       "$id": 38,

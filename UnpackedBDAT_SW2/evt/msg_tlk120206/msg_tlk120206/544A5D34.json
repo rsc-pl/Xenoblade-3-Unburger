@@ -1,0 +1,74 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<8BB0C3AA>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I feel like there's some kind of\nmisunderstanding. It's not like I'm\nlooking down on Nagumo or anything."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<72A59017>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In my opinion, Nagumo is the\nsecond strongest in Gamma. And\nthe first is, of course, me."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<50DD104B>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're the number one and number two\nof the colony, you know? Isn't that\nthe birth of an invincible duo?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<549565DE>",
+      "<ACF3531A>": "XY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When I become Commander, I'll have\nNagumo stick with me as my\nsecond-in-command until the very end."
+    }
+  ]
+}

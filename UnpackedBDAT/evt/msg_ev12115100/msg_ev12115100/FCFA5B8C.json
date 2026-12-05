@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<6B2A7A17>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Sigh..."
+      "<DBAF43F0>": "[ML:undisp ]Haaah[ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<8F5552ED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I feel kinda bad about this."
+      "<DBAF43F0>": "Sorry about that."
     },
     {
       "$id": 3,
@@ -36,13 +36,13 @@
       "$id": 4,
       "<8C7DD24D>": "<39734D4E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<66604AD7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But still..."
+      "<DBAF43F0>": "But still[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<4D861354>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<F46B69C0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -84,19 +84,19 @@
       "$id": 12,
       "<8C7DD24D>": "<04639C0E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...If I go back, I'll just have to fight again."
+      "<DBAF43F0>": "[ML:line len=1]If I go back, I'll just have to fight again."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<EDC83422>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<78B21DE0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For me..."
+      "<DBAF43F0>": "For me[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -108,37 +108,37 @@
       "$id": 16,
       "<8C7DD24D>": "<98294D0A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see..."
+      "<DBAF43F0>": "I see[ML:line len=1]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<98745890>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then I guess we're already comrades."
+      "<DBAF43F0>": "Then I guess we're already companions."
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<9D621EAD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Comrades...?"
+      "<DBAF43F0>": "Companions[ML:line len=1]?"
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<4C7630DE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<CDA38614>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That person..."
+      "<DBAF43F0>": "That person[ML:line len=1 ]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<84B5C0A6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wonder about her."
+      "<DBAF43F0>": "I wonder."
     }
   ]
 }

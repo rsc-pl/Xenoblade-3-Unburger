@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Eishi, I'd like to\nask you something..."
+      "<DBAF43F0>": "Eishi, there's something\nI'd like to ask you[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The forest is full of bugs and\nit's scary, desu mo......"
+      "<DBAF43F0>": "The forest is full of bugs.\nIt's scary, mo..."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's a combined Nopon, desu mo.\nA rare sight indeed, desu mo."
+      "<DBAF43F0>": "They're Nopon joined together, mo.\nYou don't see that every day, mo."
     },
     {
       "$id": 10,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Calm down...... Getting\nangry won't solve anything."
+      "<DBAF43F0>": "Calm down... Getting worked up\nwon't help anything."
     },
     {
       "$id": 17,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now, now, since we're here,\nwhy don't we at least hear\nwhat the Nopon have to say?"
+      "<DBAF43F0>": "Come on, since they're here, why don't\nwe at least hear what the Nopon have to say?"
     },
     {
       "$id": 22,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Help? What will you help with?"
+      "<DBAF43F0>": "Help? What are you going to do for us?"
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You say that, but all you do is\nfreeload! You good-for-nothings!"
+      "<DBAF43F0>": "Listen to you! All you do is eat\nfor free! Freeloaders!"
     },
     {
       "$id": 26,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm tired of dealing with\nyou...... Hah, maybe I'll go\ncheck on the dried meat......"
+      "<DBAF43F0>": "Dealing with you lot is exhausting...\nHaa... Maybe I'll go check\non the dried meat..."
     },
     {
       "$id": 28,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah, well, I'm making it in\nthe hut. It's such a pain."
+      "<DBAF43F0>": "Yeah. It's made over by the hut,\nand it's a real hassle."
     },
     {
       "$id": 30,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A problem, desu mo?"
+      "<DBAF43F0>": "Are you having trouble, mo?"
     },
     {
       "$id": 34,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're just noticing now? I'm\nhaving a problem with you,\nyou squat little things!"
+      "<DBAF43F0>": "Only just figured it out? You're the ones\ngiving me trouble, you little lumps!"
     },
     {
       "$id": 35,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Um, well, Nopon-san, dried and\nsmoked meat does indeed take time."
+      "<DBAF43F0>": "Um, well, Nopon-san, drying and smoking\nmeat certainly takes some effort."
     },
     {
       "$id": 37,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Colony Tau is \"this kind of\" place,\nso from an outsider's perspective, it\nmight seem inefficient, but......"
+      "<DBAF43F0>": "Colony Tau is \"this kind of\" place,\nso it might seem inefficient to outsiders, but..."
     },
     {
       "$id": 38,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But we don't have the machine\nparts here, so we need you to\ngather them for us, mo."
+      "<DBAF43F0>": "But we don't have machine parts here,\nso please keep gathering as many as\nyou can, mo."
     },
     {
       "$id": 41,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm starting to want some meat, mo. So\nlet's build the machine quickly, mo."
+      "<DBAF43F0>": "I'm starting to crave some meat,\nmo. So I'll whip up a machine, mo."
     },
     {
       "$id": 43,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "......It's no use, I can't\neven have a conversation."
+      "<DBAF43F0>": "...No good. Can't even\nhave a conversation with them."
     },
     {
       "$id": 44,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A Nopon never goes back on their\nword, mo. Leave it to us, mo."
+      "<DBAF43F0>": "Nopon never go back on their word, mo.\nLeave it to us, mo."
     },
     {
       "$id": 47,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Understood. Eishi,\nyou must help too."
+      "<DBAF43F0>": "Understood. Eishi,\nplease help too."
     },
     {
       "$id": 48,

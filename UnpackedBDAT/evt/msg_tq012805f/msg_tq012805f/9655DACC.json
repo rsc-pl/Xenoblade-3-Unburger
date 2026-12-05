@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I thank you for your help. It\nhas been some time since I've\nhad such a fulfilling job..."
+      "<DBAF43F0>": "Thank you for your help. It's been a long time\nsince I've found my work this fulfilling[ML:line ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Before that, may I ask one thing?"
+      "<DBAF43F0>": "Before that, may I ask you something?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Oh? What is it, so formally?"
+      "<DBAF43F0>": "Oh? Why so formal all of a sudden?"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...\"The head of House Cassini.\""
+      "<DBAF43F0>": "[ML:line ]\"The head of House Cassini.\""
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's one of the City's Six Houses.\nJust like Monica's House Vandham."
+      "<DBAF43F0>": "It's one of the City's Six Clans.\nJust like Monica's House Vandham."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To be its head means that within this\nCity, she is without a doubt an\ninfluential figure on par with Monica."
+      "<DBAF43F0>": "As its head, she's undoubtedly\nas influential as Monica here in the City."
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The head of one of the Six Houses\nis working as a Jewel Meister...?"
+      "<DBAF43F0>": "The head of one of the Six Clans\nis working as a Jewel Meister...?"
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For generations, House Cassini's motto has\nbeen \"free will,\" a principle that transcends\nthe boundaries of the Six Houses."
+      "<DBAF43F0>": "For generations, House Cassini's motto has\nbeen \"free will,\" a principle that transcends\nthe boundaries of the Six Clans."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Regardless of the principles of each House,\nit is the duty of House Cassini to respect and\nsupport any path one chooses for oneself."
+      "<DBAF43F0>": "Regardless of the principles of each House,\nit is the duty of House Cassini to respect and\nsupport any path one chooses for oneself[ML:line ]"
     },
     {
       "$id": 18,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As thanks for this time, I\nwill immediately apply this\ninspiration to our contract."
+      "<DBAF43F0>": "As thanks for your help, I'll put this inspiration\nto use in our contract right away."
     },
     {
       "$id": 22,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 79,
-      "<DBAF43F0>": "The number of accessories you can create\nin Accessory Crafting has increased."
+      "<DBAF43F0>": "More accessories can now be\nmade through Accessory Crafting."
     }
   ]
 }

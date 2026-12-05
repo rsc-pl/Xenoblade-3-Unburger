@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02105100_0010",
+      "style": 124,
+      "name": "Aren't you going, Taion?"
+    },
+    {
+      "$id": 2,
+      "label": "ev02105100_0020",
+      "style": 124,
+      "name": "I've got something to do."
+    },
+    {
+      "$id": 3,
+      "label": "ev02105100_0030",
+      "style": 124,
+      "name": "I'm sending it now."
+    },
+    {
+      "$id": 4,
+      "label": "ev02105100_0040",
+      "style": 124,
+      "name": "A map?"
+    },
+    {
+      "$id": 5,
+      "label": "ev02105100_0050",
+      "style": 124,
+      "name": "From the Topography Bureau."
+    },
+    {
+      "$id": 6,
+      "label": "ev02105100_0060",
+      "style": 124,
+      "name": "Annihilation Events occur frequently in this area."
+    },
+    {
+      "$id": 7,
+      "label": "ev02105100_0070",
+      "style": 124,
+      "name": "\"Annihilation Events\"[ML:line len=1] you mean those things?"
+    },
+    {
+      "$id": 8,
+      "label": "ev02105100_0080",
+      "style": 124,
+      "name": "Look."
+    },
+    {
+      "$id": 9,
+      "label": "ev02105100_0090",
+      "style": 124,
+      "name": "It's happening here too."
+    },
+    {
+      "$id": 10,
+      "label": "ev02105100_0100",
+      "style": 124,
+      "name": "If we're going anyway, I'd rather\ntake the safer route."
+    },
+    {
+      "$id": 11,
+      "label": "ev02105100_0110",
+      "style": 124,
+      "name": "You're a cautious one."
+    },
+    {
+      "$id": 12,
+      "label": "ev02105100_0120",
+      "style": 124,
+      "name": "That's my duty."
+    },
+    {
+      "$id": 13,
+      "label": "ev02105100_0130",
+      "style": 124,
+      "name": "[ML:line len=1]Thanks, that helps."
+    },
+    {
+      "$id": 14,
+      "label": "ev02105100_0140",
+      "style": 124,
+      "name": "N-No[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev02105100_0143",
+      "style": 124,
+      "name": "[ML:undisp ](Running ad-lib)"
+    },
+    {
+      "$id": 16,
+      "label": "ev02105100_0146",
+      "style": 124,
+      "name": "[ML:undisp ](Diving ad-lib)"
+    },
+    {
+      "$id": 17,
+      "label": "ev02105100_0150",
+      "style": 124,
+      "name": "[ML:undisp ]Uwah!"
+    },
+    {
+      "$id": 18,
+      "label": "ev02105100_0160",
+      "style": 124,
+      "name": "[ML:undisp ](Reaction to dive)"
+    },
+    {
+      "$id": 19,
+      "label": "ev02105100_0170",
+      "style": 124,
+      "name": "[ML:undisp ](Reaction to dive)"
+    },
+    {
+      "$id": 20,
+      "label": "ev02105100_0180",
+      "style": 124,
+      "name": "[ML:undisp ](Reaction to dive)"
+    },
+    {
+      "$id": 21,
+      "label": "ev02105100_0190",
+      "style": 124,
+      "name": "[ML:undisp ](Reaction to dive)"
+    },
+    {
+      "$id": 22,
+      "label": "ev02105100_0200",
+      "style": 124,
+      "name": "[ML:undisp ](Reaction to dive)"
+    }
+  ]
+}

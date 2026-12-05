@@ -1,0 +1,138 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03220100_0010",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 2,
+      "label": "ev03220100_0015",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 3,
+      "label": "ev03220100_0020",
+      "style": 124,
+      "name": "[ML:undisp ](Noticing ad-lib)"
+    },
+    {
+      "$id": 4,
+      "label": "ev03220100_0025",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 5,
+      "label": "ev03220100_0030",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 6,
+      "label": "ev03220100_0035",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 7,
+      "label": "ev03220100_0040",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 8,
+      "label": "ev03220100_0045",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 9,
+      "label": "ev03220100_0050",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 10,
+      "label": "ev03220100_0055",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 11,
+      "label": "ev03220100_0060",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 12,
+      "label": "ev03220100_0065",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 13,
+      "label": "ev03220100_0070",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 14,
+      "label": "ev03220100_0075",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 15,
+      "label": "ev03220100_0080",
+      "style": 124,
+      "name": "[ML:undisp ](Noticing ad-lib)"
+    },
+    {
+      "$id": 16,
+      "label": "ev03220100_0085",
+      "style": 124,
+      "name": "[ML:undisp ](Coughing ad-lib)"
+    },
+    {
+      "$id": 17,
+      "label": "ev03220100_0090",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 18,
+      "label": "ev03220100_0095",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 19,
+      "label": "ev03220100_0100",
+      "style": 124,
+      "name": "[ML:undisp ](Noticing ad-lib)"
+    },
+    {
+      "$id": 20,
+      "label": "ev03220100_5000",
+      "style": 124,
+      "name": "[ML:undisp ](Frightened ad-lib)"
+    }
+  ]
+}

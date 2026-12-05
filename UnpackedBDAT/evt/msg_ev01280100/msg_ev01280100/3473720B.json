@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<11346723>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku wants to take a bath soon, mo."
+      "<DBAF43F0>": "I want to take a bath soon, mo."
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<FF8E6D5E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We're almost at the Colony. Just a little further..."
+      "<DBAF43F0>": "We're almost at the Colony. Just a little further[ML:line len=1]"
     },
     {
       "$id": 5,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<BF87FE1E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Look, it's our comrades."
+      "<DBAF43F0>": "Look, our comrades!"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<5F34C4C9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hey! Over here!"
+      "<DBAF43F0>": "Hey! It's me!"
     },
     {
       "$id": 8,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<CD4DD9A9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We're allies! From Colony 9!"
+      "<DBAF43F0>": "We're allies! From Colony 9[ML:line len=1]"
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<262A9FE1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What...? Do they not recognize us?"
+      "<DBAF43F0>": "Those guys[ML:line len=1] don't they recognize us?"
     },
     {
       "$id": 14,

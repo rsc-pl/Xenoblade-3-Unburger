@@ -1,0 +1,300 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07085100_0010",
+      "style": 124,
+      "name": "So this is the ship that can break\nthrough the great sea vortex..."
+    },
+    {
+      "$id": 2,
+      "label": "ev07085100_0020",
+      "style": 124,
+      "name": "Whoa[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev07085100_0025",
+      "style": 124,
+      "name": "It's already finished?"
+    },
+    {
+      "$id": 4,
+      "label": "ev07085100_0030",
+      "style": 124,
+      "name": "It's nothing like any ship we've ever sailed on."
+    },
+    {
+      "$id": 5,
+      "label": "ev07085100_0040",
+      "style": 124,
+      "name": "It seems more... refined."
+    },
+    {
+      "$id": 6,
+      "label": "ev07085100_0045",
+      "style": 124,
+      "name": "It has an indescribable strength to it."
+    },
+    {
+      "$id": 7,
+      "label": "ev07085100_0050",
+      "style": 124,
+      "name": "What are you on about, mo!"
+    },
+    {
+      "$id": 8,
+      "label": "ev07085100_0055",
+      "style": 124,
+      "name": "That's just the outer shell, mo!"
+    },
+    {
+      "$id": 9,
+      "label": "ev07085100_0060",
+      "style": 124,
+      "name": "Just the shell!?"
+    },
+    {
+      "$id": 10,
+      "label": "ev07085100_0070",
+      "style": 124,
+      "name": "The crucial engine isn't even finished yet, mo."
+    },
+    {
+      "$id": 11,
+      "label": "ev07085100_0080",
+      "style": 124,
+      "name": "A ship without an engine..."
+    },
+    {
+      "$id": 12,
+      "label": "ev07085100_0090",
+      "style": 124,
+      "name": "like a Bastiil without a Sweet-Sweet Wiener in it, mo!"
+    },
+    {
+      "$id": 13,
+      "label": "ev07085100_0100",
+      "style": 124,
+      "name": "That won't do, mo!"
+    },
+    {
+      "$id": 14,
+      "label": "ev07085100_0101",
+      "style": 124,
+      "name": "A Sweet-Sweet Wiener is indispensable\nfor a Bastiil, mo!"
+    },
+    {
+      "$id": 15,
+      "label": "ev07085100_0110",
+      "style": 124,
+      "name": "Samon-san, you said the engine isn't ready yet[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07085100_0120",
+      "style": 124,
+      "name": "To be precise, the engine's core parts are not, mo."
+    },
+    {
+      "$id": 17,
+      "label": "ev07085100_0130",
+      "style": 124,
+      "name": "I need six more of these for the materials, mo."
+    },
+    {
+      "$id": 18,
+      "label": "ev07085100_0135",
+      "style": 124,
+      "name": "Unfortunately, this is the only one I have here, mo."
+    },
+    {
+      "$id": 19,
+      "label": "ev07085100_0140",
+      "style": 124,
+      "name": "That metal[ML:line len=1 ]"
+    },
+    {
+      "$id": 20,
+      "label": "ev07085100_0145",
+      "style": 124,
+      "name": "It's the same metal as Noah's sword, isn't it?"
+    },
+    {
+      "$id": 21,
+      "label": "ev07085100_0150",
+      "style": 124,
+      "name": "Yeah, no doubt about it."
+    },
+    {
+      "$id": 22,
+      "label": "ev07085100_0160",
+      "style": 124,
+      "name": "This is the same metal that's inside\nthe Lost Numbers' eyepatches, mo."
+    },
+    {
+      "$id": 23,
+      "label": "ev07085100_0170",
+      "style": 124,
+      "name": "You know eyepatches make it harder\nfor Moebius to track us, mo?"
+    },
+    {
+      "$id": 24,
+      "label": "ev07085100_0180",
+      "style": 124,
+      "name": "Yeah. Monica told us."
+    },
+    {
+      "$id": 25,
+      "label": "ev07085100_0190",
+      "style": 124,
+      "name": "The eyepatches emit a special\nkind of radio wave, mo."
+    },
+    {
+      "$id": 26,
+      "label": "ev07085100_0200",
+      "style": 124,
+      "name": "And this shows the source of that signal, mo."
+    },
+    {
+      "$id": 27,
+      "label": "ev07085100_0210",
+      "style": 124,
+      "name": "That metal is located at the\nlight points on the map, but..."
+    },
+    {
+      "$id": 28,
+      "label": "ev07085100_0220",
+      "style": 124,
+      "name": "they're all terrifying places that\nSamon could never go to, mo."
+    },
+    {
+      "$id": 29,
+      "label": "ev07085100_0230",
+      "style": 124,
+      "name": "Can't you use the metal from the eyepatches?"
+    },
+    {
+      "$id": 30,
+      "label": "ev07085100_0240",
+      "style": 124,
+      "name": "Those are vital to the Lost Numbers,\nso we can't use them, mo."
+    },
+    {
+      "$id": 31,
+      "label": "ev07085100_0250",
+      "style": 124,
+      "name": "Besides, they're stretched into thin foil, so even\nif you collected them all, it would not be enough, mo."
+    },
+    {
+      "$id": 32,
+      "label": "ev07085100_0260",
+      "style": 124,
+      "name": "I see[ML:line len=1 ]"
+    },
+    {
+      "$id": 33,
+      "label": "ev07085100_0270",
+      "style": 124,
+      "name": "Mio, this place[ML:line len=1 ]"
+    },
+    {
+      "$id": 34,
+      "label": "ev07085100_0280",
+      "style": 124,
+      "name": "Yeah. The Sky Fortress."
+    },
+    {
+      "$id": 35,
+      "label": "ev07085100_0285",
+      "style": 124,
+      "name": "It's the same as the gear Her Majesty had."
+    },
+    {
+      "$id": 36,
+      "label": "ev07085100_0290",
+      "style": 124,
+      "name": "Samon-san."
+    },
+    {
+      "$id": 37,
+      "label": "ev07085100_0295",
+      "style": 124,
+      "name": "If you had six more of that stuff,\nthe ship would be finished, right?"
+    },
+    {
+      "$id": 38,
+      "label": "ev07085100_0300",
+      "style": 124,
+      "name": "Of course, mo."
+    },
+    {
+      "$id": 39,
+      "label": "ev07085100_0310",
+      "style": 124,
+      "name": "Then I can complete a ship with the power and defense\nto brave a vortex or anything else, mo."
+    },
+    {
+      "$id": 40,
+      "label": "ev07085100_0320",
+      "style": 124,
+      "name": "How long would it take to finish?"
+    },
+    {
+      "$id": 41,
+      "label": "ev07085100_0330",
+      "style": 124,
+      "name": "Three days would be more than enough time, mo."
+    },
+    {
+      "$id": 42,
+      "label": "ev07085100_0340",
+      "style": 124,
+      "name": "That's really fast."
+    },
+    {
+      "$id": 43,
+      "label": "ev07085100_0350",
+      "style": 124,
+      "name": "Well, the sooner the better."
+    },
+    {
+      "$id": 44,
+      "label": "ev07085100_0360",
+      "style": 124,
+      "name": "Alright. Let's go."
+    },
+    {
+      "$id": 45,
+      "label": "ev07085100_0370",
+      "style": 124,
+      "name": "Right."
+    },
+    {
+      "$id": 46,
+      "label": "ev07085100_0380",
+      "style": 124,
+      "name": "Samon-san, leave collecting them to us."
+    },
+    {
+      "$id": 47,
+      "label": "ev07085100_0390",
+      "style": 124,
+      "name": "Mo?"
+    }
+  ]
+}

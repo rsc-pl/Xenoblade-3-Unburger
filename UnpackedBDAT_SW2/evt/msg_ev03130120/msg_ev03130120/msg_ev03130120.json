@@ -1,0 +1,72 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03130120_0010",
+      "style": 124,
+      "name": "Before they know it, it becomes hope,\nand eventually turns to despair."
+    },
+    {
+      "$id": 2,
+      "label": "ev03130120_0020",
+      "style": 124,
+      "name": "The value of standing still sinks in deeper and deeper."
+    },
+    {
+      "$id": 3,
+      "label": "ev03130120_0030",
+      "style": 124,
+      "name": "A fleeting moment. A sublime experience."
+    },
+    {
+      "$id": 4,
+      "label": "ev03130120_0035",
+      "style": 124,
+      "name": "A brilliance that surpasses all else... and yet..."
+    },
+    {
+      "$id": 5,
+      "label": "ev03130120_0040",
+      "style": 124,
+      "name": "[ML:line len=1]that's precisely why it's so troublesome, you know?"
+    },
+    {
+      "$id": 6,
+      "label": "ev03130120_0045",
+      "style": 124,
+      "name": "What a drag..."
+    },
+    {
+      "$id": 7,
+      "label": "ev03130120_0050",
+      "style": 124,
+      "name": "They will learn, in time."
+    },
+    {
+      "$id": 8,
+      "label": "ev03130120_0060",
+      "style": 124,
+      "name": "Just how precious, and how irreplaceable it was."
+    },
+    {
+      "$id": 9,
+      "label": "ev03130120_0070",
+      "style": 124,
+      "name": "The \"Eclipse\" is near[ML:line len=1 ]"
+    }
+  ]
+}

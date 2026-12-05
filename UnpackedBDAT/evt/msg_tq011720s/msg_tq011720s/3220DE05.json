@@ -38,7 +38,7 @@
       "<2B51649C>": 32897,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Judging by the symptoms appearing\non the potato field's stalks..."
+      "<DBAF43F0>": "Judging by the symptoms appearing\non the potato plants[ML:line ]"
     },
     {
       "$id": 2,
@@ -78,7 +78,7 @@
       "<2B51649C>": 10502273,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There is only one way. We have to\nget rid of all the diseased stalks."
+      "<DBAF43F0>": "There is only one way. We have to\nget rid of all the diseased plants."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Before the others go bad too... That's\nwhat Yuzuriha's documents say..."
+      "<DBAF43F0>": "Before the others go bad too... That's\nwhat Yuzuriha's documents say[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What if we only remove the bad\nleaves? And leave the other parts..."
+      "<DBAF43F0>": "What if we only remove the bad\nleaves? And leave the other parts[ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No... we must pull out\nthe entire stalk."
+      "<DBAF43F0>": "No... Let's pull out\nthe whole plant."
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16793729,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I want to save them all, too. But\nit is worsening too quickly."
+      "<DBAF43F0>": "I want to save them all too,\nbut things are getting worse too fast."
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 44056705,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You... is this really the\ntime to be so calm? The future\nof Colony 9 is at stake."
+      "<DBAF43F0>": "Hey[ML:line len=1 ] is this any time to act so relaxed?\nThe future of Colony 9 is at stake."
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We pull out the diseased\nstalks. This is the only way\nto avoid total annihilation."
+      "<DBAF43F0>": "We pull out the diseased plants.\nIt's the only way to keep\nthe entire crop from dying."
     },
     {
       "$id": 18,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I may not look it, but\nI lack courage..."
+      "<DBAF43F0>": "I may not look it, but\nI lack courage[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even after becoming commander,\nI always hesitate. Is this truly\nright? Am I not mistaken?"
+      "<DBAF43F0>": "Even after becoming Commander,\nI've always had doubts. Am I doing\nthe right thing? Am I making a mistake?"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 32897,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But... it was all of you who taught me the\nimportance of starting over, rather than\nthe importance of never making a mistake."
+      "<DBAF43F0>": "But[ML:line len=1 ] you all taught me that starting over\nmatters more than never making a mistake."
     },
     {
       "$id": 22,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'll do what I can\ndo now, properly!"
+      "<DBAF43F0>": "I'll make sure I do what\nI can right now!"
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "She's right. Time won't wait for\nus if we just stand here..."
+      "<DBAF43F0>": "She's right. Time won't wait for\nus if we just stand here[ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes. Let's thin out\nthe afflicted stalks."
+      "<DBAF43F0>": "Yeah. Let's thin out\nthe diseased plants."
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Everyone... thank you."
+      "<DBAF43F0>": "Everyone[ML:line len=1 ] thank you."
     }
   ]
 }

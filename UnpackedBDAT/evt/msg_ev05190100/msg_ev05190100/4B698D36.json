@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<BE10516F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sighs)"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<C496B7B8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You saw it, then."
+      "<DBAF43F0>": "Did you see it?"
     },
     {
       "$id": 3,
@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<E3AB9496>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your husk."
+      "<DBAF43F0>": "Your remains."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<0CEA75D0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your own husk. You've seen it, haven't you?"
+      "<DBAF43F0>": "Your own remains. You've seen them, haven't you?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<DC435859>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How did you...?"
+      "<DBAF43F0>": "How did you[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<CA860E75>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 10,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<D62D6ED9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They could fight."
+      "<DBAF43F0>": "They'd be a real help in a fight."
     },
     {
       "$id": 17,
@@ -156,25 +156,25 @@
       "$id": 24,
       "<8C7DD24D>": "<16ED7EE1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So you don't wanna drag 'em into your own fight?"
+      "<DBAF43F0>": "So you don't wanna drag them into things for your own sake?"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<87390953>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Heh, that is part of it."
+      "<DBAF43F0>": "Heh, that is part of it[ML:line len=1]"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<BD8DD19A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Part of it? What's the rest?"
+      "<DBAF43F0>": "[ML:line len=1 ]Part of it? What's the rest?"
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<6A047041>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To know who they are... and think\nabout what they can leave behind..."
+      "<DBAF43F0>": "To know who they are... and think\nabout what they can leave behind[ML:line len=1]"
     },
     {
       "$id": 28,
@@ -186,19 +186,19 @@
       "$id": 29,
       "<8C7DD24D>": "<9C73D85D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Knowing who I am..."
+      "<DBAF43F0>": "Knowing who I am[ML:line ]"
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<40ABCDF2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "From the husk?"
+      "<DBAF43F0>": "From the remains?"
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<84767ADE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes."
+      "<DBAF43F0>": "Yes[ML:line ]"
     },
     {
       "$id": 32,
@@ -222,25 +222,25 @@
       "$id": 35,
       "<8C7DD24D>": "<E70B2BEB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The you of the past is not you."
+      "<DBAF43F0>": "Who you were in the past isn't who you are now."
     },
     {
       "$id": 36,
       "<8C7DD24D>": "<FEBE915F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is not something the current you has \"made.\""
+      "<DBAF43F0>": "You didn't create the person you were back then."
     },
     {
       "$id": 37,
       "<8C7DD24D>": "<22AB0427>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Made\"...?"
+      "<DBAF43F0>": "\"Create\"[ML:line len=1]?"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<385A6E3F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But the you of the future... that is\nsomething you can build for yourself."
+      "<DBAF43F0>": "But you can shape the person you become."
     },
     {
       "$id": 39,
@@ -252,37 +252,37 @@
       "$id": 40,
       "<8C7DD24D>": "<68C37986>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I can...?"
+      "<DBAF43F0>": "I can[ML:line len=1]?"
     },
     {
       "$id": 41,
       "<8C7DD24D>": "<48044C13>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You have that power."
+      "<DBAF43F0>": "You have that power[ML:line len=1]"
     },
     {
       "$id": 42,
       "<8C7DD24D>": "<2A306E96>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Become the you that you wish for."
+      "<DBAF43F0>": "Become the person you want to be."
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<301C74F8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Monica, you..."
+      "<DBAF43F0>": "Monica, you[ML:line len=1]"
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<5AB4BA48>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...is what my father often told me."
+      "<DBAF43F0>": "[ML:line len=1]That's what my father used to tell me."
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<E39B7D54>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your father..."
+      "<DBAF43F0>": "Your father[ML:line len=1]"
     },
     {
       "$id": 46,
@@ -300,13 +300,13 @@
       "$id": 48,
       "<8C7DD24D>": "<1E304993>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The me that I wish for..."
+      "<DBAF43F0>": "The person I want[ML:line len=1]"
     },
     {
       "$id": 49,
       "<8C7DD24D>": "<505F4255>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Me..."
+      "<DBAF43F0>": "to be[ML:line len=1]"
     }
   ]
 }

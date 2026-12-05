@@ -1,0 +1,240 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06310100_0010",
+      "style": 124,
+      "name": "What do we do[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06310100_0011",
+      "style": 124,
+      "name": "Queen-sama... she's dead."
+    },
+    {
+      "$id": 3,
+      "label": "ev06310100_0020",
+      "style": 124,
+      "name": "What do we do? There's nothing we can do."
+    },
+    {
+      "$id": 4,
+      "label": "ev06310100_0030",
+      "style": 124,
+      "name": "Without her, our way to take back the world is[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06310100_0040",
+      "style": 124,
+      "name": "Mo[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06310100_0050",
+      "style": 124,
+      "name": "I'm so sorry[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "label": "ev06310100_0060",
+      "style": 124,
+      "name": "Half of me is Moebius[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev06310100_0065",
+      "style": 124,
+      "name": "If only I had been more careful, this wouldn't have happened[ML:line len=1 ]"
+    },
+    {
+      "$id": 9,
+      "label": "ev06310100_0070",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev06310100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 11,
+      "label": "ev06310100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Ow ow ow ow[ML:line len=1 ]"
+    },
+    {
+      "$id": 12,
+      "label": "ev06310100_0095",
+      "style": 124,
+      "name": "That bastard really skewered me[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06310100_0100",
+      "style": 124,
+      "name": "If that had been off by another two ceteri,\nI'd have been in real trouble[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06310100_0110",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev06310100_0111",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev06310100_0112",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev06310100_0113",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev06310100_0114",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev06310100_0115",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev06310100_0116",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev06310100_0117",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev06310100_0120",
+      "style": 124,
+      "name": "[ML:undisp ]Hah[ML:line len=1]?!"
+    },
+    {
+      "$id": 23,
+      "label": "ev06310100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]A-ahem[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev06310100_0135",
+      "style": 124,
+      "name": "Ah... you must be[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "label": "ev06310100_0140",
+      "style": 124,
+      "name": "Impossible[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev06310100_0145",
+      "style": 124,
+      "name": "She was definitely stabbed through the heart[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev06310100_0150",
+      "style": 124,
+      "name": "And there was so much blood[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev06310100_0160",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev06310100_0165",
+      "style": 124,
+      "name": "But she's alive! She's alive!"
+    },
+    {
+      "$id": 30,
+      "label": "ev06310100_0170",
+      "style": 124,
+      "name": "Yeah!"
+    },
+    {
+      "$id": 31,
+      "label": "ev06310100_0180",
+      "style": 124,
+      "name": "You[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev06310100_0190",
+      "style": 124,
+      "name": "Thank goodness[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev06310100_0195",
+      "style": 124,
+      "name": "So it came true, then."
+    },
+    {
+      "$id": 34,
+      "label": "ev06310100_0200",
+      "style": 124,
+      "name": "Your Majesty[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev06310100_0210",
+      "style": 124,
+      "name": "My name is Nia[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev06310100_0220",
+      "style": 124,
+      "name": "One wing of Aionion,"
+    },
+    {
+      "$id": 37,
+      "label": "ev06310100_0221",
+      "style": 124,
+      "name": "and the Queen of Agnus[ML:line len=1 ]"
+    }
+  ]
+}

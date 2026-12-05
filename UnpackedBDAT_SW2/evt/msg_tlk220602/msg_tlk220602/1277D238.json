@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<1E46B6BA>",
+      "<ACF3531A>": "ma1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We found a strange cave during an\nexpedition to the Dana Desert."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C42ACD72>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh? What kind?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<109E4C71>",
+      "<ACF3531A>": "ma1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's clearly a cave that's been worked\non by hand. I doubt anyone but Nopon\nwould make something like that."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<DC255469>",
+      "<ACF3531A>": "ma1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However[ML:line ] I asked the Nopon from\nthe caravan, but none of them\nseemed to know of its existence."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<0768478D>",
+      "<ACF3531A>": "ma1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you're ever in the area,\nwhy don't you take a look?"
+    }
+  ]
+}

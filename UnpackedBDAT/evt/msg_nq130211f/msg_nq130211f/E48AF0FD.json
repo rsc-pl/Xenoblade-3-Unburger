@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...This is unusual. Did\nyou all come to see me?"
+      "<DBAF43F0>": "[ML:line ]This is unusual. Did\nyou all come to see me?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We were thinking that\nNiina might be lonely."
+      "<DBAF43F0>": "We thought you might be lonely,\nthat's all."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "When you talk like that, there is\nalways something behind it..."
+      "<DBAF43F0>": "Whenever you talk like that, you've\nalways got an ulterior motive..."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is it something difficult\nto talk about?"
+      "<DBAF43F0>": "Is it something\nthat's hard to talk about?"
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see... I appreciate the thought,\nbut I believe our unit..."
+      "<DBAF43F0>": "I see[ML:line ]... I appreciate the thought,\nbut I believe our unit..."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...No, could I ask you to seek\nMikage's judgment on this matter?"
+      "<DBAF43F0>": "...No. Could you ask Mikage\nto make the decision on this?"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If it seems you can coordinate,\nI would like to ask for your help.\nI cannot leave here, so..."
+      "<DBAF43F0>": "If it looks like you can coordinate,\nI would appreciate the help.\nI cannot leave here[ML:line ]..."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...You seem busy. Did\nsomething happen?"
+      "<DBAF43F0>": "[ML:line ]You seem busy.\nDid something happen?"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is business as usual. We are just\ndiscussing the future policy of the colony."
+      "<DBAF43F0>": "Same as always. We're just discussing\nwhat direction the colony should take from here."
     },
     {
       "$id": 12,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You look like you are\nhaving fun too, Niina."
+      "<DBAF43F0>": "You look like you're enjoying\nyourself too, Niina."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, is it not exciting?\nWe get to try new things."
+      "<DBAF43F0>": "It's exciting, isn't it?\nI get to try something new."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Anyway, that is the situation,\nso I cannot accompany you, but..."
+      "<DBAF43F0>": "[ML:line ]Anyway, that's why I can't\ncome with you, but..."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It would be a great help if you could\ntake care of the storehouse matter."
+      "<DBAF43F0>": "It'd be a great help if you could take\ncare of the storehouse for me."
     }
   ]
 }

@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Would friend like to know, mo?"
+      "<DBAF43F0>": "Want to know, mo?"
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Well, one way or another, we managed to trick them."
+      "<DBAF43F0>": "Well, one way or another,\nwe may have managed to fool them."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "A Moebius could have used transfer to check beforehand."
+      "<DBAF43F0>": "A Moebius could've teleported over beforehand to check."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "They were an incredible fool."
+      "<DBAF43F0>": "What an incredible idiot."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "In any case, it ended in the best way possible."
+      "<DBAF43F0>": "Anyway, things worked out as well as they could."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's a relief..."
+      "<DBAF43F0>": "That's a relief[ML:line len=1 ]"
     }
   ]
 }

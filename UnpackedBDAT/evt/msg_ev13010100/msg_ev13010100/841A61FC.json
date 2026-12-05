@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<7FDB6A49>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That spirit..."
+      "<DBAF43F0>": "That spirit[ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<4193577D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I, Rex, will carry it on."
+      "<DBAF43F0>": "is what I, Rex, have inherited."
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<4AA7AF30>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-Yes..."
+      "<DBAF43F0>": "Y-Yes[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<711904FF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<4BF9CDD3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Nods)"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ](Nods)"
     },
     {
       "$id": 10,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<D697D204>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Right now..."
+      "<DBAF43F0>": "Right now[ML:line len=1]"
     },
     {
       "$id": 14,

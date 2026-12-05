@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<5C6D650B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<16995F4A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "These aren't Kevesi Levnises."
+      "<DBAF43F0>": "These aren't Keves Levnises."
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<9A556E21>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...That equipment."
+      "<DBAF43F0>": "[ML:line len=1]That equipment."
     },
     {
       "$id": 4,
@@ -42,13 +42,13 @@
       "$id": 5,
       "<8C7DD24D>": "<5E609B4A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<541292EB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh?"
+      "<DBAF43F0>": "Oh[ML:line len=1]"
     },
     {
       "$id": 7,

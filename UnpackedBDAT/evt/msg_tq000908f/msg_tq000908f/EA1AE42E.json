@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You all have saved me again and\nagain. Thank you. I must give\nyou something in return..."
+      "<DBAF43F0>": "You all have saved me again and\nagain. Thank you. I must give\nyou something in return[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You think so?"
+      "<DBAF43F0>": "I see."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So forcing them to restart triggered\na different set of orders."
+      "<DBAF43F0>": "So forcing them to restart\nactivated another command."
     },
     {
       "$id": 6,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But my conscience will not rest\notherwise. I also owe you a great debt."
+      "<DBAF43F0>": "But I wouldn't feel right about that.\nI owe you a great deal as well."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even if you say so...\nIs there anything?"
+      "<DBAF43F0>": "Well, even so...\nCan you think of anything?"
     },
     {
       "$id": 13,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But I, and Lambda, pledge to\nbe a source of strength for\nTaion... no, for all of you."
+      "<DBAF43F0>": "But Lambda and I swear to help\nyou, Taion[ML:line len=1 ] no, all of you."
     },
     {
       "$id": 23,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I, too, must hone my skills so\nas not to lose to you all."
+      "<DBAF43F0>": "I must keep honing my skills\ntoo, so as not to fall behind you."
     },
     {
       "$id": 26,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Surely, I cannot ask\nthat much of you..."
+      "<DBAF43F0>": "Surely, I cannot ask\nthat much of you[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're comrades now, aren't we? There's\nnothing wrong with relying on comrades."
+      "<DBAF43F0>": "We're friends now, aren't we? There's\nnothing wrong with relying on friends."
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Fufu. I see. Comrades."
+      "<DBAF43F0>": "...Fufu. I see. Friends."
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You all are hopelessly\ngood-natured."
+      "<DBAF43F0>": "You're far too kind\nfor your own good."
     },
     {
       "$id": 33,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What's that? We offer to help,\nand that's how you put it?"
+      "<DBAF43F0>": "What's that supposed to mean?\nWe're offering to help, and that's\nhow you talk to us?"
     },
     {
       "$id": 34,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, I mean no harm by it. When the\ntime comes, I shall rely on you."
+      "<DBAF43F0>": "No, I meant nothing by it.\nI shall turn to you if the need arises."
     },
     {
       "$id": 35,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems you're blessed\nwith good comrades, Taion."
+      "<DBAF43F0>": "It seems you're blessed\nwith good friends, Taion."
     }
   ]
 }

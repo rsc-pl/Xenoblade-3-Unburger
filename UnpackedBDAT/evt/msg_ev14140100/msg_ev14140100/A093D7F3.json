@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<AC73340F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "[ML:line len=1]But..."
     },
     {
       "$id": 8,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<924C6CE5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:line len=1 ][ML:undisp ]"
     }
   ]
 }

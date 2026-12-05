@@ -132,13 +132,13 @@
       "$id": 20,
       "<8C7DD24D>": "<D2A64AFE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sorry... I let my guard down..."
+      "<DBAF43F0>": "Sorry[ML:line len=1] I let my guard down[ML:line len=1]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<9791D365>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What about Sena...?"
+      "<DBAF43F0>": "What about Sena[ML:line len=1]?"
     },
     {
       "$id": 22,
@@ -198,7 +198,7 @@
       "$id": 31,
       "<8C7DD24D>": "<2575A0DF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...If it's come to this..."
+      "<DBAF43F0>": "[ML:line len=1]If it's come to this..."
     },
     {
       "$id": 32,
@@ -264,13 +264,13 @@
       "$id": 42,
       "<8C7DD24D>": "<ECE02EA6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wha- The Queen is!?"
+      "<DBAF43F0>": "Wh-what?! The Queen?!"
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<643072D7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Our Queen is... a machine!?"
+      "<DBAF43F0>": "Our Queen is[ML:line len=1] a machine!?"
     },
     {
       "$id": 44,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<1AB42550>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh kuh kuh..."
+      "<DBAF43F0>": "[ML:undisp ]Kuh kuh kuh[ML:line len=1]"
     },
     {
       "$id": 47,
@@ -318,19 +318,19 @@
       "$id": 51,
       "<8C7DD24D>": "<D3BB205B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guh!"
+      "<DBAF43F0>": "[ML:undisp ]Guh[ML:line len=1]!"
     },
     {
       "$id": 52,
       "<8C7DD24D>": "<2E28EC35>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-What is... this guy...?"
+      "<DBAF43F0>": "Wh-What is[ML:line len=1 ] this guy[ML:line len=1 ]?"
     },
     {
       "$id": 53,
       "<8C7DD24D>": "<C8BDA6B0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "My head... why...?"
+      "<DBAF43F0>": "My head[ML:line len=1 ] why[ML:line len=1 ]?"
     },
     {
       "$id": 54,
@@ -354,7 +354,7 @@
       "$id": 57,
       "<8C7DD24D>": "<182E559F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What's happening to him!?"
+      "<DBAF43F0>": "What's happened to you!?"
     },
     {
       "$id": 58,
@@ -366,7 +366,7 @@
       "$id": 59,
       "<8C7DD24D>": "<967A923C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is causality..."
+      "<DBAF43F0>": "It is causality[ML:line len=1]"
     },
     {
       "$id": 60,
@@ -378,25 +378,25 @@
       "$id": 61,
       "<8C7DD24D>": "<593BC004>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No one can escape its flow..."
+      "<DBAF43F0>": "No one can escape its flow[ML:line len=1]"
     },
     {
       "$id": 62,
       "<8C7DD24D>": "<F3C604F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That sword... surely not..."
+      "<DBAF43F0>": "That sword[ML:line len=1 ] surely not[ML:line len=1 ]"
     },
     {
       "$id": 63,
       "<8C7DD24D>": "<5325C998>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is it?"
+      "<DBAF43F0>": "What is it[ML:line len=1 ]?"
     },
     {
       "$id": 64,
       "<8C7DD24D>": "<48DE3CCD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Consul General-dono! W-We're under\nattack by the Lost Numbers!"
+      "<DBAF43F0>": "Consul General-dono[ML:line len=1] W-We're under\nattack by the Lost Numbers!"
     },
     {
       "$id": 65,
@@ -420,7 +420,7 @@
       "$id": 68,
       "<8C7DD24D>": "<E8509349>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That Levniss..."
+      "<DBAF43F0>": "That Levnis[ML:line len=1]"
     },
     {
       "$id": 69,
@@ -450,13 +450,13 @@
       "$id": 73,
       "<8C7DD24D>": "<118DB953>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I know..."
+      "<DBAF43F0>": "I know[ML:line len=1]"
     },
     {
       "$id": 74,
       "<8C7DD24D>": "<9F05CEBB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 75,

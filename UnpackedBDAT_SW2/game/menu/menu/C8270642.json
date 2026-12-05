@@ -1,0 +1,1284 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<0C03C910>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Heroes' Record"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C750BA51>",
+      "<554EE944>": 11,
+      "<DBAF43F0>": "Mission"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<10DF8213>",
+      "<554EE944>": 11,
+      "<DBAF43F0>": "Situation"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<72B5D119>",
+      "<554EE944>": 11,
+      "<DBAF43F0>": "Aionion"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<F07EAF5F>",
+      "<554EE944>": 11,
+      "<DBAF43F0>": "Power Build"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<49B31FFE>",
+      "<554EE944>": 11,
+      "<DBAF43F0>": "Available Heroes"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<0F186EA3>",
+      "<554EE944>": 49,
+      "<DBAF43F0>": "Unlocked via story progress, cleared Hero\nQuests, or special conditions (some)."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<F9A197FB>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Yes"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<2AC383F9>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "No"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<763C2610>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Abandon the mission?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<DDC20EAC>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Retry?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<10FA59DF>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Mission Name"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<D6284E36>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Difficulty"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<8DD3A2B6>",
+      "<554EE944>": 81,
+      "<DBAF43F0>": "Virtual training models monsters\nand environments of various regions.\nConsider the difficulty before trying it."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<855B67DD>",
+      "<554EE944>": 81,
+      "<DBAF43F0>": "Virtual training simulates past\nbattles. Overcome harsh battlefields\nto achieve greater results."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<63CA1556>",
+      "<554EE944>": 81,
+      "<DBAF43F0>": "An arduous survival trial as an\nordinary soldier, not a Hero. Fight\nwith all your strength to stay alive."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<047AD496>",
+      "<554EE944>": 81,
+      "<DBAF43F0>": "Spend Build Points earned\non missions to gain\npermanent enhancements."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<F320036C>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Completion Reward"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<2B8B295B>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Best Score"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<CC6C5C17>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "First-Time Reward"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<EC0DDE05>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Clear Conditions"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<239F2C5C>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Bonus EXP"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<97230FDC>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Bonding Points"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<9C0EE4A8>",
+      "<554EE944>": 49,
+      "<DBAF43F0>": "Survive and defeat the last boss."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<0104FB79>",
+      "<554EE944>": 49,
+      "<DBAF43F0>": "Guard the escort target\nand defeat the last boss."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<D230D5AC>",
+      "<554EE944>": 46,
+      "<DBAF43F0>": "Survive and defeat\nthe last boss."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<D6068553>",
+      "<554EE944>": 46,
+      "<DBAF43F0>": "Guard the escort target\nand defeat the last boss."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<3E966B25>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Parameters"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<5A64073C>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Enhancement Level"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<5057A382>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Enhancement Value"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<85113E50>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Normal Attack Damage"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<43D033BC>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Debuff Damage"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<8B45C7A6>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Art Damage"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<5DC85D64>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Critical Damage Ratio"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<225CDAE2>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Attacker Attack"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<6EC87A0F>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Attacker Max HP"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<44E506AB>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Defender Max HP"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<E5722548>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Healer Max HP"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<21411EF7>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Hate Duration"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<DA153253>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Defender Defense"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<FCB26205>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Healer Healing Power"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<DD13005F>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Healer Art Healing Power"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<7DDCFDF8>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Healer Revival Speed"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<B9C86505>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Level-Up Efficiency"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<279256AF>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Upgrade Efficiency"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<315C2AFD>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Debuff Duration"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<CF2BAEE9>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Upgrade Rerolls"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<57000BCF>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases damage dealt\nby normal attacks."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<B4F1AAD0>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases damage dealt\nby Bleed and Burning Heat."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<B94A592A>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases damage dealt by Arts."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<77E985CE>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases the damage\nmultiplier on critical hits."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<E1CEE56B>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases Attack for Attackers."
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<79082FB0>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases maximum HP for Attackers."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<74CD0216>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases maximum\nHP for Defenders."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<E3F40D42>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases maximum HP for Healers."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<13112D83>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Extends the duration of Hate\ngained through Defender Arts."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<B62175AC>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases Defense for Defenders."
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<C51E2828>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases the amount of\nHP restored by Healers."
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<D68F4DB1>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases the amount of\nHP restored by Healer Arts."
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<60ED390F>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases revival speed for Healers."
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<B307D4FC>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases level gauge gain."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<E7A99643>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases upgrade gauge gain."
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<9B8396C3>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Extends the duration\nof Bleed and Burning Heat."
+    },
+    {
+      "$id": 64,
+      "<8C7DD24D>": "<2BDC5A8C>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Increases the number\nof upgrade rerolls."
+    },
+    {
+      "$id": 65,
+      "<8C7DD24D>": "<FB7F2F67>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Starting Stats"
+    },
+    {
+      "$id": 66,
+      "<8C7DD24D>": "<8645DFB1>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Weapon"
+    },
+    {
+      "$id": 67,
+      "<8C7DD24D>": "<A1EFC8B5>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Arts"
+    },
+    {
+      "$id": 68,
+      "<8C7DD24D>": "<78A73BE8>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Abilities"
+    },
+    {
+      "$id": 69,
+      "<8C7DD24D>": "<832EFEB3>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Synergy"
+    },
+    {
+      "$id": 70,
+      "<8C7DD24D>": "<AEEF6841>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "HERO"
+    },
+    {
+      "$id": 71,
+      "<8C7DD24D>": "<BA176101>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "HP"
+    },
+    {
+      "$id": 72,
+      "<8C7DD24D>": "<9CD11A16>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Attack"
+    },
+    {
+      "$id": 73,
+      "<8C7DD24D>": "<DFEBBBC2>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Healing Power"
+    },
+    {
+      "$id": 74,
+      "<8C7DD24D>": "<85E249E3>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Attack Speed"
+    },
+    {
+      "$id": 75,
+      "<8C7DD24D>": "<76175074>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Critical Rate"
+    },
+    {
+      "$id": 76,
+      "<8C7DD24D>": "<DF359268>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Guard Rate"
+    },
+    {
+      "$id": 77,
+      "<8C7DD24D>": "<07FFCD95>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Defense"
+    },
+    {
+      "$id": 78,
+      "<8C7DD24D>": "<AD01F128>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Delivers refined greatsword attacks.\nBalances reach and attack area well."
+    },
+    {
+      "$id": 79,
+      "<8C7DD24D>": "<4E867370>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Attacks surrounding enemies at high\nspeed. Excels at wide-area attacks."
+    },
+    {
+      "$id": 80,
+      "<8C7DD24D>": "<42B54AD7>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Fires long-range shots\nwhile healing nearby allies."
+    },
+    {
+      "$id": 81,
+      "<8C7DD24D>": "<333AC25D>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Attacks enemies over a wide\narea while healing nearby allies."
+    },
+    {
+      "$id": 82,
+      "<8C7DD24D>": "<B8AB38E6>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Attacks with strong knockback.\nExcels at defense."
+    },
+    {
+      "$id": 83,
+      "<8C7DD24D>": "<6B6B154B>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Specializes in powerful\nshort-range attacks. Crushes\nenemies with mighty blows."
+    },
+    {
+      "$id": 84,
+      "<8C7DD24D>": "<D1722D89>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Overwhelms enemies with swift\nslashes. Wipes out enemies quickly."
+    },
+    {
+      "$id": 85,
+      "<8C7DD24D>": "<9BC5C270>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A versatile Attacker skilled in\nindirect tactics. Deals damage\nthrough debuff attacks."
+    },
+    {
+      "$id": 86,
+      "<8C7DD24D>": "<686D1931>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Attacks with strong knockback\nwhile healing nearby allies."
+    },
+    {
+      "$id": 87,
+      "<8C7DD24D>": "<B706D726>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Attacks a wide area and\nsupports allies with healing\nthrough quick Art use."
+    },
+    {
+      "$id": 88,
+      "<8C7DD24D>": "<8D33CFE2>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "An exceptionally powerful\nAttacker with high Attack. Deals\nextra damage through debuffs."
+    },
+    {
+      "$id": 89,
+      "<8C7DD24D>": "<B0EC40FC>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Protects nearby allies with a\nhuge shield and Arts, crushing\nenemies over a wide area."
+    },
+    {
+      "$id": 90,
+      "<8C7DD24D>": "<BC0FEE80>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A Healer with powerful attacks\ntoo. A battlefield savior who\nexcels at offense and defense."
+    },
+    {
+      "$id": 91,
+      "<8C7DD24D>": "<F0EB0AF6>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A supremely powerful Attacker who\nwields elements. Overwhelming\nattack power and range."
+    },
+    {
+      "$id": 92,
+      "<8C7DD24D>": "<53CB2893>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Heals the party and attacks\ndistant enemies with projectiles\nthat scatter on impact."
+    },
+    {
+      "$id": 93,
+      "<8C7DD24D>": "<CA69DFC0>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Stops enemies advancing with\nknockback attacks. A beacon\nof hope on the battlefield."
+    },
+    {
+      "$id": 94,
+      "<8C7DD24D>": "<3E0F5EF0>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A Healer skilled at both healing\nand attacking. Delivers powerful\nattacks in close combat."
+    },
+    {
+      "$id": 95,
+      "<8C7DD24D>": "<B13B4B11>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "An Attacker who carves up enemies\nwith elegant swordsmanship.\nExcels at critical hits."
+    },
+    {
+      "$id": 96,
+      "<8C7DD24D>": "<4062777D>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "An Attacker with powerful\nbow shots. Deals extra\ndamage through debuffs."
+    },
+    {
+      "$id": 97,
+      "<8C7DD24D>": "<71266CC0>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A Defender with strong offensive\ncapabilities. Excels at close combat."
+    },
+    {
+      "$id": 98,
+      "<8C7DD24D>": "<BC965196>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A highly durable Attacker.\nDeals extra damage through debuffs."
+    },
+    {
+      "$id": 99,
+      "<8C7DD24D>": "<630B986C>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A specialist Healer focused\non battlefield support. Has\npowerful healing abilities."
+    },
+    {
+      "$id": 100,
+      "<8C7DD24D>": "<9236F471>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "An Attacker skilled in debuffs.\nCan attack many enemies\nacross a wide area at once."
+    },
+    {
+      "$id": 101,
+      "<8C7DD24D>": "<249740C2>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A hand-to-hand Attacker skilled\nin close combat. Crushes enemies\nbefore they can counterattack."
+    },
+    {
+      "$id": 102,
+      "<8C7DD24D>": "<D4D778DA>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "An Attacker who quickly\nhunts enemies, balancing\nreach and attack area well."
+    },
+    {
+      "$id": 103,
+      "<8C7DD24D>": "<FF31BE8D>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A support-oriented Attacker with\nlong-range piercing attacks. Shoots\nthrough enemies with ether gunfire."
+    },
+    {
+      "$id": 104,
+      "<8C7DD24D>": "<C9B772FF>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Corners enemies with a\ncombination of fast long-range\nattacks and homing attacks."
+    },
+    {
+      "$id": 105,
+      "<8C7DD24D>": "<3611934E>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A Defender with a good balance of\noffense and defense. Specializes in\nattacks that explode after a delay."
+    },
+    {
+      "$id": 106,
+      "<8C7DD24D>": "<AF698F40>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A Healer with a good balance\nof offense and defense. Heals\nwhile attacking with debuffs."
+    },
+    {
+      "$id": 107,
+      "<8C7DD24D>": "<8699E6DB>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A Defender who halts enemy\nadvances with wide-area attacks.\nFollows up with debuff attacks."
+    },
+    {
+      "$id": 108,
+      "<8C7DD24D>": "<12A561A7>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "An Attacker who slashes with two\ngreatswords. Excels at critical hits."
+    },
+    {
+      "$id": 109,
+      "<8C7DD24D>": "<658DE04D>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Deals heavy damage to\nenemies over a wide area."
+    },
+    {
+      "$id": 110,
+      "<8C7DD24D>": "<18FE7DCA>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Deals damage to enemies over\na wide area and inflicts Bleed."
+    },
+    {
+      "$id": 111,
+      "<8C7DD24D>": "<2B2EA074>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Deals damage to enemies over\na wide area and inflicts Burning Heat."
+    },
+    {
+      "$id": 112,
+      "<8C7DD24D>": "<118E5371>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Deals damage to enemies\nover a wide area and\ndraws Hate for a set time."
+    },
+    {
+      "$id": 113,
+      "<8C7DD24D>": "<AF924251>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Deals damage to enemies over a wide area,\ninflicts Bleed, and draws Hate for a set time."
+    },
+    {
+      "$id": 114,
+      "<8C7DD24D>": "<737DBECE>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Heals nearby allies while dealing\ndamage to enemies over a wide area."
+    },
+    {
+      "$id": 115,
+      "<8C7DD24D>": "<4CADC2E5>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Heals nearby allies while\ndamaging enemies over a\nwide area and inflicting Burning Heat."
+    },
+    {
+      "$id": 116,
+      "<8C7DD24D>": "<E2A60D38>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Critical Rate Up"
+    },
+    {
+      "$id": 117,
+      "<8C7DD24D>": "<1ADD0CD2>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Defense Up"
+    },
+    {
+      "$id": 118,
+      "<8C7DD24D>": "<7A1B0021>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Healing Power Up"
+    },
+    {
+      "$id": 119,
+      "<8C7DD24D>": "<98C9DB56>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Inflict Bleed"
+    },
+    {
+      "$id": 120,
+      "<8C7DD24D>": "<B20CBEA5>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Inflict Burning Heat"
+    },
+    {
+      "$id": 121,
+      "<8C7DD24D>": "<CAEFD847>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Fire Aura Drop Rate Up"
+    },
+    {
+      "$id": 122,
+      "<8C7DD24D>": "<00FCA154>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Normal Damage Up"
+    },
+    {
+      "$id": 123,
+      "<8C7DD24D>": "<F886118F>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Debuff Damage Up"
+    },
+    {
+      "$id": 124,
+      "<8C7DD24D>": "<D44D5683>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Art Damage Up"
+    },
+    {
+      "$id": 125,
+      "<8C7DD24D>": "<21DA9B77>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Critical Dmg Ratio Up"
+    },
+    {
+      "$id": 126,
+      "<8C7DD24D>": "<D17952B7>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Attack Speed Up"
+    },
+    {
+      "$id": 127,
+      "<8C7DD24D>": "<03F265A1>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Max HP Up"
+    },
+    {
+      "$id": 128,
+      "<8C7DD24D>": "<7FEC07B1>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Guard Rate Up"
+    },
+    {
+      "$id": 129,
+      "<8C7DD24D>": "<1F55D767>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Art Charge Efficiency Up"
+    },
+    {
+      "$id": 130,
+      "<8C7DD24D>": "<1B90C23B>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Movement Speed Up"
+    },
+    {
+      "$id": 131,
+      "<8C7DD24D>": "<DE3ED9A5>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "At the start of battle"
+    },
+    {
+      "$id": 132,
+      "<8C7DD24D>": "<2956CCC2>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "When deployed with target Hero"
+    },
+    {
+      "$id": 133,
+      "<8C7DD24D>": "<1BDF34A0>",
+      "<554EE944>": 5,
+      "<DBAF43F0>": "Reroll"
+    },
+    {
+      "$id": 134,
+      "<8C7DD24D>": "<85A6BDD7>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Acquired Upgrades"
+    },
+    {
+      "$id": 135,
+      "<8C7DD24D>": "<E2CC89DC>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Enhancement Value"
+    },
+    {
+      "$id": 136,
+      "<8C7DD24D>": "<8649530A>",
+      "<554EE944>": 27,
+      "<DBAF43F0>": "Select an upgrade."
+    },
+    {
+      "$id": 137,
+      "<8C7DD24D>": "<302F9CD6>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Swap Bonus"
+    },
+    {
+      "$id": 138,
+      "<8C7DD24D>": "<6C6885F0>",
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Choose a Hero to join."
+    },
+    {
+      "$id": 139,
+      "<8C7DD24D>": "<A55FB47E>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Acquired Upgrades"
+    },
+    {
+      "$id": 140,
+      "<8C7DD24D>": "<E800E8DD>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Attack"
+    },
+    {
+      "$id": 141,
+      "<8C7DD24D>": "<159FF72B>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Defense"
+    },
+    {
+      "$id": 142,
+      "<8C7DD24D>": "<19B03F95>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Healing"
+    },
+    {
+      "$id": 143,
+      "<8C7DD24D>": "<0E78FE04>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Support"
+    },
+    {
+      "$id": 144,
+      "<8C7DD24D>": "<B823962E>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Hero"
+    },
+    {
+      "$id": 145,
+      "<8C7DD24D>": "<C1A5D3A6>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Score"
+    },
+    {
+      "$id": 146,
+      "<8C7DD24D>": "<7D2A932F>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "First Clear Reward"
+    },
+    {
+      "$id": 147,
+      "<8C7DD24D>": "<1A805061>",
+      "<554EE944>": 11,
+      "<DBAF43F0>": "NEW RECORD"
+    },
+    {
+      "$id": 148,
+      "<8C7DD24D>": "<83EB2990>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Results"
+    },
+    {
+      "$id": 149,
+      "<8C7DD24D>": "<1712B97D>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Survival Time"
+    },
+    {
+      "$id": 150,
+      "<8C7DD24D>": "<8A656773>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Bosses Defeated"
+    },
+    {
+      "$id": 151,
+      "<8C7DD24D>": "<4726BE76>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Highest Level"
+    },
+    {
+      "$id": 152,
+      "<8C7DD24D>": "<E17DC725>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Build Points"
+    },
+    {
+      "$id": 153,
+      "<8C7DD24D>": "<6BDBDB96>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Colony 9: Patrol"
+    },
+    {
+      "$id": 154,
+      "<8C7DD24D>": "<592FEF36>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Incurable Plains: Inter-Colony Battle"
+    },
+    {
+      "$id": 155,
+      "<8C7DD24D>": "<AE8D6BD9>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Great Idalla Ravine: Defense Assignment"
+    },
+    {
+      "$id": 156,
+      "<8C7DD24D>": "<CE342C2A>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Colony Iota: Defense Assignment"
+    },
+    {
+      "$id": 157,
+      "<8C7DD24D>": "<3FE9764A>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Tirkin Headquarters: Large-Scale Battle"
+    },
+    {
+      "$id": 158,
+      "<8C7DD24D>": "<2A039A55>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Mountain Front: Breakthrough"
+    },
+    {
+      "$id": 159,
+      "<8C7DD24D>": "<3F1C2D5B>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Incurable Plains: Silver Deathmatch"
+    },
+    {
+      "$id": 160,
+      "<8C7DD24D>": "<2BA1F4D5>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Incurable Plains: Crimson Deathmatch"
+    },
+    {
+      "$id": 161,
+      "<8C7DD24D>": "<57995AED>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Kamos Guidepost: Special Assignment"
+    },
+    {
+      "$id": 162,
+      "<8C7DD24D>": "<9DCA32A7>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Colony 11: Base Assault"
+    },
+    {
+      "$id": 163,
+      "<8C7DD24D>": "<A872A7EB>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Colony 11: Defense Assignment"
+    },
+    {
+      "$id": 164,
+      "<8C7DD24D>": "<7F59A1EE>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Dana Desert: Special Assignment"
+    },
+    {
+      "$id": 165,
+      "<8C7DD24D>": "<72D4C711>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Levnis Workyard: Defense Assignment"
+    },
+    {
+      "$id": 166,
+      "<8C7DD24D>": "<97504355>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "N'ohm Wetlands: Special Assignment"
+    },
+    {
+      "$id": 167,
+      "<8C7DD24D>": "<1B8C5874>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Keves Soldier Fighting to Live"
+    },
+    {
+      "$id": 168,
+      "<8C7DD24D>": "<B8D03986>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Agnus Soldier Living to Fight"
+    },
+    {
+      "$id": 169,
+      "<8C7DD24D>": "<31528A22>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Gava Junction: Cold Region Offensive"
+    },
+    {
+      "$id": 170,
+      "<8C7DD24D>": "<0A6E65D0>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Engardo Pass: Special Assignment"
+    },
+    {
+      "$id": 171,
+      "<8C7DD24D>": "<C25B96CB>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Coolley Lake: Danger Zone Offensive"
+    },
+    {
+      "$id": 172,
+      "<8C7DD24D>": "<9F4CF857>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Dana Desert: Final Battle"
+    },
+    {
+      "$id": 173,
+      "<8C7DD24D>": "<ED0BDFCB>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Eliminate nearby monsters\nto ensure the colony's safety."
+    },
+    {
+      "$id": 174,
+      "<8C7DD24D>": "<67371916>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Colony 9 encountered Colony Sigma.\nHalt the enemy advance at the front.\n[System:Color name=tutorial3 ](Keves Heroes only)[/System:Color]"
+    },
+    {
+      "$id": 175,
+      "<8C7DD24D>": "<1679E8B5>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Transport units have\nsuffered repeated attacks.\nSecure the transport route."
+    },
+    {
+      "$id": 176,
+      "<8C7DD24D>": "<0E9D833D>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Protect the colony from\nhostile attacks. Hold the final\nline of defense at all costs."
+    },
+    {
+      "$id": 177,
+      "<8C7DD24D>": "<FE9C9891>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Tirkin raids have become\nfrequent. Attack the enemy\nheadquarters to secure the area."
+    },
+    {
+      "$id": 178,
+      "<8C7DD24D>": "<00A3502E>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "The narrow terrain has delayed\nthe advance. Support the offensive\nand force a breakthrough."
+    },
+    {
+      "$id": 179,
+      "<8C7DD24D>": "<0A527E6C>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Fight on at Colony 4's front where\nthe two champions once fought.\n[System:Color name=tutorial3 ](Keves Heroes only)[/System:Color]"
+    },
+    {
+      "$id": 180,
+      "<8C7DD24D>": "<78E5B1DD>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Fight on at Colony Delta's front where\nthe two champions once fought.\n[System:Color name=tutorial3 ](Agnus Heroes only)[/System:Color]"
+    },
+    {
+      "$id": 181,
+      "<8C7DD24D>": "<EF1DB59D>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Trapped in terrain with no\nway out. Break through waves\nof enemy attacks and escape."
+    },
+    {
+      "$id": 182,
+      "<8C7DD24D>": "<ADEAB1B8>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Launch a surprise assault on\nthe enemy colony. Infiltrate\nand seize the enemy base."
+    },
+    {
+      "$id": 183,
+      "<8C7DD24D>": "<1FCED9CE>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Prevent a surprise assault\non an allied colony. Hold the\ndefensive position to the end."
+    },
+    {
+      "$id": 184,
+      "<8C7DD24D>": "<0F6FF9FA>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Eliminate dangerous monsters\nand support the advance\non a key enemy position."
+    },
+    {
+      "$id": 185,
+      "<8C7DD24D>": "<50535E00>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A large-scale assault on Agnus\nCastle has begun. Hold the\nfinal line of defense to the end."
+    },
+    {
+      "$id": 186,
+      "<8C7DD24D>": "<F0DF6BA4>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Monsters are gathering at the\nfoot of the great sword. Rush\nthere and eliminate the threat."
+    },
+    {
+      "$id": 187,
+      "<8C7DD24D>": "<AE6214B9>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "As a Keves soldier, race across the\nbattlefield and fight to the end.\n[System:Color name=tutorial3 ](Keves Heroes only)[/System:Color]"
+    },
+    {
+      "$id": 188,
+      "<8C7DD24D>": "<813B35D2>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "As an Agnus soldier, race across the\nbattlefield and fight to the end.\n[System:Color name=tutorial3 ](Agnus Heroes only)[/System:Color]"
+    },
+    {
+      "$id": 189,
+      "<8C7DD24D>": "<AB5A5DC5>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "A special mission to advance into\na cold region. Eliminate all threats."
+    },
+    {
+      "$id": 190,
+      "<8C7DD24D>": "<0908F138>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Secure the surrounding area so\nthe special unit can return safely."
+    },
+    {
+      "$id": 191,
+      "<8C7DD24D>": "<695475AF>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Seize and secure the area to enable\nan advance into the danger zone."
+    },
+    {
+      "$id": 192,
+      "<8C7DD24D>": "<9FC13572>",
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Ensure the assault on Origin succeeds.\n[System:Color name=tutorial3 ](Except Ouroboros\nHeroes and some others)[/System:Color]"
+    },
+    {
+      "$id": 193,
+      "<8C7DD24D>": "<79B0DD80>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Keves Soldier"
+    },
+    {
+      "$id": 194,
+      "<8C7DD24D>": "<FA9D847D>",
+      "<554EE944>": 9,
+      "<DBAF43F0>": "Agnus Soldier"
+    },
+    {
+      "$id": 195,
+      "<8C7DD24D>": "<158E5ED8>",
+      "<554EE944>": 11,
+      "<DBAF43F0>": "Select Hero"
+    },
+    {
+      "$id": 196,
+      "<8C7DD24D>": "<64A03DFC>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Deploy with this Hero?"
+    },
+    {
+      "$id": 197,
+      "<8C7DD24D>": "<43B6E52E>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Deploy?\n(Only ordinary soldiers are playable.)"
+    },
+    {
+      "$id": 198,
+      "<8C7DD24D>": "<3F3125D8>",
+      "<554EE944>": 5,
+      "<DBAF43F0>": "Time Limit"
+    },
+    {
+      "$id": 199,
+      "<8C7DD24D>": "<D2D562FC>",
+      "<554EE944>": 5,
+      "<DBAF43F0>": "START"
+    },
+    {
+      "$id": 200,
+      "<8C7DD24D>": "<F2066FFF>",
+      "<554EE944>": 38,
+      "<DBAF43F0>": "TIME UP"
+    },
+    {
+      "$id": 201,
+      "<8C7DD24D>": "<6BF7820A>",
+      "<554EE944>": 38,
+      "<DBAF43F0>": "COMPLETE"
+    },
+    {
+      "$id": 202,
+      "<8C7DD24D>": "<A68605A3>",
+      "<554EE944>": 6,
+      "<DBAF43F0>": "Scroll"
+    },
+    {
+      "$id": 203,
+      "<8C7DD24D>": "<7B277512>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Reset all enhancement levels?"
+    },
+    {
+      "$id": 204,
+      "<8C7DD24D>": "<64798B1C>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Restore enhancement levels\nto their previous values?"
+    },
+    {
+      "$id": 205,
+      "<8C7DD24D>": "<BC9DE716>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Apply changes to Power Build?"
+    },
+    {
+      "$id": 206,
+      "<8C7DD24D>": "<AFC8F404>",
+      "<554EE944>": 59,
+      "<DBAF43F0>": "Deploy?\n(Kaguya is the only playable Hero.)"
+    },
+    {
+      "$id": 207,
+      "<8C7DD24D>": "<25B147E9>",
+      "<554EE944>": 13,
+      "<DBAF43F0>": "'s[ML:space ]Potential[ML:space ]Synergies"
+    },
+    {
+      "$id": 208,
+      "<8C7DD24D>": "<7DD266A2>",
+      "<554EE944>": 49,
+      "<DBAF43F0>": "No applicable Heroes."
+    },
+    {
+      "$id": 209,
+      "<8C7DD24D>": "<6546B034>",
+      "<554EE944>": 38,
+      "<DBAF43F0>": "FAILURE"
+    },
+    {
+      "$id": 210,
+      "<8C7DD24D>": "<E3BDFB86>",
+      "<554EE944>": 15,
+      "<DBAF43F0>": "Synergy Partners"
+    },
+    {
+      "$id": 211,
+      "<8C7DD24D>": "<59EFFCA8>",
+      "<554EE944>": 44,
+      "<DBAF43F0>": "Unlocked by progressing\nthrough the story."
+    }
+  ]
+}

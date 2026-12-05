@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev30100000_0010",
+      "style": 124,
+      "name": "You sure this is the right place? There's nothin' here."
+    },
+    {
+      "$id": 2,
+      "label": "ev30100000_0020",
+      "style": 124,
+      "name": "It was only a rumor, after all.\nMaybe it was a lie."
+    },
+    {
+      "$id": 3,
+      "label": "ev30100000_0030",
+      "style": 124,
+      "name": "No[ML:line len=1 ]\nOnly this area is unnaturally quiet[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev30100000_0040",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 5,
+      "label": "ev30100000_0050",
+      "style": 124,
+      "name": "[ML:undisp ]Ugh!"
+    },
+    {
+      "$id": 6,
+      "label": "ev30100000_0060",
+      "style": 124,
+      "name": "[ML:undisp ]Urghhh..."
+    },
+    {
+      "$id": 7,
+      "label": "ev30100000_0070",
+      "style": 124,
+      "name": "[ML:undisp ]Whoaa!"
+    },
+    {
+      "$id": 8,
+      "label": "ev30100000_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Aaaah!"
+    },
+    {
+      "$id": 9,
+      "label": "ev30100000_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Ugh!"
+    },
+    {
+      "$id": 10,
+      "label": "ev30100000_0100",
+      "style": 124,
+      "name": "[ML:undisp ]Ghh..."
+    },
+    {
+      "$id": 11,
+      "label": "ev30100000_0110",
+      "style": 124,
+      "name": "What is this[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev30100000_0120",
+      "style": 124,
+      "name": "What in the world is[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev30100000_0130",
+      "style": 124,
+      "name": "It's beautiful[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev30100000_0140",
+      "style": 124,
+      "name": "Dammit, what the hell is going on?"
+    },
+    {
+      "$id": 15,
+      "label": "ev30100000_0150",
+      "style": 124,
+      "name": "Ugh, come on!"
+    },
+    {
+      "$id": 16,
+      "label": "ev30100000_0160",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 17,
+      "label": "ev30100000_0170",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 18,
+      "label": "ev30100000_0180",
+      "style": 124,
+      "name": "Lanz[ML:line len=1] behind you[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev30100000_0190",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 20,
+      "label": "ev30100000_0200",
+      "style": 124,
+      "name": "[ML:undisp ]Whoa!"
+    },
+    {
+      "$id": 21,
+      "label": "ev30100000_0205",
+      "style": 124,
+      "name": "[ML:undisp ]Tch!"
+    },
+    {
+      "$id": 22,
+      "label": "ev30100000_0210",
+      "style": 124,
+      "name": "Looks like the rumor was true after all."
+    },
+    {
+      "$id": 23,
+      "label": "ev30100000_0220",
+      "style": 124,
+      "name": "Looks like it won't let prey escape\nonce they've entered its territory[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev30100000_0230",
+      "style": 124,
+      "name": "Stay sharp."
+    }
+  ]
+}

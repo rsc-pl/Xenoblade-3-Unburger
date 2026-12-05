@@ -1,0 +1,324 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04230100_0010",
+      "style": 124,
+      "name": "I'll return to Colony 4 and prepare\nfor the worst."
+    },
+    {
+      "$id": 2,
+      "label": "ev04230100_0020",
+      "style": 124,
+      "name": "I wish you all good luck."
+    },
+    {
+      "$id": 3,
+      "label": "ev04230100_0030",
+      "style": 124,
+      "name": "Yeah. You can count on us."
+    },
+    {
+      "$id": 4,
+      "label": "ev04230100_0040",
+      "style": 124,
+      "name": "But[ML:line len=1] it's the Castle we're up against."
+    },
+    {
+      "$id": 5,
+      "label": "ev04230100_0045",
+      "style": 124,
+      "name": "If we get too close, we may be attacked."
+    },
+    {
+      "$id": 6,
+      "label": "ev04230100_0050",
+      "style": 124,
+      "name": "How do we proceed?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04230100_0060",
+      "style": 124,
+      "name": "If we're careful, I think we can manage."
+    },
+    {
+      "$id": 8,
+      "label": "ev04230100_0070",
+      "style": 124,
+      "name": "Come to think of it, you went to the Castle every\nyear for Sender trainin' or whatever, didn't you?"
+    },
+    {
+      "$id": 9,
+      "label": "ev04230100_0080",
+      "style": 124,
+      "name": "I see... The Black Fog[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev04230100_0090",
+      "style": 124,
+      "name": "And there's quite a lot of it."
+    },
+    {
+      "$id": 11,
+      "label": "ev04230100_0095",
+      "style": 124,
+      "name": "Especially around this time of\nyear, it covers the whole area."
+    },
+    {
+      "$id": 12,
+      "label": "ev04230100_0100",
+      "style": 124,
+      "name": "They didn't find us in that cave in Nih'l Valley, did they?"
+    },
+    {
+      "$id": 13,
+      "label": "ev04230100_0110",
+      "style": 124,
+      "name": "So... we can manage?"
+    },
+    {
+      "$id": 14,
+      "label": "ev04230100_0120",
+      "style": 124,
+      "name": "Probably."
+    },
+    {
+      "$id": 15,
+      "label": "ev04230100_0130",
+      "style": 124,
+      "name": "The thick fog is good news, but what about\nthe risk of an Annihilation Event?"
+    },
+    {
+      "$id": 16,
+      "label": "ev04230100_0140",
+      "style": 124,
+      "name": "I never paid much attention to it until Taion\ntold me about it the other day, but..."
+    },
+    {
+      "$id": 17,
+      "label": "ev04230100_0150",
+      "style": 124,
+      "name": "strangely enough, it has never once happened there."
+    },
+    {
+      "$id": 18,
+      "label": "ev04230100_0160",
+      "style": 124,
+      "name": "For real?"
+    },
+    {
+      "$id": 19,
+      "label": "ev04230100_0170",
+      "style": 124,
+      "name": "I don't know why."
+    },
+    {
+      "$id": 20,
+      "label": "ev04230100_0180",
+      "style": 124,
+      "name": "Behind the Castle, the area by the lake\nis the Ether Collection Site."
+    },
+    {
+      "$id": 21,
+      "label": "ev04230100_0190",
+      "style": 124,
+      "name": "The ether collected there is carried\ninto the Castle through a supply entrance."
+    },
+    {
+      "$id": 22,
+      "label": "ev04230100_0200",
+      "style": 124,
+      "name": "So we sneak in from there?"
+    },
+    {
+      "$id": 23,
+      "label": "ev04230100_0210",
+      "style": 124,
+      "name": "No one rides in the transport containers."
+    },
+    {
+      "$id": 24,
+      "label": "ev04230100_0220",
+      "style": 124,
+      "name": "If we can get to the containers without\nbeing spotted by the guards[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev04230100_0230",
+      "style": 124,
+      "name": "we can get inside the Castle."
+    },
+    {
+      "$id": 26,
+      "label": "ev04230100_0240",
+      "style": 124,
+      "name": "Assuming we can slip past the guards outside,\nhow do we move once we're inside?"
+    },
+    {
+      "$id": 27,
+      "label": "ev04230100_0250",
+      "style": 124,
+      "name": "Taion, in the fog, about how far could\nthe Colony 4 soldiers detect us?"
+    },
+    {
+      "$id": 28,
+      "label": "ev04230100_0260",
+      "style": 124,
+      "name": "From what I felt, roughly 15 metri."
+    },
+    {
+      "$id": 29,
+      "label": "ev04230100_0270",
+      "style": 124,
+      "name": "Here[ML:line len=1] in the Troop Reserve Section, there's a\nmaintenance hatch that leads to the Castle's outer shell."
+    },
+    {
+      "$id": 30,
+      "label": "ev04230100_0280",
+      "style": 124,
+      "name": "If we go through there and move along the outer rim, we\nshould be able to reach the base of the Annihilator."
+    },
+    {
+      "$id": 31,
+      "label": "ev04230100_0290",
+      "style": 124,
+      "name": "If we're outside, the chances\nof the guards spotting us go down, too."
+    },
+    {
+      "$id": 32,
+      "label": "ev04230100_0300",
+      "style": 124,
+      "name": "Sounds doable."
+    },
+    {
+      "$id": 33,
+      "label": "ev04230100_0310",
+      "style": 124,
+      "name": "I have one concern."
+    },
+    {
+      "$id": 34,
+      "label": "ev04230100_0320",
+      "style": 124,
+      "name": "The Castle is right under the Queen's nose.\nWhat if a Consul finds us?"
+    },
+    {
+      "$id": 35,
+      "label": "ev04230100_0330",
+      "style": 124,
+      "name": "If that happens, we'll probably have no choice but to fight."
+    },
+    {
+      "$id": 36,
+      "label": "ev04230100_0340",
+      "style": 124,
+      "name": "[ML:line len=1]We do have a possible escape route, though."
+    },
+    {
+      "$id": 37,
+      "label": "ev04230100_0350",
+      "style": 124,
+      "name": "This is it."
+    },
+    {
+      "$id": 38,
+      "label": "ev04230100_0360",
+      "style": 124,
+      "name": "In Keves, after the Coming-of-Age Ceremony[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev04230100_0370",
+      "style": 124,
+      "name": "...there is a ritual called the Flowing Water Ceremony,\nwhere belongings of the sent-off are set adrift on the water."
+    },
+    {
+      "$id": 40,
+      "label": "ev04230100_0380",
+      "style": 124,
+      "name": "This is the waterway they use for it."
+    },
+    {
+      "$id": 41,
+      "label": "ev04230100_0390",
+      "style": 124,
+      "name": "It connects directly to the lake outside the Castle."
+    },
+    {
+      "$id": 42,
+      "label": "ev04230100_0400",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev04230100_0410",
+      "style": 124,
+      "name": "If we can open the hatch next to the Annihilator\nand ride the waterway's current out to the lake[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev04230100_0420",
+      "style": 124,
+      "name": "Water again?"
+    },
+    {
+      "$id": 45,
+      "label": "ev04230100_0425",
+      "style": 124,
+      "name": "Don't we end up jumping into water every\nsingle time we make a run for it?"
+    },
+    {
+      "$id": 46,
+      "label": "ev04230100_0430",
+      "style": 124,
+      "name": "I'd rather not get my wings wet..."
+    },
+    {
+      "$id": 47,
+      "label": "ev04230100_0440",
+      "style": 124,
+      "name": "Every time? That happened just once,\nthe other day!"
+    },
+    {
+      "$id": 48,
+      "label": "ev04230100_0450",
+      "style": 124,
+      "name": "Well, it's always best not to fight.\nLet's pray we don't run into anyone."
+    },
+    {
+      "$id": 49,
+      "label": "ev04230100_0460",
+      "style": 124,
+      "name": "Then it's decided."
+    },
+    {
+      "$id": 50,
+      "label": "ev04230100_0470",
+      "style": 124,
+      "name": "Yep."
+    },
+    {
+      "$id": 51,
+      "label": "ev04230100_0480",
+      "style": 124,
+      "name": "Let's check our equipment and food, then we'll head out."
+    }
+  ]
+}

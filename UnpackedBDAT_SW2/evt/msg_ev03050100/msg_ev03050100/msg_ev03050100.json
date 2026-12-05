@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03050100_0010",
+      "style": 124,
+      "name": "Did you sleep well?"
+    },
+    {
+      "$id": 2,
+      "label": "ev03050100_0020",
+      "style": 124,
+      "name": "Yeah, like a rock."
+    },
+    {
+      "$id": 3,
+      "label": "ev03050100_0030",
+      "style": 124,
+      "name": "Thanks for the room. Did you clear it out just for us?"
+    },
+    {
+      "$id": 4,
+      "label": "ev03050100_0040",
+      "style": 124,
+      "name": "Don't mention it."
+    },
+    {
+      "$id": 5,
+      "label": "ev03050100_0045",
+      "style": 124,
+      "name": "It's a small gesture from the Commander and me."
+    },
+    {
+      "$id": 6,
+      "label": "ev03050100_0050",
+      "style": 124,
+      "name": "The Fire Clock of Life in my Iris[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03050100_0055",
+      "style": 124,
+      "name": "To be honest, I still half-doubted\nthat it was really gone."
+    },
+    {
+      "$id": 8,
+      "label": "ev03050100_0060",
+      "style": 124,
+      "name": "[ML:line len=1]So a little while ago, I went out and\nhunted one of the Hogs, just to test it."
+    },
+    {
+      "$id": 9,
+      "label": "ev03050100_0070",
+      "style": 124,
+      "name": "And?"
+    },
+    {
+      "$id": 10,
+      "label": "ev03050100_0080",
+      "style": 124,
+      "name": "Nothing. Absolutely nothing."
+    },
+    {
+      "$id": 11,
+      "label": "ev03050100_0090",
+      "style": 124,
+      "name": "No Fire Clock of Life appeared, no motes of light rose up..."
+    },
+    {
+      "$id": 12,
+      "label": "ev03050100_0095",
+      "style": 124,
+      "name": "So it's real."
+    },
+    {
+      "$id": 13,
+      "label": "ev03050100_0100",
+      "style": 124,
+      "name": "Yeah. We were all just as confused at first."
+    },
+    {
+      "$id": 14,
+      "label": "ev03050100_0110",
+      "style": 124,
+      "name": "Everyone's grateful for that."
+    },
+    {
+      "$id": 15,
+      "label": "ev03050100_0115",
+      "style": 124,
+      "name": "A Dirt-rank Fire Clock of Life is really inefficient."
+    },
+    {
+      "$id": 16,
+      "label": "ev03050100_0120",
+      "style": 124,
+      "name": "We had to worry about how much life\nwe had left every single day."
+    },
+    {
+      "$id": 17,
+      "label": "ev03050100_0130",
+      "style": 124,
+      "name": "Dirt-rank[ML:line len=1]\nBut I thought Ethel was Silver-rank."
+    },
+    {
+      "$id": 18,
+      "label": "ev03050100_0140",
+      "style": 124,
+      "name": "By the time she saved us, she was already[ML:line len=1 ]"
+    },
+    {
+      "$id": 19,
+      "label": "ev03050100_0150",
+      "style": 124,
+      "name": "Well... a lot has happened since then."
+    }
+  ]
+}

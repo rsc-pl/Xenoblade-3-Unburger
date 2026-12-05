@@ -1,0 +1,54 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07310100_0010",
+      "style": 124,
+      "name": "[ML:line len=1 ]To think the two worlds would join forces..."
+    },
+    {
+      "$id": 2,
+      "label": "ev07310100_0013",
+      "style": 124,
+      "name": "Even if I told my past self,\nI doubt I would have believed it[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev07310100_0016",
+      "style": 124,
+      "name": "[ML:undisp ]chuckles"
+    },
+    {
+      "$id": 4,
+      "label": "ev07310100_0020",
+      "style": 124,
+      "name": "From here on, we of the City will commit all our strength."
+    },
+    {
+      "$id": 5,
+      "label": "ev07310100_0025",
+      "style": 124,
+      "name": "We will support the forces of both Keves and Agnus!"
+    },
+    {
+      "$id": 6,
+      "label": "ev07310100_0030",
+      "style": 124,
+      "name": "Gilgamesh, weigh anchor!"
+    }
+  ]
+}

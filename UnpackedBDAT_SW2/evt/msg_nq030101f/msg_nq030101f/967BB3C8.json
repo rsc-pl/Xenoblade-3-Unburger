@@ -1,0 +1,184 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<E8899952>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ghondor? We've got\nsomething to ask you..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<1D49E8CA>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33200,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ask me later. I've got my hands full\nwith trouble over here."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<3158A428>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Some kind of problem?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<6DA6F961>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33072,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Tch... It's not just a\nproblem, it's a damn mess."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<3C6C8541>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33072,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Some idiots have holed themselves\nup in the detention facility\nand occupied it... Dammit."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<545F571A>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Occupied it? Talk\nabout bad timing..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<9BDB7B63>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Actually, Ghondor, we came to talk\nabout that very facility[ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<6FB8CC59>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Move into the detention\nfacility, huh? Hah, you people\nhave some weird tastes."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<66B3F184>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But, this is perfect. If you guys\ncan sort this out for me, you can do\nwhatever you want with the place."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<AFE52D5E>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That'd be a big help, but is that okay?\nCan you really decide that on your own, Gondou...?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<E4FF344D>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33176,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmph, don't worry about it. We'll\nget approval after the fact."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<7AA8D4E1>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33176,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As far as I'm concerned, just taking\nthis off my hands is more than enough\nreason to welcome your offer."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<A6E14D4F>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You really mean that? Just\nhow much trouble is this?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<E8A0A01F>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33200,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Well, you'll see when you get there.\nAnyway, I'm leaving it to you, 'kay?"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<B0A29907>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, yeah..."
+    }
+  ]
+}

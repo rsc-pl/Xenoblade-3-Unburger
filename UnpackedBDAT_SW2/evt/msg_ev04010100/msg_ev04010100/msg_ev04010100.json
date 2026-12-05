@@ -1,0 +1,216 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04010100_0001",
+      "style": 124,
+      "name": "[ML:undisp ](Attack ad-lib)"
+    },
+    {
+      "$id": 2,
+      "label": "ev04010100_0002",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 3,
+      "label": "ev04010100_0004",
+      "style": 124,
+      "name": "[ML:undisp ](Attack ad-lib)"
+    },
+    {
+      "$id": 4,
+      "label": "ev04010100_0005",
+      "style": 124,
+      "name": "[ML:undisp ](Damage ad-lib)"
+    },
+    {
+      "$id": 5,
+      "label": "ev04010100_0010",
+      "style": 124,
+      "name": "Heh... heh... heh[ML:line len=1] It's increasing! More life is flowing in!"
+    },
+    {
+      "$id": 6,
+      "label": "ev04010100_0020",
+      "style": 124,
+      "name": "Is this Colony Delta?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04010100_0030",
+      "style": 124,
+      "name": "So this is the renowned Kamunabi the Crimson Flame...\nI wondered how great his valor really was, but[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev04010100_0040",
+      "style": 124,
+      "name": "We can do this! We can win!"
+    },
+    {
+      "$id": 9,
+      "label": "ev04010100_0050",
+      "style": 124,
+      "name": "Consul!"
+    },
+    {
+      "$id": 10,
+      "label": "ev04010100_0060",
+      "style": 124,
+      "name": "Yes! All troops, drive them back with\neverything you've got! Press the attack!"
+    },
+    {
+      "$id": 11,
+      "label": "ev04010100_0070",
+      "style": 124,
+      "name": "Don't let a single soldier escape with their life!"
+    },
+    {
+      "$id": 12,
+      "label": "ev04010100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 13,
+      "label": "ev04010100_0090",
+      "style": 124,
+      "name": "Wh-What is that[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev04010100_0095",
+      "style": 124,
+      "name": "That..."
+    },
+    {
+      "$id": 15,
+      "label": "ev04010100_0096",
+      "style": 124,
+      "name": "Iron Giant God...!?"
+    },
+    {
+      "$id": 16,
+      "label": "ev04010100_0097",
+      "style": 124,
+      "name": "[ML:undisp ](Recoiling ad-lib)"
+    },
+    {
+      "$id": 17,
+      "label": "ev04010100_0098",
+      "style": 124,
+      "name": "[ML:undisp ](Recoiling ad-lib)"
+    },
+    {
+      "$id": 18,
+      "label": "ev04010100_0099",
+      "style": 124,
+      "name": "[ML:undisp ](Recoiling ad-lib)"
+    },
+    {
+      "$id": 19,
+      "label": "ev04010100_0100",
+      "style": 124,
+      "name": "All of you..."
+    },
+    {
+      "$id": 20,
+      "label": "ev04010100_0105",
+      "style": 124,
+      "name": "You have done well to endure this long."
+    },
+    {
+      "$id": 21,
+      "label": "ev04010100_0110",
+      "style": 124,
+      "name": "The rest..."
+    },
+    {
+      "$id": 22,
+      "label": "ev04010100_0113",
+      "style": 124,
+      "name": "I, Kamunabi the Crimson Flame,"
+    },
+    {
+      "$id": 23,
+      "label": "ev04010100_0116",
+      "style": 124,
+      "name": "will take over."
+    },
+    {
+      "$id": 24,
+      "label": "ev04010100_0120",
+      "style": 124,
+      "name": "N-No... it can't be[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev04010100_0129",
+      "style": 124,
+      "name": "They made us think we had them cornered..."
+    },
+    {
+      "$id": 26,
+      "label": "ev04010100_0130",
+      "style": 124,
+      "name": "[ML:undisp ](Attack ad-lib)"
+    },
+    {
+      "$id": 27,
+      "label": "ev04010100_0131",
+      "style": 124,
+      "name": "...but in reality..."
+    },
+    {
+      "$id": 28,
+      "label": "ev04010100_0132",
+      "style": 124,
+      "name": "The ones backed into a corner..."
+    },
+    {
+      "$id": 29,
+      "label": "ev04010100_0133",
+      "style": 124,
+      "name": "...were us?"
+    },
+    {
+      "$id": 30,
+      "label": "ev04010100_0140",
+      "style": 124,
+      "name": "N-no, this is bad!"
+    },
+    {
+      "$id": 31,
+      "label": "ev04010100_0141",
+      "style": 124,
+      "name": "Turn around at full speed! R-retreat!"
+    },
+    {
+      "$id": 32,
+      "label": "ev04010100_0150",
+      "style": 124,
+      "name": "Get out of here right now[ML:line len=1]!?"
+    },
+    {
+      "$id": 33,
+      "label": "ev04010100_0160",
+      "style": 124,
+      "name": "Retrea[ML:line len=1]"
+    }
+  ]
+}

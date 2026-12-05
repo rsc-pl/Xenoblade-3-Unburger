@@ -1,0 +1,348 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07270100_0010",
+      "style": 124,
+      "name": "I'll ask you again."
+    },
+    {
+      "$id": 2,
+      "label": "ev07270100_0020",
+      "style": 124,
+      "name": "Why did you choose this?"
+    },
+    {
+      "$id": 3,
+      "label": "ev07270100_0025",
+      "style": 124,
+      "name": "Why did you take the lives of the people of the City with your own hands?"
+    },
+    {
+      "$id": 4,
+      "label": "ev07270100_0030",
+      "style": 124,
+      "name": "They were your children, and the children\nof your companions, weren't they!?"
+    },
+    {
+      "$id": 5,
+      "label": "ev07270100_0040",
+      "style": 124,
+      "name": "Children?"
+    },
+    {
+      "$id": 6,
+      "label": "ev07270100_0045",
+      "style": 124,
+      "name": "You are wrong."
+    },
+    {
+      "$id": 7,
+      "label": "ev07270100_0060",
+      "style": 124,
+      "name": "They were merely an obstacle."
+    },
+    {
+      "$id": 8,
+      "label": "ev07270100_0070",
+      "style": 124,
+      "name": "What?"
+    },
+    {
+      "$id": 9,
+      "label": "ev07270100_0080",
+      "style": 124,
+      "name": "They were unnecessary for [System:Ruby rt=Moebius ]us[/System:Ruby] to live in the now."
+    },
+    {
+      "$id": 10,
+      "label": "ev07270100_0090",
+      "style": 124,
+      "name": "Those lives wouldn't even exist if it weren't for me."
+    },
+    {
+      "$id": 11,
+      "label": "ev07270100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ]!"
+    },
+    {
+      "$id": 12,
+      "label": "ev07270100_0110",
+      "style": 124,
+      "name": "The right over life and death belongs\nto me, their creator!"
+    },
+    {
+      "$id": 13,
+      "label": "ev07270100_0120",
+      "style": 124,
+      "name": "Are you serious!?"
+    },
+    {
+      "$id": 14,
+      "label": "ev07270100_0130",
+      "style": 124,
+      "name": "Then what about M, who was by your side[ML:line len=1 ]"
+    },
+    {
+      "$id": 15,
+      "label": "ev07270100_0135",
+      "style": 124,
+      "name": "What about Mio's feelings for them!?"
+    },
+    {
+      "$id": 16,
+      "label": "ev07270100_0140",
+      "style": 124,
+      "name": "Mio[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "label": "ev07270100_0141",
+      "style": 124,
+      "name": "Mio, Mio, Mio!"
+    },
+    {
+      "$id": 18,
+      "label": "ev07270100_0150",
+      "style": 124,
+      "name": "[ML:line len=1 ]You couldn't protect Mio."
+    },
+    {
+      "$id": 19,
+      "label": "ev07270100_0160",
+      "style": 124,
+      "name": "In the end, you were powerless."
+    },
+    {
+      "$id": 20,
+      "label": "ev07270100_0161",
+      "style": 124,
+      "name": "And yet she is gone."
+    },
+    {
+      "$id": 21,
+      "label": "ev07270100_0170",
+      "style": 124,
+      "name": "Why? Why?!"
+    },
+    {
+      "$id": 22,
+      "label": "ev07270100_0180",
+      "style": 124,
+      "name": "Don't you understand even that anymore?"
+    },
+    {
+      "$id": 23,
+      "label": "ev07270100_0190",
+      "style": 124,
+      "name": "Why?!"
+    },
+    {
+      "$id": 24,
+      "label": "ev07270100_0195",
+      "style": 124,
+      "name": "Why are you punishing yourself!?"
+    },
+    {
+      "$id": 25,
+      "label": "ev07270100_0200",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ]!"
+    },
+    {
+      "$id": 26,
+      "label": "ev07270100_0210",
+      "style": 124,
+      "name": "You took the wrong path[ML:line len=1 ]"
+    },
+    {
+      "$id": 27,
+      "label": "ev07270100_0215",
+      "style": 124,
+      "name": "and yet you had no choice but to walk it alone[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev07270100_0220",
+      "style": 124,
+      "name": "You're pathetic, you know[ML:line len=1 ]"
+    },
+    {
+      "$id": 29,
+      "label": "ev07270100_0230",
+      "style": 124,
+      "name": "You're just so pathetic."
+    },
+    {
+      "$id": 30,
+      "label": "ev07270100_0240",
+      "style": 124,
+      "name": "[ML:undisp ]Ghh[ML:line len=1 ]"
+    },
+    {
+      "$id": 31,
+      "label": "ev07270100_0250",
+      "style": 124,
+      "name": "You are regret[ML:line len=1 ]"
+    },
+    {
+      "$id": 32,
+      "label": "ev07270100_0260",
+      "style": 124,
+      "name": "Regret?"
+    },
+    {
+      "$id": 33,
+      "label": "ev07270100_0270",
+      "style": 124,
+      "name": "\"If only I had done this back then\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 34,
+      "label": "ev07270100_0275",
+      "style": 124,
+      "name": "\"If only that hadn't happened\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 35,
+      "label": "ev07270100_0280",
+      "style": 124,
+      "name": "You're obsessed with the past, clinging to it..."
+    },
+    {
+      "$id": 36,
+      "label": "ev07270100_0285",
+      "style": 124,
+      "name": "and had no choice but to walk that wrong path[ML:line len=1 ]"
+    },
+    {
+      "$id": 37,
+      "label": "ev07270100_0290",
+      "style": 124,
+      "name": "Who you are now is nothing but regret."
+    },
+    {
+      "$id": 38,
+      "label": "ev07270100_0300",
+      "style": 124,
+      "name": "Then what does that make you?"
+    },
+    {
+      "$id": 39,
+      "label": "ev07270100_0310",
+      "style": 124,
+      "name": "I[ML:line len=1 ]"
+    },
+    {
+      "$id": 40,
+      "label": "ev07270100_0315",
+      "style": 124,
+      "name": "We are hope."
+    },
+    {
+      "$id": 41,
+      "label": "ev07270100_0320",
+      "style": 124,
+      "name": "Hope?"
+    },
+    {
+      "$id": 42,
+      "label": "ev07270100_0330",
+      "style": 124,
+      "name": "Hah... Such utter arrogance."
+    },
+    {
+      "$id": 43,
+      "label": "ev07270100_0340",
+      "style": 124,
+      "name": "You would declare yourselves hope?"
+    },
+    {
+      "$id": 44,
+      "label": "ev07270100_0350",
+      "style": 124,
+      "name": "Those are the words of the person you held most dear."
+    },
+    {
+      "$id": 45,
+      "label": "ev07270100_0360",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ]!"
+    },
+    {
+      "$id": 46,
+      "label": "ev07270100_0370",
+      "style": 124,
+      "name": "Is she[ML:line len=1 ] in there?"
+    },
+    {
+      "$id": 47,
+      "label": "ev07270100_0380",
+      "style": 124,
+      "name": "Her heart was filled with regret too."
+    },
+    {
+      "$id": 48,
+      "label": "ev07270100_0390",
+      "style": 124,
+      "name": "[ML:line len=1 ]But she also held hope for the future."
+    },
+    {
+      "$id": 49,
+      "label": "ev07270100_0400",
+      "style": 124,
+      "name": "That is why she entrusted everything to Mio."
+    },
+    {
+      "$id": 50,
+      "label": "ev07270100_0410",
+      "style": 124,
+      "name": "Hope[ML:line len=1 ]"
+    },
+    {
+      "$id": 51,
+      "label": "ev07270100_0415",
+      "style": 124,
+      "name": "There is no such thing as hope!"
+    },
+    {
+      "$id": 52,
+      "label": "ev07270100_0420",
+      "style": 124,
+      "name": "The only thing in this world is the void!"
+    },
+    {
+      "$id": 53,
+      "label": "ev07270100_0430",
+      "style": 124,
+      "name": "Once you stand at its end, you\ntoo will surely despair!"
+    },
+    {
+      "$id": 54,
+      "label": "ev07270100_0440",
+      "style": 124,
+      "name": "That's why it's..."
+    },
+    {
+      "$id": 55,
+      "label": "ev07270100_0445",
+      "style": 124,
+      "name": "sadness, I'm telling you!"
+    }
+  ]
+}

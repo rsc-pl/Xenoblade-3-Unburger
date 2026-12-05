@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<8A258EA1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see..."
+      "<DBAF43F0>": "I see[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -48,19 +48,19 @@
       "$id": 6,
       "<8C7DD24D>": "<C9569223>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... yes, that's right."
+      "<DBAF43F0>": "Y[ML:line len=1 ]yes, that's right."
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<49ACEB18>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<3ED1A523>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alright, then."
+      "<DBAF43F0>": "[ML:line len=1]Alright, then."
     },
     {
       "$id": 9,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<930F96BE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-Yes!"
+      "<DBAF43F0>": "Y-Yes[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<6D46DA2C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Huh? Ah, yes! That's right."
+      "<DBAF43F0>": "Huh? Y-Yes[ML:line len=1]"
     }
   ]
 }

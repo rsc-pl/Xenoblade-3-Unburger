@@ -24,19 +24,19 @@
       "$id": 2,
       "label": "ev10010100_0020",
       "style": 124,
-      "name": "Guernica...Vandham..."
+      "name": "Guernica[ML:line ] Vandham[ML:line ]"
     },
     {
       "$id": 3,
       "label": "ev10010100_0030",
       "style": 124,
-      "name": "So that's his name."
+      "name": "So that's his name[ML:line ]"
     },
     {
       "$id": 4,
       "label": "ev10010100_0040",
       "style": 124,
-      "name": "I'm glad..."
+      "name": "I'm glad[ML:line ]"
     },
     {
       "$id": 5,
@@ -54,7 +54,7 @@
       "$id": 7,
       "label": "ev10010100_0070",
       "style": 124,
-      "name": "...Right, yeah."
+      "name": "[ML:line ]Right, yeah."
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "label": "ev10010100_0100",
       "style": 124,
-      "name": "Yeah..."
+      "name": "Yeah[ML:line ]"
     }
   ]
 }

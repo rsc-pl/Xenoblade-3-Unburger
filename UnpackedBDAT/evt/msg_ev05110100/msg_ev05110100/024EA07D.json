@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<950B59F9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We are now roughly above the great sword's handguard."
+      "<DBAF43F0>": "We are now roughly above\nthe Great Sword's Guard."
     },
     {
       "$id": 2,
@@ -36,13 +36,13 @@
       "$id": 4,
       "<8C7DD24D>": "<F76754E0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Battles... even in a place like this?"
+      "<DBAF43F0>": "Battles... even in a place like this[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<D1259F4A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Husks... piled on top of husks..."
+      "<DBAF43F0>": "Remains... piled on top of remains[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<5F1D57CC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sena..."
+      "<DBAF43F0>": "Sena[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<46D7088F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Shackles on humanity...?"
+      "<DBAF43F0>": "Shackles on humanity[ML:line len=1]"
     }
   ]
 }

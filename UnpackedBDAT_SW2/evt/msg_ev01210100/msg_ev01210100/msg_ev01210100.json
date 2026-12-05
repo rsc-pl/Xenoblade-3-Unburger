@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01210100_0010",
+      "style": 124,
+      "name": "So that's the ether source[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev01210100_0020",
+      "style": 124,
+      "name": "Same as those Automatons from\nbefore... an unfamiliar weapon."
+    },
+    {
+      "$id": 3,
+      "label": "ev01210100_0030",
+      "style": 124,
+      "name": "What exactly are we fighting?"
+    },
+    {
+      "$id": 4,
+      "label": "ev01210100_0040",
+      "style": 124,
+      "name": "No, not just us... the Agnus army too[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev01210100_0050",
+      "style": 124,
+      "name": "So they made it this far[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev01210100_0060",
+      "style": 124,
+      "name": "Might as well end it here[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev01210100_0070",
+      "style": 124,
+      "name": "Hey[ML:line len=1] Noah."
+    },
+    {
+      "$id": 8,
+      "label": "ev01210100_0080",
+      "style": 124,
+      "name": "A man[ML:line len=1]?"
+    },
+    {
+      "$id": 9,
+      "label": "ev01210100_0090",
+      "style": 124,
+      "name": "He's not an Agnian soldier[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev01210100_0095",
+      "style": 124,
+      "name": "Who is he?"
+    },
+    {
+      "$id": 11,
+      "label": "ev01210100_0100",
+      "style": 124,
+      "name": "Was he the one controlling the Automatons?"
+    },
+    {
+      "$id": 12,
+      "label": "ev01210100_0110",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 13,
+      "label": "ev01210100_0112",
+      "style": 124,
+      "name": "[ML:undisp ](Breathing ad-lib)"
+    },
+    {
+      "$id": 14,
+      "label": "ev01210100_0114",
+      "style": 124,
+      "name": "[ML:undisp ](Attack ad-lib)"
+    },
+    {
+      "$id": 15,
+      "label": "ev01210100_0116",
+      "style": 124,
+      "name": "[ML:undisp ](Attack ad-lib)"
+    },
+    {
+      "$id": 16,
+      "label": "ev01210100_0118",
+      "style": 124,
+      "name": "[ML:undisp ](Attack ad-lib)"
+    },
+    {
+      "$id": 17,
+      "label": "ev01210100_0120",
+      "style": 124,
+      "name": "Keves Soldiers[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev01210100_0130",
+      "style": 124,
+      "name": "Three of them."
+    },
+    {
+      "$id": 19,
+      "label": "ev01210100_0140",
+      "style": 124,
+      "name": "Looks like we're the only ones left."
+    },
+    {
+      "$id": 20,
+      "label": "ev01210100_0150",
+      "style": 124,
+      "name": "And that's the target[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev01210100_0160",
+      "style": 124,
+      "name": "Noah[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev01210100_0170",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] we have to fight[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev01210100_0180",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev01210100_0190",
+      "style": 124,
+      "name": "I know."
+    }
+  ]
+}

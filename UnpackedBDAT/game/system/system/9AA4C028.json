@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<2F478A38>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Circlet of Intellect"
+      "<DBAF43F0>": "Circlet of Knowledge"
     },
     {
       "$id": 6,
@@ -54,19 +54,19 @@
       "$id": 7,
       "<8C7DD24D>": "<4347F545>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Search Headgear"
+      "<DBAF43F0>": "Search Head"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<8BAFD2E2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Detector Headgear"
+      "<DBAF43F0>": "Detect Head"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<565F81F2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Thermo Headgear"
+      "<DBAF43F0>": "Thermo Head"
     },
     {
       "$id": 10,
@@ -96,19 +96,19 @@
       "$id": 14,
       "<8C7DD24D>": "<43DB58F4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sergeant's Headband"
+      "<DBAF43F0>": "Soldier Leader's Headband"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<E8AE744D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fighting Headband"
+      "<DBAF43F0>": "Fighting-Spirit Headband"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<2FCCADCD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Emergency Bandana"
+      "<DBAF43F0>": "First-Aid Bandana"
     },
     {
       "$id": 17,
@@ -138,13 +138,13 @@
       "$id": 21,
       "<8C7DD24D>": "<A1A64DD0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Divining Hairgrip"
+      "<DBAF43F0>": "Predict Hair Badge"
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<753B57E9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Four Sea Hairgrip"
+      "<DBAF43F0>": "Foresee Hair Badge"
     },
     {
       "$id": 23,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<76AD464D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Brute Memory"
+      "<DBAF43F0>": "Ogre Memory"
     },
     {
       "$id": 26,
@@ -216,7 +216,7 @@
       "$id": 34,
       "<8C7DD24D>": "<8DD7A7C5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Mask of Banishing"
+      "<DBAF43F0>": "Vanish Mask"
     },
     {
       "$id": 35,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<5355886D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ultra Aural Sensor"
+      "<DBAF43F0>": "High-Performance Aural Sensor"
     },
     {
       "$id": 37,
@@ -252,7 +252,7 @@
       "$id": 40,
       "<8C7DD24D>": "<243F8AC3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Soulgaze Headband"
+      "<DBAF43F0>": "Mind's Eye Headband"
     },
     {
       "$id": 41,
@@ -288,37 +288,37 @@
       "$id": 46,
       "<8C7DD24D>": "<59C57E17>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Warrior's Armor Vest"
+      "<DBAF43F0>": "Fighter's Protect Shirt"
     },
     {
       "$id": 47,
       "<8C7DD24D>": "<7DD23659>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fierce Armor Vest"
+      "<DBAF43F0>": "Strongman's Protect Shirt"
     },
     {
       "$id": 48,
       "<8C7DD24D>": "<E98398D8>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Berserker's Armor Vest"
+      "<DBAF43F0>": "Berserker's Protect Shirt"
     },
     {
       "$id": 49,
       "<8C7DD24D>": "<94B594E1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Armored Lining"
+      "<DBAF43F0>": "Protect Inner"
     },
     {
       "$id": 50,
       "<8C7DD24D>": "<F33B04A4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Shell Lining"
+      "<DBAF43F0>": "Shell Inner"
     },
     {
       "$id": 51,
       "<8C7DD24D>": "<60EF52AF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Asylum Lining"
+      "<DBAF43F0>": "Asylum Inner"
     },
     {
       "$id": 52,
@@ -336,19 +336,19 @@
       "$id": 54,
       "<8C7DD24D>": "<E3BF83BE>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Gear Support"
+      "<DBAF43F0>": "Gear Supporter"
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<F13CB79D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Jade Support"
+      "<DBAF43F0>": "Jade Supporter"
     },
     {
       "$id": 56,
       "<8C7DD24D>": "<97CCAE0D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Titanium Support"
+      "<DBAF43F0>": "Titanium Supporter"
     },
     {
       "$id": 57,
@@ -360,19 +360,19 @@
       "$id": 58,
       "<8C7DD24D>": "<FE4FCFB4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rigid Support"
+      "<DBAF43F0>": "Rigid Supporter"
     },
     {
       "$id": 59,
       "<8C7DD24D>": "<270C5994>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Spiked Pauldrons"
+      "<DBAF43F0>": "Spike Shoulder"
     },
     {
       "$id": 60,
       "<8C7DD24D>": "<E625D13F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Jet Pauldrons"
+      "<DBAF43F0>": "Jet Shoulder"
     },
     {
       "$id": 61,
@@ -408,13 +408,13 @@
       "$id": 66,
       "<8C7DD24D>": "<1A6BDCA7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Leather Wraps"
+      "<DBAF43F0>": "Leather Bandage"
     },
     {
       "$id": 67,
       "<8C7DD24D>": "<90DC0338>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fiber Wraps"
+      "<DBAF43F0>": "Fiber Bandage"
     },
     {
       "$id": 68,
@@ -504,7 +504,7 @@
       "$id": 82,
       "<8C7DD24D>": "<2E2CFD9D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Smithy Gloves"
+      "<DBAF43F0>": "Smith Gloves"
     },
     {
       "$id": 83,
@@ -516,7 +516,7 @@
       "$id": 84,
       "<8C7DD24D>": "<8BBDF151>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Warrior's Armlet"
+      "<DBAF43F0>": "Fighter's Armlet"
     },
     {
       "$id": 85,
@@ -558,7 +558,7 @@
       "$id": 91,
       "<8C7DD24D>": "<6ED600AC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Black Steel Band"
+      "<DBAF43F0>": "Black Steel Bracelet"
     },
     {
       "$id": 92,
@@ -672,7 +672,7 @@
       "$id": 110,
       "<8C7DD24D>": "<B348BA25>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Buffeting Necklace"
+      "<DBAF43F0>": "Gale Necklace"
     },
     {
       "$id": 111,
@@ -690,7 +690,7 @@
       "$id": 113,
       "<8C7DD24D>": "<065DBCE1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Scourwind Necklace"
+      "<DBAF43F0>": "Black Wind Necklace"
     },
     {
       "$id": 114,
@@ -762,7 +762,7 @@
       "$id": 125,
       "<8C7DD24D>": "<26F2ADF7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sage's Auspices"
+      "<DBAF43F0>": "Sage's Charm"
     },
     {
       "$id": 126,
@@ -780,7 +780,7 @@
       "$id": 128,
       "<8C7DD24D>": "<002129B5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Scholar Necklace"
+      "<DBAF43F0>": "Learning Necklace"
     },
     {
       "$id": 129,
@@ -846,25 +846,25 @@
       "$id": 139,
       "<8C7DD24D>": "<D4AB6E6E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Slashing Weapon Belt"
+      "<DBAF43F0>": "Slash Weapon Belt"
     },
     {
       "$id": 140,
       "<8C7DD24D>": "<3480DF55>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Firearm Belt"
+      "<DBAF43F0>": "Shot Weapon Belt"
     },
     {
       "$id": 141,
       "<8C7DD24D>": "<DC3C142F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Crushing Weapon Belt"
+      "<DBAF43F0>": "Blow Weapon Belt"
     },
     {
       "$id": 142,
       "<8C7DD24D>": "<00AC0D83>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Blasting Weapon Belt"
+      "<DBAF43F0>": "Blast Weapon Belt"
     },
     {
       "$id": 143,
@@ -888,19 +888,19 @@
       "$id": 146,
       "<8C7DD24D>": "<570257B7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Strung Amber"
+      "<DBAF43F0>": "Amber Jeweled Belt"
     },
     {
       "$id": 147,
       "<8C7DD24D>": "<F67D2EF5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Strung Jade"
+      "<DBAF43F0>": "Jade Jeweled Belt"
     },
     {
       "$id": 148,
       "<8C7DD24D>": "<FF87581F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Strung Lapis Lazuli"
+      "<DBAF43F0>": "Lapis Lazuli Jeweled Belt"
     },
     {
       "$id": 149,
@@ -954,7 +954,7 @@
       "$id": 157,
       "<8C7DD24D>": "<6663C9B0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Beast-Hide Vest"
+      "<DBAF43F0>": "Beast-Hide Belt"
     },
     {
       "$id": 158,
@@ -996,19 +996,19 @@
       "$id": 164,
       "<8C7DD24D>": "<817A2AAC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Soft Foot Wraps"
+      "<DBAF43F0>": "Flexible-Fiber Foot Wraps"
     },
     {
       "$id": 165,
       "<8C7DD24D>": "<87C1B492>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Strong Foot Wraps"
+      "<DBAF43F0>": "Tough-Fiber Foot Wraps"
     },
     {
       "$id": 166,
       "<8C7DD24D>": "<A2EAC691>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Special Foot Wraps"
+      "<DBAF43F0>": "Special-Fiber Foot Wraps"
     },
     {
       "$id": 167,
@@ -1032,7 +1032,7 @@
       "$id": 170,
       "<8C7DD24D>": "<C4B5EAAB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Full Weak Guard"
+      "<DBAF43F0>": "Total Weak Guard"
     },
     {
       "$id": 171,
@@ -1062,7 +1062,7 @@
       "$id": 175,
       "<8C7DD24D>": "<11734895>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cosmos Anklets"
+      "<DBAF43F0>": "Cosmo Anklets"
     },
     {
       "$id": 176,
@@ -1080,7 +1080,7 @@
       "$id": 178,
       "<8C7DD24D>": "<2BEAF10F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cyrus Leg Frame"
+      "<DBAF43F0>": "Silence Leg Frame"
     },
     {
       "$id": 179,
@@ -1134,19 +1134,19 @@
       "$id": 187,
       "<8C7DD24D>": "<B7E17C5D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lead Kneeguard"
+      "<DBAF43F0>": "Lazure Kneeguard"
     },
     {
       "$id": 188,
       "<8C7DD24D>": "<D059F556>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Metallic Kneeguard"
+      "<DBAF43F0>": "Gold Kneeguard"
     },
     {
       "$id": 189,
       "<8C7DD24D>": "<5FE9DFC0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Defense Cuffs"
+      "<DBAF43F0>": "Prevention Cuffs"
     },
     {
       "$id": 190,
@@ -1272,7 +1272,7 @@
       "$id": 210,
       "<8C7DD24D>": "<2FB3F072>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Violent Stone"
+      "<DBAF43F0>": "Brutal Stone"
     },
     {
       "$id": 211,
@@ -1320,7 +1320,7 @@
       "$id": 218,
       "<8C7DD24D>": "<7F5B8D92>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Shackle Ring"
+      "<DBAF43F0>": "Linked Ring"
     },
     {
       "$id": 219,
@@ -1332,31 +1332,31 @@
       "$id": 220,
       "<8C7DD24D>": "<1F985DB2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fraternal Badge"
+      "<DBAF43F0>": "Fraternity Badge"
     },
     {
       "$id": 221,
       "<8C7DD24D>": "<025B2D32>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Platinum Fumizukich"
+      "<DBAF43F0>": "Platinum Brooch"
     },
     {
       "$id": 222,
       "<8C7DD24D>": "<9C9FC94C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Gold Fumizukich"
+      "<DBAF43F0>": "Gold Brooch"
     },
     {
       "$id": 223,
       "<8C7DD24D>": "<520B6081>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Silver Fumizukich"
+      "<DBAF43F0>": "Silver Brooch"
     },
     {
       "$id": 224,
       "<8C7DD24D>": "<1D88831C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Break Fumizukich"
+      "<DBAF43F0>": "Break Brooch"
     },
     {
       "$id": 225,
@@ -1404,19 +1404,19 @@
       "$id": 232,
       "<8C7DD24D>": "<079976FF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colorful Feather"
+      "<DBAF43F0>": "Vivid Bird Feather"
     },
     {
       "$id": 233,
       "<8C7DD24D>": "<0F76F1E0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Silver Feather"
+      "<DBAF43F0>": "Silver Bird Feather"
     },
     {
       "$id": 234,
       "<8C7DD24D>": "<346613EC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Phantom Feather"
+      "<DBAF43F0>": "Phantom Bird Feather"
     },
     {
       "$id": 235,
@@ -1428,25 +1428,25 @@
       "$id": 236,
       "<8C7DD24D>": "<7A0570AB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Vibrant Armring"
+      "<DBAF43F0>": "Vibrant Armband"
     },
     {
       "$id": 237,
       "<8C7DD24D>": "<510059DC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Florid Armring"
+      "<DBAF43F0>": "Gorgeous Armband"
     },
     {
       "$id": 238,
       "<8C7DD24D>": "<36A95485>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lustrous Armring"
+      "<DBAF43F0>": "Lustrous Armband"
     },
     {
       "$id": 239,
       "<8C7DD24D>": "<B1188EA8>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Resplendent Armring"
+      "<DBAF43F0>": "Resplendent Armband"
     },
     {
       "$id": 240,
@@ -1470,13 +1470,13 @@
       "$id": 243,
       "<8C7DD24D>": "<9DA789C6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chipped White Fumizukich"
+      "<DBAF43F0>": "Chipped White Brooch"
     },
     {
       "$id": 244,
       "<8C7DD24D>": "<69A359F8>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chipped Black Fumizukich"
+      "<DBAF43F0>": "Chipped Black Brooch"
     },
     {
       "$id": 245,
@@ -1494,13 +1494,13 @@
       "$id": 247,
       "<8C7DD24D>": "<43073138>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Incense of Calm"
+      "<DBAF43F0>": "Calming Perfume"
     },
     {
       "$id": 248,
       "<8C7DD24D>": "<32F284F5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Incense of Elegance"
+      "<DBAF43F0>": "Elegant Perfume"
     },
     {
       "$id": 249,
@@ -1518,13 +1518,13 @@
       "$id": 251,
       "<8C7DD24D>": "<893F06B5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Circlet of Enlightenment"
+      "<DBAF43F0>": "Circlet of Sagacity"
     },
     {
       "$id": 252,
       "<8C7DD24D>": "<8DDB10B8>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Circlet of All-Knowing"
+      "<DBAF43F0>": "Circlet of Omniscience"
     },
     {
       "$id": 253,
@@ -1548,19 +1548,19 @@
       "$id": 256,
       "<8C7DD24D>": "<E1A4C665>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Expanding Memory"
+      "<DBAF43F0>": "Extend Memory"
     },
     {
       "$id": 257,
       "<8C7DD24D>": "<E220F083>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Analyzer Scope"
+      "<DBAF43F0>": "Analyzer"
     },
     {
       "$id": 258,
       "<8C7DD24D>": "<9B03A1B7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "White Wraps"
+      "<DBAF43F0>": "White Bandage"
     },
     {
       "$id": 259,
@@ -1602,7 +1602,7 @@
       "$id": 265,
       "<8C7DD24D>": "<C4352374>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Golden Anklets"
+      "<DBAF43F0>": "Gold Anklets"
     },
     {
       "$id": 266,
@@ -1638,19 +1638,19 @@
       "$id": 271,
       "<8C7DD24D>": "<EB0AC076>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Warped White Fumizukich"
+      "<DBAF43F0>": "Warped White Brooch"
     },
     {
       "$id": 272,
       "<8C7DD24D>": "<5CD6DF9F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Warped Black Fumizukich"
+      "<DBAF43F0>": "Warped Black Brooch"
     },
     {
       "$id": 273,
       "<8C7DD24D>": "<B19C6344>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Legendary Biter"
+      "<DBAF43F0>": "Legendary Kamukamu"
     },
     {
       "$id": 274,
@@ -1752,7 +1752,7 @@
       "$id": 290,
       "<8C7DD24D>": "<8931535A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Archsage's Flower Fan"
+      "<DBAF43F0>": "Great Sage's Flower Fan"
     },
     {
       "$id": 291,
@@ -1764,19 +1764,19 @@
       "$id": 292,
       "<8C7DD24D>": "<D84BA4DF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Emberlight Ring"
+      "<DBAF43F0>": "Afterglow Ring"
     },
     {
       "$id": 293,
       "<8C7DD24D>": "<3FAB3942>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Torchlight Ring"
+      "<DBAF43F0>": "Lamplight Ring"
     },
     {
       "$id": 294,
       "<8C7DD24D>": "<6B1F82D4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sunlight Ring"
+      "<DBAF43F0>": "Radiance Ring"
     },
     {
       "$id": 295,
@@ -1800,241 +1800,241 @@
       "$id": 298,
       "<8C7DD24D>": "<B140550D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 1"
+      "<DBAF43F0>": "Tactics Manual, vol. 1"
     },
     {
       "$id": 299,
       "<8C7DD24D>": "<46515659>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 2"
+      "<DBAF43F0>": "Tactics Manual, vol. 2"
     },
     {
       "$id": 300,
       "<8C7DD24D>": "<B2E17034>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 3"
+      "<DBAF43F0>": "Tactics Manual, vol. 3"
     },
     {
       "$id": 301,
       "<8C7DD24D>": "<D0E4A614>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 4"
+      "<DBAF43F0>": "Tactics Manual, vol. 4"
     },
     {
       "$id": 302,
       "<8C7DD24D>": "<94DB54C7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 5"
+      "<DBAF43F0>": "Tactics Manual, vol. 5"
     },
     {
       "$id": 303,
       "<8C7DD24D>": "<95060074>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 6"
+      "<DBAF43F0>": "Tactics Manual, vol. 6"
     },
     {
       "$id": 304,
       "<8C7DD24D>": "<9BE8D86A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 7"
+      "<DBAF43F0>": "Tactics Manual, vol. 7"
     },
     {
       "$id": 305,
       "<8C7DD24D>": "<ECB9F733>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 8"
+      "<DBAF43F0>": "Tactics Manual, vol. 8"
     },
     {
       "$id": 306,
       "<8C7DD24D>": "<1A8969F3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 9"
+      "<DBAF43F0>": "Tactics Manual, vol. 9"
     },
     {
       "$id": 307,
       "<8C7DD24D>": "<BF4A994D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 10"
+      "<DBAF43F0>": "Tactics Manual, vol. 10"
     },
     {
       "$id": 308,
       "<8C7DD24D>": "<8CB4AF8C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 11"
+      "<DBAF43F0>": "Tactics Manual, vol. 11"
     },
     {
       "$id": 309,
       "<8C7DD24D>": "<7A0E5A6D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 12"
+      "<DBAF43F0>": "Tactics Manual, vol. 12"
     },
     {
       "$id": 310,
       "<8C7DD24D>": "<FB05924B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 13"
+      "<DBAF43F0>": "Tactics Manual, vol. 13"
     },
     {
       "$id": 311,
       "<8C7DD24D>": "<79C75DE7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 14"
+      "<DBAF43F0>": "Tactics Manual, vol. 14"
     },
     {
       "$id": 312,
       "<8C7DD24D>": "<5DAB3C66>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 15"
+      "<DBAF43F0>": "Tactics Manual, vol. 15"
     },
     {
       "$id": 313,
       "<8C7DD24D>": "<4E1FA0B0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 16"
+      "<DBAF43F0>": "Tactics Manual, vol. 16"
     },
     {
       "$id": 314,
       "<8C7DD24D>": "<AB1AC89A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 17"
+      "<DBAF43F0>": "Tactics Manual, vol. 17"
     },
     {
       "$id": 315,
       "<8C7DD24D>": "<9023A875>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 18"
+      "<DBAF43F0>": "Tactics Manual, vol. 18"
     },
     {
       "$id": 316,
       "<8C7DD24D>": "<CDFCC583>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 19"
+      "<DBAF43F0>": "Tactics Manual, vol. 19"
     },
     {
       "$id": 317,
       "<8C7DD24D>": "<BED5F67F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battle Manual, vol. 20"
+      "<DBAF43F0>": "Tactics Manual, vol. 20"
     },
     {
       "$id": 318,
       "<8C7DD24D>": "<8092D116>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 1"
+      "<DBAF43F0>": "Operations Manual, vol. 1"
     },
     {
       "$id": 319,
       "<8C7DD24D>": "<9ACF2A3E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 2"
+      "<DBAF43F0>": "Operations Manual, vol. 2"
     },
     {
       "$id": 320,
       "<8C7DD24D>": "<1BB161AF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 3"
+      "<DBAF43F0>": "Operations Manual, vol. 3"
     },
     {
       "$id": 321,
       "<8C7DD24D>": "<386BF9EC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 4"
+      "<DBAF43F0>": "Operations Manual, vol. 4"
     },
     {
       "$id": 322,
       "<8C7DD24D>": "<E1A5C68A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 5"
+      "<DBAF43F0>": "Operations Manual, vol. 5"
     },
     {
       "$id": 323,
       "<8C7DD24D>": "<F1ACCE13>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 6"
+      "<DBAF43F0>": "Operations Manual, vol. 6"
     },
     {
       "$id": 324,
       "<8C7DD24D>": "<1EF115DE>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 7"
+      "<DBAF43F0>": "Operations Manual, vol. 7"
     },
     {
       "$id": 325,
       "<8C7DD24D>": "<7A0CC4C4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 8"
+      "<DBAF43F0>": "Operations Manual, vol. 8"
     },
     {
       "$id": 326,
       "<8C7DD24D>": "<86FA0616>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 9"
+      "<DBAF43F0>": "Operations Manual, vol. 9"
     },
     {
       "$id": 327,
       "<8C7DD24D>": "<D9A929BB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 10"
+      "<DBAF43F0>": "Operations Manual, vol. 10"
     },
     {
       "$id": 328,
       "<8C7DD24D>": "<E8222736>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 11"
+      "<DBAF43F0>": "Operations Manual, vol. 11"
     },
     {
       "$id": 329,
       "<8C7DD24D>": "<C260AF5C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 12"
+      "<DBAF43F0>": "Operations Manual, vol. 12"
     },
     {
       "$id": 330,
       "<8C7DD24D>": "<7374F037>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 13"
+      "<DBAF43F0>": "Operations Manual, vol. 13"
     },
     {
       "$id": 331,
       "<8C7DD24D>": "<97A7D3C6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 14"
+      "<DBAF43F0>": "Operations Manual, vol. 14"
     },
     {
       "$id": 332,
       "<8C7DD24D>": "<5AE6CEC2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 15"
+      "<DBAF43F0>": "Operations Manual, vol. 15"
     },
     {
       "$id": 333,
       "<8C7DD24D>": "<C2D59FAE>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 16"
+      "<DBAF43F0>": "Operations Manual, vol. 16"
     },
     {
       "$id": 334,
       "<8C7DD24D>": "<EE124A5E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 17"
+      "<DBAF43F0>": "Operations Manual, vol. 17"
     },
     {
       "$id": 335,
       "<8C7DD24D>": "<39912F07>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 18"
+      "<DBAF43F0>": "Operations Manual, vol. 18"
     },
     {
       "$id": 336,
       "<8C7DD24D>": "<3B5659B4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 19"
+      "<DBAF43F0>": "Operations Manual, vol. 19"
     },
     {
       "$id": 337,
       "<8C7DD24D>": "<A9B1F743>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tactics Manual, vol. 20"
+      "<DBAF43F0>": "Operations Manual, vol. 20"
     },
     {
       "$id": 338,

@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<49543898>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To live in the \"endless now\" together."
+      "<DBAF43F0>": "To live in the \"eternal now\" together."
     },
     {
       "$id": 3,
@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<BEE59C7A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Do you wish once more..."
+      "<DBAF43F0>": "For time to stop once more[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<B168F121>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "for time to stop?"
+      "<DBAF43F0>": "is that what you wish for?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<F8D2F7F5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 7,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<D3A659E6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why do \"all of you\" exist?"
+      "<DBAF43F0>": "Why do you both exist?"
     },
     {
       "$id": 10,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<0FCEBECD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The reason for their smiles..."
+      "<DBAF43F0>": "The reason for that smile[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -102,13 +102,13 @@
       "$id": 15,
       "<8C7DD24D>": "<DAE4D28B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...I had a friend."
+      "<DBAF43F0>": "[ML:line len=1]I had a friend."
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<4CC10454>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Someone as precious to me\nas Lanz, Eunie... or Joran."
+      "<DBAF43F0>": "Someone as precious to me\nas Lanz, Eunie[ML:line len=1] or Joran."
     }
   ]
 }

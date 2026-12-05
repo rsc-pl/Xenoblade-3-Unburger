@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04320100_0010",
+      "style": 124,
+      "name": "Did you get any sleep?"
+    },
+    {
+      "$id": 2,
+      "label": "ev04320100_0020",
+      "style": 124,
+      "name": "Yeah... well[ML:line len=1] sort of."
+    },
+    {
+      "$id": 3,
+      "label": "ev04320100_0030",
+      "style": 124,
+      "name": "Your eyes are red, though."
+    },
+    {
+      "$id": 4,
+      "label": "ev04320100_0040",
+      "style": 124,
+      "name": "Shut up. It's fine, isn't it?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04320100_0050",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev04320100_0053",
+      "style": 124,
+      "name": "I've made up my mind."
+    },
+    {
+      "$id": 7,
+      "label": "ev04320100_0056",
+      "style": 124,
+      "name": "More firmly than ever."
+    },
+    {
+      "$id": 8,
+      "label": "ev04320100_0060",
+      "style": 124,
+      "name": "So have I."
+    },
+    {
+      "$id": 9,
+      "label": "ev04320100_0070",
+      "style": 124,
+      "name": "We have to hurry. The threat is still out there, after all."
+    },
+    {
+      "$id": 10,
+      "label": "ev04320100_0080",
+      "style": 124,
+      "name": "Yeah, I agree."
+    },
+    {
+      "$id": 11,
+      "label": "ev04320100_0085",
+      "style": 124,
+      "name": "[ML:undisp ]Hehe..."
+    },
+    {
+      "$id": 12,
+      "label": "ev04320100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 13,
+      "label": "ev04320100_0100",
+      "style": 124,
+      "name": "I was surprised."
+    },
+    {
+      "$id": 14,
+      "label": "ev04320100_0110",
+      "style": 124,
+      "name": "You too. I thought you were the type\nwho just accepted everything."
+    },
+    {
+      "$id": 15,
+      "label": "ev04320100_0120",
+      "style": 124,
+      "name": "There are some things you just shouldn't accept."
+    },
+    {
+      "$id": 16,
+      "label": "ev04320100_0130",
+      "style": 124,
+      "name": "Mhm[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev04320100_0140",
+      "style": 124,
+      "name": "I think you're right about that."
+    },
+    {
+      "$id": 18,
+      "label": "ev04320100_0145",
+      "style": 124,
+      "name": "Absolutely right[ML:line len=1 ]"
+    },
+    {
+      "$id": 19,
+      "label": "ev04320100_0150",
+      "style": 124,
+      "name": "What should we do about Ethel?"
+    },
+    {
+      "$id": 20,
+      "label": "ev04320100_0160",
+      "style": 124,
+      "name": "Once this is over,\nlet's tell everyone in Colony 4."
+    },
+    {
+      "$id": 21,
+      "label": "ev04320100_0170",
+      "style": 124,
+      "name": "I'm sure it's what she would want."
+    },
+    {
+      "$id": 22,
+      "label": "ev04320100_0180",
+      "style": 124,
+      "name": "You're right... Knowing Ethel, I'm sure[ML:line len=1]"
+    }
+  ]
+}

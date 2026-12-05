@@ -1,0 +1,240 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07330100_0010",
+      "style": 124,
+      "name": "Hey, there's no end to these things!"
+    },
+    {
+      "$id": 2,
+      "label": "ev07330100_0020",
+      "style": 124,
+      "name": "It's the enemy's stronghold, after all."
+    },
+    {
+      "$id": 3,
+      "label": "ev07330100_0030",
+      "style": 124,
+      "name": "I expected as much, but not to this extent..."
+    },
+    {
+      "$id": 4,
+      "label": "ev07330100_0040",
+      "style": 124,
+      "name": "Even so, we have to push through."
+    },
+    {
+      "$id": 5,
+      "label": "ev07330100_0050",
+      "style": 124,
+      "name": "Yes. We're almost to Origin's core."
+    },
+    {
+      "$id": 6,
+      "label": "ev07330100_0060",
+      "style": 124,
+      "name": "Let's keep going, everyone!"
+    },
+    {
+      "$id": 7,
+      "label": "ev07330100_0070",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 8,
+      "label": "ev07330100_0080",
+      "style": 124,
+      "name": "Looks like we managed to keep you out of it."
+    },
+    {
+      "$id": 9,
+      "label": "ev07330100_0090",
+      "style": 124,
+      "name": "Monica!"
+    },
+    {
+      "$id": 10,
+      "label": "ev07330100_0100",
+      "style": 124,
+      "name": "We guessed from the large number of\nmoving targets..."
+    },
+    {
+      "$id": 11,
+      "label": "ev07330100_0105",
+      "style": 124,
+      "name": "and we were right."
+    },
+    {
+      "$id": 12,
+      "label": "ev07330100_0110",
+      "style": 124,
+      "name": "You saved us."
+    },
+    {
+      "$id": 13,
+      "label": "ev07330100_0120",
+      "style": 124,
+      "name": "You're not going back?"
+    },
+    {
+      "$id": 14,
+      "label": "ev07330100_0130",
+      "style": 124,
+      "name": "Hmm? Well, you know..."
+    },
+    {
+      "$id": 15,
+      "label": "ev07330100_0140",
+      "style": 124,
+      "name": "I wanted to see for myself the face of the enemy\nwe truly must defeat[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07330100_0150",
+      "style": 124,
+      "name": "Something like that."
+    },
+    {
+      "$id": 17,
+      "label": "ev07330100_0160",
+      "style": 124,
+      "name": "I was wondering why the attacks from\noutside weren't letting up at all,"
+    },
+    {
+      "$id": 18,
+      "label": "ev07330100_0165",
+      "style": 124,
+      "name": "but here you all are, still dawdling in a place like this."
+    },
+    {
+      "$id": 19,
+      "label": "ev07330100_0170",
+      "style": 124,
+      "name": "Ghondor!"
+    },
+    {
+      "$id": 20,
+      "label": "ev07330100_0180",
+      "style": 124,
+      "name": "The Queen?"
+    },
+    {
+      "$id": 21,
+      "label": "ev07330100_0190",
+      "style": 124,
+      "name": "We rescued her safely."
+    },
+    {
+      "$id": 22,
+      "label": "ev07330100_0200",
+      "style": 124,
+      "name": "All that's left is Z[ML:line len=1 ]"
+    },
+    {
+      "$id": 23,
+      "label": "ev07330100_0205",
+      "style": 124,
+      "name": "just our true enemy."
+    },
+    {
+      "$id": 24,
+      "label": "ev07330100_0210",
+      "style": 124,
+      "name": "I see."
+    },
+    {
+      "$id": 25,
+      "label": "ev07330100_0215",
+      "style": 124,
+      "name": "Then I'll tag along too."
+    },
+    {
+      "$id": 26,
+      "label": "ev07330100_0220",
+      "style": 124,
+      "name": "Why are you coming too?"
+    },
+    {
+      "$id": 27,
+      "label": "ev07330100_0230",
+      "style": 124,
+      "name": "Why? Well, you know..."
+    },
+    {
+      "$id": 28,
+      "label": "ev07330100_0240",
+      "style": 124,
+      "name": "The real enemy is up ahead, right?"
+    },
+    {
+      "$id": 29,
+      "label": "ev07330100_0250",
+      "style": 124,
+      "name": "I want to see that guy's face\nwith my own eyes at least once."
+    },
+    {
+      "$id": 30,
+      "label": "ev07330100_0260",
+      "style": 124,
+      "name": "[ML:undisp ]Pfft[ML:line len=1 ]"
+    },
+    {
+      "$id": 31,
+      "label": "ev07330100_0270",
+      "style": 124,
+      "name": "Huh?\nWhat are you bastards laughing at?"
+    },
+    {
+      "$id": 32,
+      "label": "ev07330100_0280",
+      "style": 124,
+      "name": "No, it's just[ML:line len=1 ]"
+    },
+    {
+      "$id": 33,
+      "label": "ev07330100_0285",
+      "style": 124,
+      "name": "Parent and child, huh... Must be nice."
+    },
+    {
+      "$id": 34,
+      "label": "ev07330100_0290",
+      "style": 124,
+      "name": "Huh?!"
+    },
+    {
+      "$id": 35,
+      "label": "ev07330100_0300",
+      "style": 124,
+      "name": "Thank you."
+    },
+    {
+      "$id": 36,
+      "label": "ev07330100_0310",
+      "style": 124,
+      "name": "Now I can say with confidence that we\nhave to protect this world, no matter what."
+    },
+    {
+      "$id": 37,
+      "label": "ev07330100_0320",
+      "style": 124,
+      "name": "It's thanks to Ghondor and the others."
+    }
+  ]
+}

@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<4465F8F4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're... if I remember..."
+      "<DBAF43F0>": "You're... if I remember[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<413A88F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your objective..."
+      "<DBAF43F0>": "Your objective[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<0EA52022>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's annoying how our common sense\ndoesn't quite get through to you."
+      "<DBAF43F0>": "I mean, what seems obvious to us\ndoesn't quite get through to you."
     },
     {
       "$id": 11,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<131D2223>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...So, what's the answer to my question?"
+      "<DBAF43F0>": "[ML:line len=1]So, what's the answer to my question?"
     },
     {
       "$id": 14,
@@ -108,13 +108,13 @@
       "$id": 16,
       "<8C7DD24D>": "<07DBB599>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mio-chan and everyone else are trying so hard..."
+      "<DBAF43F0>": "Mio-chan and everyone else are trying so hard[ML:line len=1 ]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<24FBD743>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...so I figured I have to try hard too,\nand get at least a little stronger."
+      "<DBAF43F0>": "so I figured I had to try hard too\nand get at least a little stronger[ML:line len=1]"
     },
     {
       "$id": 18,
@@ -144,13 +144,13 @@
       "$id": 22,
       "<8C7DD24D>": "<DA4580CC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "More than a friend... she's someone I admire."
+      "<DBAF43F0>": "A friend... or rather, someone I admire."
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<73A16BE9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "She's strong, kind, dependable..."
+      "<DBAF43F0>": "She's strong, kind, dependable[ML:line len=1]"
     }
   ]
 }

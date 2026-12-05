@@ -18,61 +18,61 @@
       "$id": 1,
       "<8C7DD24D>": "<610EC8CB>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Higher Enemy Value"
+      "<DBAF43F0>": "Enemy Score Up"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<BD7ABB6E>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Higher Enemy Value+"
+      "<DBAF43F0>": "Enemy Score Greatly Up"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<E47BBD0C>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Lower Enemy Value"
+      "<DBAF43F0>": "Enemy Score Down"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<E6028066>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "No Enemy Value"
+      "<DBAF43F0>": "No Enemy Score"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<44DCD9D7>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Nopwatch Stays Still"
+      "<DBAF43F0>": "No Nopwatch Depletion"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<095AC65A>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Nopwatch Depletes Faster"
+      "<DBAF43F0>": "Nopwatch Depletion Speed Up"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<2491ECED>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Launch Charge Fills Faster"
+      "<DBAF43F0>": "Rising Charge Gain Up"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<471CEECF>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Launch Charge Unusable"
+      "<DBAF43F0>": "Rising Charge Unusable"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<5A75AA71>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Lucky Monsters"
+      "<DBAF43F0>": "Lucky Monster Appears"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<3D626C5B>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Many Lucky Monsters"
+      "<DBAF43F0>": "Many Lucky Monsters Appear"
     },
     {
       "$id": 11,
@@ -90,13 +90,13 @@
       "$id": 13,
       "<8C7DD24D>": "<7F0F90F0>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Lower Enemy Levels"
+      "<DBAF43F0>": "Enemy Level Down"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<DFB4206B>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Higher Enemy Levels"
+      "<DBAF43F0>": "Enemy Level Up"
     }
   ]
 }

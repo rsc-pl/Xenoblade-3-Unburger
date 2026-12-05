@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, Ghondor-san... and\nall of you as well."
+      "<DBAF43F0>": "Ah, Ghondor-san[ML:line ]\nand all of you as well."
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes. A little while after we defeated\nthe opposing faction on that day, we\nreceived a message from the City."
+      "<DBAF43F0>": "Yes. That day[ML:line ] shortly after we defeated\nthe opposing faction, we received\na message from the City."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They wished to invite several\nof us Agnians stationed at\nthe castle... to the City."
+      "<DBAF43F0>": "They said they'd like to invite several of us\nfrom Agnus here at the Castle\nto the City..."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "An invitation... then it seems\nyou won't be in any danger."
+      "<DBAF43F0>": "An invitation[ML:line ] Then it doesn't sound\nlike you'll be in any danger."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That wasn't your fault..."
+      "<DBAF43F0>": "That wasn't your fault[ML:line ]"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, for this, it can't be\nhelped even if I am blamed."
+      "<DBAF43F0>": "No. In this case, we can hardly complain\nif they blame us."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That has become an issue, and\nit's possible I was summoned as\na representative of the castle."
+      "<DBAF43F0>": "That has become an issue, so it's possible\nI was summoned as a representative\nof the Castle."
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hah! You brought this on yourselves. If\nyou don't handle it well, you might die."
+      "<DBAF43F0>": "Hah! You brought this on yourselves.\nYou might die if you don't play your cards right."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They wouldn't be so shortsighted as\nto invite you over just to kill you."
+      "<DBAF43F0>": "They wouldn't be so shortsighted as\nto invite you in and then kill you."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If that led to a conflict, it would\nneedlessly deplete their forces."
+      "<DBAF43F0>": "If that led to conflict, it would mean\nan unnecessary loss of fighting strength."
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're not a good fighter.\nYou'll be useless."
+      "<DBAF43F0>": "You're not much of a fighter.\nYou won't be any help."
     },
     {
       "$id": 18,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If a fight breaks out over there, I\ndon't know if I can protect you."
+      "<DBAF43F0>": "If a fight breaks out over there, I don't\nknow if I'll be able to keep you safe."
     },
     {
       "$id": 25,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Sheesh, whatever. If you\nwere called, just go already."
+      "<DBAF43F0>": "[ML:line ]Sheesh, whatever. If you were called,\njust get going already."
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For now, I'll assign an escort to\nShiki. They're skilled even for Agnus,\nso they should be useful, right?"
+      "<DBAF43F0>": "For now, I'll assign Shiki an escort.\nThey're skilled even by Agnus standards,\nso they should be useful, right?"
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In any case, once we get this far,\nwhat will be will be. We can just\nthink about it when we get there."
+      "<DBAF43F0>": "Either way, we've come this far.\nWhatever happens, happens.\nWe can think about it when we get there."
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, as long as you don't do anything\nextra out of some strange curiosity, it\nshould be fine. Hah... let's go..."
+      "<DBAF43F0>": "Well, as long as you don't do anything\nunnecessary out of that strange curiosity of yours...\nHah... let's go..."
     },
     {
       "$id": 30,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then let's meet at \"Farview\nCape.\" Once your preparations\nare complete, please come there."
+      "<DBAF43F0>": "Then let's meet at Three-Realm View Cape.\nOnce your preparations are complete,\nplease come there."
     },
     {
       "$id": 31,

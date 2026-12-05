@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even if you do this..."
+      "<DBAF43F0>": "Even if you do this[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nothing... will change..."
+      "<DBAF43F0>": "Nothing... will change[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is hardship and despair..."
+      "<DBAF43F0>": "It is hardship and despair[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "In the end, what we've done..."
+      "<DBAF43F0>": "In the end, what we've done[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everyone, listen to me..."
+      "<DBAF43F0>": "Everyone, listen to me[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then we were deceived..."
+      "<DBAF43F0>": "Then we were deceived[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Easy for you to say. We don't know what's out there."
+      "<DBAF43F0>": "Easy for you to say. We\ndon't know what's out there."
     },
     {
       "$id": 20,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:line len=1 ]I believe so."
+      "<DBAF43F0>": "[ML:line len=1 ]I believe that."
     },
     {
       "$id": 24,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Simply so that everyone can live..."
+      "<DBAF43F0>": "Simply so that everyone can live[ML:line len=1 ]"
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "We want you to let us do what we can."
+      "<DBAF43F0>": "Let us do what we can, too."
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm sure you have your anxieties,"
+      "<DBAF43F0>": "I know you may be worried,"
     },
     {
       "$id": 29,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "To be honest, there are things I can't quite grasp..."
+      "<DBAF43F0>": "To be honest, there are things\nI can't quite grasp, but[ML:line len=1 ]"
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But, well, I'll try to handle it well."
+      "<DBAF43F0>": "Well, I'll do what I can."
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's right..."
+      "<DBAF43F0>": "That's right[ML:line len=1 ]"
     },
     {
       "$id": 33,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's rare for the commander to go this far."
+      "<DBAF43F0>": "It's not often the Commander\nhas this much to say on the matter."
     },
     {
       "$id": 34,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:line len=1 ]If Mumba were alive, I think he\nwould say we should cooperate."
+      "<DBAF43F0>": "[ML:line len=1 ]If Mumba were alive, I think he'd\nsay he'd help."
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everyone..."
+      "<DBAF43F0>": "Everyone[ML:line len=1 ]"
     },
     {
       "$id": 36,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "With Kite, there's no need to worry."
+      "<DBAF43F0>": "No need to worry about Kaitz."
     },
     {
       "$id": 45,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That said, we have no choice but to go on an expedition,\nright? We're in trouble because there's nothing nearby."
+      "<DBAF43F0>": "That said, we have no choice but to\ngo on an expedition, right? We're in\ntrouble because there's nothing nearby."
     },
     {
       "$id": 48,
@@ -598,7 +598,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see. It was difficult to grow crops while\nmaintaining the Fire Clock of Life, but..."
+      "<DBAF43F0>": "I see. It was difficult to grow crops while\nmaintaining the Fire Clock of Life, but[ML:line len=1 ]"
     },
     {
       "$id": 58,
@@ -668,7 +668,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Also, when you need my strength in\nthe future, let me know anytime."
+      "<DBAF43F0>": "And if you ever need my help,\njust say the word."
     },
     {
       "$id": 65,
@@ -688,7 +688,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That would be a great help, but..."
+      "<DBAF43F0>": "That would be a great help, but[ML:line len=1 ]"
     },
     {
       "$id": 67,
@@ -718,7 +718,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "first change yourself..."
+      "<DBAF43F0>": "first change yourself[ML:line len=1 ]"
     },
     {
       "$id": 70,
@@ -748,7 +748,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "How I'm seen is not the issue."
+      "<DBAF43F0>": "It doesn't matter what people think of me."
     },
     {
       "$id": 73,
@@ -758,7 +758,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "As commander, I'll only do what I believe is necessary."
+      "<DBAF43F0>": "As commander, I'll only do\nwhat I believe is necessary."
     },
     {
       "$id": 74,
@@ -768,7 +768,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Zeon is..."
+      "<DBAF43F0>": "Zeon, you're[ML:line len=1 ]"
     },
     {
       "$id": 75,
@@ -818,7 +818,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then and now, I was just thinking\nyou're a comrade we can be proud of."
+      "<DBAF43F0>": "I was thinking how proud we are to call\nyou one of us, then and now."
     },
     {
       "$id": 80,
@@ -848,7 +848,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What's that supposed to mean..."
+      "<DBAF43F0>": "What's that supposed to mean[ML:line len=1 ]"
     },
     {
       "$id": 83,

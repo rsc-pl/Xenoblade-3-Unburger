@@ -1,0 +1,194 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<2B1A7BF8>",
+      "<ACF3531A>": "@p1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What! You require my aid in the grand\nundertaking of restoring the Armory?!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<DFA8EBB2>",
+      "<ACF3531A>": "wq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Is it finally time?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<393CBFBC>",
+      "<ACF3531A>": "tq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We can ride the Armory again.\nI'm looking forward to it."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<B1830AC4>",
+      "<ACF3531A>": "oq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Matthew-san, is this an\norder from the Liberators?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<E5F5CB87>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, it's not like that. So, it's\nup to you to decide what to do."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<7627FAC0>",
+      "<ACF3531A>": "oq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In other words, it's left to\nour individual judgment."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<52B7E676>",
+      "<ACF3531A>": "pq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm. In that case, we know what our answer is."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<201A5295>",
+      "<ACF3531A>": "oq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, that's right."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<B8E02B38>",
+      "<ACF3531A>": "oq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Himito and I will also\nparticipate. Please let us help."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<34F0CE48>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Are you sure?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<209CE55E>",
+      "<ACF3531A>": "pq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "People in Keves and Agnus care about\ntheir companions too. It's only natural."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<4A31EE98>",
+      "<ACF3531A>": "tq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ahaha, well said~\nI'm a little moved."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<EA37C026>",
+      "<ACF3531A>": "oq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll ask around for more people to help.\nIs that all right?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<43DE21D7>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That would be a great\nhelp. Please do."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<3FE8ABC6>",
+      "<ACF3531A>": "@p1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Matthew-dono! Don't forget your humble\nservant, ever loyal to you~!"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<ACF288C0>",
+      "<ACF3531A>": "wq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Talk about making a big deal out of a favor."
+    }
+  ]
+}

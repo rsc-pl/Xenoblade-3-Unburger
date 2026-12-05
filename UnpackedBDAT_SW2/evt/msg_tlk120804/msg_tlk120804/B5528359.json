@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<69DF3852>",
+      "<ACF3531A>": "dY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...How was Sukune's\ninstruction? That girl is[ML:line ]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<B9893226>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We talked about a lot of things.\n...I'm sure Sukune will be fine."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<F0768235>",
+      "<ACF3531A>": "dY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I see. She's come to terms with\nher feelings about Mikura-san, then."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A03A7E84>",
+      "<ACF3531A>": "dY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Um... thank you so much for being\nso kind to Sukune, Noah-san."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7F72B121>",
+      "<ACF3531A>": "dY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If it is alright with you, Noah-san,\nI would be happy if you could\ncontinue to look out for Sukune."
+    }
+  ]
+}

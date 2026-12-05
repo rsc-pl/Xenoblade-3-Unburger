@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!?"
+      "<DBAF43F0>": "[ML:line ]!?"
     },
     {
       "$id": 8,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seemed like you were\nbeing chased by Keves."
+      "<DBAF43F0>": "It looked like Keves was\nafter you, though."
     },
     {
       "$id": 12,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, right, names... We're[ML:line len=1]"
+      "<DBAF43F0>": "Ah, right, names... We're[ML:line ]"
     },
     {
       "$id": 17,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you could tell us the situation[ML:line len=1]"
+      "<DBAF43F0>": "If you tell us what's going on[ML:line ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What will you do with\nthat knowledge?"
+      "<DBAF43F0>": "What good would knowing do you?"
     },
     {
       "$id": 21,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you do not pry unnecessarily,\nI will not be hostile."
+      "<DBAF43F0>": "I won't treat you as enemies as long\nas you don't pry unnecessarily."
     },
     {
       "$id": 28,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I hate people who are\nthis vague the most!"
+      "<DBAF43F0>": "I hate this kind of vagueness\nmore than anything!"
     },
     {
       "$id": 33,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Do not stick your nose\ninto unnecessary matters."
+      "<DBAF43F0>": "Don't stick your nose where\nit doesn't belong."
     },
     {
       "$id": 36,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I told you. If you do not\npry, I will not be hostile."
+      "<DBAF43F0>": "...I told you. If you don't pry,\nI won't turn against you."
     },
     {
       "$id": 38,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Is this thing necessary for you?"
+      "<DBAF43F0>": "...Is this something you need?"
     },
     {
       "$id": 39,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then, are you[ML:line len=1]"
+      "<DBAF43F0>": "Then, are you[ML:line ]"
     },
     {
       "$id": 47,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wait... You were\nfollowed, were you not?"
+      "<DBAF43F0>": "Wait[ML:line ] You were followed, weren't you?"
     },
     {
       "$id": 48,
@@ -548,7 +548,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now we are in a mess\nbecause of you."
+      "<DBAF43F0>": "Look what a mess\nyou've got us into!"
     },
     {
       "$id": 53,
@@ -588,7 +588,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What are you mumbling about? Hey,\nyou lot... we're taking you in!"
+      "<DBAF43F0>": "What are you mumbling about? Hey,\nyou lot[ML:line ] we're taking you in!"
     }
   ]
 }

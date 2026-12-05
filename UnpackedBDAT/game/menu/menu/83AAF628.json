@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<4D1F6FF5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Training Drills Menu"
+      "<DBAF43F0>": "Training Menu"
     },
     {
       "$id": 4,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<957A70E5>",
       "<554EE944>": 7,
-      "<DBAF43F0>": "Choose a drill"
+      "<DBAF43F0>": "Another Training Drill"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<C7621515>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Stop the drill and leave."
+      "<DBAF43F0>": "Suspend training and leave the training grounds."
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<C6EBDC08>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Stop and return to the drill menu."
+      "<DBAF43F0>": "Stop and return to the Training menu."
     },
     {
       "$id": 13,
@@ -234,13 +234,13 @@
       "$id": 37,
       "<8C7DD24D>": "<7D2073A3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Wall Climbing"
+      "<DBAF43F0>": "Wall Climb"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<460AE34C>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Rope Sliding"
+      "<DBAF43F0>": "Rope Slide"
     },
     {
       "$id": 39,
@@ -264,19 +264,19 @@
       "$id": 42,
       "<8C7DD24D>": "<61CC339A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Allows you to climb up any\nscalable walls."
+      "<DBAF43F0>": "Allows you to climb up and down\ncertain walls."
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<6DC06377>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Allows you to slide down any\naffixed ropes."
+      "<DBAF43F0>": "Allows you to slide down ropes\nstrung from high places."
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<3FDC2218>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Allows you to run up steep\nslopes without sliding down."
+      "<DBAF43F0>": "Allows you to travel over quicksand\nwithout being swept away."
     },
     {
       "$id": 45,
@@ -438,7 +438,7 @@
       "$id": 71,
       "<8C7DD24D>": "<08C799B2>",
       "<554EE944>": 138,
-      "<DBAF43F0>": "You have received all available contents."
+      "<DBAF43F0>": "Rewards received."
     },
     {
       "$id": 72,
@@ -474,7 +474,7 @@
       "$id": 77,
       "<8C7DD24D>": "<1371AEDF>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You can use clothing once you unlock the Characters\n> Clothing menu by progressing in the game's story."
+      "<DBAF43F0>": "You can use Fashion once you unlock the Characters\n> Fashion menu by progressing in the main story."
     },
     {
       "$id": 78,
@@ -570,7 +570,7 @@
       "$id": 93,
       "<8C7DD24D>": "<0324EFA4>",
       "<554EE944>": 7,
-      "<DBAF43F0>": "Lineage"
+      "<DBAF43F0>": "Origin"
     },
     {
       "$id": 94,
@@ -642,7 +642,7 @@
       "$id": 105,
       "<8C7DD24D>": "<44CDECE4>",
       "<554EE944>": 7,
-      "<DBAF43F0>": "Tasks"
+      "<DBAF43F0>": "Challenge"
     },
     {
       "$id": 106,

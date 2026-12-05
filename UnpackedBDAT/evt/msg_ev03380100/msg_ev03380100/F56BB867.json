@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<A63349E6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Dead... all dead..."
+      "<DBAF43F0>": "Dead, dead!"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<8A683AA6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-!?"
+      "<DBAF43F0>": "See?[ML:line len=1]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<E1BC6537>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Aah, those last words were great,\nweren't they? \"Seigai... I'm sorry...\""
+      "<DBAF43F0>": "Aah, those last words were great,\nweren't they? \"Seigai... I'm sorry\"[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<042541AE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch..."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<82E5FBD6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It makes me sick..."
+      "<DBAF43F0>": "It makes me sick[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<87EBC92D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmph. I cannot blame you for feeling that way."
+      "<DBAF43F0>": "Hmph[ML:line len=1] I cannot blame you for feeling that way."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<D3D9A2CC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But nothing is wasted, either."
+      "<DBAF43F0>": "[ML:line len=1]But nothing is wasted, either."
     },
     {
       "$id": 14,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<926DA6F6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Pleasure and grief, encounters and\npartings... at root, they are the same."
+      "<DBAF43F0>": "Pleasure and grief, encounters and\npartings... at root, they are the same[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<A890F547>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You would have me play with these creatures?"
+      "<DBAF43F0>": "You would have me toy with these people?"
     },
     {
       "$id": 18,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<8BD63745>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everything is a bud, born from [System:Ruby rt=the one thought ]a single thought[/System:Ruby]."
+      "<DBAF43F0>": "Everything sprouts from [System:Ruby rt=the one thought ]a single thought[/System:Ruby]."
     },
     {
       "$id": 20,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<27BEB483>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 22,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<B094B2D8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is enough for you to remain as you are."
+      "<DBAF43F0>": "It is enough for you to remain as you are[ML:line len=1]"
     }
   ]
 }

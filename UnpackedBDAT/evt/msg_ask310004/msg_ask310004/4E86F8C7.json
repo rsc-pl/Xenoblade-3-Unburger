@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The Invidian Mountains... I\nthought they'd be more, you\nknow... mountainous, right?"
+      "<DBAF43F0>": "The Invidia Mountains... I\nthought they'd be more, you\nknow... mountainous, right?"
     },
     {
       "$id": 2,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Long, long after we're gone... maybe\nin tens, or even hundreds of years..."
+      "<DBAF43F0>": "Long, long after we're gone[ML:line ] maybe\nin tens, or even hundreds of years[ML:line ]"
     },
     {
       "$id": 9,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're right... It's not something\nyou can just write off as having\nnothing to do with you."
+      "<DBAF43F0>": "You're right... \"It has nothing to do with us\"[ML:line ]\nWe can't just leave it at that."
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What is this? So you do find\nyourself agonizing over things?"
+      "<DBAF43F0>": "Oh? So you have worries\nof your own, too?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm trying to think seriously\nhere, stop picking on me!"
+      "<DBAF43F0>": "I'm trying to think seriously here,\nso quit picking a fight with me!"
     }
   ]
 }

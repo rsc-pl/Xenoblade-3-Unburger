@@ -1,0 +1,474 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04410100_0001",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 2,
+      "label": "ev04410100_0002",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 3,
+      "label": "ev04410100_0003",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 4,
+      "label": "ev04410100_0004",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 5,
+      "label": "ev04410100_0010",
+      "style": 124,
+      "name": "Wh-What the hell is that wall of light!?"
+    },
+    {
+      "$id": 6,
+      "label": "ev04410100_0020",
+      "style": 124,
+      "name": "None of our attacks are getting through!"
+    },
+    {
+      "$id": 7,
+      "label": "ev04410100_0022",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh!"
+    },
+    {
+      "$id": 8,
+      "label": "ev04410100_0024",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 9,
+      "label": "ev04410100_0026",
+      "style": 124,
+      "name": "[ML:undisp ]Wha-!"
+    },
+    {
+      "$id": 10,
+      "label": "ev04410100_0027",
+      "style": 124,
+      "name": "[ML:undisp ](running ad-lib)"
+    },
+    {
+      "$id": 11,
+      "label": "ev04410100_0028",
+      "style": 124,
+      "name": "[ML:undisp ]Ngh!"
+    },
+    {
+      "$id": 12,
+      "label": "ev04410100_0048",
+      "style": 124,
+      "name": "[ML:undisp ](damage ad-lib)"
+    },
+    {
+      "$id": 13,
+      "label": "ev04410100_0050",
+      "style": 124,
+      "name": "Sena!"
+    },
+    {
+      "$id": 14,
+      "label": "ev04410100_0052",
+      "style": 124,
+      "name": "[ML:undisp ](damage ad-lib)"
+    },
+    {
+      "$id": 15,
+      "label": "ev04410100_0054",
+      "style": 124,
+      "name": "[ML:undisp ](evasion ad-lib)"
+    },
+    {
+      "$id": 16,
+      "label": "ev04410100_0056",
+      "style": 124,
+      "name": "[ML:undisp ](evasion ad-lib)"
+    },
+    {
+      "$id": 17,
+      "label": "ev04410100_0060",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 18,
+      "label": "ev04410100_0070",
+      "style": 124,
+      "name": "[ML:undisp ]Kyaah!!"
+    },
+    {
+      "$id": 19,
+      "label": "ev04410100_0080",
+      "style": 124,
+      "name": "Mio!"
+    },
+    {
+      "$id": 20,
+      "label": "ev04410100_0090",
+      "style": 124,
+      "name": "Sorry[ML:line len=1] I let my guard down[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev04410100_0100",
+      "style": 124,
+      "name": "What about Sena[ML:line len=1]?"
+    },
+    {
+      "$id": 22,
+      "label": "ev04410100_0101",
+      "style": 124,
+      "name": "[ML:undisp ](Mondo attack ad-lib)"
+    },
+    {
+      "$id": 23,
+      "label": "ev04410100_0102",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 24,
+      "label": "ev04410100_0105",
+      "style": 124,
+      "name": "[ML:undisp ]Oryaaaaa!"
+    },
+    {
+      "$id": 25,
+      "label": "ev04410100_0106",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 26,
+      "label": "ev04410100_0107",
+      "style": 124,
+      "name": "[ML:undisp ](noticing ad-lib)"
+    },
+    {
+      "$id": 27,
+      "label": "ev04410100_0108",
+      "style": 124,
+      "name": "[ML:undisp ](noticing ad-lib)"
+    },
+    {
+      "$id": 28,
+      "label": "ev04410100_0109",
+      "style": 124,
+      "name": "[ML:undisp ](shouting ad-lib)"
+    },
+    {
+      "$id": 29,
+      "label": "ev04410100_0110",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 30,
+      "label": "ev04410100_0111",
+      "style": 124,
+      "name": "[ML:undisp ](attacking ad-lib)"
+    },
+    {
+      "$id": 31,
+      "label": "ev04410100_0115",
+      "style": 124,
+      "name": "[ML:line len=1]If it's come to this..."
+    },
+    {
+      "$id": 32,
+      "label": "ev04410100_0120",
+      "style": 124,
+      "name": "Noah, are you serious? That's the Queen!"
+    },
+    {
+      "$id": 33,
+      "label": "ev04410100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 34,
+      "label": "ev04410100_0140",
+      "style": 124,
+      "name": "Right now... this is our only option."
+    },
+    {
+      "$id": 35,
+      "label": "ev04410100_0150",
+      "style": 124,
+      "name": "But still..."
+    },
+    {
+      "$id": 36,
+      "label": "ev04410100_0160",
+      "style": 124,
+      "name": "Noah!"
+    },
+    {
+      "$id": 37,
+      "label": "ev04410100_0170",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh!"
+    },
+    {
+      "$id": 38,
+      "label": "ev04410100_0172",
+      "style": 124,
+      "name": "[ML:undisp ](breathing ad-lib)"
+    },
+    {
+      "$id": 39,
+      "label": "ev04410100_0173",
+      "style": 124,
+      "name": "[ML:undisp ](surprise ad-lib)"
+    },
+    {
+      "$id": 40,
+      "label": "ev04410100_0174",
+      "style": 124,
+      "name": "[ML:undisp ](surprise ad-lib)"
+    },
+    {
+      "$id": 41,
+      "label": "ev04410100_0175",
+      "style": 124,
+      "name": "[ML:undisp ](surprise ad-lib)"
+    },
+    {
+      "$id": 42,
+      "label": "ev04410100_0180",
+      "style": 124,
+      "name": "Wh-what?! The Queen?!"
+    },
+    {
+      "$id": 43,
+      "label": "ev04410100_0200",
+      "style": 124,
+      "name": "Our Queen is[ML:line len=1] a machine!?"
+    },
+    {
+      "$id": 44,
+      "label": "ev04410100_0210",
+      "style": 124,
+      "name": "No way!?"
+    },
+    {
+      "$id": 45,
+      "label": "ev04410100_0220",
+      "style": 124,
+      "name": "You've got to be kidding!"
+    },
+    {
+      "$id": 46,
+      "label": "ev04410100_0230",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh kuh kuh[ML:line len=1]"
+    },
+    {
+      "$id": 47,
+      "label": "ev04410100_0240",
+      "style": 124,
+      "name": "[ML:undisp ]Haaahahaha!"
+    },
+    {
+      "$id": 48,
+      "label": "ev04410100_0250",
+      "style": 124,
+      "name": "Just as I thought, O Queen! You do\nnot wish to abandon \"hope,\" do you!?"
+    },
+    {
+      "$id": 49,
+      "label": "ev04410100_0270",
+      "style": 124,
+      "name": "Very well! Then watch closely!"
+    },
+    {
+      "$id": 50,
+      "label": "ev04410100_0280",
+      "style": 124,
+      "name": "I myself shall sever that hope for you!"
+    },
+    {
+      "$id": 51,
+      "label": "ev04410100_0290",
+      "style": 124,
+      "name": "[ML:undisp ]Guh[ML:line len=1]!"
+    },
+    {
+      "$id": 52,
+      "label": "ev04410100_0300",
+      "style": 124,
+      "name": "Wh-What is[ML:line len=1 ] this guy[ML:line len=1 ]?"
+    },
+    {
+      "$id": 53,
+      "label": "ev04410100_0310",
+      "style": 124,
+      "name": "My head[ML:line len=1 ] why[ML:line len=1 ]?"
+    },
+    {
+      "$id": 54,
+      "label": "ev04410100_0320",
+      "style": 124,
+      "name": "Noah, what's wrong!?"
+    },
+    {
+      "$id": 55,
+      "label": "ev04410100_0325",
+      "style": 124,
+      "name": "It's not over yet!"
+    },
+    {
+      "$id": 56,
+      "label": "ev04410100_0330",
+      "style": 124,
+      "name": "Pick up your [System:Ruby rt=Blade]weapon[/System:Ruby]!"
+    },
+    {
+      "$id": 57,
+      "label": "ev04410100_0340",
+      "style": 124,
+      "name": "What's happened to you!?"
+    },
+    {
+      "$id": 58,
+      "label": "ev04410100_0345",
+      "style": 124,
+      "name": "Are you alright?"
+    },
+    {
+      "$id": 59,
+      "label": "ev04410100_0350",
+      "style": 124,
+      "name": "It is causality[ML:line len=1]"
+    },
+    {
+      "$id": 60,
+      "label": "ev04410100_0360",
+      "style": 124,
+      "name": "C-Causality?"
+    },
+    {
+      "$id": 61,
+      "label": "ev04410100_0370",
+      "style": 124,
+      "name": "No one can escape its flow[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev04410100_0380",
+      "style": 124,
+      "name": "That sword[ML:line len=1 ] surely not[ML:line len=1 ]"
+    },
+    {
+      "$id": 63,
+      "label": "ev04410100_0390",
+      "style": 124,
+      "name": "What is it[ML:line len=1 ]?"
+    },
+    {
+      "$id": 64,
+      "label": "ev04410100_0400",
+      "style": 124,
+      "name": "Consul General-dono[ML:line len=1] W-We're under\nattack by the Lost Numbers!"
+    },
+    {
+      "$id": 65,
+      "label": "ev04410100_0410",
+      "style": 124,
+      "name": "The Lost Numbers!?"
+    },
+    {
+      "$id": 66,
+      "label": "ev04410100_0415",
+      "style": 124,
+      "name": "[ML:undisp ](surprise ad-lib)"
+    },
+    {
+      "$id": 67,
+      "label": "ev04410100_0420",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 68,
+      "label": "ev04410100_0430",
+      "style": 124,
+      "name": "That Levnis[ML:line len=1]"
+    },
+    {
+      "$id": 69,
+      "label": "ev04410100_0440",
+      "style": 124,
+      "name": "Yeah, no doubt about it. It's from back then..."
+    },
+    {
+      "$id": 70,
+      "label": "ev04410100_0450",
+      "style": 124,
+      "name": "Hey, Noah! We're getting out of here!"
+    },
+    {
+      "$id": 71,
+      "label": "ev04410100_0460",
+      "style": 124,
+      "name": "Right. The colonies won't be targeted anymore."
+    },
+    {
+      "$id": 72,
+      "label": "ev04410100_0470",
+      "style": 124,
+      "name": "There's no reason for us to stay here any longer!"
+    },
+    {
+      "$id": 73,
+      "label": "ev04410100_0480",
+      "style": 124,
+      "name": "I know[ML:line len=1]"
+    },
+    {
+      "$id": 74,
+      "label": "ev04410100_0485",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 75,
+      "label": "ev04410100_0490",
+      "style": 124,
+      "name": "Noah!"
+    },
+    {
+      "$id": 76,
+      "label": "ev04410100_0500",
+      "style": 124,
+      "name": "Kuh... alright!"
+    }
+  ]
+}

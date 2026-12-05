@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05173100_0010",
+      "style": 124,
+      "name": "N[ML:line len=1] you say?"
+    },
+    {
+      "$id": 2,
+      "label": "ev05173100_0020",
+      "style": 124,
+      "name": "You know him?"
+    },
+    {
+      "$id": 3,
+      "label": "ev05173100_0030",
+      "style": 124,
+      "name": "I do not know his true identity,"
+    },
+    {
+      "$id": 4,
+      "label": "ev05173100_0035",
+      "style": 124,
+      "name": "but he is a Moebius, and the sworn enemy of this City."
+    },
+    {
+      "$id": 5,
+      "label": "ev05173100_0040",
+      "style": 124,
+      "name": "Sworn enemy[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05173100_0050",
+      "style": 124,
+      "name": "Many of our comrades have been killed\nat his hands[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05173100_0060",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05173100_0070",
+      "style": 124,
+      "name": "Why do you ask about him?"
+    },
+    {
+      "$id": 9,
+      "label": "ev05173100_0080",
+      "style": 124,
+      "name": "No reason[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05173100_0085",
+      "style": 124,
+      "name": "Just... a feeling[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05173100_0090",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    }
+  ]
+}

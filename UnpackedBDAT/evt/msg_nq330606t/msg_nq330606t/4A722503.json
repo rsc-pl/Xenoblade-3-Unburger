@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Today's dinner is Fish Pie!"
+      "<DBAF43F0>": "Today's dinner is Ninin Pie!"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Everyone worked so hard,\nwe caught a lot of fish!"
+      "<DBAF43F0>": "Everyone worked so hard,\nso we caught a lot of fish!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There are seconds, too! I hope\nyou'll wait without snacking!"
+      "<DBAF43F0>": "There'll be seconds, too, so don't\nsnack before dinner, okay!"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Oh, everyone! Have\nyou seen Himari?"
+      "<DBAF43F0>": "[ML:line ]...Oh, everyone! Have\nyou seen Himari?"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's almost dinner time,\nand she's not back yet..."
+      "<DBAF43F0>": "It's almost dinner time,\nand she's not back yet[ML:line ]..."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'll go look for her right\naway! So, Renge-chan..."
+      "<DBAF43F0>": "I'll go look for her right\naway! So, Renge-chan[ML:line ]..."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "please make some incredibly\ndelicious fish pies! We're\nall eating together today!"
+      "<DBAF43F0>": "Make us an extra-delicious Ninin Pie,\nplease! We're all eating together today!"
     },
     {
       "$id": 9,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's almost dinner time,\nand she's not back yet..."
+      "<DBAF43F0>": "It's almost dinner time,\nand she's not back yet[ML:line ]..."
     }
   ]
 }

@@ -1,0 +1,342 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05340100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]I'm envious."
+    },
+    {
+      "$id": 2,
+      "label": "ev05340100_0020",
+      "style": 124,
+      "name": "Of what?"
+    },
+    {
+      "$id": 3,
+      "label": "ev05340100_0030",
+      "style": 124,
+      "name": "Lanz... Mio-chan... and Noah..."
+    },
+    {
+      "$id": 4,
+      "label": "ev05340100_0035",
+      "style": 124,
+      "name": "You're all so full of confidence."
+    },
+    {
+      "$id": 5,
+      "label": "ev05340100_0040",
+      "style": 124,
+      "name": "I've got no confidence."
+    },
+    {
+      "$id": 6,
+      "label": "ev05340100_0045",
+      "style": 124,
+      "name": "That stuff... it's all a bluff."
+    },
+    {
+      "$id": 7,
+      "label": "ev05340100_0050",
+      "style": 124,
+      "name": "I don't know about Noah and Mio, but..."
+    },
+    {
+      "$id": 8,
+      "label": "ev05340100_0053",
+      "style": 124,
+      "name": "the real me[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev05340100_0056",
+      "style": 124,
+      "name": "is a lot weaker."
+    },
+    {
+      "$id": 10,
+      "label": "ev05340100_0060",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 11,
+      "label": "ev05340100_0070",
+      "style": 124,
+      "name": "It's just a front."
+    },
+    {
+      "$id": 12,
+      "label": "ev05340100_0075",
+      "style": 124,
+      "name": "A way to give my weaker self a push."
+    },
+    {
+      "$id": 13,
+      "label": "ev05340100_0080",
+      "style": 124,
+      "name": "Your... weaker self[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05340100_0090",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 15,
+      "label": "ev05340100_0100",
+      "style": 124,
+      "name": "Just like you[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev05340100_0105",
+      "style": 124,
+      "name": "I'm the same."
+    },
+    {
+      "$id": 17,
+      "label": "ev05340100_0110",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 18,
+      "label": "ev05340100_0120",
+      "style": 124,
+      "name": "But hey, isn't that okay?"
+    },
+    {
+      "$id": 19,
+      "label": "ev05340100_0130",
+      "style": 124,
+      "name": "Because we're weak, we can become strong."
+    },
+    {
+      "$id": 20,
+      "label": "ev05340100_0135",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 21,
+      "label": "ev05340100_0140",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05340100_0150",
+      "style": 124,
+      "name": "The first time you became Ouroboros, you yelled, didn't you?"
+    },
+    {
+      "$id": 23,
+      "label": "ev05340100_0160",
+      "style": 124,
+      "name": "\"Lanz, come with me!\""
+    },
+    {
+      "$id": 24,
+      "label": "ev05340100_0170",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev05340100_0180",
+      "style": 124,
+      "name": "Weren't you trying to become strong?"
+    },
+    {
+      "$id": 26,
+      "label": "ev05340100_0190",
+      "style": 124,
+      "name": "Ah[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05340100_0200",
+      "style": 124,
+      "name": "When we met Joran again,\nhe'd become a Moebius."
+    },
+    {
+      "$id": 28,
+      "label": "ev05340100_0210",
+      "style": 124,
+      "name": "That wasn't Joran."
+    },
+    {
+      "$id": 29,
+      "label": "ev05340100_0215",
+      "style": 124,
+      "name": "I won't accept anyone using their life like that."
+    },
+    {
+      "$id": 30,
+      "label": "ev05340100_0220",
+      "style": 124,
+      "name": "That's why..."
+    },
+    {
+      "$id": 31,
+      "label": "ev05340100_0230",
+      "style": 124,
+      "name": "I want to decide for myself what to do with my life."
+    },
+    {
+      "$id": 32,
+      "label": "ev05340100_0240",
+      "style": 124,
+      "name": "I want to get stronger."
+    },
+    {
+      "$id": 33,
+      "label": "ev05340100_0250",
+      "style": 124,
+      "name": "If Joran has surpassed me..."
+    },
+    {
+      "$id": 34,
+      "label": "ev05340100_0255",
+      "style": 124,
+      "name": "...then I'll become strong enough to surpass even that."
+    },
+    {
+      "$id": 35,
+      "label": "ev05340100_0260",
+      "style": 124,
+      "name": "Lanz[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev05340100_0270",
+      "style": 124,
+      "name": "Not to be acknowledged by Noah or Eunie..."
+    },
+    {
+      "$id": 37,
+      "label": "ev05340100_0275",
+      "style": 124,
+      "name": "...and not to be liked by them either."
+    },
+    {
+      "$id": 38,
+      "label": "ev05340100_0280",
+      "style": 124,
+      "name": "It's for my own sake[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev05340100_0290",
+      "style": 124,
+      "name": "Is it... okay not to be acknowledged?"
+    },
+    {
+      "$id": 40,
+      "label": "ev05340100_0300",
+      "style": 124,
+      "name": "\"We\" are \"here.\""
+    },
+    {
+      "$id": 41,
+      "label": "ev05340100_0305",
+      "style": 124,
+      "name": "It means we're fine just as we are now."
+    },
+    {
+      "$id": 42,
+      "label": "ev05340100_0310",
+      "style": 124,
+      "name": "That's enough, isn't it?"
+    },
+    {
+      "$id": 43,
+      "label": "ev05340100_0320",
+      "style": 124,
+      "name": "The Lanz you are now?"
+    },
+    {
+      "$id": 44,
+      "label": "ev05340100_0330",
+      "style": 124,
+      "name": "The Sena you are now."
+    },
+    {
+      "$id": 45,
+      "label": "ev05340100_9010",
+      "style": 124,
+      "name": "\"Just be yourself, Sena. Okay?\""
+    },
+    {
+      "$id": 46,
+      "label": "ev05340100_0340",
+      "style": 124,
+      "name": "How to use your life[ML:line len=1] huh."
+    },
+    {
+      "$id": 47,
+      "label": "ev05340100_0350",
+      "style": 124,
+      "name": "Can I... get on board with that too?"
+    },
+    {
+      "$id": 48,
+      "label": "ev05340100_0360",
+      "style": 124,
+      "name": "You don't even have to ask.\nWe're friends, aren't we?"
+    },
+    {
+      "$id": 49,
+      "label": "ev05340100_0370",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 50,
+      "label": "ev05340100_0380",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 51,
+      "label": "ev05340100_0390",
+      "style": 124,
+      "name": "[ML:undisp ]Heh... Ahahahahaha!"
+    },
+    {
+      "$id": 52,
+      "label": "ev05340100_0400",
+      "style": 124,
+      "name": "[ML:undisp ]Ahahahahaha!"
+    },
+    {
+      "$id": 53,
+      "label": "ev05340100_0410",
+      "style": 124,
+      "name": "Let's both get stronger."
+    },
+    {
+      "$id": 54,
+      "label": "ev05340100_0420",
+      "style": 124,
+      "name": "Yeah!"
+    }
+  ]
+}

@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "His leg's pinned... We have\nto move this carefully."
+      "<DBAF43F0>": "His leg's pinned[ML:line len=1 ] We have\nto move this carefully."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Using Arts would be too\ndangerous. In that case..."
+      "<DBAF43F0>": "Using Arts would be too\ndangerous. In that case[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...There should be no\nmore cause for concern."
+      "<DBAF43F0>": "[ML:line len=1 ]There should be no\nmore cause for concern."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Just wait here a little longer, in\ncase something else happens..."
+      "<DBAF43F0>": "Just wait here a little longer, in\ncase something else happens[ML:line len=1 ]"
     }
   ]
 }

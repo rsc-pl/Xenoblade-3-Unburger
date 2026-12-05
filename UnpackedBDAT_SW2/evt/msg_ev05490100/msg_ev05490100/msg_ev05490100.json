@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "featured_lyrics0010",
+      "style": 124,
+      "name": "I just gaze at the palm of my hand..."
+    },
+    {
+      "$id": 2,
+      "label": "featured_lyrics0020",
+      "style": 124,
+      "name": "...remembering the warmth of your hand."
+    },
+    {
+      "$id": 3,
+      "label": "featured_lyrics0030",
+      "style": 124,
+      "name": "I thought I could protect you, no matter what."
+    },
+    {
+      "$id": 4,
+      "label": "featured_lyrics0040",
+      "style": 124,
+      "name": "I had convinced myself that was what I wanted."
+    },
+    {
+      "$id": 5,
+      "label": "featured_lyrics0050",
+      "style": 124,
+      "name": "There is nothing left between us."
+    },
+    {
+      "$id": 6,
+      "label": "featured_lyrics0060",
+      "style": 124,
+      "name": "I'd been running from the truth."
+    },
+    {
+      "$id": 7,
+      "label": "featured_lyrics0070",
+      "style": 124,
+      "name": "Even after you've gone, those feelings still surround me."
+    },
+    {
+      "$id": 8,
+      "label": "featured_lyrics0080",
+      "style": 124,
+      "name": "Having lost everything, I need you."
+    },
+    {
+      "$id": 9,
+      "label": "featured_lyrics0100",
+      "style": 124,
+      "name": "When I lost sight of the path ahead and stood helpless,"
+    },
+    {
+      "$id": 10,
+      "label": "featured_lyrics0110",
+      "style": 124,
+      "name": "You appeared and showed me the way, and yet..."
+    },
+    {
+      "$id": 11,
+      "label": "featured_lyrics0120",
+      "style": 124,
+      "name": "Until now, I had believed I could do anything."
+    },
+    {
+      "$id": 12,
+      "label": "featured_lyrics0130",
+      "style": 124,
+      "name": "That mistaken belief only makes me more miserable."
+    }
+  ]
+}

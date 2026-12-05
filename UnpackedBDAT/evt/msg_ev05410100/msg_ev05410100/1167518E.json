@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<CE36DF44>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?!"
     },
     {
       "$id": 3,
@@ -36,13 +36,13 @@
       "$id": 4,
       "<8C7DD24D>": "<39202797>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-What are you doing, all of a sudden?!"
+      "<DBAF43F0>": "Wh-what's gotten into you all of a sudden?!"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<96F9E99E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why...?!"
+      "<DBAF43F0>": "Why[ML:line len=1]?!"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<9DCCB565>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ah?!"
+      "<DBAF43F0>": "[ML:undisp ]Ah[ML:line len=1]?!"
     },
     {
       "$id": 8,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<AEDE1528>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What do you mean...?"
+      "<DBAF43F0>": "What do you mean[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<5951A72A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You just took a swing at Taion!"
+      "<DBAF43F0>": "You suddenly took a swing at Taion!"
     },
     {
       "$id": 12,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<0029215A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<DC1300C4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Ad-lib dodging)"
+      "<DBAF43F0>": "[ML:undisp ](Dodging ad-lib)"
     },
     {
       "$id": 17,
@@ -120,19 +120,19 @@
       "$id": 18,
       "<8C7DD24D>": "<CA1D1AF7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Ad-lib surprised)"
+      "<DBAF43F0>": "[ML:undisp ](Surprised ad-lib)"
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<ACAA6710>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Ad-lib surprised)"
+      "<DBAF43F0>": "[ML:undisp ](Surprised ad-lib)"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<F6A60BBB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Ad-lib dodging)"
+      "<DBAF43F0>": "[ML:undisp ](Dodging ad-lib)"
     },
     {
       "$id": 21,
@@ -144,43 +144,43 @@
       "$id": 22,
       "<8C7DD24D>": "<3A25355E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hah!"
+      "<DBAF43F0>": "[ML:undisp ]Hah[ML:line len=1]!"
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<CF122A8B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I... Why did I...?"
+      "<DBAF43F0>": "I[ML:line len=1 ] Why did I[ML:line len=1 ]?"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<5281DD70>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why Mio, too...?"
+      "<DBAF43F0>": "Why Mio, too[ML:line len=1 ]?"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<EF8AB636>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't tell me..."
+      "<DBAF43F0>": "Don't tell me[ML:line len=1]"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<CDB3345C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Is this a Moebius ability?!"
+      "<DBAF43F0>": "[ML:line len=1]Is this a Moebius ability?!"
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<ECF07846>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "As expected."
+      "<DBAF43F0>": "I expected no less[ML:line len=1 ]"
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<678E3EE5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You noticed quickly."
+      "<DBAF43F0>": "I'm impressed you figured it out."
     },
     {
       "$id": 29,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<223D17AF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You lot have used all kinds of\nsupernatural powers against us so far."
+      "<DBAF43F0>": "You lot have used all kinds of\nsupernatural powers up to now[ML:line len=1]"
     },
     {
       "$id": 31,
@@ -210,13 +210,13 @@
       "$id": 33,
       "<8C7DD24D>": "<FE38D023>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Take over our consciousness\"?!"
+      "<DBAF43F0>": "\"Take over our consciousness\"[ML:line len=1]?"
     },
     {
       "$id": 34,
       "<8C7DD24D>": "<B7366769>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Tsk, so that's her game!"
+      "<DBAF43F0>": "Tsk, so that's her game[ML:line len=1 ]"
     },
     {
       "$id": 35,
@@ -228,19 +228,19 @@
       "$id": 36,
       "<8C7DD24D>": "<886859F0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You can only watch."
+      "<DBAF43F0>": "You can only watch[ML:line len=1]"
     },
     {
       "$id": 37,
       "<8C7DD24D>": "<0E196C64>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Ad-lib surprised)"
+      "<DBAF43F0>": "[ML:undisp ](Surprised ad-lib)"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<A7DAA7EB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Ad-lib surprised)"
+      "<DBAF43F0>": "[ML:undisp ](Surprised ad-lib)"
     },
     {
       "$id": 39,
@@ -270,19 +270,19 @@
       "$id": 43,
       "<8C7DD24D>": "<D427E3DA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Now it's Eunie?!"
+      "<DBAF43F0>": "Now it's Eunie[ML:line len=1]"
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<0201EC0F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Heheh..."
+      "<DBAF43F0>": "[ML:undisp ]Heheh[ML:line len=1]"
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<405B49D8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your guard is quite firm."
+      "<DBAF43F0>": "You have quite a solid defense."
     },
     {
       "$id": 46,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<1F394847>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How pointless."
+      "<DBAF43F0>": "How pointless[ML:line len=1]"
     },
     {
       "$id": 49,
@@ -360,19 +360,19 @@
       "$id": 58,
       "<8C7DD24D>": "<CD3F821D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hah... I...?"
+      "<DBAF43F0>": "Ah[ML:line len=1] I-I[ML:line len=1]"
     },
     {
       "$id": 59,
       "<8C7DD24D>": "<70F35534>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I suppose seeing my eyes gave you the idea..."
+      "<DBAF43F0>": "I suppose seeing these eyes gave you the idea[ML:line len=1]"
     },
     {
       "$id": 60,
       "<8C7DD24D>": "<C9DCA12E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "but even if you were to close them,"
+      "<DBAF43F0>": "but even if you close your eyes,[ML:line ]"
     },
     {
       "$id": 61,
@@ -384,7 +384,7 @@
       "$id": 62,
       "<8C7DD24D>": "<E537B684>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ugh..."
+      "<DBAF43F0>": "[ML:undisp ]Ugh[ML:line len=1]"
     },
     {
       "$id": 63,
@@ -396,13 +396,13 @@
       "$id": 64,
       "<8C7DD24D>": "<FF704321>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh?"
+      "<DBAF43F0>": "Oh[ML:line len=1]?"
     },
     {
       "$id": 65,
       "<8C7DD24D>": "<15046332>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "When you're possessing someone..."
+      "<DBAF43F0>": "While you've been taking people over..."
     },
     {
       "$id": 66,
@@ -414,13 +414,13 @@
       "$id": 67,
       "<8C7DD24D>": "<AB1BE492>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?"
     },
     {
       "$id": 68,
       "<8C7DD24D>": "<EB6D3B29>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In that case..."
+      "<DBAF43F0>": "In that case[ML:line len=1]"
     },
     {
       "$id": 69,
@@ -450,13 +450,13 @@
       "$id": 73,
       "<8C7DD24D>": "<75E04A41>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Eu-Eunie..."
+      "<DBAF43F0>": "Eu-Eunie[ML:line len=1]"
     },
     {
       "$id": 74,
       "<8C7DD24D>": "<ACB89268>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You...!"
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 75,
@@ -486,7 +486,7 @@
       "$id": 79,
       "<8C7DD24D>": "<42CE4FC3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ngh!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]Ngh!"
     },
     {
       "$id": 80,
@@ -510,7 +510,7 @@
       "$id": 83,
       "<8C7DD24D>": "<07381C57>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A lie."
+      "<DBAF43F0>": "No way[ML:line len=1]"
     },
     {
       "$id": 84,
@@ -534,7 +534,7 @@
       "$id": 87,
       "<8C7DD24D>": "<06A99C4D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 88,
@@ -564,7 +564,7 @@
       "$id": 92,
       "<8C7DD24D>": "<951AA2B4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't tell me..."
+      "<DBAF43F0>": "Don't tell me[ML:line len=1]"
     },
     {
       "$id": 93,
@@ -600,49 +600,49 @@
       "$id": 98,
       "<8C7DD24D>": "<710EEB44>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 99,
       "<8C7DD24D>": "<2408C40A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...How ironic."
+      "<DBAF43F0>": "[ML:line len=1]How ironic."
     },
     {
       "$id": 100,
       "<8C7DD24D>": "<0E076A03>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You killed others to preserve\nyour own lives until now..."
+      "<DBAF43F0>": "You killed others to preserve\nyour own lives until now[ML:line len=1]"
     },
     {
       "$id": 101,
       "<8C7DD24D>": "<2291F516>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...and now each other's lives bind you,\nand your blades are dulled."
+      "<DBAF43F0>": "...and now each other's lives bind you,\nand your blades are dulled[ML:line len=1]"
     },
     {
       "$id": 102,
       "<8C7DD24D>": "<4803929A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 103,
       "<8C7DD24D>": "<807F9DEA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...It seems you cannot do it."
+      "<DBAF43F0>": "[ML:line len=1]It seems you cannot do it."
     },
     {
       "$id": 104,
       "<8C7DD24D>": "<A86C7C6C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Pathetic."
+      "<DBAF43F0>": "Pathetic[ML:line len=1]"
     },
     {
       "$id": 105,
       "<8C7DD24D>": "<E7993EB9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In that case, little by little..."
+      "<DBAF43F0>": "In that case, little by little[ML:line len=1 ]"
     },
     {
       "$id": 106,
@@ -810,43 +810,43 @@
       "$id": 133,
       "<8C7DD24D>": "<98D63F3B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting heavily)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
     },
     {
       "$id": 134,
       "<8C7DD24D>": "<CE558F47>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting heavily)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
     },
     {
       "$id": 135,
       "<8C7DD24D>": "<6558B910>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting heavily)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
     },
     {
       "$id": 136,
       "<8C7DD24D>": "<2D2ABD48>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting heavily)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
     },
     {
       "$id": 137,
       "<8C7DD24D>": "<9E6D6935>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting heavily)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
     },
     {
       "$id": 138,
       "<8C7DD24D>": "<3E930976>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting heavily)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
     },
     {
       "$id": 139,
       "<8C7DD24D>": "<CA1CCA4A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 140,
@@ -864,19 +864,19 @@
       "$id": 142,
       "<8C7DD24D>": "<FBFCCCDF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And by the time we sense an attack coming,\nit's already too late..."
+      "<DBAF43F0>": "But by the time we pick up any sign\nof an attack, it's already too late[ML:line len=1]"
     },
     {
       "$id": 143,
       "<8C7DD24D>": "<4F43A292>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Presence?"
+      "<DBAF43F0>": "[ML:line len=1]A sign?"
     },
     {
       "$id": 144,
       "<8C7DD24D>": "<306D6C67>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's it... the presence!"
+      "<DBAF43F0>": "That's it... a sign!"
     },
     {
       "$id": 145,
@@ -888,7 +888,7 @@
       "$id": 146,
       "<8C7DD24D>": "<50BEEEE1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Moebius..."
+      "<DBAF43F0>": "The Moebius[ML:line len=1]"
     },
     {
       "$id": 147,
@@ -906,13 +906,13 @@
       "$id": 149,
       "<8C7DD24D>": "<9AF173B8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 150,
       "<8C7DD24D>": "<FE2827DE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I-I'm..."
+      "<DBAF43F0>": "I-I'm[ML:line len=1]"
     },
     {
       "$id": 151,
@@ -930,7 +930,7 @@
       "$id": 153,
       "<8C7DD24D>": "<EB36DA4D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Taion? What is going on...?"
+      "<DBAF43F0>": "Taion? What is going on[ML:line len=1 ]"
     },
     {
       "$id": 154,
@@ -942,13 +942,13 @@
       "$id": 155,
       "<8C7DD24D>": "<C535BADF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Pained breaths)"
+      "<DBAF43F0>": "[ML:undisp ](Breathing ad-lib)"
     },
     {
       "$id": 156,
       "<8C7DD24D>": "<867E2255>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Pained breaths)"
+      "<DBAF43F0>": "[ML:undisp ](Breathing ad-lib)"
     },
     {
       "$id": 157,

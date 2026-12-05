@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...It's done, Guard Captain."
+      "<DBAF43F0>": "[ML:line ]It's done, Captain of the Guard."
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're soft. It would be better\nto kill the traitors to eliminate\nany future worries."
+      "<DBAF43F0>": "You're soft. You'd be better off killing the traitors\nand sparing yourself trouble down the road."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I will decide their fate.\nI, the Guard Captain."
+      "<DBAF43F0>": "...Their fate is mine to decide.\nMine, as Captain of the Guard."
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I too have overcome many difficult\nsituations. ...Long after you left."
+      "<DBAF43F0>": "I've faced plenty of difficult situations\nmyself... all this time, even after you left."
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Wait, Tsoren!"
+      "<DBAF43F0>": "[ML:line ]Wait, Tsoren!"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And besides... you were originally\nsupposed to be Guard Captain..."
+      "<DBAF43F0>": "And besides... you were originally\nsupposed to become Captain of the Guard[ML:line ]"
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Right, Sig?"
+      "<DBAF43F0>": "[ML:line ]Right, Sig?"
     },
     {
       "$id": 15,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A battlefield worthy of me,\nTsoren, burning my life away."
+      "<DBAF43F0>": "One worthy of me, Tsoren, to fight on\nuntil my life burns out."
     }
   ]
 }

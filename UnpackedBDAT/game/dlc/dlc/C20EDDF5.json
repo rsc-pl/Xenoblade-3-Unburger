@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<1B1624B5>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "Speeds up the performance and\nfrequency of auto-attacks, but\nslows recharge. (Curse)"
+      "<DBAF43F0>": "Speeds up auto-attack motions and\nshortens their intervals, but slows\nrecharge. (Curse)"
     },
     {
       "$id": 10,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<DEB501D7>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "Greatly increases the initial damage\nratio of Chain Attacks, but slows\nLaunch Charge buildup. (Curse)"
+      "<DBAF43F0>": "Greatly increases the initial damage\nratio of Chain Attacks, but slows\nRising Charge buildup. (Curse)"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<0B5799AA>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "Speeds up Chain Attack gauge\nbuildup, but slows Launch Charge\nbuildup. (Curse)"
+      "<DBAF43F0>": "Speeds up Chain Attack gauge\nbuildup, but slows Rising Charge\nbuildup. (Curse)"
     },
     {
       "$id": 14,
@@ -216,19 +216,19 @@
       "$id": 34,
       "<8C7DD24D>": "<AF76C476>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "When team includes 4+ Kevesi, boosts those\nmembers' Attack and party Launch Charge\nbuild. Effect increases per Kevesi."
+      "<DBAF43F0>": "When team includes 4+ Kevesi, boosts those\nmembers' Attack and party Rising Charge\nbuild. Effect increases per Kevesi."
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<A3366013>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "When team includes 4+ Agnians, boosts\nthose members' Attack and party Launch\nCharge build. Effect increases per Agnian."
+      "<DBAF43F0>": "When team includes 4+ Agnians, boosts\nthose members' Attack and party Rising\nCharge build. Effect increases per Agnian."
     },
     {
       "$id": 36,
       "<8C7DD24D>": "<F994D72D>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "When team includes 3+ non-Kevesi/Agnians,\nboosts their Attack and party Launch Charge\nbuild. Effect increases per person."
+      "<DBAF43F0>": "When team includes 3+ non-Kevesi/Agnians,\nboosts their Attack and party Rising Charge\nbuild. Effect increases per person."
     },
     {
       "$id": 37,
@@ -246,7 +246,7 @@
       "$id": 39,
       "<8C7DD24D>": "<D6B3B4DE>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "When Nopwatch drops to 50% or lower,\nboosts Attack relative to watch depletion,\nstarting at half of the depletion bonus."
+      "<DBAF43F0>": "At 50% Nopwatch remaining, Attack\nincreases by half the effect value.\nThe closer it gets to 0%,\nthe greater the boost."
     },
     {
       "$id": 40,
@@ -258,19 +258,19 @@
       "$id": 41,
       "<8C7DD24D>": "<E6DAB5CC>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "Boosts Attack mods from Emblems\nfor each 10,000 on your score.\n(Effect maxes out at 100,000.)"
+      "<DBAF43F0>": "Boosts Attack from its base value by\nthe Emblem's effect value per 10,000\nscore (capped at 100,000)."
     },
     {
       "$id": 42,
       "<8C7DD24D>": "<F83524B2>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "Greatly increases event occurrence\nrate but lowers whimsy occurrence.\n(Curse) (No effect in Beginner.)"
+      "<DBAF43F0>": "Greatly increases Happening occurrence\nrate but lowers the Great Sage's Whimsy\noccurrence rate. (Curse) (No effect in Beginner.)"
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<5AE2F6A4>",
       "<554EE944>": 83,
-      "<DBAF43F0>": "Greatly increases whimsy occurrence\nrate but lowers event occurrence.\n(Curse) (No effect in Beginner.)"
+      "<DBAF43F0>": "Greatly increases the Great Sage's Whimsy\noccurrence rate but lowers Happening\noccurrence rate. (Curse) (No effect in Beginner.)"
     },
     {
       "$id": 44,

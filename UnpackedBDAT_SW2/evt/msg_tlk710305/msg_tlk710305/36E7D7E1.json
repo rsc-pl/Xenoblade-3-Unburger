@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<7530A10D>",
+      "<ACF3531A>": "tk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Moebius isn't a monolith, huh?\nIt's like our Senate, I guess[ML:line ]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<02AD83E2>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I hear it sometimes, but\nwhat is this 'Senate'[ML:line ]?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<03CDE3E0>",
+      "<ACF3531A>": "tk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's an assembly of the Six Clans.\nThere are ties and disputes, but its members\nhave a wealth of knowledge and experience."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<6A5554C7>",
+      "<ACF3531A>": "tk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ideological differences aside,\nthey pool their wisdom to decide\nthe City's policies[ML:line ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<05A11A97>",
+      "<ACF3531A>": "tk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And the one in charge of that is the\n'Elder.' It's one of the hea~~vy\nburdens the boss has shouldered."
+    }
+  ]
+}

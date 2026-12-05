@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02090100_0010",
+      "style": 124,
+      "name": "Ugh... So... hot[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev02090100_0020",
+      "style": 124,
+      "name": "I can't... go on[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev02090100_0030",
+      "style": 124,
+      "name": "Hang in there, Mio-chan!"
+    },
+    {
+      "$id": 4,
+      "label": "ev02090100_0035",
+      "style": 124,
+      "name": "You can't collapse out here!"
+    },
+    {
+      "$id": 5,
+      "label": "ev02090100_0040",
+      "style": 124,
+      "name": "It's definitely hot, but... is it really that bad?"
+    },
+    {
+      "$id": 6,
+      "label": "ev02090100_0050",
+      "style": 124,
+      "name": "Mio doesn't do well with heat or hot things."
+    },
+    {
+      "$id": 7,
+      "label": "ev02090100_0060",
+      "style": 124,
+      "name": "[ML:line len=1]I told you so."
+    },
+    {
+      "$id": 8,
+      "label": "ev02090100_0070",
+      "style": 124,
+      "name": "You've always been good with this kind of thing, right, Lanz?"
+    },
+    {
+      "$id": 9,
+      "label": "ev02090100_0080",
+      "style": 124,
+      "name": "Yeah, well. I'm trained differently."
+    },
+    {
+      "$id": 10,
+      "label": "ev02090100_0090",
+      "style": 124,
+      "name": "To be honest, even I'm starting to feel it a bit."
+    },
+    {
+      "$id": 11,
+      "label": "ev02090100_0100",
+      "style": 124,
+      "name": "If only there were a place we could rest[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev02090100_0110",
+      "style": 124,
+      "name": "Look! Over there!"
+    },
+    {
+      "$id": 13,
+      "label": "ev02090100_0120",
+      "style": 124,
+      "name": "Mio-chan, it's water! An oasis!"
+    },
+    {
+      "$id": 14,
+      "label": "ev02090100_0130",
+      "style": 124,
+      "name": "Wa-Water[ML:line len=1]?"
+    },
+    {
+      "$id": 15,
+      "label": "ev02090100_0140",
+      "style": 124,
+      "name": "Yes, water!"
+    },
+    {
+      "$id": 16,
+      "label": "ev02090100_0150",
+      "style": 124,
+      "name": "Water!"
+    },
+    {
+      "$id": 17,
+      "label": "ev02090100_0160",
+      "style": 124,
+      "name": "Let's go, Mio-chan!"
+    },
+    {
+      "$id": 18,
+      "label": "ev02090100_0170",
+      "style": 124,
+      "name": "Okay!"
+    },
+    {
+      "$id": 19,
+      "label": "ev02090100_0180",
+      "style": 124,
+      "name": "Huh, she's got plenty of energy after all."
+    },
+    {
+      "$id": 20,
+      "label": "ev02090100_0190",
+      "style": 124,
+      "name": "If she's feeling better, that's good news, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "label": "ev02090100_0200",
+      "style": 124,
+      "name": "...I just hope it isn't a mirage[ML:line len=1]"
+    }
+  ]
+}

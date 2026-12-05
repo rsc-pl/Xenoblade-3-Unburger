@@ -1,0 +1,336 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03080100_0010",
+      "style": 124,
+      "name": "This is the land of the Great Sword."
+    },
+    {
+      "$id": 2,
+      "label": "ev03080100_0020",
+      "style": 124,
+      "name": "Though I suppose that much is common knowledge[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev03080100_0030",
+      "style": 124,
+      "name": "There are several routes that lead there."
+    },
+    {
+      "$id": 4,
+      "label": "ev03080100_0040",
+      "style": 124,
+      "name": "The northern route and the southern route."
+    },
+    {
+      "$id": 5,
+      "label": "ev03080100_0050",
+      "style": 124,
+      "name": "And then there is the central route, which\ncuts straight through the great ocean vortex."
+    },
+    {
+      "$id": 6,
+      "label": "ev03080100_0060",
+      "style": 124,
+      "name": "The central route[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03080100_0061",
+      "style": 124,
+      "name": "Is that even possible?"
+    },
+    {
+      "$id": 8,
+      "label": "ev03080100_0070",
+      "style": 124,
+      "name": "No one ever has."
+    },
+    {
+      "$id": 9,
+      "label": "ev03080100_0080",
+      "style": 124,
+      "name": "Well, that's a letdown."
+    },
+    {
+      "$id": 10,
+      "label": "ev03080100_9010",
+      "style": 124,
+      "name": "Whether by sea or by air,"
+    },
+    {
+      "$id": 11,
+      "label": "ev03080100_9020",
+      "style": 124,
+      "name": "anything that gets too close to\nthe vortex is torn to pieces."
+    },
+    {
+      "$id": 12,
+      "label": "ev03080100_0110",
+      "style": 124,
+      "name": "It's nothing like ordinary waves or wind."
+    },
+    {
+      "$id": 13,
+      "label": "ev03080100_0115",
+      "style": 124,
+      "name": "Some sort of force is at work here."
+    },
+    {
+      "$id": 14,
+      "label": "ev03080100_0120",
+      "style": 124,
+      "name": "Therefore[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev03080100_0130",
+      "style": 124,
+      "name": "by process of elimination, that leaves two routes."
+    },
+    {
+      "$id": 16,
+      "label": "ev03080100_0135",
+      "style": 124,
+      "name": "North and south. But I do not recommend the north."
+    },
+    {
+      "$id": 17,
+      "label": "ev03080100_0140",
+      "style": 124,
+      "name": "Why?"
+    },
+    {
+      "$id": 18,
+      "label": "ev03080100_0150",
+      "style": 124,
+      "name": "The path is treacherous, and the Agnian\nstronghold, the Castle, is located there."
+    },
+    {
+      "$id": 19,
+      "label": "ev03080100_0160",
+      "style": 124,
+      "name": "It would be difficult just to pass through."
+    },
+    {
+      "$id": 20,
+      "label": "ev03080100_0170",
+      "style": 124,
+      "name": "You were right, Taion."
+    },
+    {
+      "$id": 21,
+      "label": "ev03080100_0180",
+      "style": 124,
+      "name": "Of course I was."
+    },
+    {
+      "$id": 22,
+      "label": "ev03080100_0190",
+      "style": 124,
+      "name": "Furthermore, you are Ouroboros."
+    },
+    {
+      "$id": 23,
+      "label": "ev03080100_0200",
+      "style": 124,
+      "name": "Other colonies you face could end up like ours."
+    },
+    {
+      "$id": 24,
+      "label": "ev03080100_0210",
+      "style": 124,
+      "name": "It's bound to happen."
+    },
+    {
+      "$id": 25,
+      "label": "ev03080100_0220",
+      "style": 124,
+      "name": "To the south, the front lines are relatively stable."
+    },
+    {
+      "$id": 26,
+      "label": "ev03080100_0225",
+      "style": 124,
+      "name": "Even if you take this route[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev03080100_0230",
+      "style": 124,
+      "name": "you should be able to reach your\ndestination within two months."
+    },
+    {
+      "$id": 28,
+      "label": "ev03080100_0240",
+      "style": 124,
+      "name": "Two months[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev03080100_0250",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev03080100_0260",
+      "style": 124,
+      "name": "However[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev03080100_0270",
+      "style": 124,
+      "name": "But what?"
+    },
+    {
+      "$id": 32,
+      "label": "ev03080100_0280",
+      "style": 124,
+      "name": "Even if you manage to get there..."
+    },
+    {
+      "$id": 33,
+      "label": "ev03080100_0285",
+      "style": 124,
+      "name": "this[ML:line len=1 ] \"City,\" was it?"
+    },
+    {
+      "$id": 34,
+      "label": "ev03080100_0290",
+      "style": 124,
+      "name": "It's hard to believe the City could be here."
+    },
+    {
+      "$id": 35,
+      "label": "ev03080100_0300",
+      "style": 124,
+      "name": "[ML:line len=1]What do you mean?"
+    },
+    {
+      "$id": 36,
+      "label": "ev03080100_0310",
+      "style": 124,
+      "name": "We once advanced into this area,\nbut there was nothing there."
+    },
+    {
+      "$id": 37,
+      "label": "ev03080100_0320",
+      "style": 124,
+      "name": "Only the Great Sword, piercing the land."
+    },
+    {
+      "$id": 38,
+      "label": "ev03080100_0330",
+      "style": 124,
+      "name": "Of course, it all depends on what\nthe word \"City\" even refers to."
+    },
+    {
+      "$id": 39,
+      "label": "ev03080100_0340",
+      "style": 124,
+      "name": "It could be a person, or it could be a thing."
+    },
+    {
+      "$id": 40,
+      "label": "ev03080100_0350",
+      "style": 124,
+      "name": "The way Guernica said it, didn't\nit sound kind of like a Colony?"
+    },
+    {
+      "$id": 41,
+      "label": "ev03080100_0360",
+      "style": 124,
+      "name": "Huh? Sounded more like an object to me."
+    },
+    {
+      "$id": 42,
+      "label": "ev03080100_0370",
+      "style": 124,
+      "name": "Will you still head there?"
+    },
+    {
+      "$id": 43,
+      "label": "ev03080100_0375",
+      "style": 124,
+      "name": "This land?"
+    },
+    {
+      "$id": 44,
+      "label": "ev03080100_0380",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] That's our purpose."
+    },
+    {
+      "$id": 45,
+      "label": "ev03080100_0390",
+      "style": 124,
+      "name": "It's so that we can live[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev03080100_0400",
+      "style": 124,
+      "name": "Then I have nothing more to say."
+    },
+    {
+      "$id": 47,
+      "label": "ev03080100_0410",
+      "style": 124,
+      "name": "Bolearis."
+    },
+    {
+      "$id": 48,
+      "label": "ev03080100_0420",
+      "style": 124,
+      "name": "Yes, Ma'am."
+    },
+    {
+      "$id": 49,
+      "label": "ev03080100_0430",
+      "style": 124,
+      "name": "For their departure,"
+    },
+    {
+      "$id": 50,
+      "label": "ev03080100_0435",
+      "style": 124,
+      "name": "give them all the help you can."
+    },
+    {
+      "$id": 51,
+      "label": "ev03080100_0440",
+      "style": 124,
+      "name": "Of course!"
+    },
+    {
+      "$id": 52,
+      "label": "ev03080100_0450",
+      "style": 124,
+      "name": "Feel free to use our facilities as you see fit."
+    },
+    {
+      "$id": 53,
+      "label": "ev03080100_0460",
+      "style": 124,
+      "name": "Rest up."
+    }
+  ]
+}

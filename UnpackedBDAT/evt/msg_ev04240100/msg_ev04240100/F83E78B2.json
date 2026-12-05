@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<587B7C73>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This, too, is a connection."
+      "<DBAF43F0>": "This, too, is en."
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<0474BD5E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A connection..."
+      "<DBAF43F0>": "En[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,13 +54,13 @@
       "$id": 7,
       "<8C7DD24D>": "<062C3C05>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If I recall, the meaning is..."
+      "<DBAF43F0>": "If I recall, the meaning is[ML:line len=1]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<7F82CC5A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Fate."
+      "<DBAF43F0>": "Fate[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<A5C4CA99>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Fate, is it..."
+      "<DBAF43F0>": "Fate, is it[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<435FF438>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Perhaps it would have been better if\nI had cut you down then and there..."
+      "<DBAF43F0>": "Perhaps it would have been better if\nI had cut you down then and there[ML:line len=1]"
     },
     {
       "$id": 17,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<8689E585>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For now, I am grateful..."
+      "<DBAF43F0>": "For now, I am grateful[ML:line len=1]"
     },
     {
       "$id": 20,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<ED2543EC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "An \"opportunity,\" huh..."
+      "<DBAF43F0>": "An \"opportunity,\" huh[ML:line len=1]"
     }
   ]
 }

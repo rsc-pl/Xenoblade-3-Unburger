@@ -1,0 +1,306 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03090100_0010",
+      "style": 124,
+      "name": "Mio-chan[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03090100_0020",
+      "style": 124,
+      "name": "It's all right. Ethel said we could use\nthe facilities freely, remember?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03090100_0030",
+      "style": 124,
+      "name": "You won't have any strength if you don't eat."
+    },
+    {
+      "$id": 4,
+      "label": "ev03090100_0040",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03090100_0050",
+      "style": 124,
+      "name": "Act like you belong, okay?"
+    },
+    {
+      "$id": 6,
+      "label": "ev03090100_0060",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03090100_0070",
+      "style": 124,
+      "name": "Hey."
+    },
+    {
+      "$id": 8,
+      "label": "ev03090100_0080",
+      "style": 124,
+      "name": "What is this[ML:line len=1]?"
+    },
+    {
+      "$id": 9,
+      "label": "ev03090100_0090",
+      "style": 124,
+      "name": "It belonged to my best friend.\nHe wore it up until a year ago."
+    },
+    {
+      "$id": 10,
+      "label": "ev03090100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 11,
+      "label": "ev03090100_0110",
+      "style": 124,
+      "name": "Yeah, he's dead. In a battle with Colony Psi."
+    },
+    {
+      "$id": 12,
+      "label": "ev03090100_0120",
+      "style": 124,
+      "name": "You people killed him."
+    },
+    {
+      "$id": 13,
+      "label": "ev03090100_0130",
+      "style": 124,
+      "name": "Shot right through here."
+    },
+    {
+      "$id": 14,
+      "label": "ev03090100_0140",
+      "style": 124,
+      "name": "Straight through the center."
+    },
+    {
+      "$id": 15,
+      "label": "ev03090100_0150",
+      "style": 124,
+      "name": "You're wrong! We're from Colony Gam[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev03090100_0160",
+      "style": 124,
+      "name": "Mio-chan[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev03090100_0170",
+      "style": 124,
+      "name": "If you want to shoot someone, shoot me anytime."
+    },
+    {
+      "$id": 18,
+      "label": "ev03090100_0175",
+      "style": 124,
+      "name": "If that will satisfy you."
+    },
+    {
+      "$id": 19,
+      "label": "ev03090100_0180",
+      "style": 124,
+      "name": "Bold thing to say."
+    },
+    {
+      "$id": 20,
+      "label": "ev03090100_0190",
+      "style": 124,
+      "name": "What's this[ML:line len=1 ] You've barely got any time left."
+    },
+    {
+      "$id": 21,
+      "label": "ev03090100_0195",
+      "style": 124,
+      "name": "Guess you don't value your life much."
+    },
+    {
+      "$id": 22,
+      "label": "ev03090100_0200",
+      "style": 124,
+      "name": "Dying today, dying in three months...\nwhat's the difference, right?"
+    },
+    {
+      "$id": 23,
+      "label": "ev03090100_0210",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev03090100_0220",
+      "style": 124,
+      "name": "Just try not to get poisoned before then."
+    },
+    {
+      "$id": 25,
+      "label": "ev03090100_0230",
+      "style": 124,
+      "name": "That's horrible... How could he say that[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev03090100_0240",
+      "style": 124,
+      "name": "Sena, it's fine."
+    },
+    {
+      "$id": 27,
+      "label": "ev03090100_0250",
+      "style": 124,
+      "name": "We have done the same thing to someone\nelse, even if it was not his best friend."
+    },
+    {
+      "$id": 28,
+      "label": "ev03090100_0260",
+      "style": 124,
+      "name": "[ML:line len=1]It couldn't be helped."
+    },
+    {
+      "$id": 29,
+      "label": "ev03090100_0265",
+      "style": 124,
+      "name": "If we hadn't, we wouldn't be here either[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev03090100_0270",
+      "style": 124,
+      "name": "\"Couldn't be helped\"[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev03090100_0275",
+      "style": 124,
+      "name": "That is how things were, until now."
+    },
+    {
+      "$id": 32,
+      "label": "ev03090100_0280",
+      "style": 124,
+      "name": "But things are different."
+    },
+    {
+      "$id": 33,
+      "label": "ev03090100_0285",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 34,
+      "label": "ev03090100_0290",
+      "style": 124,
+      "name": "...Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev03090100_0300",
+      "style": 124,
+      "name": "I want to put this power to good use."
+    },
+    {
+      "$id": 36,
+      "label": "ev03090100_0305",
+      "style": 124,
+      "name": "Even if they don't understand us right now."
+    },
+    {
+      "$id": 37,
+      "label": "ev03090100_0310",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!?"
+    },
+    {
+      "$id": 38,
+      "label": "ev03090100_0320",
+      "style": 124,
+      "name": "It's on the house. Please, eat up."
+    },
+    {
+      "$id": 39,
+      "label": "ev03090100_0330",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 40,
+      "label": "ev03090100_0340",
+      "style": 124,
+      "name": "Our Colony is Dirt-rank, you know?"
+    },
+    {
+      "$id": 41,
+      "label": "ev03090100_0345",
+      "style": 124,
+      "name": "Things were pretty rough. Thanks to you, we were saved."
+    },
+    {
+      "$id": 42,
+      "label": "ev03090100_0350",
+      "style": 124,
+      "name": "Besides[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev03090100_0355",
+      "style": 124,
+      "name": "we have a choice now."
+    },
+    {
+      "$id": 44,
+      "label": "ev03090100_0360",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 45,
+      "label": "ev03090100_0370",
+      "style": 124,
+      "name": "The choice not to fight."
+    },
+    {
+      "$id": 46,
+      "label": "ev03090100_0380",
+      "style": 124,
+      "name": "We don't have to take anyone's life anymore.\nI've wished for this for so long."
+    },
+    {
+      "$id": 47,
+      "label": "ev03090100_0390",
+      "style": 124,
+      "name": "And it's all thanks to you."
+    },
+    {
+      "$id": 48,
+      "label": "ev03090100_0391",
+      "style": 124,
+      "name": "Thank you."
+    }
+  ]
+}

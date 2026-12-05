@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06252100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06252100_0015",
+      "style": 124,
+      "name": "No one told me they had the Sword of [System:Ruby rt=Origin ]the End[/System:Ruby]!"
+    },
+    {
+      "$id": 3,
+      "label": "ev06252100_0020",
+      "style": 124,
+      "name": "Thanks to that, I made a total fool of myself!"
+    },
+    {
+      "$id": 4,
+      "label": "ev06252100_0030",
+      "style": 124,
+      "name": "The unexpected happens."
+    },
+    {
+      "$id": 5,
+      "label": "ev06252100_0035",
+      "style": 124,
+      "name": "Fascinating."
+    },
+    {
+      "$id": 6,
+      "label": "ev06252100_0040",
+      "style": 124,
+      "name": "So, what're you gonna do?"
+    },
+    {
+      "$id": 7,
+      "label": "ev06252100_0045",
+      "style": 124,
+      "name": "You're not about to say we'll just leave them be, are you?"
+    },
+    {
+      "$id": 8,
+      "label": "ev06252100_0050",
+      "style": 124,
+      "name": "We must accept it."
+    },
+    {
+      "$id": 9,
+      "label": "ev06252100_0055",
+      "style": 124,
+      "name": "Whether outside or inside, let the flow take its course."
+    },
+    {
+      "$id": 10,
+      "label": "ev06252100_0060",
+      "style": 124,
+      "name": "You're always like that, aren't you?"
+    },
+    {
+      "$id": 11,
+      "label": "ev06252100_0070",
+      "style": 124,
+      "name": "That's simply what I am."
+    },
+    {
+      "$id": 12,
+      "label": "ev06252100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06252100_0085",
+      "style": 124,
+      "name": "Then I'll just do as I please."
+    },
+    {
+      "$id": 14,
+      "label": "ev06252100_0090",
+      "style": 124,
+      "name": "Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev06252100_0095",
+      "style": 124,
+      "name": "Even though we were the ones who gave them that power."
+    },
+    {
+      "$id": 16,
+      "label": "ev06252100_0100",
+      "style": 124,
+      "name": "What is it, Y?"
+    },
+    {
+      "$id": 17,
+      "label": "ev06252100_0110",
+      "style": 124,
+      "name": "Allow me to go first[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev06252100_0120",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev06252100_0130",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

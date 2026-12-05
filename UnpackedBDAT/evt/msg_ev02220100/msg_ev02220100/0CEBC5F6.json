@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<08157955>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "After doing whatever the hell you wanted...\nlet's see what kind of face you've got."
+      "<DBAF43F0>": "You've done whatever you damn well pleased.\nLet's see what you look like."
     },
     {
       "$id": 9,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<424D0833>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-This is..."
+      "<DBAF43F0>": "Th[ML:line len=1] this is[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -96,31 +96,31 @@
       "$id": 14,
       "<8C7DD24D>": "<880ACF64>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So wrinkled..."
+      "<DBAF43F0>": "So wrinkled[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<31D6F1C0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He's like Guernica. That \"aging\" thing?"
+      "<DBAF43F0>": "He looks like Guernica.\nIs that what they call aging?"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<B0BB2594>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wonder..."
+      "<DBAF43F0>": "I wonder[ML:line len=1]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<352621F9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ugh... uunh..."
+      "<DBAF43F0>": "[ML:undisp ]Ugh[ML:line len=1] uunh[ML:line len=1]"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<2BA66110>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are..."
+      "<DBAF43F0>": "You are[ML:line len=1]"
     }
   ]
 }

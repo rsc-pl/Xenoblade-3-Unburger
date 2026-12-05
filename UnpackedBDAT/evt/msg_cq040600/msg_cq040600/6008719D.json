@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Most likely..."
+      "<DBAF43F0>": "Most likely[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're being evasive, Commander."
+      "<DBAF43F0>": "You could've just asked me, Commander."
     },
     {
       "$id": 8,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "However..."
+      "<DBAF43F0>": "However[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "If you and your people were to make a\nmove, this place could be endangered."
+      "<DBAF43F0>": "If you and your people made a move,\nthis place could be put in danger."
     },
     {
       "$id": 15,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes..."
+      "<DBAF43F0>": "Yes[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That it was an event that occurred\nwhile we were unconscious."
+      "<DBAF43F0>": "That it happened while we were unconscious."
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I reported the facts as they were, but..."
+      "<DBAF43F0>": "I reported the facts as they were, but[ML:line len=1 ]"
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...I understand."
+      "<DBAF43F0>": "[ML:line len=1 ]I understand."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I will consult with my comrades."
+      "<DBAF43F0>": "I will consult with my companions."
     }
   ]
 }

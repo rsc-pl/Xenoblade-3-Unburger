@@ -1,0 +1,74 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<8EA88C76>",
+      "<ACF3531A>": "aW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "D'you remember?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<E8A36DE8>",
+      "<ACF3531A>": "aW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "See, I became friends with you lads\nand lasses to have a bit of fun."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<22B9E07E>",
+      "<ACF3531A>": "aW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And yet, being left behind in a place like this...\nit's enough to make a man cry[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<98C6F1CB>",
+      "<ACF3531A>": "aW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ain't it?"
+    }
+  ]
+}

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems it will take some time to\norganize the troops, so... please\nproceed to the port ahead of us."
+      "<DBAF43F0>": "It seems it will take some time to\norganize the troops[ML:line ] so please\nproceed to the port ahead of us."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even so..."
+      "<DBAF43F0>": "Even so[ML:line ]..."
     },
     {
       "$id": 3,

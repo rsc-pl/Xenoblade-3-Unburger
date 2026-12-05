@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, this vicinity became a\nbattlefield, and we fought back,\nthough we were few in number."
+      "<DBAF43F0>": "Yes. This area became a battlefield, and though\nthere were only a few of us, we fought back."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "At first, we used our knowledge of the\nterrain to our advantage, but eventually,\nwe were overwhelmed by numbers..."
+      "<DBAF43F0>": "At first, the terrain gave us an advantage,\nbut eventually they overwhelmed us\nwith sheer numbers[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Many of our comrades were saved by\nthe efforts of the unit that served\nas the rear guard... But......"
+      "<DBAF43F0>": "Thanks to the efforts of the unit\nthat stayed behind as our rear guard,\nmany of our comrades survived[ML:line len=1 ] But......"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It looks like a monster's den now."
+      "<DBAF43F0>": "Looks like it's a den of monsters now."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even if a sending is necessary,\nit seems impossible like this."
+      "<DBAF43F0>": "Even if we need to perform the Sending,\nI don't think we can as things stand."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh? Ah... Yes."
+      "<DBAF43F0>": "Huh? Ah[ML:line len=1 ] Yes."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're so stiff. You could at least say\n\"Let's kick their arses!\" or something."
+      "<DBAF43F0>": "You're so stiff. You could at least say,\n\"Let's blow 'em away!\" or something."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Um... Let's kick their arses!"
+      "<DBAF43F0>": "Um[ML:line len=1 ] Let's blow them away!"
     },
     {
       "$id": 12,

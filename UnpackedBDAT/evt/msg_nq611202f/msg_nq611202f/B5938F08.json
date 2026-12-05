@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hehe, you're so energetic. Now\nthen, let's get started right away[ML:line len=1]"
+      "<DBAF43F0>": "Hehe, you're so energetic. Now\nthen, let's get started right away[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "is what I'd like to say, but\nfirst, let's have you go\nthrough some simple training."
+      "<DBAF43F0>": "[ML:line len=1 ]is what I'd like to say, but\nfirst, let's have you go\nthrough some simple training."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This shop handles various materials,\nso your job will be to sort them."
+      "<DBAF43F0>": "This shop handles various materials,\nso sorting them will be the job\nfor you two."
     },
     {
       "$id": 9,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Axel, Finley, do your best!"
+      "<DBAF43F0>": "Axel, Finny, do your best!"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 49,
-      "<DBAF43F0>": "Choose the type of item presented by\nthe shopkeeper from the options."
+      "<DBAF43F0>": "Choose the category of the item presented\nby the shopkeeper from the options."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 49,
-      "<DBAF43F0>": "You will pass the training by answering\nall questions correctly. You can retry\neven if you make a mistake."
+      "<DBAF43F0>": "Answer every question correctly to pass\nthe training. You can retry even if\nyou make a mistake."
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category\nof Dainty Shroom?"
+      "<DBAF43F0>": "What is the category\nof Kogasa Mushroom?"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category of Jalapenoki?"
+      "<DBAF43F0>": "What is the category of Spicy Enoki?"
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category\nof Lucky Spice?"
+      "<DBAF43F0>": "What is the category\nof Lucky Rats?"
     },
     {
       "$id": 21,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category\nof Cool Potato?"
+      "<DBAF43F0>": "What is the category\nof Crazy Potato?"
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category of Oil Lentil?"
+      "<DBAF43F0>": "What is the category of Oil Beans?"
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category\nof Sour Gooseberry?"
+      "<DBAF43F0>": "What is the category\nof Sharp Cranberry?"
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category\nof Bizarrenacle?"
+      "<DBAF43F0>": "What is the category\nof Strange Shell?"
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What is the category of Varicini?"
+      "<DBAF43F0>": "What is the category of Varochini?"
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Wood"
+      "<DBAF43F0>": "Tree"
     },
     {
       "$id": 32,
@@ -518,7 +518,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What is this...?"
+      "<DBAF43F0>": "I wonder what this is..."
     },
     {
       "$id": 50,
@@ -538,7 +538,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With this, I can safely entrust\nyou with inventory management."
+      "<DBAF43F0>": "Looks like I can trust you\nwith organizing the stock."
     },
     {
       "$id": 52,
@@ -558,7 +558,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, of course. In fact,\nI'd like to ask you."
+      "<DBAF43F0>": "Yes, of course. If anything,\nI'd be the one asking you to help."
     },
     {
       "$id": 54,
@@ -578,7 +578,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The rest is up to you. Both\nof you, do your best."
+      "<DBAF43F0>": "The rest is up to you.\nDo your best, both of you."
     },
     {
       "$id": 56,
@@ -618,7 +618,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 79,
-      "<DBAF43F0>": "A new supply depot has been\nestablished in Colony 9. New\nproducts are now available for purchase."
+      "<DBAF43F0>": "The new Colony 9 Supply Depot has been set up.\nNew items are now available for purchase."
     },
     {
       "$id": 60,

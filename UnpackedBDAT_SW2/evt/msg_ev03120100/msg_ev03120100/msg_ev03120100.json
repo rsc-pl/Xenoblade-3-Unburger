@@ -1,0 +1,156 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03120100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]It's not fair!"
+    },
+    {
+      "$id": 2,
+      "label": "ev03120100_0020",
+      "style": 124,
+      "name": "What's wrong, Sena?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03120100_0030",
+      "style": 124,
+      "name": "I was thinking about it all last night..."
+    },
+    {
+      "$id": 4,
+      "label": "ev03120100_0035",
+      "style": 124,
+      "name": "It's not fair that it's always Lanz and the others!"
+    },
+    {
+      "$id": 5,
+      "label": "ev03120100_0040",
+      "style": 124,
+      "name": "Not fair[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev03120100_0050",
+      "style": 124,
+      "name": "Well, it isn't fair, right?"
+    },
+    {
+      "$id": 7,
+      "label": "ev03120100_0055",
+      "style": 124,
+      "name": "Even when we Interlink,\nthey're the ones in control, right?"
+    },
+    {
+      "$id": 8,
+      "label": "ev03120100_0060",
+      "style": 124,
+      "name": "All I get to do is watch."
+    },
+    {
+      "$id": 9,
+      "label": "ev03120100_0070",
+      "style": 124,
+      "name": "Yeah, that's kind of unfair."
+    },
+    {
+      "$id": 10,
+      "label": "ev03120100_0080",
+      "style": 124,
+      "name": "Don't you think so too, Mio-chan?"
+    },
+    {
+      "$id": 11,
+      "label": "ev03120100_0090",
+      "style": 124,
+      "name": "I wouldn't call it unfair, but[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev03120100_0100",
+      "style": 124,
+      "name": "I do sometimes think, 'No, you shouldn't go right there...'"
+    },
+    {
+      "$id": 13,
+      "label": "ev03120100_0110",
+      "style": 124,
+      "name": "Right?! See?!"
+    },
+    {
+      "$id": 14,
+      "label": "ev03120100_0120",
+      "style": 124,
+      "name": "So you want to be the one in control?"
+    },
+    {
+      "$id": 15,
+      "label": "ev03120100_0130",
+      "style": 124,
+      "name": "I just want to do more."
+    },
+    {
+      "$id": 16,
+      "label": "ev03120100_0135",
+      "style": 124,
+      "name": "I want to be[ML:line len=1 ] useful to everyone."
+    },
+    {
+      "$id": 17,
+      "label": "ev03120100_0140",
+      "style": 124,
+      "name": "Heh, that's so like you, Sena."
+    },
+    {
+      "$id": 18,
+      "label": "ev03120100_0150",
+      "style": 124,
+      "name": "[ML:line len=1]I think you'll be fine, though."
+    },
+    {
+      "$id": 19,
+      "label": "ev03120100_0160",
+      "style": 124,
+      "name": "\"The desire to protect\"[ML:line len=1] that was it, right?"
+    },
+    {
+      "$id": 20,
+      "label": "ev03120100_0170",
+      "style": 124,
+      "name": "Noah said that?\nYeah."
+    },
+    {
+      "$id": 21,
+      "label": "ev03120100_0180",
+      "style": 124,
+      "name": "As long as you have that, your turn will come."
+    },
+    {
+      "$id": 22,
+      "label": "ev03120100_0190",
+      "style": 124,
+      "name": "Really?"
+    },
+    {
+      "$id": 23,
+      "label": "ev03120100_0200",
+      "style": 124,
+      "name": "I'm sure it'll be fine."
+    }
+  ]
+}

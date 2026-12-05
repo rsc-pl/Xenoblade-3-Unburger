@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But now that I've come here..."
+      "<DBAF43F0>": "But now that I've come here[ML:line ]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's nothing but \"no,\" \"impossible,\" and \"not permitted.\""
+      "<DBAF43F0>": "It's nothing but \"no,\"\n\"impossible,\" and \"not permitted.\""
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...These are the Elder's orders."
+      "<DBAF43F0>": "[ML:line ]These are the Elder's orders."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "We humbly request your understanding, Matia-sama."
+      "<DBAF43F0>": "We humbly request your\nunderstanding, Matia-sama."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "We cannot grant permission unless you are\naccompanied by an escort of at least platoon size."
+      "<DBAF43F0>": "We can't grant permission unless\nyou bring at least a platoon-sized escort."
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Of course you do."
+      "<DBAF43F0>": "Of course."
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "As for myself, never mind a platoon..."
+      "<DBAF43F0>": "I would be willing to take more than a platoon[ML:line ]"
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I have stated that I alone am sufficient."
+      "<DBAF43F0>": "I am telling you that I can\nmanage on my own."
     },
     {
       "$id": 17,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]"
     },
     {
       "$id": 21,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... what a nuisance."
+      "<DBAF43F0>": "Ah[ML:line ] what a nuisance."
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Now then..."
+      "<DBAF43F0>": "Now then[ML:line ]"
     },
     {
       "$id": 26,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]?"
     }
   ]
 }

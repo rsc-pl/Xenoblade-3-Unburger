@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05080100_0010",
+      "style": 124,
+      "name": "This is... the City[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05080100_0020",
+      "style": 124,
+      "name": "We finally made it[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05080100_0025",
+      "style": 124,
+      "name": "I'm not sure we can say that just yet[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev05080100_0030",
+      "style": 124,
+      "name": "Why not?"
+    },
+    {
+      "$id": 5,
+      "label": "ev05080100_0040",
+      "style": 124,
+      "name": "We still don't know whether they're friend or foe."
+    },
+    {
+      "$id": 6,
+      "label": "ev05080100_0045",
+      "style": 124,
+      "name": "It's too early to lower our guard."
+    },
+    {
+      "$id": 7,
+      "label": "ev05080100_0050",
+      "style": 124,
+      "name": "Classic Taion."
+    },
+    {
+      "$id": 8,
+      "label": "ev05080100_0060",
+      "style": 124,
+      "name": "You're just too optimistic."
+    },
+    {
+      "$id": 9,
+      "label": "ev05080100_0070",
+      "style": 124,
+      "name": "I want to believe them."
+    },
+    {
+      "$id": 10,
+      "label": "ev05080100_0075",
+      "style": 124,
+      "name": "Her eyes[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05080100_0080",
+      "style": 124,
+      "name": "They were the same as his[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev05080100_0090",
+      "style": 124,
+      "name": "She said they oppose Moebius, didn't she?"
+    },
+    {
+      "$id": 13,
+      "label": "ev05080100_0100",
+      "style": 124,
+      "name": "If that's the case, then we can trust them, can't we?"
+    },
+    {
+      "$id": 14,
+      "label": "ev05080100_0110",
+      "style": 124,
+      "name": "\"The enemy of my enemy is my friend,\" huh?"
+    },
+    {
+      "$id": 15,
+      "label": "ev05080100_0115",
+      "style": 124,
+      "name": "Makes sense."
+    },
+    {
+      "$id": 16,
+      "label": "ev05080100_0120",
+      "style": 124,
+      "name": "Honestly[ML:line len=1 ] you all..."
+    },
+    {
+      "$id": 17,
+      "label": "ev05080100_0130",
+      "style": 124,
+      "name": "That's what makes you so\ndependable, Taion."
+    },
+    {
+      "$id": 18,
+      "label": "ev05080100_0140",
+      "style": 124,
+      "name": "Alright, I understand."
+    },
+    {
+      "$id": 19,
+      "label": "ev05080100_0145",
+      "style": 124,
+      "name": "I'll go along with you."
+    },
+    {
+      "$id": 20,
+      "label": "ev05080100_0150",
+      "style": 124,
+      "name": "But please, don't let your guard down."
+    },
+    {
+      "$id": 21,
+      "label": "ev05080100_0160",
+      "style": 124,
+      "name": "We know."
+    }
+  ]
+}

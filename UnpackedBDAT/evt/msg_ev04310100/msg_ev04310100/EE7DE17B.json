@@ -48,31 +48,31 @@
       "$id": 6,
       "<8C7DD24D>": "<E614F379>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Yeah. For some reason... I'm relieved to hear that."
+      "<DBAF43F0>": "[ML:line len=1 ]Yeah. For some reason[ML:line len=1 ] I'm relieved to hear that."
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<19803F52>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Still, using life like that... it's just wrong."
+      "<DBAF43F0>": "[ML:line len=1 ]Still, using life like that... it's just wrong."
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<DE004FE3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Was there no other way for them to use their lives...?"
+      "<DBAF43F0>": "Was there no other way for them to use their lives[ML:line len=1 ]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<02033115>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Something more important than life itself..."
+      "<DBAF43F0>": "Something more important than life itself[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<42DC90FB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The two of them fought to gain it."
+      "<DBAF43F0>": "The two of them fought to gain it[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<06992604>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Or perhaps a sense of fulfillment..."
+      "<DBAF43F0>": "Or perhaps a sense of fulfillment[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<A1A8BC01>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I don't know."
+      "<DBAF43F0>": "I don't know[ML:line len=1]"
     },
     {
       "$id": 17,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<9E53DF1E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...I hope they did."
+      "<DBAF43F0>": "[ML:line len=1]I hope they did."
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<565B53F2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To me..."
+      "<DBAF43F0>": "To me[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<F60B4F7D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }

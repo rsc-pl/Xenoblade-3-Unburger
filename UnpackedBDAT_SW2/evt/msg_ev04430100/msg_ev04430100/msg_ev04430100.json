@@ -1,0 +1,60 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04430100_0010",
+      "style": 124,
+      "name": "Has the Flow of Causality slipped from my grasp[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04430100_0020",
+      "style": 124,
+      "name": "Or perhaps[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev04430100_0025",
+      "style": 124,
+      "name": "...will it return to my hand once more[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev04430100_0030",
+      "style": 124,
+      "name": "And if it does? What will you do?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04430100_0040",
+      "style": 124,
+      "name": "That is already decided."
+    },
+    {
+      "$id": 6,
+      "label": "ev04430100_0045",
+      "style": 124,
+      "name": "I will create a \"time\" for you and me."
+    },
+    {
+      "$id": 7,
+      "label": "ev04430100_0050",
+      "style": 124,
+      "name": "An unchanging time for the two of us[ML:line len=1]"
+    }
+  ]
+}

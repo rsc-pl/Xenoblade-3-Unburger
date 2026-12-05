@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<F9242B48>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is as far as your father can go..."
+      "<DBAF43F0>": "This is as far as your father can go[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<B7B7356C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But your father and mother's feelings..."
+      "<DBAF43F0>": "But your father and mother's feelings[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -78,25 +78,25 @@
       "$id": 11,
       "<8C7DD24D>": "<5C35DEA0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Just as your father and mother did..."
+      "<DBAF43F0>": "Just as your father and mother did[ML:line len=1]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<D3CD9D4A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<143FE2A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](crying)"
+      "<DBAF43F0>": "[ML:undisp ](Crying ad-lib)"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<6FCF9B1B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We'll always... be by your side..."
+      "<DBAF43F0>": "We'll always[ML:line len=1] be by your side[ML:line len=1]"
     }
   ]
 }

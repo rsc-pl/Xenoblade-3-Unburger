@@ -1,0 +1,54 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02250100_0010",
+      "style": 124,
+      "name": "This feels awkward[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev02250100_0020",
+      "style": 124,
+      "name": "It can't be helped."
+    },
+    {
+      "$id": 3,
+      "label": "ev02250100_0030",
+      "style": 124,
+      "name": "Sorry."
+    },
+    {
+      "$id": 4,
+      "label": "ev02250100_0035",
+      "style": 124,
+      "name": "This is our fault, isn't it?"
+    },
+    {
+      "$id": 5,
+      "label": "ev02250100_0040",
+      "style": 124,
+      "name": "There's no need to apologize.\nEthel said so herself, remember?"
+    },
+    {
+      "$id": 6,
+      "label": "ev02250100_0050",
+      "style": 124,
+      "name": "Mm[ML:line len=1]"
+    }
+  ]
+}

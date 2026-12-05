@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<0BD6DC70>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is it, all of a sudden?"
+      "<DBAF43F0>": "What's the matter, all of a sudden?"
     },
     {
       "$id": 5,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<A6620B38>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is it about the dinner duty roster, desu mo?"
+      "<DBAF43F0>": "Is it about who's on cooking duty, mo?"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<A48F394C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<E357CAA6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Can't turn your blade on your comrades... is that it?"
+      "<DBAF43F0>": "Can't turn your blade on your companions[ML:line len=1] is that it?"
     },
     {
       "$id": 13,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<F2EE7D55>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How convenient."
+      "<DBAF43F0>": "How selfish."
     },
     {
       "$id": 16,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<E5288E51>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<C4ABB5F9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If that's true... then they are not the enemy."
+      "<DBAF43F0>": "If that's true... then they are not the enemy[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<B6F3F641>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...in this meeting."
+      "<DBAF43F0>": "...in the fact that we met."
     },
     {
       "$id": 24,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<5B081DC5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To that great sword... at full speed."
+      "<DBAF43F0>": "To that Great Sword... at full speed[ML:line len=1]"
     },
     {
       "$id": 31,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<E25AA992>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Dammit... we're still not quite on the same page."
+      "<DBAF43F0>": "[ML:line len=1]Dammit... we're still not quite on the same page."
     },
     {
       "$id": 33,
@@ -216,13 +216,13 @@
       "$id": 34,
       "<8C7DD24D>": "<F9D3D871>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I guess so..."
+      "<DBAF43F0>": "I guess so[ML:line len=1]"
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<9035A302>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's an unusual pattern."
+      "<DBAF43F0>": "[ML:line len=1 ]That's an unusual pattern."
     },
     {
       "$id": 36,
@@ -264,7 +264,7 @@
       "$id": 42,
       "<8C7DD24D>": "<7ECF90A8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Generally speaking, you're better off doubting\nso-called common sense."
+      "<DBAF43F0>": "You'd be better off questioning\nwhat people take for granted."
     },
     {
       "$id": 43,

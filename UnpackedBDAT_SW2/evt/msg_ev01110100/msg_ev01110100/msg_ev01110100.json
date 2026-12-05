@@ -1,0 +1,198 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01110100_0010",
+      "style": 124,
+      "name": "What's this emergency assembly all about?"
+    },
+    {
+      "$id": 2,
+      "label": "ev01110100_0020",
+      "style": 124,
+      "name": "A royal decree from the Castle, apparently."
+    },
+    {
+      "$id": 3,
+      "label": "ev01110100_0025",
+      "style": 124,
+      "name": "They say an enemy mobile unit is approaching this area."
+    },
+    {
+      "$id": 4,
+      "label": "ev01110100_0030",
+      "style": 124,
+      "name": "Seriously[ML:line len=1]? I only just got to sleep."
+    },
+    {
+      "$id": 5,
+      "label": "ev01110100_0040",
+      "style": 124,
+      "name": "That's what you get for staying up late, mo."
+    },
+    {
+      "$id": 6,
+      "label": "ev01110100_0050",
+      "style": 124,
+      "name": "Whose fault do you think it was that I couldn't sleep?"
+    },
+    {
+      "$id": 7,
+      "label": "ev01110100_0060",
+      "style": 124,
+      "name": "The Power Assist I asked you to service..."
+    },
+    {
+      "$id": 8,
+      "label": "ev01110100_0065",
+      "style": 124,
+      "name": "...the settings were a total mess!"
+    },
+    {
+      "$id": 9,
+      "label": "ev01110100_0070",
+      "style": 124,
+      "name": "Mo? Ah... that was probably for someone else, mo."
+    },
+    {
+      "$id": 10,
+      "label": "ev01110100_0080",
+      "style": 124,
+      "name": "Riku is popular, so offers come\npouring in from all sorts of people, mo."
+    },
+    {
+      "$id": 11,
+      "label": "ev01110100_0090",
+      "style": 124,
+      "name": "That's how they got mixed up, mo."
+    },
+    {
+      "$id": 12,
+      "label": "ev01110100_0100",
+      "style": 124,
+      "name": "Well, if it bothers you, you can\njust readjust the settings yourself, mo."
+    },
+    {
+      "$id": 13,
+      "label": "ev01110100_0110",
+      "style": 124,
+      "name": "[ML:line len=1]That's why I'm running on no sleep!"
+    },
+    {
+      "$id": 14,
+      "label": "ev01110100_0120",
+      "style": 124,
+      "name": "I will now relay the details of today's mission."
+    },
+    {
+      "$id": 15,
+      "label": "ev01110100_0130",
+      "style": 124,
+      "name": "The target of this mission is this object,\ncurrently approaching our controlled territory."
+    },
+    {
+      "$id": 16,
+      "label": "ev01110100_0140",
+      "style": 124,
+      "name": "Based on its observed mass, we estimate\nit to be quite large."
+    },
+    {
+      "$id": 17,
+      "label": "ev01110100_0150",
+      "style": 124,
+      "name": "Based on its velocity, it is expected\nto reach Alfeto Valley at 0100 hours."
+    },
+    {
+      "$id": 18,
+      "label": "ev01110100_0160",
+      "style": 124,
+      "name": "Powerful ether energy is emanating\nfrom the target."
+    },
+    {
+      "$id": 19,
+      "label": "ev01110100_0170",
+      "style": 124,
+      "name": "Your mission is to proceed to the\nvalley by the designated time..."
+    },
+    {
+      "$id": 20,
+      "label": "ev01110100_0180",
+      "style": 124,
+      "name": "...and investigate and destroy this ether source."
+    },
+    {
+      "$id": 21,
+      "label": "ev01110100_0190",
+      "style": 124,
+      "name": "Commander, I have a question."
+    },
+    {
+      "$id": 22,
+      "label": "ev01110100_0200",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 23,
+      "label": "ev01110100_0210",
+      "style": 124,
+      "name": "\"Destroy\"... Does that mean it belongs to the Agnus army?"
+    },
+    {
+      "$id": 24,
+      "label": "ev01110100_0220",
+      "style": 124,
+      "name": "That is unknown."
+    },
+    {
+      "$id": 25,
+      "label": "ev01110100_0230",
+      "style": 124,
+      "name": "We have unconfirmed intelligence\nsuggesting they are also targeting this."
+    },
+    {
+      "$id": 26,
+      "label": "ev01110100_0240",
+      "style": 124,
+      "name": "In that case, it would be best to\nassume it belongs to a third party[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev01110100_0250",
+      "style": 124,
+      "name": "Combat with Agnus forces in the area is to be expected."
+    },
+    {
+      "$id": 28,
+      "label": "ev01110100_0260",
+      "style": 124,
+      "name": "Details will be sent to your Iris once the operation begins."
+    },
+    {
+      "$id": 29,
+      "label": "ev01110100_0270",
+      "style": 124,
+      "name": "Carry out the mission with the utmost vigilance."
+    },
+    {
+      "$id": 30,
+      "label": "ev01110100_0280",
+      "style": 124,
+      "name": "That is all."
+    }
+  ]
+}

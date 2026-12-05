@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<F18F08AF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Right then..."
+      "<DBAF43F0>": "Right[ML:line len=1] then."
     },
     {
       "$id": 2,
@@ -36,13 +36,13 @@
       "$id": 4,
       "<8C7DD24D>": "<A4D8CE3B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "H-Hey!"
+      "<DBAF43F0>": "H-Hey?"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<6A3DF2FA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alpha is..."
+      "<DBAF43F0>": "Alpha is[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<EA7AFBA9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A vessel...?"
+      "<DBAF43F0>": "A vessel[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<FC99B57C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even now, the annihilation events continue."
+      "<DBAF43F0>": "Even as we speak, the Annihilation Events continue."
     },
     {
       "$id": 14,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<1B76E6D5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And until when?!"
+      "<DBAF43F0>": "And what do you mean, \"until that time\"?"
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<61E7EF93>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 21,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<E4FA0BC6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is support."
+      "<DBAF43F0>": "We're keeping it going."
     },
     {
       "$id": 25,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<C8145583>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In that case..."
+      "<DBAF43F0>": "In that case[ML:line len=1]"
     },
     {
       "$id": 33,
@@ -216,7 +216,7 @@
       "$id": 34,
       "<8C7DD24D>": "<D2402377>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]?"
     },
     {
       "$id": 35,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<E63D2E3E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We will entrust our lives to you."
+      "<DBAF43F0>": "Rex and I will entrust our lives to you."
     },
     {
       "$id": 39,
@@ -258,7 +258,7 @@
       "$id": 41,
       "<8C7DD24D>": "<E6B77D77>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But...!"
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 42,
@@ -270,7 +270,7 @@
       "$id": 43,
       "<8C7DD24D>": "<D3FBC373>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]"
     },
     {
       "$id": 44,
@@ -294,19 +294,19 @@
       "$id": 47,
       "<8C7DD24D>": "<3D8D837E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 48,
       "<8C7DD24D>": "<7483FCD5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sensei..."
+      "<DBAF43F0>": "Master[ML:line len=1]"
     },
     {
       "$id": 49,
       "<8C7DD24D>": "<9CCB0809>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sensei..."
+      "<DBAF43F0>": "Sensei[ML:line len=1]"
     },
     {
       "$id": 50,
@@ -330,7 +330,7 @@
       "$id": 53,
       "<8C7DD24D>": "<B4D8EF0E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmph."
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line len=1 ]"
     },
     {
       "$id": 54,
@@ -372,7 +372,7 @@
       "$id": 60,
       "<8C7DD24D>": "<24F9806A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The events of today, and all matters concerning\nOrigin, will fade into a hazy memory..."
+      "<DBAF43F0>": "What happened here and everything about Origin\nwill fade into hazy memories[ML:line ]"
     },
     {
       "$id": 61,
@@ -390,7 +390,7 @@
       "$id": 63,
       "<8C7DD24D>": "<60F1DA58>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Whether tomorrow... or a thousand years from now..."
+      "<DBAF43F0>": "Whether tomorrow[ML:line ] or a thousand years from now[ML:line ]"
     },
     {
       "$id": 64,
@@ -438,7 +438,7 @@
       "$id": 71,
       "<8C7DD24D>": "<75B50EDE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That this would happen..."
+      "<DBAF43F0>": "That this would happen[ML:line len=1 ]"
     },
     {
       "$id": 72,

@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...If you have more to\nspare, let me know, mo."
+      "<DBAF43F0>": "...If you have any to spare,\nplease sell it to me, mo."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We have [ML:flagParam bdatNum=7 ] on hand..."
+      "<DBAF43F0>": "We have [ML:flagParam bdatNum=7 ] cylinders' worth on hand..."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Or did you want to\nmodify the cylinder, mo?"
+      "<DBAF43F0>": "...Or do you want to modify\nthe cylinder, mo?"
     },
     {
       "$id": 13,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...The work is perfect, mo. It\ncannot be modified any further, mo."
+      "<DBAF43F0>": "...It's perfect now, mo. It can't\nbe modified any further, mo."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...The required materials are\nmechanical parts found in the\nAetia and Fornis regions, mo."
+      "<DBAF43F0>": "...The required materials are mechanical parts\nfound in Aetia Region and Fornis Region, mo."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...The required materials are\nmechanical parts found in the\nPentelas and Keves Castle regions..."
+      "<DBAF43F0>": "...The materials for the upgrade are found in\nPentelas Region and\nKeves Castle Region[ML:line ]"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "and also the Cadensia region, mo."
+      "<DBAF43F0>": "and in Cadensia Region. They're\nmechanical parts, mo."
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...The required materials are\nmechanical parts obtained from\ndefeating Levnisters, mo."
+      "<DBAF43F0>": "...The required materials are\nmechanical parts obtained from\ndefeating Levnises, mo."
     },
     {
       "$id": 26,

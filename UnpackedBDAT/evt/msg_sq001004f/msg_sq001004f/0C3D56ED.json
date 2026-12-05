@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The objective has been\nachieved, but... what now?"
+      "<DBAF43F0>": "We've achieved our objective[ML:line ] but what now?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We should probably go and report..."
+      "<DBAF43F0>": "We should probably go and report[ML:line ]"
     },
     {
       "$id": 5,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We have a rare chance with few\nguards watching. We'll stay here\nand do some recon for tomorrow."
+      "<DBAF43F0>": "Since there aren't many guards\nwatching, we'll take this chance\nto scout the place out for tomorrow."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If that's the case..."
+      "<DBAF43F0>": "If that's the case[ML:line ]"
     }
   ]
 }

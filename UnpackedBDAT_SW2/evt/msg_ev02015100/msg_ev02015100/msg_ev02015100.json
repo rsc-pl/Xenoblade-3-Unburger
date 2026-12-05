@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02015100_0010",
+      "style": 124,
+      "name": "I'm sorry[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev02015100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02015100_0030",
+      "style": 124,
+      "name": "If only I'd arrived a moment sooner..."
+    },
+    {
+      "$id": 4,
+      "label": "ev02015100_0035",
+      "style": 124,
+      "name": "...I could have saved more lives[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev02015100_0040",
+      "style": 124,
+      "name": "Uh, um[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev02015100_0050",
+      "style": 124,
+      "name": "I am Ethel of Colony 4."
+    },
+    {
+      "$id": 7,
+      "label": "ev02015100_0060",
+      "style": 124,
+      "name": "\"Silver Ethel\"[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev02015100_0070",
+      "style": 124,
+      "name": "The one who pushed her Colony all the way to Silver,\neven though she's only in her third term[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev02015100_0080",
+      "style": 124,
+      "name": "There are those who call me that."
+    },
+    {
+      "$id": 10,
+      "label": "ev02015100_0090",
+      "style": 124,
+      "name": "But you don't measure a person by color."
+    },
+    {
+      "$id": 11,
+      "label": "ev02015100_0100",
+      "style": 124,
+      "name": "Here[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev02015100_0110",
+      "style": 124,
+      "name": "That is a fine [System:Ruby rt=Blade ]weapon[/System:Ruby]."
+    }
+  ]
+}

@@ -30,25 +30,25 @@
       "$id": 3,
       "<8C7DD24D>": "<81CFD0DD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "As weapons to kill the [System:Ruby rt=Agnus ]enemy[/System:Ruby]."
+      "<DBAF43F0>": "As weapons to kill the [System:Ruby rt=Agnus ]enemy[/System:Ruby][ML:line len=1]"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<AC120337>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's right."
+      "<DBAF43F0>": "That's right[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<660A81CE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We..."
+      "<DBAF43F0>": "We[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<847642D1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...live..."
+      "<DBAF43F0>": "...live[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<F892F3FE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Tch! Quit darting around!"
+      "<DBAF43F0>": "Tch! Quit darting around[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<B0997A05>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...you're a pain in the ass!"
+      "<DBAF43F0>": "...of all people."
     },
     {
       "$id": 11,
@@ -126,19 +126,19 @@
       "$id": 19,
       "<8C7DD24D>": "<E8B7B0CB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Tch, that Hoope bastard... he's as quick as Noah."
+      "<DBAF43F0>": "[ML:line len=1]Tch, that Hoop bastard... he's as quick as Noah."
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<A9BDF483>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Eunie... you're a subtle pain."
+      "<DBAF43F0>": "Eunie[ML:line len=1] you're actually pretty annoying."
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<787118E2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kite."
+      "<DBAF43F0>": "Kaitz"
     },
     {
       "$id": 22,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<99149BDD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa..."
     },
     {
       "$id": 25,
@@ -180,31 +180,31 @@
       "$id": 28,
       "<8C7DD24D>": "<DFC5FCCD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch..."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1]"
     },
     {
       "$id": 29,
       "<8C7DD24D>": "<213C7E09>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Right, Kite was there too... D-Dammit, let my guard down!"
+      "<DBAF43F0>": "Right, Kaitz was there too.\nI-I let my guard down[ML:line len=1]"
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<F37A92A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Gah!"
+      "<DBAF43F0>": "[ML:undisp ]Gah![ML:line len=1]"
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<76A9BE42>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Panting)... (Panting)... (Panting)..."
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa[ML:line len=1] Haa... Haa[ML:line len=1] Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<8D8C4C21>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ngh... (Heavy panting)"
+      "<DBAF43F0>": "[ML:undisp ]Ngh[ML:line len=1]\nHaaah... Haaah... Haaah..."
     },
     {
       "$id": 33,
@@ -216,13 +216,13 @@
       "$id": 34,
       "<8C7DD24D>": "<E7A814CC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Thanks. I owe you, Joran."
+      "<DBAF43F0>": "That's a big help. Thanks, Joran."
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<80E51D76>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That deadweight..."
+      "<DBAF43F0>": "That deadweight[ML:line len=1]"
     },
     {
       "$id": 36,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<CF0248C2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kite, keep firing Arts as long as you can."
+      "<DBAF43F0>": "Kaitz, keep firing Arts as long as you can."
     },
     {
       "$id": 39,
@@ -264,7 +264,7 @@
       "$id": 42,
       "<8C7DD24D>": "<91F7DED9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We're going to disrupt them."
+      "<DBAF43F0>": "We're going to throw them off."
     },
     {
       "$id": 43,
@@ -276,7 +276,7 @@
       "$id": 44,
       "<8C7DD24D>": "<A504CBAC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Our target is..."
+      "<DBAF43F0>": "Our target is[ML:line len=1]"
     },
     {
       "$id": 45,
@@ -294,7 +294,7 @@
       "$id": 47,
       "<8C7DD24D>": "<9149ACC2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why him...?"
+      "<DBAF43F0>": "Why him[ML:line len=1]"
     },
     {
       "$id": 48,
@@ -318,7 +318,7 @@
       "$id": 51,
       "<8C7DD24D>": "<75BC157C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Pisses me off, but yeah."
+      "<DBAF43F0>": "Much as I hate it."
     },
     {
       "$id": 52,
@@ -348,7 +348,7 @@
       "$id": 56,
       "<8C7DD24D>": "<05190BE5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Eunie, take out Kite!"
+      "<DBAF43F0>": "Eunie, take out Kaitz!"
     },
     {
       "$id": 57,
@@ -372,7 +372,7 @@
       "$id": 60,
       "<8C7DD24D>": "<6A2B3B6D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Something's off about Gessel's team's movements..."
+      "<DBAF43F0>": "Something's off about Gessel's team's movements[ML:line len=1]"
     },
     {
       "$id": 61,
@@ -396,7 +396,7 @@
       "$id": 64,
       "<8C7DD24D>": "<118A5CE6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kite was the decoy!"
+      "<DBAF43F0>": "Kaitz was the decoy!"
     },
     {
       "$id": 65,
@@ -450,7 +450,7 @@
       "$id": 73,
       "<8C7DD24D>": "<2AAA0EB8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guuh... HRAAAGH!!"
+      "<DBAF43F0>": "[ML:undisp ]Guuh[ML:line len=1] HRAAAGH!!"
     },
     {
       "$id": 74,
@@ -498,19 +498,19 @@
       "$id": 81,
       "<8C7DD24D>": "<E2D09E84>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "L-Lanz...!"
+      "<DBAF43F0>": "L-Lanz[ML:line len=1]"
     },
     {
       "$id": 82,
       "<8C7DD24D>": "<BE346063>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "D-Don't... move..."
+      "<DBAF43F0>": "D-Don't... move[ML:line len=1]"
     },
     {
       "$id": 83,
       "<8C7DD24D>": "<884C948A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're the one they're after!"
+      "<DBAF43F0>": "You're the one they're after[ML:line len=1]"
     },
     {
       "$id": 84,
@@ -522,13 +522,13 @@
       "$id": 85,
       "<8C7DD24D>": "<B9F62E5E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guuh!"
+      "<DBAF43F0>": "[ML:undisp ]Guuh[ML:line len=1]!"
     },
     {
       "$id": 86,
       "<8C7DD24D>": "<5A986B64>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "B-But...!"
+      "<DBAF43F0>": "B-But[ML:line len=1]"
     },
     {
       "$id": 87,
@@ -552,13 +552,13 @@
       "$id": 90,
       "<8C7DD24D>": "<3E3BCE6E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Uuh..."
+      "<DBAF43F0>": "[ML:undisp ]Uuh[ML:line len=1]"
     },
     {
       "$id": 91,
       "<8C7DD24D>": "<7ED25CA7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "F-For me...?"
+      "<DBAF43F0>": "F-For me[ML:line len=1]"
     },
     {
       "$id": 92,
@@ -576,19 +576,19 @@
       "$id": 94,
       "<8C7DD24D>": "<FCFFD8A7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'll give you..."
+      "<DBAF43F0>": "All of me..."
     },
     {
       "$id": 95,
       "<8C7DD24D>": "<81678EA0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...all of me."
+      "<DBAF43F0>": "I'll give it to you."
     },
     {
       "$id": 96,
       "<8C7DD24D>": "<697231F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "U-Use this... to fight."
+      "<DBAF43F0>": "U-Use this[ML:line len=1] to fight."
     },
     {
       "$id": 97,

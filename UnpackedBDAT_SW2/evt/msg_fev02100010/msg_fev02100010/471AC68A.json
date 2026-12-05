@@ -1,0 +1,494 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<1B470CDA>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Aaaah, that felt amazing!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<2E8E4666>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mio, how are you feeling?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<4C489FC1>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Much better. Cooling off in\nthe lake really helped."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<D02988E4>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm glad."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<A04B5EBC>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All that moving around\nmade me hungry."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<46F34B1D>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We should still have some rations\nleft. After we rest a bit[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<B581D2BA>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hah... this is shaping up to be\nquite the leisurely journey."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<F0C36B4B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You agreed to rest at the\noasis too, didn't you?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<08A732D1>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I decided we needed to rest\nand check our route."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<FC695B3B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, you should've gone for a swim\nand cooled your head off a little."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<8BEB8A66>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even if we are in the middle of a\ndesert with a clear view, it's far\ntoo reckless to have no one on watch."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<D47811CA>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah[ML:line len=1 ] you're right."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<DC3CDBF6>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thanks. Now I can keep walking."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<83D27FB2>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You've helped me so many times\nsince we became a team, Taion."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<87C9CD86>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah. If Taion hadn't been here,\nwe might not still be alive."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<8F2B43D8>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's my job to devise\nthe best strategy."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<9FE27CE3>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Taion, could you tell us the\nroute out of this desert?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<F0243375>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<BBD7344F>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll keep heading south from here\nand make for the Ribbi Plains first."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<9D4B0341>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Looks like we have a lot\nmore walking ahead of us."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<3B059C06>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, if we're just going to be walking\nthrough this wasteland for ages, why\ndon't we make camp here for the night?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<D658F301>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We don't know if we'll find any\nwater up ahead, after all."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<C731D5AB>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You have a point, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<533134C0>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We've been walking nonstop since we\nentered the wastes. You just said\nyourself that we need to rest, Taion."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<7697C0A2>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, and besides! I'm starting\nto get hungry, too."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<BF163337>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mio-chan[ML:line len=1 ]"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<C4E3F423>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I heard someone say they\nwere hungry, mo."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<2E46F876>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Riku! Manana! Where\nhave you two been?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<78789513>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We went to look for\ningredients, mo."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<7861F520>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At an oasis, we can eat something\nother than field rations, mo!"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<69685D8B>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eating delicious food will fill\nyou right up with energy, mo!"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<2D540526>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, Manana's going to unveil\nher specialty dish, mo!"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<BFDFF4E9>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What, you're going to cook?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<B46978EA>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, mo."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<BB98D861>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana's cooking is\nincredibly delicious."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<AE216669>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However[ML:line len=1 ]"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<1F1C0CF9>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now be good and wait two hours\nuntil the meal is ready, mo."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<FCBAF8A5>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh!? Two hours!? No matter how you\nslice it, that's way too long..."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<29515004>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Cooking is just chucking\ningredients into a pot, isn't it?"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<9188A6A7>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Momo?! What are you\nsaying, mo~~~!"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<3845FA57>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Do you think anything will do\nas long as it gives you energy, mo!?"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<DE112415>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana refuses to just boil and\neat something when she knows she\ncan make it delicious, mo!!"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<08330CCE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana, could you let us help?\nI think we could get the food\nready faster that way."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<E53E36F9>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Momomo... Understood, mo."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<B097B7A4>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But if you want to help Manana,\nthere's one thing I need to\ntell you first, mo."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<8BF44753>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana will do the taste-testing, mo!\nYou are absolutely, positively\nforbidden from doing it, mo!"
+    }
+  ]
+}

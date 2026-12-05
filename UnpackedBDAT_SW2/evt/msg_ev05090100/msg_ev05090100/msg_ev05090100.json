@@ -1,0 +1,318 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05090100_0010",
+      "style": 124,
+      "name": "Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05090100_0020",
+      "style": 124,
+      "name": "It's Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05090100_0030",
+      "style": 124,
+      "name": "They're Ouroboros?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05090100_0040",
+      "style": 124,
+      "name": "Ouroboros from Keves and Agnus[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05090100_0050",
+      "style": 124,
+      "name": "Aren't they just kids[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05090100_0060",
+      "style": 124,
+      "name": "Why did you let them in? They could be enemies."
+    },
+    {
+      "$id": 7,
+      "label": "ev05090100_0070",
+      "style": 124,
+      "name": "It's over[ML:line len=1] this place will become a battlefield too."
+    },
+    {
+      "$id": 8,
+      "label": "ev05090100_0080",
+      "style": 124,
+      "name": "They're whispering... \"Ouroboros.\"[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev05090100_0090",
+      "style": 124,
+      "name": "Doesn't look like we're exactly welcome here."
+    },
+    {
+      "$id": 10,
+      "label": "ev05090100_0100",
+      "style": 124,
+      "name": "Uninvited guests, I suppose."
+    },
+    {
+      "$id": 11,
+      "label": "ev05090100_0110",
+      "style": 124,
+      "name": "They're the ones who captured us, though!"
+    },
+    {
+      "$id": 12,
+      "label": "ev05090100_0120",
+      "style": 124,
+      "name": "That person[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05090100_0122",
+      "style": 124,
+      "name": "She looks like the Moebius we fought at Colony 4[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05090100_0130",
+      "style": 124,
+      "name": "You're right. There are people\njust as wrinkly, mo."
+    },
+    {
+      "$id": 15,
+      "label": "ev05090100_0140",
+      "style": 124,
+      "name": "There are some little ones too, mo."
+    },
+    {
+      "$id": 16,
+      "label": "ev05090100_0141",
+      "style": 124,
+      "name": "A race I've never seen before, mo!"
+    },
+    {
+      "$id": 17,
+      "label": "ev05090100_0150",
+      "style": 124,
+      "name": "No... I'm sure they're humans, just like us."
+    },
+    {
+      "$id": 18,
+      "label": "ev05090100_0160",
+      "style": 124,
+      "name": "You're the Ouroboros?"
+    },
+    {
+      "$id": 19,
+      "label": "ev05090100_0170",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 20,
+      "label": "ev05090100_0180",
+      "style": 124,
+      "name": "You've got, what, another year or two\nat best? You have no future[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "label": "ev05090100_0190",
+      "style": 124,
+      "name": "Why would Vandham-san give the power\nof Ouroboros... to people like you[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05090100_0200",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev05090100_0210",
+      "style": 124,
+      "name": "What's this all of a sudden?"
+    },
+    {
+      "$id": 24,
+      "label": "ev05090100_0215",
+      "style": 124,
+      "name": "That's incredibly rude."
+    },
+    {
+      "$id": 25,
+      "label": "ev05090100_0220",
+      "style": 124,
+      "name": "I suppose I should introduce them."
+    },
+    {
+      "$id": 26,
+      "label": "ev05090100_0225",
+      "style": 124,
+      "name": "They were Ouroboros candidates."
+    },
+    {
+      "$id": 27,
+      "label": "ev05090100_0230",
+      "style": 124,
+      "name": "All of them were required to fight Moebius,\nand trained day after day."
+    },
+    {
+      "$id": 28,
+      "label": "ev05090100_0240",
+      "style": 124,
+      "name": "Including Shania over there."
+    },
+    {
+      "$id": 29,
+      "label": "ev05090100_0250",
+      "style": 124,
+      "name": "You guys were?"
+    },
+    {
+      "$id": 30,
+      "label": "ev05090100_0260",
+      "style": 124,
+      "name": "Are you satisfied? Now that you've\nstolen Ouroboros from us[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev05090100_0270",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev05090100_0280",
+      "style": 124,
+      "name": "That's enough."
+    },
+    {
+      "$id": 33,
+      "label": "ev05090100_0285",
+      "style": 124,
+      "name": "Whatever the circumstances,\nthese are the ones my father chose."
+    },
+    {
+      "$id": 34,
+      "label": "ev05090100_0290",
+      "style": 124,
+      "name": "As proof, they have stood against\nmany Moebius already."
+    },
+    {
+      "$id": 35,
+      "label": "ev05090100_0300",
+      "style": 124,
+      "name": "Their power is real."
+    },
+    {
+      "$id": 36,
+      "label": "ev05090100_0305",
+      "style": 124,
+      "name": "It was in Shania's report, wasn't it?"
+    },
+    {
+      "$id": 37,
+      "label": "ev05090100_0310",
+      "style": 124,
+      "name": "Report?"
+    },
+    {
+      "$id": 38,
+      "label": "ev05090100_0320",
+      "style": 124,
+      "name": "I had Shania keep track of your every move."
+    },
+    {
+      "$id": 39,
+      "label": "ev05090100_0330",
+      "style": 124,
+      "name": "Ever since the incident in the valley."
+    },
+    {
+      "$id": 40,
+      "label": "ev05090100_0340",
+      "style": 124,
+      "name": "What?!"
+    },
+    {
+      "$id": 41,
+      "label": "ev05090100_0350",
+      "style": 124,
+      "name": "All the way back then[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev05090100_0360",
+      "style": 124,
+      "name": "Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev05090100_0370",
+      "style": 124,
+      "name": "We all share the same cause."
+    },
+    {
+      "$id": 44,
+      "label": "ev05090100_0380",
+      "style": 124,
+      "name": "Monica-san[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev05090100_0390",
+      "style": 124,
+      "name": "Y-Yes, understood[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev05090100_0400",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 47,
+      "label": "ev05090100_0410",
+      "style": 124,
+      "name": "Please, don't take offense."
+    },
+    {
+      "$id": 48,
+      "label": "ev05090100_0415",
+      "style": 124,
+      "name": "They mean no harm."
+    },
+    {
+      "$id": 49,
+      "label": "ev05090100_0420",
+      "style": 124,
+      "name": "[ML:line len=1]Well, even so..."
+    },
+    {
+      "$id": 50,
+      "label": "ev05090100_0430",
+      "style": 124,
+      "name": "This doesn't exactly feel comfortable."
+    }
+  ]
+}

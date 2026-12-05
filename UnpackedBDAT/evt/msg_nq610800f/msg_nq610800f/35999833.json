@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, this isn't a weapon, it's\na musical instrument... Hmm,\nhow should I explain it?"
+      "<DBAF43F0>": "No, this isn't a weapon. It's what you call\na musical instrument[ML:line len=1 ]\nHmm... how should I explain it?"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To teach the concept of music,\nit's best to actually play it\nand let you hear it, but..."
+      "<DBAF43F0>": "The easiest way to explain music\nwould be to play it for you, but..."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems to be broken.\nThe strings are snapped."
+      "<DBAF43F0>": "Looks like it's broken.\nThe strings have snapped."
     },
     {
       "$id": 9,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is, but I just don't feel\nlike leaving it behind..."
+      "<DBAF43F0>": "I know, but somehow I just\ndon't want to leave it behind..."
     },
     {
       "$id": 12,

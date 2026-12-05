@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You said you found Amagi......?"
+      "<DBAF43F0>": "You said you'd found Amagi, but...?"
     },
     {
       "$id": 3,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's a Beaconstone... When we\ncan't use transmissions, we light\na smoke to signal danger."
+      "<DBAF43F0>": "That's a Beaconstone[ML:line len=1 ] When\ntransmissions are unavailable, we light it\nto send up smoke and signal danger."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Someone's in danger."
+      "<DBAF43F0>": "So someone's in danger, then?"
     },
     {
       "$id": 9,

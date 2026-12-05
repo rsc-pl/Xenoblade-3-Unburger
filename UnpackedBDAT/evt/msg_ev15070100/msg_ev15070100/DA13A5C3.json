@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<2F92C748>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ngh...!"
+      "<DBAF43F0>": "[ML:undisp ]Ngh[ML:line len=1 ]!"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<FEE40CD5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "he still will not fall?"
+      "<DBAF43F0>": "he still will not fall[ML:line ]"
     },
     {
       "$id": 4,
@@ -42,25 +42,25 @@
       "$id": 5,
       "<8C7DD24D>": "<A3656D34>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "what a parting gift you left us."
+      "<DBAF43F0>": "what a parting gift you left us[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<A9EDB97F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](grunts, bracing against Alpha's assault)"
+      "<DBAF43F0>": "[ML:undisp ](ad-lib, enduring an attack from Alpha's second form)"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<A7D46E97>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If only..."
+      "<DBAF43F0>": "If only[ML:line len=1]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<E6F8B8A9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "if only *those two* were here..."
+      "<DBAF43F0>": "\"those two\" were here[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -108,13 +108,13 @@
       "$id": 16,
       "<8C7DD24D>": "<6B56B6CC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That light...!"
+      "<DBAF43F0>": "That light[ML:line len=1]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<AAA75740>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No way...!"
+      "<DBAF43F0>": "No way[ML:line len=1]"
     },
     {
       "$id": 18,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<C119C80F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're so damn loud."
+      "<DBAF43F0>": "You never stop nagging, do you?"
     },
     {
       "$id": 21,

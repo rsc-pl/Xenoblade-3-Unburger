@@ -1,0 +1,96 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05035100_0010",
+      "style": 124,
+      "name": "Whoa... This thing's damn huge[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05035100_0020",
+      "style": 124,
+      "name": "I can't even see the top[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05035100_0030",
+      "style": 124,
+      "name": "We finally made it."
+    },
+    {
+      "$id": 4,
+      "label": "ev05035100_0040",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05035100_0050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05035100_0060",
+      "style": 124,
+      "name": "Let's go directly beneath the Great Sword."
+    },
+    {
+      "$id": 7,
+      "label": "ev05035100_0070",
+      "style": 124,
+      "name": "If this is the place Guernica told us\nabout, there's bound to be something here."
+    },
+    {
+      "$id": 8,
+      "label": "ev05035100_0080",
+      "style": 124,
+      "name": "Let's be careful."
+    },
+    {
+      "$id": 9,
+      "label": "ev05035100_0085",
+      "style": 124,
+      "name": "We've been pushin' it a bit too much lately."
+    },
+    {
+      "$id": 10,
+      "label": "ev05035100_0090",
+      "style": 124,
+      "name": "Hah, that's rare coming from you."
+    },
+    {
+      "$id": 11,
+      "label": "ev05035100_0100",
+      "style": 124,
+      "name": "Shut it."
+    },
+    {
+      "$id": 12,
+      "label": "ev05035100_0110",
+      "style": 124,
+      "name": "Lanz is right."
+    },
+    {
+      "$id": 13,
+      "label": "ev05035100_0115",
+      "style": 124,
+      "name": "Let's stay alert as we move."
+    }
+  ]
+}

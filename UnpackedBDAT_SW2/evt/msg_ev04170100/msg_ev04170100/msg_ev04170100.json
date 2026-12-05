@@ -1,0 +1,264 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04170100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph!"
+    },
+    {
+      "$id": 2,
+      "label": "ev04170100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Nnngh[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev04170100_0025",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 4,
+      "label": "ev04170100_0030",
+      "style": 124,
+      "name": "Phew[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev04170100_0040",
+      "style": 124,
+      "name": "Good thing I adjusted the Power Assist last night, mo."
+    },
+    {
+      "$id": 6,
+      "label": "ev04170100_0050",
+      "style": 124,
+      "name": "Power's up at least 30% by\nin-house comparison, mo."
+    },
+    {
+      "$id": 7,
+      "label": "ev04170100_0060",
+      "style": 124,
+      "name": "What the hell is \"in-house comparison\"?"
+    },
+    {
+      "$id": 8,
+      "label": "ev04170100_0070",
+      "style": 124,
+      "name": "I get that weaklings like us need stuff like this,\nunlike the Agnus lot, but..."
+    },
+    {
+      "$id": 9,
+      "label": "ev04170100_0080",
+      "style": 124,
+      "name": "But what, mo?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04170100_0090",
+      "style": 124,
+      "name": "Isn't there something more... BAM!\nYou know? Something that goes BAM[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev04170100_0100",
+      "style": 124,
+      "name": "I don't really understand when you explain it\nwith sound effects, mo."
+    },
+    {
+      "$id": 12,
+      "label": "ev04170100_0110",
+      "style": 124,
+      "name": "You know[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev04170100_0115",
+      "style": 124,
+      "name": "Like Noah's \"thing.\""
+    },
+    {
+      "$id": 14,
+      "label": "ev04170100_0120",
+      "style": 124,
+      "name": "What do you mean, \"thing\"?"
+    },
+    {
+      "$id": 15,
+      "label": "ev04170100_0130",
+      "style": 124,
+      "name": "Seriously, Taion?"
+    },
+    {
+      "$id": 16,
+      "label": "ev04170100_0140",
+      "style": 124,
+      "name": "[ML:line len=1]You know what I mean, right?\nDon't make me say it."
+    },
+    {
+      "$id": 17,
+      "label": "ev04170100_0150",
+      "style": 124,
+      "name": "What are you planning to use it for, mo?"
+    },
+    {
+      "$id": 18,
+      "label": "ev04170100_0160",
+      "style": 124,
+      "name": "Huh? Well, that's[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev04170100_0170",
+      "style": 124,
+      "name": "You're not planning on using it on Joran, are you, mo?"
+    },
+    {
+      "$id": 20,
+      "label": "ev04170100_0180",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 21,
+      "label": "ev04170100_0190",
+      "style": 124,
+      "name": "If so, I can't go along with this, mo."
+    },
+    {
+      "$id": 22,
+      "label": "ev04170100_0200",
+      "style": 124,
+      "name": "Why not!?"
+    },
+    {
+      "$id": 23,
+      "label": "ev04170100_0210",
+      "style": 124,
+      "name": "So I hit the mark, mo."
+    },
+    {
+      "$id": 24,
+      "label": "ev04170100_0220",
+      "style": 124,
+      "name": "Ngh[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev04170100_0230",
+      "style": 124,
+      "name": "Does Noah even know about that idea of yours, mo?"
+    },
+    {
+      "$id": 26,
+      "label": "ev04170100_0240",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev04170100_0250",
+      "style": 124,
+      "name": "It is not good to decide things\nwithout consulting friends, mo."
+    },
+    {
+      "$id": 28,
+      "label": "ev04170100_0260",
+      "style": 124,
+      "name": "[ML:line len=1]He's the enemy."
+    },
+    {
+      "$id": 29,
+      "label": "ev04170100_0270",
+      "style": 124,
+      "name": "Who decided that, mo?"
+    },
+    {
+      "$id": 30,
+      "label": "ev04170100_0275",
+      "style": 124,
+      "name": "Joran never said he was an enemy, mo."
+    },
+    {
+      "$id": 31,
+      "label": "ev04170100_0280",
+      "style": 124,
+      "name": "I... decided."
+    },
+    {
+      "$id": 32,
+      "label": "ev04170100_0290",
+      "style": 124,
+      "name": "Even though you still know nothing?"
+    },
+    {
+      "$id": 33,
+      "label": "ev04170100_0300",
+      "style": 124,
+      "name": "But he..."
+    },
+    {
+      "$id": 34,
+      "label": "ev04170100_0310",
+      "style": 124,
+      "name": "You decide that after meeting him only once, mo?"
+    },
+    {
+      "$id": 35,
+      "label": "ev04170100_0320",
+      "style": 124,
+      "name": "Ugh[ML:line len=1] Then what am I supposed to do[ML:line len=1]?"
+    },
+    {
+      "$id": 36,
+      "label": "ev04170100_0330",
+      "style": 124,
+      "name": "The only thing to do is move\nforward with Noah and Eunie, mo."
+    },
+    {
+      "$id": 37,
+      "label": "ev04170100_0340",
+      "style": 124,
+      "name": "That's supposed to solve anything[ML:line len=1]?"
+    },
+    {
+      "$id": 38,
+      "label": "ev04170100_0345",
+      "style": 124,
+      "name": "You're just talking nonsense[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev04170100_0350",
+      "style": 124,
+      "name": "Besides[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev04170100_0355",
+      "style": 124,
+      "name": "That \"thing\" is not for that, mo."
+    },
+    {
+      "$id": 41,
+      "label": "ev04170100_0360",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<8C0D390D>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Guh[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<B9DAE497>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<420360D0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Why aren't you finishing them off?\nI won't get any more life that way!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<47089E43>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<E2F0FF00>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Finish them off!?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<35E6D128>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Finish them off."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<2CF8FC3C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Kill them. That's how I get more life."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<8077C4EA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Consul-sama gives it to me from that Fire Clock of Life."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<3FBDC551>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<89AD9642>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "The color is different[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<ADCAB9FB>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Yeah, it's not a normal Fire Clock of Life."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<9CD6A9E1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "In my old colony, if someone dragged\nyou down, that was the end of it."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<C3DF8AA3>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "No matter how many I killed, their lives never became\n\"[System:Ruby rt=alone ]my[/System:Ruby] life\"."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<B7777DD8>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "But here, that's not the case."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<03588A2A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Only the strong can monopolize life."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<9EF32DB1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Only the survivors get to rise through the ranks."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<C0E9BF1B>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Gessel[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<17B01BF4>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "So, just kill all the weaklings and give me their lives."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<7E70FBA3>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Gah!?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<B4740EAD>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Y-You[ML:line len=1]!?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<B04D558B>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I don't know if you're elite or what,"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<986F0C86>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "but you shouldn't get too carried away."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<E063B7B3>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<932C5177>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Same as always, Gessel."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<9DEEF7BA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "A guy who only thinks about his own life."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<C16C6FF6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "There's no way you can win against us now."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<892D68B0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Hih!"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<71E0B3D8>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I-I wasn't told about this! That\nthere were monsters like this!"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<B168B172>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Don't panic!"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<937DF79E>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Moo!"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<A6393FD5>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Moomoo!"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<13E9B9BF>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Ngh!"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<CC242102>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Uwaa!"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<01B41D09>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Ngh!"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<683D4BC0>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Y-You[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<1B29DEED>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Consul-sama."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<57EBEF9C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "So you were here after all[ML:line len=1]"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<3E2393C1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Consuls practically come as a package deal\nwith Iron Giant Gods."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<FDF0FC37>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I didn't expect Ouroboros to be here, though."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<F69AB60C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "My mistake for neglecting reconnaissance."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<5CB45F1A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "A woman[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<C2A9F275>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "They are a special anti-City task force."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<BD8304F7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "They're my dear children, whom I've raised with great care."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<7D31380E>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "It was so much trouble to raise them to this point,"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<C6C3278C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "so I need them to reap many more lives\nfor me from now on."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<94DA6F63>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Otherwise, it just wouldn't be worth it."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<2BF91C2A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "So[ML:line len=1]"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<7A533433>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 124,
+      "<DBAF43F0>": "I'll wipe every last one of you out myself."
+    }
+  ]
+}

@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<5664B4FE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What a farce."
+      "<DBAF43F0>": "[ML:line len=1]What a farce."
     },
     {
       "$id": 2,
@@ -30,25 +30,25 @@
       "$id": 3,
       "<8C7DD24D>": "<ECEFDD83>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Truly unsightly."
+      "<DBAF43F0>": "Utterly pathetic."
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<189ED5B9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alpha..."
+      "<DBAF43F0>": "Alpha[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<A810EAAE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<488E0C11>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 7,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<FF7E5AB0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I am your conscience."
+      "<DBAF43F0>": "I am the conscience."
     },
     {
       "$id": 11,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<DF26E8CB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Those words hardly suit you, Alpha."
+      "<DBAF43F0>": "That's the last thing I'd expect\nto hear from you, Alpha."
     },
     {
       "$id": 14,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<703E7C31>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A shortsighted old human, caught in shallow obsession."
+      "<DBAF43F0>": "It's a shortsighted delusion.\nIn the end, you're one of the old."
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<49A127C6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see..."
+      "<DBAF43F0>": "I see[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -150,13 +150,13 @@
       "$id": 23,
       "<8C7DD24D>": "<AC4B3F89>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You cast aside the old world and its people,\nthen set out on your journey."
+      "<DBAF43F0>": "Even if you cast aside the old world and its people\nand set out on your journey."
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<46921BF0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are incapable of understanding, Matthew."
+      "<DBAF43F0>": "I can't understand you, Matthew."
     },
     {
       "$id": 25,
@@ -168,19 +168,19 @@
       "$id": 26,
       "<8C7DD24D>": "<95A8E366>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "and finding a new path."
+      "<DBAF43F0>": "and finding a new path[ML:line len=1]"
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<966ED35A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That accumulation is what true [System:Ruby rt=future ]life[/System:Ruby] is."
+      "<DBAF43F0>": "All those things add up to true [System:Ruby rt=future ]life[/System:Ruby]."
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<B75028A4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Though saying that to an empty shell\nof a machine..."
+      "<DBAF43F0>": "[ML:line len=1]But saying that to a hollow shell\nof a machine like you..."
     },
     {
       "$id": 29,

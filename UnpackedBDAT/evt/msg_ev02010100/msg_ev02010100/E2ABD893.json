@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<D5BE0768>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sobbing, hiccuping)"
+      "<DBAF43F0>": "[ML:undisp ]Ngh[ML:line len=1] Hic... hic[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<1C9B1537>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sobbing)"
+      "<DBAF43F0>": "[ML:undisp ]Ngh... ngh[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<C210A631>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We were so close..."
+      "<DBAF43F0>": "We were so close[ML:line len=1]"
     },
     {
       "$id": 13,

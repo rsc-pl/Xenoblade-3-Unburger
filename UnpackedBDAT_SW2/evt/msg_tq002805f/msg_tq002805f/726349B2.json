@@ -1,0 +1,544 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<4657C489>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hehehe, if I do say so myself, this\nis quite a fine piece of work."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<B466C034>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's sturdy yet easy to work\nwith... Yes, that stone was a\nperfect material for accessories."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<38B331F0>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mio-san, I shall present\nthis ring to you."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<FC3AA9A2>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh...? Are you sure?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<5D437886>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course. Please accept it in\ncommemoration of our meeting."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<0A3AD957>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Wait a minute. Didn't you\ngo looking for that stone\n*because* you wanted this ring?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<836A069C>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They say that \"curiosity and\ndanger grow from the same trunk.\""
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<45721477>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I simply live by the creed\nof doing as I please."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<2708DFCE>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's surprising. I didn't\nthink there was anyone in the\nCity with that kind of outlook."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<945C41AD>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, yes, I imagine so."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<1330A304>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, it is by embracing\ndiverse ways of thinking that\nwe can be called \"human.\""
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<99839020>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In this City, there are those like\nHouse Vandham who advocate for an\noffensive against Moebius, and[ML:line ]"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<C4760C70>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "there are also those like House\nDoyle who prioritize the City's\nsurvival through non-aggression."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<278649BC>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, not all who do not\nfight necessarily share the\nsame views as House Doyle."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<47267362>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Myself, for instance."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<A0404A08>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But if we don't all fight together,\nwe'll never defeat Moebius..."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<8F1ED279>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course, I am aware of that as well.\n...It is a very difficult problem."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<8DF908B7>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But even so, I do not\nwish to give up."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<2BF6900B>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "On those people who, even if they stray from\nthe path of battle, seek the meaning of their\nbirth and strive towards a true future..."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<F77B67FA>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<76B648AF>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The City now is like a crucible, where\nmany ideologies mix in disorder."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<6E977D34>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Nevertheless, I believe that one\nday they will all melt together\nand a new harmony will be born."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<B268A849>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Just like that stone we found."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<D701E134>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Changing the subject\nfor a moment..."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<F6DBE780>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have taken quite a\nliking to you all."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<DE5C4B9C>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, I have a proposal... Would you like\nto sign an exclusive contract with me?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<6AC17EA2>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "An exclusive... contract?"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<5FEF9C77>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The right to priority access\nto my skills as a Jewel Meister[ML:line ]"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<D433B2B2>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I suppose that's one way to put it."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<43D4BF84>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Especially[ML:line ] you."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<1531DE6E>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "M-Me?"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<C67E4C2D>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mio-san, you possess a\nrare talent as a model."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<B5C5A0A3>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're clearly a diamond in the rough...\nHehehe, I can't wait to get to work."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<56B315D5>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Th-Thank you... I think?"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<C7CDB894>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, of course, I will not force you. That\nwould go against my personal creed."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<48F52A0D>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now then... May I have your answer?"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<13E41B55>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Yes, I don't mind."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<9A661316>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What do you all think?"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<52DCA6F0>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think it is a fine idea. In\nfact, it seems a generous offer."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<7D81AD2E>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're gonna make our gear,\nright? Sounds great to me."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<9809BDC0>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No objections!"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<0358DD5B>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have no objections either.\nYou certainly seem to know your craft."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<D88E79EF>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah! I want a ring\nlike Mio-chan's too!"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<16615E70>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hehehe, the contract is sealed."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<4FE3D3CF>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Oh, and one more thing. You'll have to get\nthe materials I use for my work yourselves."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<E2C5B929>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And naturally, I will be charging a fee\nfor my services, so please be aware."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<2DD84A9B>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Whaaat?!"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<2654DC99>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's not free?! I feel\nlike I've been tricked..."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<AE5FDE16>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hehehe. If anything, work done for free\nis not to be trusted."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<2CE6813F>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Besides... I have my pride\nas a Jewel Meister."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<1C183DA0>",
+      "<ACF3531A>": "W1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I vow that any item you request\nwill be delivered in a form\nthat is sure to satisfy."
+    }
+  ]
+}

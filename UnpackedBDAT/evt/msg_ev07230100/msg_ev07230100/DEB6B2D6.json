@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<8A1D599A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]*Tch*!"
+      "<DBAF43F0>": "[ML:undisp ]Ngh[ML:line len=1 ]!"
     },
     {
       "$id": 5,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<C9CE079A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We will climb the current in one go, mo!"
+      "<DBAF43F0>": "We'll ride the current all the way up in one go, mo!"
     },
     {
       "$id": 9,
@@ -72,13 +72,13 @@
       "$id": 10,
       "<8C7DD24D>": "<7F68A969>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]*Ghhk*!"
+      "<DBAF43F0>": "[ML:undisp ]Ghhk!"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<5C923A28>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-This... is all we can handle!"
+      "<DBAF43F0>": "Th[ML:line len=1 ]-this is as far as it'll go!"
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<2E020773>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is that... the center?"
+      "<DBAF43F0>": "Is that[ML:line len=1 ] the center?"
     },
     {
       "$id": 14,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<DC790BCE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Origin..."
+      "<DBAF43F0>": "Origin[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<23002C46>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Original Iron Giant God..."
+      "<DBAF43F0>": "The Original Iron Giant God[ML:line len=1 ]"
     },
     {
       "$id": 21,

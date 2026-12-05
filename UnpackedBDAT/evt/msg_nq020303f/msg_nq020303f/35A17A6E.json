@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Refrain from attacking and wait\nfor the Defender's support."
+      "<DBAF43F0>": "Hold off; wait for Defender aid."
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Everyone's passionate feelings"
+      "<DBAF43F0>": "Everyone's burning passion"
     },
     {
       "$id": 8,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Break → Topple → Launch → Smash"
+      "<DBAF43F0>": "Break → Down → Rising → Smash"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Break → Topple → Daze → Burst"
+      "<DBAF43F0>": "Break → Down → Stun → Burst"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Break → Topple → Daze → Steal Heart"
+      "<DBAF43F0>": "Break→Down→Stun→Steal Heart"
     },
     {
       "$id": 17,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "What happens when certain\nenemies are in a pinch?"
+      "<DBAF43F0>": "What happens when certain\nenemies are cornered?"
     },
     {
       "$id": 26,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "They become awakened."
+      "<DBAF43F0>": "They gain Awakening."
     },
     {
       "$id": 28,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Which of these is NOT a\nbenefit of the Daze state?"
+      "<DBAF43F0>": "Which of these is NOT a\nbenefit of the Stun state?"
     },
     {
       "$id": 30,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Normal Arts do not increase aggro."
+      "<DBAF43F0>": "Normal Arts do not increase Hate."
     }
   ]
 }

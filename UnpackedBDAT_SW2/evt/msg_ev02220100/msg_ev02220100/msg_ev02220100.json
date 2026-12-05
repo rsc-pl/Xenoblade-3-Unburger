@@ -1,0 +1,126 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02220100_0010",
+      "style": 124,
+      "name": "N-Nooooo!"
+    },
+    {
+      "$id": 2,
+      "label": "ev02220100_0020",
+      "style": 124,
+      "name": "Why...?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02220100_0023",
+      "style": 124,
+      "name": "How could I, in a place like this...?"
+    },
+    {
+      "$id": 4,
+      "label": "ev02220100_0026",
+      "style": 124,
+      "name": "I wanted to have more fun... so much more..."
+    },
+    {
+      "$id": 5,
+      "label": "ev02220100_0030",
+      "style": 124,
+      "name": "I don't want to d[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev02220100_0035",
+      "style": 124,
+      "name": "I don't want to diiiiie!"
+    },
+    {
+      "$id": 7,
+      "label": "ev02220100_0040",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev02220100_0050",
+      "style": 124,
+      "name": "You've done whatever you damn well pleased.\nLet's see what you look like."
+    },
+    {
+      "$id": 9,
+      "label": "ev02220100_0060",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 10,
+      "label": "ev02220100_0070",
+      "style": 124,
+      "name": "This mask... how do you get it off?"
+    },
+    {
+      "$id": 11,
+      "label": "ev02220100_0080",
+      "style": 124,
+      "name": "Oh?"
+    },
+    {
+      "$id": 12,
+      "label": "ev02220100_0090",
+      "style": 124,
+      "name": "Th[ML:line len=1] this is[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev02220100_0100",
+      "style": 124,
+      "name": "So different from us... To think\na Consul would look like this..."
+    },
+    {
+      "$id": 14,
+      "label": "ev02220100_0110",
+      "style": 124,
+      "name": "So wrinkled[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev02220100_0120",
+      "style": 124,
+      "name": "He looks like Guernica.\nIs that what they call aging?"
+    },
+    {
+      "$id": 16,
+      "label": "ev02220100_0130",
+      "style": 124,
+      "name": "I wonder[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev02220100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]Ugh[ML:line len=1] uunh[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev02220100_0150",
+      "style": 124,
+      "name": "You are[ML:line len=1]"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03040100_0010",
+      "style": 124,
+      "name": "That guy relies way too much on his Iris."
+    },
+    {
+      "$id": 2,
+      "label": "ev03040100_0015",
+      "style": 124,
+      "name": "And that's what he gets for it."
+    },
+    {
+      "$id": 3,
+      "label": "ev03040100_0020",
+      "style": 124,
+      "name": "It was just bad luck. The plan itself was sound."
+    },
+    {
+      "$id": 4,
+      "label": "ev03040100_0030",
+      "style": 124,
+      "name": "If only the Black Fog hadn't appeared[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03040100_0040",
+      "style": 124,
+      "name": "It's about instinct. A gut feeling."
+    },
+    {
+      "$id": 6,
+      "label": "ev03040100_0050",
+      "style": 124,
+      "name": "Your eyes only point forward."
+    },
+    {
+      "$id": 7,
+      "label": "ev03040100_0055",
+      "style": 124,
+      "name": "That's why you fall behind."
+    },
+    {
+      "$id": 8,
+      "label": "ev03040100_0060",
+      "style": 124,
+      "name": "Sound... the air... breathing[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev03040100_0065",
+      "style": 124,
+      "name": "If you can feel those things, you don't need an Iris."
+    },
+    {
+      "$id": 10,
+      "label": "ev03040100_0070",
+      "style": 124,
+      "name": "For all that talk, you backed off pretty quickly, didn't you?"
+    },
+    {
+      "$id": 11,
+      "label": "ev03040100_0080",
+      "style": 124,
+      "name": "Or are we choosing to ignore that?"
+    },
+    {
+      "$id": 12,
+      "label": "ev03040100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev03040100_0095",
+      "style": 124,
+      "name": "Putting things off isn't good, huh?"
+    },
+    {
+      "$id": 14,
+      "label": "ev03040100_0100",
+      "style": 124,
+      "name": "What? I'm not the one who got beaten."
+    },
+    {
+      "$id": 15,
+      "label": "ev03040100_0110",
+      "style": 124,
+      "name": "I just played with them until my \"time limit\" was up."
+    },
+    {
+      "$id": 16,
+      "label": "ev03040100_0120",
+      "style": 124,
+      "name": "You can always find an excuse."
+    },
+    {
+      "$id": 17,
+      "label": "ev03040100_0130",
+      "style": 124,
+      "name": "What's that supposed to mean[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev03040100_0140",
+      "style": 124,
+      "name": "Um[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev03040100_0145",
+      "style": 124,
+      "name": "Sorry to interrupt, but do you have a moment?"
+    },
+    {
+      "$id": 20,
+      "label": "ev03040100_0150",
+      "style": 124,
+      "name": "I was thinking I might go next, all by myself[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "label": "ev03040100_0160",
+      "style": 124,
+      "name": "Would that be a problem?"
+    },
+    {
+      "$id": 22,
+      "label": "ev03040100_0170",
+      "style": 124,
+      "name": "You want to see them with your own eyes, then?"
+    },
+    {
+      "$id": 23,
+      "label": "ev03040100_0180",
+      "style": 124,
+      "name": "Pretty much."
+    },
+    {
+      "$id": 24,
+      "label": "ev03040100_0185",
+      "style": 124,
+      "name": "Besides, Isurugi is at Colony Lambda, isn't he?"
+    },
+    {
+      "$id": 25,
+      "label": "ev03040100_0190",
+      "style": 124,
+      "name": "And it looks like things are getting\ninteresting over there, too."
+    },
+    {
+      "$id": 26,
+      "label": "ev03040100_0200",
+      "style": 124,
+      "name": "So? That's fine, right, everyone?"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<AA290C23>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We've finished distributing Colony Iota's\nsupplies to most of the colonies."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<686E36F1>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yep. It looks like that storeroom\nis almost completely empty now."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<6265C7D0>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We cannot say that those supplies alone\nhave solved every problem, but they\nshould be fine for the time being."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<74F0662F>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And, perhaps it's just my imagination,\nbut I think everyone has started\nto support each other more."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<5114E0B5>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Collepedia Cards are getting used\nmore for that kind of thing, too."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<820196DD>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It is being used in a way that differs from\nits original intent, but the purpose of a\ntool changes with the will of its user..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<470D18D8>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It may have been a coincidence this time,\nbut it's probably the result of that working so well."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<7572D677>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"Chance,\" huh... I bet Niina would\nprobably say something like..."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<BEA3C7B0>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33176,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"Everything is proceeding as\nanticipated\"[ML:line ] or something like that."
+    }
+  ]
+}

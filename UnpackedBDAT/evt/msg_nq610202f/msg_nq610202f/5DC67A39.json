@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, it seems to have gone well."
+      "<DBAF43F0>": "Yeah, looks like it worked."
     },
     {
       "$id": 3,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, the mechanism of this device is\nthe same as the one we use, but..."
+      "<DBAF43F0>": "Well, the mechanism of this device is\nthe same as the one we use, but[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "here and there, how should I put it...\nit uses some very unique technology..."
+      "<DBAF43F0>": "here and there... how should I put it...\nit uses some very distinctive technology, and[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I think it's not a mass-produced\nitem, but a special custom\npiece made by someone."
+      "<DBAF43F0>": "I don't think it was mass-produced.\nIt was probably a custom model\nmade specially by someone."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's why it's a great reference\nfor improving the portable model."
+      "<DBAF43F0>": "That's why it'll be really useful\nfor improving our portable model."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Just as expected of Gem Man's\ninvention. I'm no match for him..."
+      "<DBAF43F0>": "As expected of Gem Man's work.\nI still can't match him..."
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 79,
-      "<DBAF43F0>": "You can now craft gems up\nto Rank V in Gem Crafting."
+      "<DBAF43F0>": "You can now craft gems up\nto Rank V in Gemcrafting."
     }
   ]
 }

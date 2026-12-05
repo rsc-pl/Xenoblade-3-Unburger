@@ -1,0 +1,74 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<E4711119>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ghondor's been rescued... Monica must\nbe relieved too, although she doesn't\nshow it."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<5558CDFE>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was shocked. Monica never once told me\nthat Ghondor was her daughter..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<1A5D6DE9>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "She has her position as Elder to consider. She\nprobably didn't want anyone thinking she was\nacting on personal feelings[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<81973C3D>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm in a similar position, so I\nunderstand her thinking... but I'm\nworried that she's a little too strict."
+    }
+  ]
+}

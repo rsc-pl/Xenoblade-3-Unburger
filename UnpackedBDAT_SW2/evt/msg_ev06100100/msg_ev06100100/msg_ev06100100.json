@@ -1,0 +1,42 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06100100_0010",
+      "style": 124,
+      "name": "Please[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06100100_0020",
+      "style": 124,
+      "name": "May the future be with you[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev06100100_0030",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06100100_5000",
+      "style": 124,
+      "name": "[ML:undisp ](Crying ad-lib)"
+    }
+  ]
+}

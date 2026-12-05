@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03010100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]Split into three squads, send the main force around,\nand fall back depending on the opening move?"
+    },
+    {
+      "$id": 2,
+      "label": "ev03010100_0020",
+      "style": 124,
+      "name": "What are you, a coward?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03010100_0030",
+      "style": 124,
+      "name": "What did you just say[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev03010100_0040",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 5,
+      "label": "ev03010100_0050",
+      "style": 124,
+      "name": "What did you just say? What makes me a coward?"
+    },
+    {
+      "$id": 6,
+      "label": "ev03010100_0060",
+      "style": 124,
+      "name": "This is a proper strategy! For you to call it[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03010100_0070",
+      "style": 124,
+      "name": "Knock it off, Taion."
+    },
+    {
+      "$id": 8,
+      "label": "ev03010100_0080",
+      "style": 124,
+      "name": "Get off me!"
+    },
+    {
+      "$id": 9,
+      "label": "ev03010100_0090",
+      "style": 124,
+      "name": "Colony 13 is a complete unknown. We don't have enough data."
+    },
+    {
+      "$id": 10,
+      "label": "ev03010100_0100",
+      "style": 124,
+      "name": "You're being way too damn cautious.\nYou're just draggin' this out!"
+    },
+    {
+      "$id": 11,
+      "label": "ev03010100_0110",
+      "style": 124,
+      "name": "Look at that thing!"
+    },
+    {
+      "$id": 12,
+      "label": "ev03010100_0120",
+      "style": 124,
+      "name": "If we don't eat now, when'll we get the chance?"
+    },
+    {
+      "$id": 13,
+      "label": "ev03010100_0125",
+      "style": 124,
+      "name": "We don't have the time!"
+    },
+    {
+      "$id": 14,
+      "label": "ev03010100_0130",
+      "style": 124,
+      "name": "That's[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev03010100_0140",
+      "style": 124,
+      "name": "C'mon, Taion[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev03010100_0145",
+      "style": 124,
+      "name": "We're Iron Lambda, aren't we?"
+    },
+    {
+      "$id": 17,
+      "label": "ev03010100_0150",
+      "style": 124,
+      "name": "Commander Isurugi's Colony!"
+    },
+    {
+      "$id": 18,
+      "label": "ev03010100_0160",
+      "style": 124,
+      "name": "A no-name Colony like that? We hit 'em\nin the flank, it'll be over in one shot."
+    },
+    {
+      "$id": 19,
+      "label": "ev03010100_0170",
+      "style": 124,
+      "name": "Am I wrong?"
+    },
+    {
+      "$id": 20,
+      "label": "ev03010100_0180",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev03010100_0190",
+      "style": 124,
+      "name": "What we need is momentum!"
+    },
+    {
+      "$id": 22,
+      "label": "ev03010100_0195",
+      "style": 124,
+      "name": "Guts is what's important here!"
+    }
+  ]
+}

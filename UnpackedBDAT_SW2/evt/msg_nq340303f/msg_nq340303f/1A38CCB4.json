@@ -1,0 +1,174 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<157EF728>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Looks like the ship\nmanaged to set sail."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<37CB4871>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you. I've received\na report as well."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<243A8F98>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Seeing those supplies should calm Agyou\nand Ungyou down for the time being."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<D8FD704C>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's true. That just leaves\nthe problems at Agnus Castle[ML:line ]..."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<9A570E9B>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]We're receiving a call."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<0FC798CE>",
+      "<ACF3531A>": "rj10500",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes... Yes..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<88C68C5A>",
+      "<ACF3531A>": "rj10700",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What?! O-Okay[ML:line ]... I'll send\nsoldiers immediately. Goodbye."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<5E675047>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What's wrong?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<CECD19D6>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A soldier at the port called to say\nthey've lost contact with the ship[ML:line ]..."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<FA0BD1E2>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wh-[ML:line ]!"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<7E889D13>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We were about to send soldiers\nto assess the situation quickly[ML:line ]"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<74B24ED4>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If it's an emergency, we'll go.\nIt should be faster that way."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<096B80DB>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]...Understood. I'll\nbe counting on you."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<C6408863>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright, let's hurry!"
+    }
+  ]
+}

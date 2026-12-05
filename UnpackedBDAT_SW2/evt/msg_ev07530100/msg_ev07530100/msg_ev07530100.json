@@ -1,0 +1,582 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07530100_0010",
+      "style": 124,
+      "name": "[ML:line len=1 ]Come to think of it, I never said it, did I?"
+    },
+    {
+      "$id": 2,
+      "label": "ev07530100_0020",
+      "style": 124,
+      "name": "Said what?"
+    },
+    {
+      "$id": 3,
+      "label": "ev07530100_0030",
+      "style": 124,
+      "name": "A word of thanks."
+    },
+    {
+      "$id": 4,
+      "label": "ev07530100_0040",
+      "style": 124,
+      "name": "Thanks for what?"
+    },
+    {
+      "$id": 5,
+      "label": "ev07530100_0050",
+      "style": 124,
+      "name": "Thank you."
+    },
+    {
+      "$id": 6,
+      "label": "ev07530100_0055",
+      "style": 124,
+      "name": "For being with me."
+    },
+    {
+      "$id": 7,
+      "label": "ev07530100_0060",
+      "style": 124,
+      "name": "I couldn't have made it this far without you, Mio."
+    },
+    {
+      "$id": 8,
+      "label": "ev07530100_0070",
+      "style": 124,
+      "name": "Oh, is that all?"
+    },
+    {
+      "$id": 9,
+      "label": "ev07530100_0080",
+      "style": 124,
+      "name": "\"Is that all?\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "label": "ev07530100_0090",
+      "style": 124,
+      "name": "[ML:line len=1 ]I know."
+    },
+    {
+      "$id": 11,
+      "label": "ev07530100_0100",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 12,
+      "label": "ev07530100_0110",
+      "style": 124,
+      "name": "Because I feel the same way, Noah[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev07530100_0120",
+      "style": 124,
+      "name": "Because you were there,\nI was able to fulfill my wish."
+    },
+    {
+      "$id": 14,
+      "label": "ev07530100_0130",
+      "style": 124,
+      "name": "I see[ML:line len=1 ]"
+    },
+    {
+      "$id": 15,
+      "label": "ev07530100_0135",
+      "style": 124,
+      "name": "I guess you're right."
+    },
+    {
+      "$id": 16,
+      "label": "ev07530100_0140",
+      "style": 124,
+      "name": "Mm-hmm. So, from me too..."
+    },
+    {
+      "$id": 17,
+      "label": "ev07530100_0150",
+      "style": 124,
+      "name": "Thank you, Noah[ML:line len=1 ]"
+    },
+    {
+      "$id": 18,
+      "label": "ev07530100_0160",
+      "style": 124,
+      "name": "We made a good pair, didn't we?"
+    },
+    {
+      "$id": 19,
+      "label": "ev07530100_0170",
+      "style": 124,
+      "name": "Well... passable, I guess."
+    },
+    {
+      "$id": 20,
+      "label": "ev07530100_0180",
+      "style": 124,
+      "name": "\"Passable\"?!"
+    },
+    {
+      "$id": 21,
+      "label": "ev07530100_0190",
+      "style": 124,
+      "name": "Don't you mean \"pretty great\"?"
+    },
+    {
+      "$id": 22,
+      "label": "ev07530100_0200",
+      "style": 124,
+      "name": "[ML:undisp ]Hehe..."
+    },
+    {
+      "$id": 23,
+      "label": "ev07530100_0210",
+      "style": 124,
+      "name": "Alright, I'll leave it at that,"
+    },
+    {
+      "$id": 24,
+      "label": "ev07530100_0211",
+      "style": 124,
+      "name": "Lanz-kun."
+    },
+    {
+      "$id": 25,
+      "label": "ev07530100_0220",
+      "style": 124,
+      "name": "What's that supposed to mean?"
+    },
+    {
+      "$id": 26,
+      "label": "ev07530100_0230",
+      "style": 124,
+      "name": "[ML:line len=1 ]We won't be able to work out together anymore, will we?"
+    },
+    {
+      "$id": 27,
+      "label": "ev07530100_0240",
+      "style": 124,
+      "name": "Yeah[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev07530100_0250",
+      "style": 124,
+      "name": "Just 'cause I'm not around, don't\ngo slacking off, you hear?"
+    },
+    {
+      "$id": 29,
+      "label": "ev07530100_0260",
+      "style": 124,
+      "name": "I'll work out every day."
+    },
+    {
+      "$id": 30,
+      "label": "ev07530100_0270",
+      "style": 124,
+      "name": "While remembering you, Lanz."
+    },
+    {
+      "$id": 31,
+      "label": "ev07530100_0280",
+      "style": 124,
+      "name": "Yeah[ML:line len=1 ]"
+    },
+    {
+      "$id": 32,
+      "label": "ev07530100_0285",
+      "style": 124,
+      "name": "Me too[ML:line len=1 ]"
+    },
+    {
+      "$id": 33,
+      "label": "ev07530100_0290",
+      "style": 124,
+      "name": "Here[ML:line len=1 ]"
+    },
+    {
+      "$id": 34,
+      "label": "ev07530100_0300",
+      "style": 124,
+      "name": "What's this?"
+    },
+    {
+      "$id": 35,
+      "label": "ev07530100_0310",
+      "style": 124,
+      "name": "It's a recipe for Herb Tea."
+    },
+    {
+      "$id": 36,
+      "label": "ev07530100_0315",
+      "style": 124,
+      "name": "It has everything from how to roast\nthe leaves to how to brew it."
+    },
+    {
+      "$id": 37,
+      "label": "ev07530100_0320",
+      "style": 124,
+      "name": "But isn't this... pointless?"
+    },
+    {
+      "$id": 38,
+      "label": "ev07530100_0330",
+      "style": 124,
+      "name": "Pointless?"
+    },
+    {
+      "$id": 39,
+      "label": "ev07530100_0340",
+      "style": 124,
+      "name": "I mean, once the worlds go back to how they were,"
+    },
+    {
+      "$id": 40,
+      "label": "ev07530100_0345",
+      "style": 124,
+      "name": "even this piece of paper[ML:line len=1 ]"
+    },
+    {
+      "$id": 41,
+      "label": "ev07530100_0350",
+      "style": 124,
+      "name": "[ML:undisp ]Heh[ML:line len=1 ]"
+    },
+    {
+      "$id": 42,
+      "label": "ev07530100_0360",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 43,
+      "label": "ev07530100_0370",
+      "style": 124,
+      "name": "I took care of that."
+    },
+    {
+      "$id": 44,
+      "label": "ev07530100_0375",
+      "style": 124,
+      "name": "Both the paper and the ink are from your world."
+    },
+    {
+      "$id": 45,
+      "label": "ev07530100_0380",
+      "style": 124,
+      "name": "And the tea leaves listed here?"
+    },
+    {
+      "$id": 46,
+      "label": "ev07530100_0390",
+      "style": 124,
+      "name": "Naturally."
+    },
+    {
+      "$id": 47,
+      "label": "ev07530100_0400",
+      "style": 124,
+      "name": "Heh... as expected of you."
+    },
+    {
+      "$id": 48,
+      "label": "ev07530100_0410",
+      "style": 124,
+      "name": "Who do you take me for?"
+    },
+    {
+      "$id": 49,
+      "label": "ev07530100_0420",
+      "style": 124,
+      "name": "Who? You're my partner, right?"
+    },
+    {
+      "$id": 50,
+      "label": "ev07530100_0430",
+      "style": 124,
+      "name": "My fourth one."
+    },
+    {
+      "$id": 51,
+      "label": "ev07530100_0440",
+      "style": 124,
+      "name": "Fourth[ML:line len=1 ]!?"
+    },
+    {
+      "$id": 52,
+      "label": "ev07530100_0450",
+      "style": 124,
+      "name": "Huh? Wait a second[ML:line len=1 ]"
+    },
+    {
+      "$id": 53,
+      "label": "ev07530100_0460",
+      "style": 124,
+      "name": "There's Noah, right? And Lanz[ML:line len=1 ]"
+    },
+    {
+      "$id": 54,
+      "label": "ev07530100_0465",
+      "style": 124,
+      "name": "D-Don't tell me, Joran!?"
+    },
+    {
+      "$id": 55,
+      "label": "ev07530100_0470",
+      "style": 124,
+      "name": "Hmm? Why are you only thinking of guys?"
+    },
+    {
+      "$id": 56,
+      "label": "ev07530100_0473",
+      "style": 124,
+      "name": "I-I need to calm down[ML:line len=1 ]"
+    },
+    {
+      "$id": 57,
+      "label": "ev07530100_0476",
+      "style": 124,
+      "name": "Let's see[ML:line len=1 ]"
+    },
+    {
+      "$id": 58,
+      "label": "ev07530100_0480",
+      "style": 124,
+      "name": "What? Not happy with that?"
+    },
+    {
+      "$id": 59,
+      "label": "ev07530100_0490",
+      "style": 124,
+      "name": "A-At least second[ML:line len=1 ]"
+    },
+    {
+      "$id": 60,
+      "label": "ev07530100_0495",
+      "style": 124,
+      "name": "No, even third would be fine!"
+    },
+    {
+      "$id": 61,
+      "label": "ev07530100_0500",
+      "style": 124,
+      "name": "But fourth is a little[ML:line len=1 ]"
+    },
+    {
+      "$id": 62,
+      "label": "ev07530100_0505",
+      "style": 124,
+      "name": "[ML:undisp ]giggles"
+    },
+    {
+      "$id": 63,
+      "label": "ev07530100_0510",
+      "style": 124,
+      "name": "I'll think about it."
+    },
+    {
+      "$id": 64,
+      "label": "ev07530100_0520",
+      "style": 124,
+      "name": "Riku!"
+    },
+    {
+      "$id": 65,
+      "label": "ev07530100_0530",
+      "style": 124,
+      "name": "Manana!"
+    },
+    {
+      "$id": 66,
+      "label": "ev07530100_0540",
+      "style": 124,
+      "name": "[ML:line len=1 ]It's time."
+    },
+    {
+      "$id": 67,
+      "label": "ev07530100_0560",
+      "style": 124,
+      "name": "This is goodbye, isn't it[ML:line len=1 ]"
+    },
+    {
+      "$id": 68,
+      "label": "ev07530100_0570",
+      "style": 124,
+      "name": "Yeah[ML:line len=1 ]"
+    },
+    {
+      "$id": 69,
+      "label": "ev07530100_0580",
+      "style": 124,
+      "name": "But even if we're far apart,"
+    },
+    {
+      "$id": 70,
+      "label": "ev07530100_0585",
+      "style": 124,
+      "name": "I will[ML:line len=1 ]"
+    },
+    {
+      "$id": 71,
+      "label": "ev07530100_0590",
+      "style": 124,
+      "name": "never leave you."
+    },
+    {
+      "$id": 72,
+      "label": "ev07530100_0600",
+      "style": 124,
+      "name": "I'll always be by your side."
+    },
+    {
+      "$id": 73,
+      "label": "ev07530100_0610",
+      "style": 124,
+      "name": "Because our feelings are connected."
+    },
+    {
+      "$id": 74,
+      "label": "ev07530100_0620",
+      "style": 124,
+      "name": "No matter where we are[ML:line len=1 ]"
+    },
+    {
+      "$id": 75,
+      "label": "ev07530100_0630",
+      "style": 124,
+      "name": "Yes... no matter where[ML:line len=1 ]"
+    },
+    {
+      "$id": 76,
+      "label": "endtheme_lyrics0010",
+      "style": 124,
+      "name": "I thought it would be eternal."
+    },
+    {
+      "$id": 77,
+      "label": "endtheme_lyrics0020",
+      "style": 124,
+      "name": "That this moment would last forever."
+    },
+    {
+      "$id": 78,
+      "label": "endtheme_lyrics0030",
+      "style": 124,
+      "name": "Just as anyone naturally would... because..."
+    },
+    {
+      "$id": 79,
+      "label": "endtheme_lyrics0040",
+      "style": 124,
+      "name": "you were always by my side."
+    },
+    {
+      "$id": 80,
+      "label": "endtheme_lyrics0050",
+      "style": 124,
+      "name": "Without a single doubt, as if it\nwere the most ordinary thing,"
+    },
+    {
+      "$id": 81,
+      "label": "endtheme_lyrics0060",
+      "style": 124,
+      "name": "I lived each day..."
+    },
+    {
+      "$id": 82,
+      "label": "endtheme_lyrics0070",
+      "style": 124,
+      "name": "But I realized."
+    },
+    {
+      "$id": 83,
+      "label": "endtheme_lyrics0080",
+      "style": 124,
+      "name": "That it was a one-in-a-thousand miracle."
+    },
+    {
+      "$id": 84,
+      "label": "endtheme_lyrics0090",
+      "style": 124,
+      "name": "Your sleeping face is there."
+    },
+    {
+      "$id": 85,
+      "label": "endtheme_lyrics0100",
+      "style": 124,
+      "name": "There you are, peaceful as ever."
+    },
+    {
+      "$id": 86,
+      "label": "endtheme_lyrics0110",
+      "style": 124,
+      "name": "To make this warmth I feel last for eternity,"
+    },
+    {
+      "$id": 87,
+      "label": "endtheme_lyrics0120",
+      "style": 124,
+      "name": "let us return once more to that day."
+    },
+    {
+      "$id": 88,
+      "label": "endtheme_lyrics0130",
+      "style": 124,
+      "name": "With the flow of time,"
+    },
+    {
+      "$id": 89,
+      "label": "endtheme_lyrics0140",
+      "style": 124,
+      "name": "people and the world will change."
+    },
+    {
+      "$id": 90,
+      "label": "endtheme_lyrics0150",
+      "style": 124,
+      "name": "I never even had time to feel it... because..."
+    },
+    {
+      "$id": 91,
+      "label": "endtheme_lyrics0160",
+      "style": 124,
+      "name": "you were always smiling."
+    },
+    {
+      "$id": 92,
+      "label": "endtheme_lyrics0170",
+      "style": 124,
+      "name": "I wonder what you'll be like tomorrow."
+    },
+    {
+      "$id": 93,
+      "label": "endtheme_lyrics0180",
+      "style": 124,
+      "name": "I couldn't even imagine it."
+    },
+    {
+      "$id": 94,
+      "label": "endtheme_lyrics0190",
+      "style": 124,
+      "name": "But I realized."
+    }
+  ]
+}

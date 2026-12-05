@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Gah...!"
+      "<DBAF43F0>": "[ML:undisp ]Gah[ML:line len=1 ]!"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "She will not let it end as just a dream..."
+      "<DBAF43F0>": "Because she won't let it end as just a dream[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That straightforwardness inspired everyone."
+      "<DBAF43F0>": "Her sincerity is what inspired everyone."
     },
     {
       "$id": 6,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You...!?"
+      "<DBAF43F0>": "You[ML:line len=1 ]!?"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...She's my friend."
+      "<DBAF43F0>": "[ML:line len=1 ]She's my friend."
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mashiro..."
+      "<DBAF43F0>": "Mashiro[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Wha[ML:line len=1]"
+      "<DBAF43F0>": "[ML:undisp ]Wha—"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Gah...!"
+      "<DBAF43F0>": "[ML:undisp ]Gah...![ML:line len=1 ]"
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch...!"
+      "<DBAF43F0>": "[ML:undisp ]Tch...![ML:line len=1 ]"
     },
     {
       "$id": 18,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You can do better than this, can you not?"
+      "<DBAF43F0>": "You can do better than this, can't you?"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I can't..."
+      "<DBAF43F0>": "I can't[ML:line len=1 ]"
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're going to do your best for everyone, are you not?"
+      "<DBAF43F0>": "You're going to do your best\nfor everyone, aren't you?"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're going to do everything you can, are you not?!"
+      "<DBAF43F0>": "You're going to do everything you can, aren't you?!"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Stop it."
+      "<DBAF43F0>": "That's why"
     },
     {
       "$id": 25,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I will fight against what is\ntormenting Ichika-chan too... So..."
+      "<DBAF43F0>": "I'll fight whatever's hurting you too, Ichika-chan[ML:line len=1 ] So[ML:line len=1 ]"
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hey, do not disappoint me..."
+      "<DBAF43F0>": "Come on, don't disappoint me[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What you want to see, you chose it yourself."
+      "<DBAF43F0>": "What you want to see.\nAll on your own."
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The weight of that [System:Ruby rt=Blade ]banner[/System:Ruby]..."
+      "<DBAF43F0>": "The weight of that [System:Ruby rt=Blade ]banner[/System:Ruby][ML:line len=1 ]"
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "How many people was it?"
+      "<DBAF43F0>": "How many people's worth, again?"
     },
     {
       "$id": 33,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Stop it..."
+      "<DBAF43F0>": "Stop it[ML:line len=1 ]"
     },
     {
       "$id": 34,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The feelings of your comrades... You said\nyou would carry them all, did you not?"
+      "<DBAF43F0>": "You said you'd carry all your\nfriends' feelings, didn't you?"
     },
     {
       "$id": 35,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You said... you would always be together..."
+      "<DBAF43F0>": "But you said you'd always be together[ML:line len=1 ]"
     },
     {
       "$id": 37,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your comrades are dead."
+      "<DBAF43F0>": "Your friends are dead."
     },
     {
       "$id": 39,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...Aaaaaaaahhh!!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]Aaaaaaaahhh!!"
     }
   ]
 }

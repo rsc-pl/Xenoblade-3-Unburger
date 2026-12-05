@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What on earth is this?"
+      "<DBAF43F0>": "What[ML:line ] in the world is this?"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It appears so. There is\nsomething written on it, but……"
+      "<DBAF43F0>": "It appears so. There is\nsomething written on it, but[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wh-What is it? Don't\njust shout like that……"
+      "<DBAF43F0>": "Wh[ML:line len=1 ]-what is it? Don't\njust shout like that..."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is dangerous to get\nany closer desu mo!!"
+      "<DBAF43F0>": "It's dangerous to get\nany closer, mo!!"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is dangerous desu mo!!"
+      "<DBAF43F0>": "It's dangerous, mo!!"
     },
     {
       "$id": 9,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's right desu mo…… You must never make\nan offering to the monument desu mo!"
+      "<DBAF43F0>": "That's right, mo... You must never make\nan offering to the monument, mo!"
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It makes me strangely\nwant to try it."
+      "<DBAF43F0>": "Now you're making me\nwant to try it..."
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is the very definition\nof perilous desu mo!"
+      "<DBAF43F0>": "It's extremely dangerous, mo!"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you're going to go that far……"
+      "<DBAF43F0>": "If you insist..."
     },
     {
       "$id": 19,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Do not blame us if the ferocious\nbeast revives desu mo. Please\ndo so at your own risk mo!"
+      "<DBAF43F0>": "Don't say we didn't warn you if the\nferocious beast comes back, mo. Do it\nat your own risk, mo!"
     },
     {
       "$id": 24,

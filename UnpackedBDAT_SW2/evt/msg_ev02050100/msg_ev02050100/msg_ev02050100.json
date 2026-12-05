@@ -1,0 +1,300 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02050100_0010",
+      "style": 124,
+      "name": "No, no, more to the right."
+    },
+    {
+      "$id": 2,
+      "label": "ev02050100_0020",
+      "style": 124,
+      "name": "Okay, right there. Lower it down!"
+    },
+    {
+      "$id": 3,
+      "label": "ev02050100_0030",
+      "style": 124,
+      "name": "Make sure that seal is tight."
+    },
+    {
+      "$id": 4,
+      "label": "ev02050100_0040",
+      "style": 124,
+      "name": "The grains of sand here are finer than [System:Ruby rt=Ruska ]wheat[/System:Ruby] flour."
+    },
+    {
+      "$id": 5,
+      "label": "ev02050100_0050",
+      "style": 124,
+      "name": "Should I triple-seal it?"
+    },
+    {
+      "$id": 6,
+      "label": "ev02050100_0060",
+      "style": 124,
+      "name": "Yes, as long as it doesn't affect the drive mechanism."
+    },
+    {
+      "$id": 7,
+      "label": "ev02050100_0070",
+      "style": 124,
+      "name": "Understood!"
+    },
+    {
+      "$id": 8,
+      "label": "ev02050100_0080",
+      "style": 124,
+      "name": "We're two containers short on K-rounds!"
+    },
+    {
+      "$id": 9,
+      "label": "ev02050100_0090",
+      "style": 124,
+      "name": "Did someone screw up the requisition?"
+    },
+    {
+      "$id": 10,
+      "label": "ev02050100_0100",
+      "style": 124,
+      "name": "How should I know! If you've got a\ncomplaint, take it to logistics!"
+    },
+    {
+      "$id": 11,
+      "label": "ev02050100_0110",
+      "style": 124,
+      "name": "We're a Dirt-rank Colony, the lowest of the low."
+    },
+    {
+      "$id": 12,
+      "label": "ev02050100_0120",
+      "style": 124,
+      "name": "You think [System:Ruby rt=the Castle ]the homeland[/System:Ruby] looks down on us?"
+    },
+    {
+      "$id": 13,
+      "label": "ev02050100_0130",
+      "style": 124,
+      "name": "It really pisses me off. We get\nbetter results than anyone else."
+    },
+    {
+      "$id": 14,
+      "label": "ev02050100_0140",
+      "style": 124,
+      "name": "Did you know?"
+    },
+    {
+      "$id": 15,
+      "label": "ev02050100_0150",
+      "style": 124,
+      "name": "The meat in the [System:Ruby rt=rations ]field provisions[/System:Ruby]...\nBronze-rank gets Ardun, you know?"
+    },
+    {
+      "$id": 16,
+      "label": "ev02050100_0160",
+      "style": 124,
+      "name": "Oh yeah[ML:line len=1]? And what about Dirt rank?"
+    },
+    {
+      "$id": 17,
+      "label": "ev02050100_0170",
+      "style": 124,
+      "name": "You're better off not knowing."
+    },
+    {
+      "$id": 18,
+      "label": "ev02050100_0180",
+      "style": 124,
+      "name": "Haaah... I miss the days when we were Silver rank."
+    },
+    {
+      "$id": 19,
+      "label": "ev02050100_0190",
+      "style": 124,
+      "name": "Back then, we didn't get field provisions. The\ncooks would come right out to the front lines."
+    },
+    {
+      "$id": 20,
+      "label": "ev02050100_0200",
+      "style": 124,
+      "name": "The meat was Armu sirloin, you hear me?"
+    },
+    {
+      "$id": 21,
+      "label": "ev02050100_0210",
+      "style": 124,
+      "name": "You serious!?"
+    },
+    {
+      "$id": 22,
+      "label": "ev02050100_0220",
+      "style": 124,
+      "name": "H-Hey..."
+    },
+    {
+      "$id": 23,
+      "label": "ev02050100_0230",
+      "style": 124,
+      "name": "[ML:line len=1 ]What? Ah!"
+    },
+    {
+      "$id": 24,
+      "label": "ev02050100_0240",
+      "style": 124,
+      "name": "My own failings have caused you all such hardship."
+    },
+    {
+      "$id": 25,
+      "label": "ev02050100_0245",
+      "style": 124,
+      "name": "I'm sorry."
+    },
+    {
+      "$id": 26,
+      "label": "ev02050100_0250",
+      "style": 124,
+      "name": "N-No, not at all! Please forgive\nour rudeness, Commander Ethel!"
+    },
+    {
+      "$id": 27,
+      "label": "ev02050100_0260",
+      "style": 124,
+      "name": "Please forget that foolish remark!\nWe sincerely believe the Commander is[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev02050100_0270",
+      "style": 124,
+      "name": "Was the Armu sirloin delicious?"
+    },
+    {
+      "$id": 29,
+      "label": "ev02050100_0280",
+      "style": 124,
+      "name": "Y[ML:line len=1] yes! Very much so! It was my favorite!"
+    },
+    {
+      "$id": 30,
+      "label": "ev02050100_0290",
+      "style": 124,
+      "name": "I was fond of it as well."
+    },
+    {
+      "$id": 31,
+      "label": "ev02050100_0295",
+      "style": 124,
+      "name": "I hope we can eat it again one day."
+    },
+    {
+      "$id": 32,
+      "label": "ev02050100_0300",
+      "style": 124,
+      "name": "Please, lend me your strength."
+    },
+    {
+      "$id": 33,
+      "label": "ev02050100_0310",
+      "style": 124,
+      "name": "Yes! Gladly!"
+    },
+    {
+      "$id": 34,
+      "label": "ev02050100_0320",
+      "style": 124,
+      "name": "I quite like the Volff meat, myself."
+    },
+    {
+      "$id": 35,
+      "label": "ev02050100_0330",
+      "style": 124,
+      "name": "Heh. That's because you have no taste."
+    },
+    {
+      "$id": 36,
+      "label": "ev02050100_0335",
+      "style": 124,
+      "name": "I'm envious."
+    },
+    {
+      "$id": 37,
+      "label": "ev02050100_0340",
+      "style": 124,
+      "name": "Care to trade tongues?"
+    },
+    {
+      "$id": 38,
+      "label": "ev02050100_0350",
+      "style": 124,
+      "name": "I'll pass."
+    },
+    {
+      "$id": 39,
+      "label": "ev02050100_0355",
+      "style": 124,
+      "name": "Your sharp tongue might be contagious."
+    },
+    {
+      "$id": 40,
+      "label": "ev02050100_0360",
+      "style": 124,
+      "name": "Haha! You've got a point[ML:line len=1]"
+    },
+    {
+      "$id": 41,
+      "label": "ev02050100_0370",
+      "style": 124,
+      "name": "It's been quite a while."
+    },
+    {
+      "$id": 42,
+      "label": "ev02050100_0380",
+      "style": 124,
+      "name": "The new Consul... rumor has it\nhe's very particular."
+    },
+    {
+      "$id": 43,
+      "label": "ev02050100_0390",
+      "style": 124,
+      "name": "I just hope he isn't too rigid."
+    },
+    {
+      "$id": 44,
+      "label": "ev02050100_0400",
+      "style": 124,
+      "name": "Is it almost time?"
+    },
+    {
+      "$id": 45,
+      "label": "ev02050100_0410",
+      "style": 124,
+      "name": "Yes. Five minutes until the scheduled arrival[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev02050100_0415",
+      "style": 124,
+      "name": "Oh[ML:line len=1]?"
+    },
+    {
+      "$id": 47,
+      "label": "ev02050100_0420",
+      "style": 124,
+      "name": "\"Very particular\"...\nit seems the rumors were true."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05110100_0010",
+      "style": 124,
+      "name": "We are now roughly above\nthe Great Sword's Guard."
+    },
+    {
+      "$id": 2,
+      "label": "ev05110100_0020",
+      "style": 124,
+      "name": "In the past, battles were fought here as well."
+    },
+    {
+      "$id": 3,
+      "label": "ev05110100_0025",
+      "style": 124,
+      "name": "Between Keves and Agnus."
+    },
+    {
+      "$id": 4,
+      "label": "ev05110100_0030",
+      "style": 124,
+      "name": "Battles... even in a place like this[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05110100_0040",
+      "style": 124,
+      "name": "Remains... piled on top of remains[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05110100_5000",
+      "style": 124,
+      "name": "[ML:undisp ](Ad-lib reacting to Sena)"
+    },
+    {
+      "$id": 7,
+      "label": "ev05110100_0060",
+      "style": 124,
+      "name": "Sena[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05110100_0070",
+      "style": 124,
+      "name": "This is the true face of this world."
+    },
+    {
+      "$id": 9,
+      "label": "ev05110100_0080",
+      "style": 124,
+      "name": "These are the shackles placed on humanity."
+    },
+    {
+      "$id": 10,
+      "label": "ev05110100_0090",
+      "style": 124,
+      "name": "Shackles on humanity[ML:line len=1]"
+    }
+  ]
+}

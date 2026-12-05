@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There's a request on\nthe request board."
+      "<DBAF43F0>": "There's a request on\nthe Request Board."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's see..."
+      "<DBAF43F0>": "Let's see[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"There have been reports of an unusual Kapiba\nat Raguel Lake! I'd love to study its ecology.\nSomeone, please exterminate it!\""
+      "<DBAF43F0>": "\"An unusual Kapiiba has been reported\nat Raguel Lake! I'd love to study its ecology.\nSomeone, please take it down!\""
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"I dropped a book during an expedition to Raguel Lake.\nIf you find it, could you please retrieve it for me?\nIt's a book called 'The Ultimate Thunder Legend'!\""
+      "<DBAF43F0>": "\"I dropped a book on an expedition to Raguel\nLake. If you find it, could you bring it back?\nIt's called 'The Ultimate Thunder Legend'!\""
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"Could you exterminate a few Quadwings that\ninhabit the Vermilion Woods? I need their\nfeathers to compound some medicine.\""
+      "<DBAF43F0>": "\"Could you take down a few Claudes that\nlive in the Vermilion Woods? I need their\nfeathers to make medicine.\""
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "These are the three for this time."
+      "<DBAF43F0>": "These are the three requests this time."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Since it's a bit far from Colony\n9, it might be difficult for\neveryone. It's dangerous."
+      "<DBAF43F0>": "They're a little way from Colony 9,\nso it might be difficult for everyone\nto get there, given the danger involved."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Right... If we have time,\nwe'll take care of it."
+      "<DBAF43F0>": "Right[ML:line ]\nIf we have time, let's take\ncare of them ourselves."
     }
   ]
 }

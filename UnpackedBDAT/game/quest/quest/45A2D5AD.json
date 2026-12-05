@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<B7006041>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Get Origin metal from given place(s)."
+      "<DBAF43F0>": "Get Origin Metal from given place(s)."
     },
     {
       "$id": 7,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<8D8BDCED>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Head to where the message points."
+      "<DBAF43F0>": "Head to the place indicated by the mural's message."
     }
   ]
 }

@@ -1,0 +1,96 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<5C6D650B>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "No[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<16995F4A>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "These aren't Keves Levnises."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<9A556E21>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:line len=1]That equipment."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<29D8F37F>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Could those be the City soldiers from the textbook?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<5E609B4A>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<541292EB>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Oh[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<18732D44>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "An Agnian soldier?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<88F23BFE>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "All alone in a place like this?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<C7DCF636>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "Most likely a scout or something of the sort."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<5192B31C>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Ghh!"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<93A9180E>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "For now, capture her and make her\nspit out her unit's location."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<9DBF7716>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "We want to avoid a battle with a Colony right now."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<174E1ED8>",
+      "<554EE944>": 124,
+      "<DBAF43F0>": "[ML:undisp ]Ugh!"
+    }
+  ]
+}

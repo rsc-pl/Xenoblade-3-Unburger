@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<82C9242E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<2AAD907A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 3,
@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<4A65D8DD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Hm?"
+      "<DBAF43F0>": "[ML:line len=1]Hm?"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<C215958F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A communication signal...?"
+      "<DBAF43F0>": "A communication signal[ML:line len=1]?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<5B980A6D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Who would be sending one at this hour..."
+      "<DBAF43F0>": "Who would be sending one at this hour[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<7FC74E98>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He's come..."
+      "<DBAF43F0>": "It's here[ML:line len=1]"
     }
   ]
 }

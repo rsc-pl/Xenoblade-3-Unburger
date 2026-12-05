@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<B7C9B02C>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Refuse to take a side?"
+      "<DBAF43F0>": "Stop assisting?"
     },
     {
       "$id": 26,
@@ -270,13 +270,13 @@
       "$id": 43,
       "<8C7DD24D>": "<0F71276F>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Use ether cylinders to reboot."
+      "<DBAF43F0>": "Use Ether Cylinders to reboot."
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<E8244CD7>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Use money to fabricate items."
+      "<DBAF43F0>": "Use money to activate it."
     },
     {
       "$id": 45,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<E9A87E6A>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "For your first class change, equipped gems and\naccessories will carry over from the past class."
+      "<DBAF43F0>": "When changing to a class for the first time, equipped gems\nand accessories carry over from the previous class."
     },
     {
       "$id": 47,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<F2417D7E>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "For your first class change, equipped accessories\nwill carry over from the past class."
+      "<DBAF43F0>": "When changing to a class for the first time, equipped\naccessories carry over from the previous class."
     },
     {
       "$id": 49,
@@ -330,25 +330,25 @@
       "$id": 53,
       "<8C7DD24D>": "<38EA77EC>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "You've inherited a traversal skill from Rudi!"
+      "<DBAF43F0>": "You've inherited a Field Skill from Rudi!"
     },
     {
       "$id": 54,
       "<8C7DD24D>": "<C8BDB515>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "You've inherited a traversal skill from Yuzuriha!"
+      "<DBAF43F0>": "You've inherited a Field Skill from Yuzuriha!"
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<29636200>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "You've inherited a traversal skill from Shidou!"
+      "<DBAF43F0>": "You've inherited a Field Skill from Shidou!"
     },
     {
       "$id": 56,
       "<8C7DD24D>": "<6DBE100C>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "You've inherited a traversal skill from Nagiri!"
+      "<DBAF43F0>": "You've inherited a Field Skill from Nagiri!"
     },
     {
       "$id": 57,
@@ -360,13 +360,13 @@
       "$id": 58,
       "<8C7DD24D>": "<1F7347CC>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You can now slide down affixed ropes."
+      "<DBAF43F0>": "You can now slide down ropes strung from high places."
     },
     {
       "$id": 59,
       "<8C7DD24D>": "<7BA8107B>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "You can now walk up certain slopes without sliding."
+      "<DBAF43F0>": "You can now travel over quicksand without being swept away."
     },
     {
       "$id": 60,
@@ -414,7 +414,7 @@
       "$id": 67,
       "<8C7DD24D>": "<45324596>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Rank cap for this class is now lifted.\nClass rank can now reach level 20."
+      "<DBAF43F0>": "The class rank cap has been lifted.\nYou can now reach rank 20."
     },
     {
       "$id": 68,
@@ -432,7 +432,7 @@
       "$id": 70,
       "<8C7DD24D>": "<B5FE3081>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Mumba is currently assigned to your team,\nso you cannot select Heroes to join the party."
+      "<DBAF43F0>": "Mumba is accompanying you on a mission,\nso you cannot select a Hero."
     },
     {
       "$id": 71,
@@ -480,19 +480,19 @@
       "$id": 78,
       "<8C7DD24D>": "<A55FD4DF>",
       "<554EE944>": 146,
-      "<DBAF43F0>": "Spend Red Noponstone to acquire points towards unlocking classes?"
+      "<DBAF43F0>": "Spend Red Nopon Crystal to acquire points towards unlocking classes?"
     },
     {
       "$id": 79,
       "<8C7DD24D>": "<4F35C0C2>",
       "<554EE944>": 146,
-      "<DBAF43F0>": "Spend Blue Noponstone to acquire points toward unlocking classes?"
+      "<DBAF43F0>": "Spend Blue Nopon Crystal to acquire points toward unlocking classes?"
     },
     {
       "$id": 80,
       "<8C7DD24D>": "<EE40D781>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Required Noponstone"
+      "<DBAF43F0>": "Required Nopon Crystal"
     },
     {
       "$id": 81,
@@ -528,7 +528,7 @@
       "$id": 86,
       "<8C7DD24D>": "<66687433>",
       "<554EE944>": 17,
-      "<DBAF43F0>": "Weapon Upgraded!"
+      "<DBAF43F0>": "Weapon Enhancement Complete!"
     },
     {
       "$id": 87,
@@ -564,7 +564,7 @@
       "$id": 92,
       "<8C7DD24D>": "<4F959D7E>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "You cannot enter the Gauntlet in Hard mode with the\n\"Infinity Blade\" Talent Art set. The Blue Page sells\nthe Lucky Seven License which makes this possible."
+      "<DBAF43F0>": "When challenging Great Sage's Gauntlet on Hard,\nyou cannot use the Talent Art \"Infinite Blade\".\nObtain the Demonic Sword Use Permit to use it."
     },
     {
       "$id": 93,
@@ -588,7 +588,7 @@
       "$id": 96,
       "<8C7DD24D>": "<1378AE9B>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "You cannot enter the Gauntlet in Hard mode with the\n\"Unlimited Sword\" Talent Art set. The Blue Page sells\nthe Lucky Seven License which makes this possible."
+      "<DBAF43F0>": "When challenging Great Sage's Gauntlet on Hard,\nyou cannot use the Talent Art \"Unlimited Sword\".\nObtain the Demonic Sword Use Permit to use it."
     },
     {
       "$id": 97,
@@ -630,7 +630,7 @@
       "$id": 103,
       "<8C7DD24D>": "<4352D13B>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "This will appear in the Gauntlet shop at base level +[ML:number ]."
+      "<DBAF43F0>": "This will appear in the Gauntlet shop\nfrom level [ML:number ]."
     },
     {
       "$id": 104,
@@ -666,13 +666,13 @@
       "$id": 109,
       "<8C7DD24D>": "<A1144EAF>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Mid-run save data from the Archsage's Gauntlet exists.\nLoad the auto-save to continue from where you left off."
+      "<DBAF43F0>": "Mid-run save data from the Great Sage's Gauntlet exists.\nLoad the auto-save to continue from where you left off."
     },
     {
       "$id": 110,
       "<8C7DD24D>": "<AF55B821>",
       "<554EE944>": 146,
-      "<DBAF43F0>": "Expend the following item to unlock the next tier of Ability Growth?"
+      "<DBAF43F0>": "Expend the following item to unlock the next tier of Bonding Growth?"
     },
     {
       "$id": 111,
@@ -684,7 +684,7 @@
       "$id": 112,
       "<8C7DD24D>": "<55D3FFA5>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Head for the Cent-Omnia region?"
+      "<DBAF43F0>": "Head for the Cent-Omnia Region?"
     },
     {
       "$id": 113,
@@ -702,7 +702,7 @@
       "$id": 115,
       "<8C7DD24D>": "<3D9D91C9>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "You will be able to view this Bonding Scene after\nreaching the Black Mountains."
+      "<DBAF43F0>": "You will be able to view this Bonding Scene after\nreaching Black Mountain."
     },
     {
       "$id": 116,
@@ -714,13 +714,13 @@
       "$id": 117,
       "<8C7DD24D>": "<7D8694A5>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "As a reward for completing the Challenge Battle\n\"The Two Saviors\", Shulk and Rex have joined the party."
+      "<DBAF43F0>": "As a reward for completing the Challenge Battle\n\"Divine Sword and Great Hero\", Shulk and Rex have joined the party."
     },
     {
       "$id": 118,
       "<8C7DD24D>": "<8ED87047>",
       "<554EE944>": 89,
-      "<DBAF43F0>": "Nikol can now use Ouroboros Powers. Blitz Punch\nhas been set to [ML:icon icon=btn_up ] on the Arts Palette. You can also now\nacquire related abilities on the Bonding Growth board."
+      "<DBAF43F0>": "Nikol can now use Ouroboros Powers. Blitz Punch\nhas been set to [ML:icon icon=btn_up ] on the Arts Palette. You can also\nlearn Ouroboros Powers through Bonding Growth."
     },
     {
       "$id": 119,

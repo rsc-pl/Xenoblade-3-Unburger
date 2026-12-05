@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah... It's you all... Hello..."
+      "<DBAF43F0>": "Oh... It's you... Hello..."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yo, looks like you managed to\nrepair it. ...Hey, are you okay?"
+      "<DBAF43F0>": "Yo, looks like you managed to repair it.\n[ML:line ]Hey, are you okay?"
     },
     {
       "$id": 3,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A problem?"
+      "<DBAF43F0>": "What problem?"
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So much... that no matter how many\nether cylinders, the power source,\nyou load! It's simply not enough...!"
+      "<DBAF43F0>": "So much that no matter how many\nEther Cylinders—the power source—you load,\nit still wouldn't be enough...!"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As long as this problem isn't cleared, my\nhypothesis is just a theory on paper! Impossible\nto realize! A mere fantasy, so to speak!"
+      "<DBAF43F0>": "Until I solve this problem, my hypothesis\nis nothing but an armchair theory!\nImpossible to realize—just a fantasy!"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "W-Well, I don't really get it, but\nyou're at a dead end, is that it?"
+      "<DBAF43F0>": "I-I don't really get it, but\nbasically you're stuck, right?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Aaaah... At this rate, Captain\nDinzel will have my head..."
+      "<DBAF43F0>": "Aaaah... At this rate, Squad Leader\nDinzel will have my head..."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I used development materials like\nwater, so if I can't produce results,\nI might as well die to atone..."
+      "<DBAF43F0>": "I've burned through so many development\nmaterials that if I can't show results,\nI may as well die to make amends[ML:line ]"
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You can say that because you don't\nknow how terrifying the Captain is!"
+      "<DBAF43F0>": "You can say that because you don't know\nhow terrifying the Squad Leader is!"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I-Is there no other way? Like gathering\nmore parts and re-investigating..."
+      "<DBAF43F0>": "I-isn't there anything else we can do? Gather\nmore parts and investigate again, maybe..."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Unfortunately, the power system shorts\nout the moment the Levnis is destroyed,\nso seizing the parts is meaningless..."
+      "<DBAF43F0>": "Unfortunately, the power system shorts out\nthe moment the Levnis is destroyed,\nso salvaging the parts is pointless[ML:line ]"
     },
     {
       "$id": 18,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Still a restless guy...\nDid something click?"
+      "<DBAF43F0>": "You're as restless as ever...\nDid something occur to you?"
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, I get it. As long as\nit's within our ability."
+      "<DBAF43F0>": "Sure, as long as it's something\nwe can handle."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I believed you would say that! That said,\nit's not a difficult thing! What you\nhave to do is the same as last time!"
+      "<DBAF43F0>": "I knew you'd say that! It won't be difficult, though!\nYou'll be doing the same thing as last time!"
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For the most part, yes... but! This\ntime, I need you to defeat a Levnis\ncalled the \"Mechapod Carthegia\"!"
+      "<DBAF43F0>": "For the most part, yes[ML:line ] But! This time,\nI need you to defeat a Levnis called\n\"Mechapod Carthegia\"!"
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is an extremely high-performance Levnis, and\nits power system's safety is perfect, so we should\nbe able to secure the parts without damage!"
+      "<DBAF43F0>": "This is an extremely high-performance Levnis.\nIts power system has flawless safeguards,\nso we should be able to secure the parts intact!"
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Well, it'll be quite tough\nto take on with the naked eye,\nbut if it's in your hands...!"
+      "<DBAF43F0>": "...Well, it'll be a tough fight on foot,\nbut[ML:line ] if anyone can do it, it's you lot...!"
     },
     {
       "$id": 28,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Don't worry! In that case, I'll\ndie to apologize to the Captain!"
+      "<DBAF43F0>": "Don't worry! In that case, I'll make amends\nto the Squad Leader with my life!"
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Could it be that we have a\npretty big responsibility?"
+      "<DBAF43F0>": "...Are we taking on a pretty big\nresponsibility here?"
     }
   ]
 }

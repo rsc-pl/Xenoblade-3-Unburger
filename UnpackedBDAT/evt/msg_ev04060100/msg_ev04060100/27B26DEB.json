@@ -24,19 +24,19 @@
       "$id": 2,
       "<8C7DD24D>": "<BC80CFE2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's your turn to pack up the tent today, isn't it?"
+      "<DBAF43F0>": "It's your turn to pack up\nthe tent today, Taion, right?"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<CB2020DB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... sorry. I forgot."
+      "<DBAF43F0>": "Ah[ML:line len=1] sorry. I forgot."
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<DCA0FECC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'll head back now and[ML:line len=1]"
+      "<DBAF43F0>": "Could you go back now[ML:line len=1]?"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<8D5C0800>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<FD46A8B2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Are you alright?"
+      "<DBAF43F0>": "[ML:line len=1]Are you alright?"
     },
     {
       "$id": 14,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<8A82FC1E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I end up worrying about other people."
+      "<DBAF43F0>": "I end up worrying about other people quite a bit."
     },
     {
       "$id": 19,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<699A568F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmph."
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line len=1]"
     },
     {
       "$id": 25,
@@ -186,13 +186,13 @@
       "$id": 29,
       "<8C7DD24D>": "<6B979899>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmph... well, fine."
+      "<DBAF43F0>": "Heh[ML:line len=1] Well, never mind."
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<0CF52E36>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That watch..."
+      "<DBAF43F0>": "That watch[ML:line len=1]"
     },
     {
       "$id": 31,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<A7616E98>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "By passing from Nami-san's hands to mine..."
+      "<DBAF43F0>": "By passing from Nami-san's hands to mine[ML:line len=1]"
     },
     {
       "$id": 34,
@@ -228,19 +228,19 @@
       "$id": 36,
       "<8C7DD24D>": "<BC1FF3FA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It wasn't even enough of a reason to stay together."
+      "<DBAF43F0>": "It wasn't even a reason for us to stay together."
     },
     {
       "$id": 37,
       "<8C7DD24D>": "<A4E4967E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<88B39392>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But that's changed."
+      "<DBAF43F0>": "But that's changed[ML:line len=1]"
     },
     {
       "$id": 39,
@@ -252,13 +252,13 @@
       "$id": 40,
       "<8C7DD24D>": "<F78EEEF7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So I decided I would pass this will on to someone too.\nThat will be how I use my life."
+      "<DBAF43F0>": "So I decided I would pass this will on to someone too.\nThat will be how I use my life[ML:line len=1]"
     },
     {
       "$id": 41,
       "<8C7DD24D>": "<C5ED5ABB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Taion..."
+      "<DBAF43F0>": "Taion[ML:line len=1]"
     },
     {
       "$id": 42,
@@ -276,7 +276,7 @@
       "$id": 44,
       "<8C7DD24D>": "<1FECF48D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "how much more will could\nI entrust to this pocket watch?"
+      "<DBAF43F0>": "how much more of myself\ncould I pour into this pocket watch?"
     },
     {
       "$id": 45,
@@ -300,13 +300,13 @@
       "$id": 48,
       "<8C7DD24D>": "<1A4ECAF0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "W-Well, that's..."
+      "<DBAF43F0>": "W-Well, that's[ML:line len=1]"
     },
     {
       "$id": 49,
       "<8C7DD24D>": "<FFB6F7A6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, never mind. Forget I said anything."
+      "<DBAF43F0>": "No, never mind[ML:line len=1] Forget I said anything."
     },
     {
       "$id": 50,
@@ -336,7 +336,7 @@
       "$id": 54,
       "<8C7DD24D>": "<5158C07F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Putting your will into it, huh..."
+      "<DBAF43F0>": "Putting your will into it, huh[ML:line len=1]"
     },
     {
       "$id": 55,
@@ -366,7 +366,7 @@
       "$id": 59,
       "<8C7DD24D>": "<38F44B58>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mio..."
+      "<DBAF43F0>": "Mio[ML:line len=1]"
     }
   ]
 }

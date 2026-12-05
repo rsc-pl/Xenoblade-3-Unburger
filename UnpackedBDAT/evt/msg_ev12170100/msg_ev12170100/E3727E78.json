@@ -18,25 +18,25 @@
       "$id": 1,
       "<8C7DD24D>": "<43730A08>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](panting)"
+      "<DBAF43F0>": "[ML:undisp ]Hah[ML:line len=1 ] Hah[ML:line len=1 ] Hah[ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<97365BAA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](panting)"
+      "<DBAF43F0>": "[ML:undisp ]Hah[ML:line len=1 ] Hah[ML:line len=1 ] Hah[ML:line len=1 ]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<0BFD3617>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Finally..."
+      "<DBAF43F0>": "Finally[ML:line len=1]"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<743A0B7C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 5,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<9506247F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ugh... gh..."
+      "<DBAF43F0>": "[ML:undisp ]Ugh[ML:line len=1 ] gh[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<A93B8E00>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Huh?"
+      "<DBAF43F0>": "Huh[ML:line len=1]?"
     },
     {
       "$id": 16,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<6E2ACFED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "C-Consul!?"
+      "<DBAF43F0>": "C-Consul[ML:line len=1]!?"
     },
     {
       "$id": 18,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<B7E3C2D4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ah..."
+      "<DBAF43F0>": "[ML:undisp ]Ah[ML:line len=1 ]"
     },
     {
       "$id": 24,
@@ -186,25 +186,25 @@
       "$id": 29,
       "<8C7DD24D>": "<F060CCE6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This... is their true nature."
+      "<DBAF43F0>": "This[ML:line ] is their true nature."
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<C914E105>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<13324634>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<100AD180>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That breaks our agreement."
+      "<DBAF43F0>": "That breaks our agreement[ML:line len=1]"
     },
     {
       "$id": 33,
@@ -222,7 +222,7 @@
       "$id": 35,
       "<8C7DD24D>": "<28FD25A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We had agreed on mutual non-interference\nuntil this matter was settled."
+      "<DBAF43F0>": "We were supposed to refrain from interfering\nwith each other until this matter was settled."
     },
     {
       "$id": 36,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<793074C4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He did, but..."
+      "<DBAF43F0>": "He did, but[ML:line len=1]"
     },
     {
       "$id": 39,

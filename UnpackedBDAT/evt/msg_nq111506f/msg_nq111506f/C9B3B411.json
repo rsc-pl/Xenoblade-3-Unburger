@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! Right! I have to\nget the mushroom...!"
+      "<DBAF43F0>": "...! Right! I've got to get that mushroom, quick[ML:line ]!"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Sorry for the wait! I got\nthe Sage Shroom, no problem!"
+      "<DBAF43F0>": "[ML:line ]Sorry to keep you waiting!\nGot the Sage Shroom, no problem!"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah! Hang in there, Hamahama...!"
+      "<DBAF43F0>": "Yeah! Hang in there, Hamahama[ML:line ]!"
     }
   ]
 }

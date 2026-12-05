@@ -1,0 +1,724 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<19BD34DA>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]That's enough. Please\nsheathe your Blades."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<7A96EDEE>",
+      "<ACF3531A>": "WY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I-it's over..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<61B5B619>",
+      "<ACF3531A>": "bY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hah... hah... Are you\nsatisfied now, Kamuki?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<52F8F294>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was hoping you'd fight a little longer,\nbut I've got the minimum data I need for now."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<F4EE66F6>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll share the combat logs with everyone later.\nUse them to improve how each of you fights."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<216F2AC4>",
+      "<ACF3531A>": "WY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thanks, Kamuki! You're amazing!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<EB885790>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, I still have something\nto discuss with the seniors,\nso you're free to go."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<C8DCFC50>",
+      "<ACF3531A>": "WY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Good work, everyone!"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<7813BD09>",
+      "<ACF3531A>": "bY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Good work."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<C8E50F09>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you for waiting, everyone."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<1844ECEA>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll give a brief combat assessment\nof the three of you from Keves."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<45BDF199>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Something's starting..."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<61A247D9>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Your abilities are well-balanced,\nand you can adapt to changing\nsituations[ML:line ]"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<796B2B2A>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "While you don't have any outstanding\nabilities, your strength lies in not\nhaving any major weaknesses."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<688070CE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I-is that so? I don't\nreally know myself..."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<E42CFF5D>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You excel at handling ether[ML:line ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<5040E64C>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...or rather, your body itself has an\nextremely high affinity for ether."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<C9B89C18>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The ether flowing through your body\nis converted into Arts very efficiently,\nlike a high-performance circuit..."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<6C3C1C8F>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<437517C3>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think those wings on your head\nhold the secret[ML:line ]"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<0FFC5745>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Could you give me one of them[ML:line ]"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<4EE76A5E>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I refuse."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<8C7584DD>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see. But I will not give up."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<5FD45E92>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Lanz-shi!!"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<791B7C01>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yeah!"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<CF8721AE>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Personally, you're the one I find\nmost interesting, Lanz-shi[ML:line ]"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<6D3D2140>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As your appearance suggests, you\nare the most durable of the three."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<0BF7F32D>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hah, of course. I don't exactly\ntake it easy when I train."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<8022926B>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, I mean your body seems to have\nbeen built to be sturdy in the first place."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<3F6EFB4B>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Or rather... was it built that way\non purpose[ML:line ]?"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<C061B235>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Look closely and even your tissues\ndiffer from Noah-shi's and Eunie-shi's.\nYou're a different kind of[ML:line ]"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<F35DDDD2>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In any case, there is no doubt that\nthere are clear individual differences\namong the three of you."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<40C80983>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...So what does that mean?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<ED7FD9FB>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't ask me. Sure, those two\ndon't have wings, but..."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<879B56FB>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I never really paid much\nattention to it..."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<8751C90A>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course. Of course."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<D596BC26>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're alike, yet not the same[ML:line ]\nAnd yet no one takes any interest in that."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<466B6969>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Putting that discrepancy aside for now,\nwe still need many more samples\nto prove that we are \"not the same.\""
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<1C3E4056>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Which is why[ML:line ]"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<0609CCC4>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Lanz-shi, next we'll conduct\na physical examination, so please\ntake off your clothes."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<900A8D1B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's sudden!"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<9205DB7D>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, if you're telling me to strip,\nthen I will[ML:line ]"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<D132802E>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ow[ML:line ]!?"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<C78A5AC1>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]That hurts!! What are you doing!?"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<FF9ABD00>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What do you think you're\ndoing!? Who just takes their\nclothes off all of a sudden!?"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<A693560E>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yeah, exactly! Don't\nsurprise us like that!"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<615B3CD9>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Huh? I'm just taking my clothes\noff. Is there a problem with that?"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<21D3CE05>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course there is[ML:line ]"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<03448A77>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Huh?"
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<936DA880>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Um, no particular\nproblems... maybe?"
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<84C5D601>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then why did you hit me!?"
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<70B29F0D>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Uh, well... I just reacted\nwithout thinking?"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<7C97EE08>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yeah! I mean, Lanz is just\nso satisfying to hit!"
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<B444B318>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-you guys!!"
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<8C167E85>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33026,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm, very interesting..."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<24F79871>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33026,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What kind of reaction is this?\nIs it unique to Lanz-shi, or perhaps..."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<730EB09B>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]! I can't just stand here!\nI need to think up the next test!"
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<101C498E>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh!? W-wait... hey!"
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<BC2906A3>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah... there I go again,\ngetting carried away..."
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<A3D35892>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Lanz-shi, I do hope you'll\njoin me again next time."
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<0B8F459C>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have... especially high hopes for you."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<5653B0A1>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...!"
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<CCB61206>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33026,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mainly in terms of biology."
+    },
+    {
+      "$id": 64,
+      "<8C7DD24D>": "<5B1CEEE0>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "O-oh! Leave it to me! You\ncan always rely on me!"
+    },
+    {
+      "$id": 65,
+      "<8C7DD24D>": "<31FEB382>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. I thought you would say that."
+    },
+    {
+      "$id": 66,
+      "<8C7DD24D>": "<0AA2DE9D>",
+      "<ACF3531A>": "aY1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, I'll be going[ML:line ]"
+    },
+    {
+      "$id": 67,
+      "<8C7DD24D>": "<BADB608D>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Did you hear that, Noah?\nHe's got \"high hopes\" for me."
+    },
+    {
+      "$id": 68,
+      "<8C7DD24D>": "<71C27415>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yeah..."
+    },
+    {
+      "$id": 69,
+      "<8C7DD24D>": "<76467201>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...It's nice having a junior."
+    }
+  ]
+}

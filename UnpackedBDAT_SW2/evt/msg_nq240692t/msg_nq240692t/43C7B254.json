@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<7FF919F3>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, you're all here."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<93A6671C>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "My Khatorl Squad has been training hard\nfor a rematch with you all since then."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<0FC61AA9>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Or so I'd like to say, but I've\nactually been assigned a new mission."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<401FD567>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're secretly tracking the movements of\nthose plotting a rebellion against the Castle."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<CD554E01>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Our investigation so far has led us to\nsuspect the Ether Collection Site, but we\nhaven't obtained any conclusive evidence."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<FB58F86F>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems someone outside the Guard Unit's\nchain of command is interfering\nwith our investigation."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<D7F1D653>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Oh, my apologies. This has\nnothing to do with you all."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<CB33BB9E>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Please pretend you didn't hear\nthat. And please, do not pursue\nthis matter any further."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<72BF556A>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Although, what you do\nis, of course, up to you."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<0C7B558F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "........."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<55D1E3A6>",
+      "<ACF3531A>": "xe1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm sure you all have many enemies\nof your own, so please be careful\nof any strange rumors."
+    }
+  ]
+}

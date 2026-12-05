@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……That concludes the operation briefing.\nNow, stand by until departure time!"
+      "<DBAF43F0>": "[ML:line len=1 ]That concludes the operation briefing.\nStand by until departure time!"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You there! Do not let your\nguard down. Consider the\noperation to have already begun!"
+      "<DBAF43F0>": "You there! Stay alert!\nAct as if the operation has already begun!"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Understood!!"
+      "<DBAF43F0>": "Understooood!!"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Joulietta!"
+      "<DBAF43F0>": "Giulietta!"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The day after you all came\nto see me with Romero."
+      "<DBAF43F0>": "The day after you came to see me with Romero."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It has been my dream since I was\nsmall to become like Monica-san."
+      "<DBAF43F0>": "It's been my dream ever since\nI was little to become like Monica-san."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "My father would not allow it, so I was\nunable to volunteer as a soldier, but……"
+      "<DBAF43F0>": "My father wouldn't allow it,\nso I couldn't volunteer as a soldier, but[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Since I am becoming an adult soon, I\nthought I must think and act for myself."
+      "<DBAF43F0>": "I'll be an adult soon, so I thought\nI had to start thinking and acting for myself."
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "After this operation is over,\nI intend to tell them."
+      "<DBAF43F0>": "I'm planning to tell the two of them\nonce this operation is over."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you are like this before\nyour first battle, it seems\nthere is no need to worry."
+      "<DBAF43F0>": "If you're this composed before your first battle,\nI guess there's nothing to worry about."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Among those I have taught, you have the\nbest aptitude. I have high expectations."
+      "<DBAF43F0>": "Of everyone I've trained, you've got\nthe most talent. I'm expecting a lot from you."
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is a big catch, you know.\nYou all would be most welcome!"
+      "<DBAF43F0>": "It's a really big catch, you know.\nWe'd be delighted to have you along!"
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This time, it is the capture\nof a \"Growth Module.\""
+      "<DBAF43F0>": "This time, we are seizing\na \"Growth Module.\""
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Though she is an excellent recruit,\nJoulietta has no combat experience."
+      "<DBAF43F0>": "Though she is an excellent recruit,\nGiulietta has no combat experience."
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This operation will\nsurely lead to combat……"
+      "<DBAF43F0>": "This operation is definitely\ngoing to involve combat[ML:line len=1 ]"
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems Romero…… will\nnot make it in time."
+      "<DBAF43F0>": "Romero……\ndoesn't look like he'll make it in time."
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……We will accompany her in\nRomero's place, to ensure\nJoulietta does not act recklessly."
+      "<DBAF43F0>": "...Let's go in Romero's place to make sure\nGiulietta doesn't do anything reckless."
     },
     {
       "$id": 28,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I was hoping you would say that!"
+      "<DBAF43F0>": "I knew you'd say that!"
     },
     {
       "$id": 30,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The operation is to ambush a\nKevesi transport-type Levnis\ncarrying a cage. It is quite simple."
+      "<DBAF43F0>": "The plan's simple: we'll catch\na Keves army transport Levnis\ncarrying a cage in a pincer attack."
     },
     {
       "$id": 31,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now then…… shall I have you join\nthe vanguard or the rearguard?"
+      "<DBAF43F0>": "Now then[ML:line len=1 ]\nShould I have you join\nthe vanguard or rearguard?"
     },
     {
       "$id": 33,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With Joulietta, we need a position where\nwe can surely execute a pincer attack."
+      "<DBAF43F0>": "With Giulietta along, we should take a position\nwhere we can be sure to catch them\nin a pincer attack."
     },
     {
       "$id": 38,
@@ -418,7 +418,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With Joulietta, it seems better\nto attack from the rear."
+      "<DBAF43F0>": "With Giulietta, it seems better\nto attack from the rear."
     },
     {
       "$id": 40,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We will head to the ambush point first.\nYou all prepare and come in time."
+      "<DBAF43F0>": "We'll head to the ambush point first.\nGet ready and make sure you're there in time."
     },
     {
       "$id": 43,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In any case, let us protect Joulietta\nand succeed in this operation."
+      "<DBAF43F0>": "Anyway, let's keep Giulietta safe\nand make this operation a success."
     }
   ]
 }

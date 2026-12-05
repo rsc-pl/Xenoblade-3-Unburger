@@ -1,0 +1,264 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<20985225>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You seem busy, Shiki."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<157107C3>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thanks to you all."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<540FF4D3>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What are you doing now?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<45B07EC1>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We are preparing to transport\ngoods, such as food, to the City."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<DE228F21>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Didn't we do that the other\nday? Are you out of food already?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<C60619F3>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's Agyou and Ungyou, isn't it?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<88B85755>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. That's what the two of them\nasked me to do."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<FA0DE391>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I thought as much. Those idiots\nthink as long as they have food,\neverything will be fine."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<055D1FDE>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I-Idiots..."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<289E95B8>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Tch... I was busy with other things,\nso leaving it to them was a mistake."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<88244FA3>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We don't have much to spare either,\nbut since we sent people to the\nCity, we can't neglect them."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<4840B42E>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So everyone at the Castle[ML:line ] is\npitching in, including the Inspection Bureau."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<1C0437CC>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're too soft, Shiki."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<074C734A>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've arranged for a ship, but I've been\ninformed that a problem has arisen."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<F46782AD>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A problem?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<512CE9F9>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Specifically, a group opposed to the\ntransport of goods has armed themselves\nand is heading for the ship."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<229B9E73>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The goods left near the prison\nhave not yet been delivered."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<160B0B57>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The repeated use of the ship has led\nto a shortage of Ether Cylinders..."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<5E8D8A59>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The problems are piling up."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<7B737104>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No wonder you need\nso much manpower."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<C67BDF94>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If that's the case, we'll lend\na hand. We just need to do what\nyou just told us, right?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<9ACAD5F2>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you very much. Some of our soldiers\nare not used to this kind of thing, so\nhaving you all here is very reassuring."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<46CE8672>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, let's go\ntake care of it."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<B96A85D2>",
+      "<ACF3531A>": "sk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Giulietta is doing her best, but I know\nanother soldier who's gritting her teeth so\nher family background doesn't hold her back."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<4B301BB2>",
+      "<ACF3531A>": "sk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Olive, an Ouroboros candidate[ML:line ]\nShe's from a branch family of the Six Clans,\nand her family has long been conservative..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<6B61F1B7>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Can someone who's conservative still\nbecome an Ouroboros candidate?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<9E9C7479>",
+      "<ACF3531A>": "sk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's probably rare. Conservatives oppose\nfighting Moebius... Apparently she faced\na lot of opposition."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<D790DF1D>",
+      "<ACF3531A>": "sk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But still, Olive broke down that\nhigh wall. She's really something."
+    }
+  ]
+}

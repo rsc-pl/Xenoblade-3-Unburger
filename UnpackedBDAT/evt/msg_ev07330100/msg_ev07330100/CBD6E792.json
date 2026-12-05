@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<A4EF3189>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everyone, keep going!"
+      "<DBAF43F0>": "Let's keep going, everyone!"
     },
     {
       "$id": 7,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<CA00420A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Looks like we managed not to catch you in it."
+      "<DBAF43F0>": "Looks like we managed to keep you out of it."
     },
     {
       "$id": 9,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<9E41A570>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "and it seems we were right."
+      "<DBAF43F0>": "and we were right."
     },
     {
       "$id": 12,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<C31D0C9D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wanted to see the face of the enemy we\ntruly must defeat with my own eyes..."
+      "<DBAF43F0>": "I wanted to see for myself the face of the enemy\nwe truly must defeat[ML:line len=1 ]"
     },
     {
       "$id": 16,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<4D234EF5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "All that's left is Z..."
+      "<DBAF43F0>": "All that's left is Z[ML:line len=1 ]"
     },
     {
       "$id": 23,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<D45A5699>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]*Pfft...*"
+      "<DBAF43F0>": "[ML:undisp ]Pfft[ML:line len=1 ]"
     },
     {
       "$id": 31,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<260B9590>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, it's just..."
+      "<DBAF43F0>": "No, it's just[ML:line len=1 ]"
     },
     {
       "$id": 33,

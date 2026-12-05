@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Get close, and you'll be dragged in.\nGet close, and you'll be found..."
+      "<DBAF43F0>": "Get close, and you'll be dragged in.\nGet close, and you'll be found[ML:line ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But if you hide here without going\noutside, you won't be found, and\nyou won't be dragged in..."
+      "<DBAF43F0>": "But if you hide here without going\noutside, you won't be found, and\nyou won't be dragged in[ML:line ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But... it's over now..."
+      "<DBAF43F0>": "But[ML:line ]\nit's over now[ML:line ]"
     }
   ]
 }

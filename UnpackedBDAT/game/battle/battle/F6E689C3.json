@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<0AAF2127>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Force Match TP"
+      "<DBAF43F0>": "Faction Match TP"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<2AEE5AE0>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Critical Hit TP"
+      "<DBAF43F0>": "Critical TP"
     },
     {
       "$id": 4,
@@ -54,13 +54,13 @@
       "$id": 7,
       "<8C7DD24D>": "<6315831E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Increased Effect TP"
+      "<DBAF43F0>": "Effectiveness TP"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<6CB01ED6>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "No Block TP"
+      "<DBAF43F0>": "No Guard TP"
     },
     {
       "$id": 9,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<E1D570CA>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Field Disperse TP"
+      "<DBAF43F0>": "Field Dissipation TP"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<F17243E0>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Battle Bonding TP"
+      "<DBAF43F0>": "Tactical Compatibility TP"
     },
     {
       "$id": 14,
@@ -108,13 +108,13 @@
       "$id": 16,
       "<8C7DD24D>": "<EC9B7D2B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Role Consistency TP"
+      "<DBAF43F0>": "Consecutive Role Match TP"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<880C3993>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Force Consistency TP"
+      "<DBAF43F0>": "Consecutive Faction Match TP"
     },
     {
       "$id": 18,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<D0AABED2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Heal TP"
+      "<DBAF43F0>": "Healing TP"
     },
     {
       "$id": 21,
@@ -150,13 +150,13 @@
       "$id": 23,
       "<8C7DD24D>": "<8BF930EA>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Empower TP"
+      "<DBAF43F0>": "Enhancement TP"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<A4B6B3E1>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Enfeeble TP"
+      "<DBAF43F0>": "Weakening TP"
     },
     {
       "$id": 25,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<A1275773>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Last Act TP"
+      "<DBAF43F0>": "Last TP"
     },
     {
       "$id": 27,

@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, well, if it isn't the\nThree Ravens, all lined up in\na row. What can I do for you?"
+      "<DBAF43F0>": "Well, well. The Three Ravens all\nshowing up together. What do you want?"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'll be direct... \"We'll be waiting\nat the First Ixia Bridge.\""
+      "<DBAF43F0>": "I'll be direct[ML:line ]\n\"We'll be waiting at the First Ixia Bridge.\""
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You have been told. Don't\nkeep us waiting long."
+      "<DBAF43F0>": "I've told you now. Don't\nkeep us waiting too long."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Summoning us out of nowhere and\nthen telling us not to keep *them*\nwaiting... Selfish as ever."
+      "<DBAF43F0>": "You summon us out of nowhere, then tell us\nnot to keep you waiting... Selfish as ever."
     },
     {
       "$id": 9,

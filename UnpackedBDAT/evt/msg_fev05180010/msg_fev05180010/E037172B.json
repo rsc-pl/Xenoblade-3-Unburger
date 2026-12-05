@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's all for the\nexplanation. See you."
+      "<DBAF43F0>": "That's all for the\nbriefing. See you."
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! You're infiltrating\nthe prison facility, too?"
+      "<DBAF43F0>": "[ML:line len=1 ]...! You're infiltrating\nthe prison facility, too?"
     },
     {
       "$id": 8,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's work well\ntogether from now on."
+      "<DBAF43F0>": "Let's work together from here on out."
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It may have been a matter of circumstance,\nbut we did take Ouroboros from them."
+      "<DBAF43F0>": "However it happened, we did\ntake Ouroboros from them."
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1 ]"
     },
     {
       "$id": 15,

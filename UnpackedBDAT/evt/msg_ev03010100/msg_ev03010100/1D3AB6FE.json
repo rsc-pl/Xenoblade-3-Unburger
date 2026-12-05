@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<B3E544A7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Split into three squads, with the main force\ntaking a detour? Fall back after the first move?"
+      "<DBAF43F0>": "[ML:line len=1]Split into three squads, send the main force around,\nand fall back depending on the opening move?"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<C105B4B1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What did you just say?"
+      "<DBAF43F0>": "What did you just say[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<57BB052F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we don't eat now, when the hell are we gonna?"
+      "<DBAF43F0>": "If we don't eat now, when'll we get the chance?"
     },
     {
       "$id": 13,
@@ -96,13 +96,13 @@
       "$id": 14,
       "<8C7DD24D>": "<2312AF3C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's..."
+      "<DBAF43F0>": "That's[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<70E0172F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "C'mon, Taion..."
+      "<DBAF43F0>": "C'mon, Taion[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<1AAC7862>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 21,

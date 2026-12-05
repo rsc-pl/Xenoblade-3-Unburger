@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<C88AE008>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Swordmarch"
+      "<DBAF43F0>": "Great Sword"
     },
     {
       "$id": 10,
@@ -174,7 +174,7 @@
       "$id": 27,
       "<8C7DD24D>": "<1D9304F9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Yzana Plains"
+      "<DBAF43F0>": "Izana Plains"
     },
     {
       "$id": 28,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<41220661>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rottswoe Battlescar"
+      "<DBAF43F0>": "Rottswoe Battlefield Ruins"
     },
     {
       "$id": 34,
@@ -222,7 +222,7 @@
       "$id": 35,
       "<8C7DD24D>": "<F03A6BFE>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Coolley Pool"
+      "<DBAF43F0>": "Coolley Waterway"
     },
     {
       "$id": 36,
@@ -234,7 +234,7 @@
       "$id": 37,
       "<8C7DD24D>": "<164BA08B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tsang Road"
+      "<DBAF43F0>": "Zank Road"
     },
     {
       "$id": 38,
@@ -246,7 +246,7 @@
       "$id": 39,
       "<8C7DD24D>": "<DE2DBC91>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Spongy Spud Patch"
+      "<DBAF43F0>": "Chewy Potato Patch"
     },
     {
       "$id": 40,
@@ -282,7 +282,7 @@
       "$id": 45,
       "<8C7DD24D>": "<5D3FE255>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hermit's Alleyway"
+      "<DBAF43F0>": "Hermit's Shortcut"
     },
     {
       "$id": 46,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<D6F1EC01>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elgares Depths"
+      "<DBAF43F0>": "Elgares Underground Cavern"
     },
     {
       "$id": 49,
@@ -336,7 +336,7 @@
       "$id": 54,
       "<8C7DD24D>": "<FCA21E72>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Gamma, Staging Yard"
+      "<DBAF43F0>": "Colony Gamma Training Ground"
     },
     {
       "$id": 55,
@@ -390,7 +390,7 @@
       "$id": 63,
       "<8C7DD24D>": "<4306BBB2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Alfeto Valley Mouth"
+      "<DBAF43F0>": "Alfeto Valley Entrance"
     },
     {
       "$id": 64,
@@ -408,7 +408,7 @@
       "$id": 66,
       "<8C7DD24D>": "<45533B90>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elgares Depths Entrance"
+      "<DBAF43F0>": "Elgares Cavern Entrance"
     },
     {
       "$id": 67,
@@ -504,7 +504,7 @@
       "$id": 82,
       "<8C7DD24D>": "<F38D60AB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony 9 Barracks"
+      "<DBAF43F0>": "Colony 9 Barracks Tent"
     },
     {
       "$id": 83,
@@ -516,7 +516,7 @@
       "$id": 84,
       "<8C7DD24D>": "<75DE713B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Forward Post Camp"
+      "<DBAF43F0>": "Vanguard Camp"
     },
     {
       "$id": 85,
@@ -528,7 +528,7 @@
       "$id": 86,
       "<8C7DD24D>": "<5B978109>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hillside Iron Giant God Hulk"
+      "<DBAF43F0>": "Hillside Decayed Iron Giant God"
     },
     {
       "$id": 87,
@@ -540,19 +540,19 @@
       "$id": 88,
       "<8C7DD24D>": "<7FEEA8BB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Coolley Pool Camp"
+      "<DBAF43F0>": "Coolley Waterway Camp"
     },
     {
       "$id": 89,
       "<8C7DD24D>": "<D26400B8>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Battlescar Iron Giant God Hulk"
+      "<DBAF43F0>": "Battlefield Ruins Decayed Iron Giant God"
     },
     {
       "$id": 90,
       "<8C7DD24D>": "<D76EF06C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tsang Camp"
+      "<DBAF43F0>": "Zank Camp"
     },
     {
       "$id": 91,
@@ -576,13 +576,13 @@
       "$id": 94,
       "<8C7DD24D>": "<FEC2E84A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Depths Camp"
+      "<DBAF43F0>": "Underground Cave Camp"
     },
     {
       "$id": 95,
       "<8C7DD24D>": "<11676468>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cloudkeep"
+      "<DBAF43F0>": "Sky Fortress"
     },
     {
       "$id": 96,
@@ -606,7 +606,7 @@
       "$id": 99,
       "<8C7DD24D>": "<FDC6CFE3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ascension Grounds"
+      "<DBAF43F0>": "Heavenly Return Execution Grounds"
     },
     {
       "$id": 100,
@@ -618,7 +618,7 @@
       "$id": 101,
       "<8C7DD24D>": "<31EAE509>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Station Breakroom"
+      "<DBAF43F0>": "Guard Post Rest Area"
     },
     {
       "$id": 102,
@@ -642,7 +642,7 @@
       "$id": 105,
       "<8C7DD24D>": "<DD008BEA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Erythia Sea"
+      "<DBAF43F0>": "Eltia Sea"
     },
     {
       "$id": 106,
@@ -702,19 +702,19 @@
       "$id": 115,
       "<8C7DD24D>": "<5C304257>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Thurbin Island"
+      "<DBAF43F0>": "Saabein Island"
     },
     {
       "$id": 116,
       "<8C7DD24D>": "<B1E0AC60>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Anu Shoals"
+      "<DBAF43F0>": "Anu Archipelago"
     },
     {
       "$id": 117,
       "<8C7DD24D>": "<BFF49BB6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cape Arcaphor"
+      "<DBAF43F0>": "Arcaphor Peninsula"
     },
     {
       "$id": 118,
@@ -726,7 +726,7 @@
       "$id": 119,
       "<8C7DD24D>": "<EB4FBD6E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Trick Cave Island"
+      "<DBAF43F0>": "Karakuri Cave Island"
     },
     {
       "$id": 120,
@@ -738,7 +738,7 @@
       "$id": 121,
       "<8C7DD24D>": "<06B538E0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Daedal Isle"
+      "<DBAF43F0>": "Didaara Island"
     },
     {
       "$id": 122,
@@ -786,7 +786,7 @@
       "$id": 129,
       "<8C7DD24D>": "<E7855E5C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Farlaine Underpass"
+      "<DBAF43F0>": "Faaren Underpass"
     },
     {
       "$id": 130,
@@ -804,7 +804,7 @@
       "$id": 132,
       "<8C7DD24D>": "<C59077D7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Farview Cape"
+      "<DBAF43F0>": "Three-Realm View Cape"
     },
     {
       "$id": 133,
@@ -822,7 +822,7 @@
       "$id": 135,
       "<8C7DD24D>": "<9F8A204E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Brasa Spa"
+      "<DBAF43F0>": "Brasa Hot Spring"
     },
     {
       "$id": 136,
@@ -858,7 +858,7 @@
       "$id": 141,
       "<8C7DD24D>": "<B44B6003>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Perimeter Woodland"
+      "<DBAF43F0>": "Outer Forest District"
     },
     {
       "$id": 142,
@@ -870,13 +870,13 @@
       "$id": 143,
       "<8C7DD24D>": "<09827F3B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hope's Rest"
+      "<DBAF43F0>": "Hope's Hill"
     },
     {
       "$id": 144,
       "<8C7DD24D>": "<D5F19A02>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Perimeter Bridge"
+      "<DBAF43F0>": "Outer East Connecting Bridge"
     },
     {
       "$id": 145,
@@ -924,7 +924,7 @@
       "$id": 152,
       "<8C7DD24D>": "<CF9535F2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony Mu Viewing Deck"
+      "<DBAF43F0>": "Colony Mu Overlook Plaza"
     },
     {
       "$id": 153,
@@ -972,7 +972,7 @@
       "$id": 160,
       "<8C7DD24D>": "<00DB0EC4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "The Swordface"
+      "<DBAF43F0>": "Great Wall of the Sword Blade"
     },
     {
       "$id": 161,
@@ -990,13 +990,13 @@
       "$id": 163,
       "<8C7DD24D>": "<C061A867>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Thurbin Harbor"
+      "<DBAF43F0>": "Saabein Harbor"
     },
     {
       "$id": 164,
       "<8C7DD24D>": "<0DA72915>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Erythia Relay Base"
+      "<DBAF43F0>": "Eltia Relay Base"
     },
     {
       "$id": 165,
@@ -1032,7 +1032,7 @@
       "$id": 170,
       "<8C7DD24D>": "<29895BB3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "First Pillar Remnant"
+      "<DBAF43F0>": "First Stone Pillar Ruins"
     },
     {
       "$id": 171,
@@ -1062,7 +1062,7 @@
       "$id": 175,
       "<8C7DD24D>": "<140C2B3A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fourth Pillar Remnant"
+      "<DBAF43F0>": "Fourth Stone Pillar Ruins"
     },
     {
       "$id": 176,
@@ -1080,13 +1080,13 @@
       "$id": 178,
       "<8C7DD24D>": "<22404468>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Second Pillar Remnant"
+      "<DBAF43F0>": "Second Stone Pillar Ruins"
     },
     {
       "$id": 179,
       "<8C7DD24D>": "<561E6AD4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Third Pillar Remnant"
+      "<DBAF43F0>": "Third Stone Pillar Ruins"
     },
     {
       "$id": 180,
@@ -1098,7 +1098,7 @@
       "$id": 181,
       "<8C7DD24D>": "<923DF4C2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Place of Heroes Past"
+      "<DBAF43F0>": "Heroic Spirit Ruins"
     },
     {
       "$id": 182,
@@ -1110,7 +1110,7 @@
       "$id": 183,
       "<8C7DD24D>": "<F2AF9EE2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cradle Convoy Shelter"
+      "<DBAF43F0>": "Cradle Transport Unit Camp"
     },
     {
       "$id": 184,
@@ -1182,7 +1182,7 @@
       "$id": 195,
       "<8C7DD24D>": "<543DDB39>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Mulus Depot"
+      "<DBAF43F0>": "Mulus Terminal"
     },
     {
       "$id": 196,
@@ -1200,7 +1200,7 @@
       "$id": 198,
       "<8C7DD24D>": "<0EF5C9A1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Funicular Approach"
+      "<DBAF43F0>": "Great Inclined Elevator Approach"
     },
     {
       "$id": 199,
@@ -1212,7 +1212,7 @@
       "$id": 200,
       "<8C7DD24D>": "<F5F7AC83>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sturc Gully Gate"
+      "<DBAF43F0>": "Zara Gorge Gate"
     },
     {
       "$id": 201,
@@ -1230,7 +1230,7 @@
       "$id": 203,
       "<8C7DD24D>": "<75DA6884>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fifth Pillar Remnant"
+      "<DBAF43F0>": "Fifth Stone Pillar Ruins"
     },
     {
       "$id": 204,
@@ -1260,7 +1260,7 @@
       "$id": 208,
       "<8C7DD24D>": "<50846CB4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Anu Shoals Camp"
+      "<DBAF43F0>": "Anu Archipelago Camp"
     },
     {
       "$id": 209,
@@ -1278,13 +1278,13 @@
       "$id": 211,
       "<8C7DD24D>": "<4D52A38F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Atoll Iron Giant God Hulk"
+      "<DBAF43F0>": "Atoll Decayed Iron Giant God"
     },
     {
       "$id": 212,
       "<8C7DD24D>": "<F6678974>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sandbar Iron Giant God Hulk"
+      "<DBAF43F0>": "Dune Island Decayed Iron Giant God"
     },
     {
       "$id": 213,
@@ -1422,19 +1422,19 @@
       "$id": 235,
       "<8C7DD24D>": "<11B63899>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Grand Tower Skygarden"
+      "<DBAF43F0>": "Central Tower Sky Garden"
     },
     {
       "$id": 236,
       "<8C7DD24D>": "<D18083F5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Storage Area #1"
+      "<DBAF43F0>": "Supply Storage Area 1"
     },
     {
       "$id": 237,
       "<8C7DD24D>": "<FB6D7FC4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Storage Area #2"
+      "<DBAF43F0>": "Supply Storage Area 2"
     },
     {
       "$id": 238,
@@ -1488,7 +1488,7 @@
       "$id": 246,
       "<8C7DD24D>": "<1BC9971A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Grand Tower Walkway"
+      "<DBAF43F0>": "Central Tower Connecting Passage"
     },
     {
       "$id": 247,
@@ -1500,7 +1500,7 @@
       "$id": 248,
       "<8C7DD24D>": "<BFBF79E2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Grand Tower, Fire Clock of Life"
+      "<DBAF43F0>": "Central Tower, Fire Clock of Life"
     },
     {
       "$id": 249,
@@ -1512,7 +1512,7 @@
       "$id": 250,
       "<8C7DD24D>": "<8D28C6E2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Storage Area #3"
+      "<DBAF43F0>": "Supply Storage Area 3"
     },
     {
       "$id": 251,
@@ -1524,7 +1524,7 @@
       "$id": 252,
       "<8C7DD24D>": "<75E57FBE>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Upper Water Supply"
+      "<DBAF43F0>": "Upper Water Supply Channel"
     },
     {
       "$id": 253,
@@ -1548,7 +1548,7 @@
       "$id": 256,
       "<8C7DD24D>": "<5FE437DB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Barren Knoll"
+      "<DBAF43F0>": "Void Hill"
     },
     {
       "$id": 257,
@@ -1560,7 +1560,7 @@
       "$id": 258,
       "<8C7DD24D>": "<0DA64B6A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lake Rezzento"
+      "<DBAF43F0>": "Lake Resento"
     },
     {
       "$id": 259,
@@ -1596,13 +1596,13 @@
       "$id": 264,
       "<8C7DD24D>": "<9AAF7627>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Great Backyard Mural"
+      "<DBAF43F0>": "Backyard of the Great Wall"
     },
     {
       "$id": 265,
       "<8C7DD24D>": "<3445E651>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Water Jar of Charity"
+      "<DBAF43F0>": "Water Jar of Compassion"
     },
     {
       "$id": 266,
@@ -1620,13 +1620,13 @@
       "$id": 268,
       "<8C7DD24D>": "<95A47830>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony 4 Council Room"
+      "<DBAF43F0>": "Colony 4 Operations Meeting Room"
     },
     {
       "$id": 269,
       "<8C7DD24D>": "<97A4AD3C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony 4 Central Hangar"
+      "<DBAF43F0>": "Colony 4 Central Engine Section"
     },
     {
       "$id": 270,
@@ -1656,7 +1656,7 @@
       "$id": 274,
       "<8C7DD24D>": "<F75C339C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Wall of the Great Hand"
+      "<DBAF43F0>": "Great Wall in the Palm"
     },
     {
       "$id": 275,
@@ -1680,7 +1680,7 @@
       "$id": 278,
       "<8C7DD24D>": "<58F306C1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony 4 Checkpoint"
+      "<DBAF43F0>": "Colony 4 Guard Gate"
     },
     {
       "$id": 279,
@@ -1698,7 +1698,7 @@
       "$id": 281,
       "<8C7DD24D>": "<527614D4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lake Rezzento Camp"
+      "<DBAF43F0>": "Lake Resento Camp"
     },
     {
       "$id": 282,
@@ -1722,7 +1722,7 @@
       "$id": 285,
       "<8C7DD24D>": "<655B0CD5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elaice Highway"
+      "<DBAF43F0>": "Eres Highway"
     },
     {
       "$id": 286,
@@ -1734,7 +1734,7 @@
       "$id": 287,
       "<8C7DD24D>": "<FE49B529>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Three Heroes Peak"
+      "<DBAF43F0>": "Hill of the Three Heroes"
     },
     {
       "$id": 288,
@@ -1758,7 +1758,7 @@
       "$id": 291,
       "<8C7DD24D>": "<2C9E8432>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Woodlands Viewpoint"
+      "<DBAF43F0>": "Shiten Woodland"
     },
     {
       "$id": 292,
@@ -1788,7 +1788,7 @@
       "$id": 296,
       "<8C7DD24D>": "<2ACD5568>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Torus Hollow"
+      "<DBAF43F0>": "Ring Cave"
     },
     {
       "$id": 297,
@@ -1824,19 +1824,19 @@
       "$id": 302,
       "<8C7DD24D>": "<6A593EB9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Purus Palecolumn"
+      "<DBAF43F0>": "Purus Broken Pillar"
     },
     {
       "$id": 303,
       "<8C7DD24D>": "<29C08C5B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Singbreeze Funnel"
+      "<DBAF43F0>": "Wind-Ringing Cave Gate"
     },
     {
       "$id": 304,
       "<8C7DD24D>": "<FD67FF01>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Igna Conglomerate"
+      "<DBAF43F0>": "Igna Headquarters"
     },
     {
       "$id": 305,
@@ -1848,13 +1848,13 @@
       "$id": 306,
       "<8C7DD24D>": "<98E87A31>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hidden Stash"
+      "<DBAF43F0>": "Hidden Storehouse"
     },
     {
       "$id": 307,
       "<8C7DD24D>": "<EFF66B0B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Great Stone Pillar"
+      "<DBAF43F0>": "Muten Great Stone Pillar"
     },
     {
       "$id": 308,
@@ -1878,7 +1878,7 @@
       "$id": 311,
       "<8C7DD24D>": "<6A7F51C5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Woodlands Viewpoint Camp"
+      "<DBAF43F0>": "Shiten Woodland Camp"
     },
     {
       "$id": 312,
@@ -1890,7 +1890,7 @@
       "$id": 313,
       "<8C7DD24D>": "<1698DBD0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Dannagh Desert"
+      "<DBAF43F0>": "Dana Desert"
     },
     {
       "$id": 314,
@@ -1914,7 +1914,7 @@
       "$id": 317,
       "<8C7DD24D>": "<21B5C30A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Devil's Skillet"
+      "<DBAF43F0>": "Scorching Great Basin"
     },
     {
       "$id": 318,
@@ -1950,7 +1950,7 @@
       "$id": 323,
       "<8C7DD24D>": "<A495D755>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Milio Trick Caverns"
+      "<DBAF43F0>": "Milio's Karakuri Cave"
     },
     {
       "$id": 324,
@@ -2004,7 +2004,7 @@
       "$id": 332,
       "<8C7DD24D>": "<866F7892>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sage's Domicile"
+      "<DBAF43F0>": "Sage's House"
     },
     {
       "$id": 333,
@@ -2040,7 +2040,7 @@
       "$id": 338,
       "<8C7DD24D>": "<9A946FC5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Desert Iron Giant God Hulk"
+      "<DBAF43F0>": "Desert Decayed Iron Giant God"
     },
     {
       "$id": 339,
@@ -2082,13 +2082,13 @@
       "$id": 345,
       "<8C7DD24D>": "<1E200CB3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Katara Hill"
+      "<DBAF43F0>": "Katara Hills"
     },
     {
       "$id": 346,
       "<8C7DD24D>": "<90731628>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cliff of Judgmentt"
+      "<DBAF43F0>": "Cliff of Judgment"
     },
     {
       "$id": 347,
@@ -2112,7 +2112,7 @@
       "$id": 350,
       "<8C7DD24D>": "<4EC30CD4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Beik Vault"
+      "<DBAF43F0>": "Beik Cave"
     },
     {
       "$id": 351,
@@ -2220,7 +2220,7 @@
       "$id": 368,
       "<8C7DD24D>": "<2CD69216>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Pinasa Highland"
+      "<DBAF43F0>": "Bissa Heights"
     },
     {
       "$id": 369,
@@ -2232,7 +2232,7 @@
       "$id": 370,
       "<8C7DD24D>": "<AD660C4E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Perrato Cave"
+      "<DBAF43F0>": "Perato Cave"
     },
     {
       "$id": 371,
@@ -2274,13 +2274,13 @@
       "$id": 377,
       "<8C7DD24D>": "<F37B4E75>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Conqueror's Peak"
+      "<DBAF43F0>": "Conqueror's Clifftop"
     },
     {
       "$id": 378,
       "<8C7DD24D>": "<890F469F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Saffronia Tree"
+      "<DBAF43F0>": "Safroge Tree"
     },
     {
       "$id": 379,
@@ -2292,13 +2292,13 @@
       "$id": 380,
       "<8C7DD24D>": "<98F5879B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Old Kana Battlefield"
+      "<DBAF43F0>": "Old Kaana Battlefield"
     },
     {
       "$id": 381,
       "<8C7DD24D>": "<CED5F141>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Invidian Tunnels, Entrance"
+      "<DBAF43F0>": "Invidia Mine Facility"
     },
     {
       "$id": 382,
@@ -2328,13 +2328,13 @@
       "$id": 386,
       "<8C7DD24D>": "<3F023B06>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tableland Iron Giant God Hulk"
+      "<DBAF43F0>": "Tableland Decayed Iron Giant God"
     },
     {
       "$id": 387,
       "<8C7DD24D>": "<9A3E2B38>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Invidian Tunnels"
+      "<DBAF43F0>": "Invidia Tunnels"
     },
     {
       "$id": 388,
@@ -2352,19 +2352,19 @@
       "$id": 390,
       "<8C7DD24D>": "<B0C9BCFD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "High Morukuna Wildwood"
+      "<DBAF43F0>": "High Morukuna Great Forest"
     },
     {
       "$id": 391,
       "<8C7DD24D>": "<05F6CAC9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Low Morukuna Wildwood"
+      "<DBAF43F0>": "Low Morukuna Great Forest"
     },
     {
       "$id": 392,
       "<8C7DD24D>": "<B2D73966>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Invidian Trail"
+      "<DBAF43F0>": "Invidia Trail"
     },
     {
       "$id": 393,
@@ -2376,13 +2376,13 @@
       "$id": 394,
       "<8C7DD24D>": "<939ACF59>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ruins of Seebu"
+      "<DBAF43F0>": "Sève Ruins"
     },
     {
       "$id": 395,
       "<8C7DD24D>": "<E3585FA8>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Roaring Spring"
+      "<DBAF43F0>": "Roa Spring"
     },
     {
       "$id": 396,
@@ -2442,7 +2442,7 @@
       "$id": 405,
       "<8C7DD24D>": "<0B0C17B4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fallfoot Battlescar"
+      "<DBAF43F0>": "Battlefield Ruins Below the Falls"
     },
     {
       "$id": 406,
@@ -2460,13 +2460,13 @@
       "$id": 408,
       "<8C7DD24D>": "<EC1ECC7E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Amoney's Holy Land"
+      "<DBAF43F0>": "Amonee's Holy Land"
     },
     {
       "$id": 409,
       "<8C7DD24D>": "<E5279066>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Titan Rock"
+      "<DBAF43F0>": "Divine Beast Rock"
     },
     {
       "$id": 410,
@@ -2478,7 +2478,7 @@
       "$id": 411,
       "<8C7DD24D>": "<7970D172>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Conté Trick Ruins"
+      "<DBAF43F0>": "Conté Karakuri Ruins"
     },
     {
       "$id": 412,
@@ -2508,7 +2508,7 @@
       "$id": 416,
       "<8C7DD24D>": "<F6C1A985>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony Lambdan Iron Giant God"
+      "<DBAF43F0>": "Colony Lambda Iron Giant God"
     },
     {
       "$id": 417,
@@ -2520,7 +2520,7 @@
       "$id": 418,
       "<8C7DD24D>": "<872F810A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Titan Rock Apex"
+      "<DBAF43F0>": "Divine Beast Rock Apex"
     },
     {
       "$id": 419,
@@ -2538,25 +2538,25 @@
       "$id": 421,
       "<8C7DD24D>": "<8C17AF41>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tree Hollow Opening"
+      "<DBAF43F0>": "Great Tree Hollow"
     },
     {
       "$id": 422,
       "<8C7DD24D>": "<6CD88239>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Yellowgrove"
+      "<DBAF43F0>": "Yellow Forest"
     },
     {
       "$id": 423,
       "<8C7DD24D>": "<4C656AFC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Gogols' Tree"
+      "<DBAF43F0>": "Gogol Tree"
     },
     {
       "$id": 424,
       "<8C7DD24D>": "<7340D695>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "The Tirkinhold"
+      "<DBAF43F0>": "Tirkin Fortress"
     },
     {
       "$id": 425,
@@ -2598,7 +2598,7 @@
       "$id": 431,
       "<8C7DD24D>": "<D9E51CF7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Runo Ruins"
+      "<DBAF43F0>": "Runo Ancient Ruins"
     },
     {
       "$id": 432,
@@ -2616,7 +2616,7 @@
       "$id": 434,
       "<8C7DD24D>": "<9534208C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cavern of Oblivion"
+      "<DBAF43F0>": "Great Cavern of Oblivion"
     },
     {
       "$id": 435,
@@ -2634,7 +2634,7 @@
       "$id": 437,
       "<8C7DD24D>": "<991FBAB1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Loska's Cavern"
+      "<DBAF43F0>": "Loska Cave"
     },
     {
       "$id": 438,
@@ -2652,13 +2652,13 @@
       "$id": 440,
       "<8C7DD24D>": "<121AD2CF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Garf Mine Track"
+      "<DBAF43F0>": "Frevel Haulage Road"
     },
     {
       "$id": 441,
       "<8C7DD24D>": "<6E32FA72>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Stoneyard"
+      "<DBAF43F0>": "Stone Quarry"
     },
     {
       "$id": 442,
@@ -2682,7 +2682,7 @@
       "$id": 445,
       "<8C7DD24D>": "<D932C0D6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Forgotten Trick Gate"
+      "<DBAF43F0>": "Forgotten Karakuri Gate"
     },
     {
       "$id": 446,
@@ -2730,7 +2730,7 @@
       "$id": 453,
       "<8C7DD24D>": "<2B1E6E06>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Aquifer Exhaust"
+      "<DBAF43F0>": "Waterway's End Falls"
     },
     {
       "$id": 454,
@@ -2760,7 +2760,7 @@
       "$id": 458,
       "<8C7DD24D>": "<06D2AF27>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ruins of Seebu Camp"
+      "<DBAF43F0>": "Sève Ruins Camp"
     },
     {
       "$id": 459,
@@ -2784,7 +2784,7 @@
       "$id": 462,
       "<8C7DD24D>": "<5846675E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tower Camp"
+      "<DBAF43F0>": "Square Tower Camp"
     },
     {
       "$id": 463,
@@ -2796,7 +2796,7 @@
       "$id": 464,
       "<8C7DD24D>": "<6FF94432>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony Lambda Shelter"
+      "<DBAF43F0>": "Colony Lambda Front Camp"
     },
     {
       "$id": 465,
@@ -2814,13 +2814,13 @@
       "$id": 467,
       "<8C7DD24D>": "<8FFD4BF1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Cascade Iron Giant God Hulk"
+      "<DBAF43F0>": "Cascade Decayed Iron Giant God"
     },
     {
       "$id": 468,
       "<8C7DD24D>": "<C050815D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Clifftop Iron Giant God Hulk"
+      "<DBAF43F0>": "Clifftop Decayed Iron Giant God"
     },
     {
       "$id": 469,
@@ -2832,7 +2832,7 @@
       "$id": 470,
       "<8C7DD24D>": "<018D2EB9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Syra Hovering Reefs"
+      "<DBAF43F0>": "Shiwera Floating Reefs"
     },
     {
       "$id": 471,
@@ -2856,25 +2856,25 @@
       "$id": 474,
       "<8C7DD24D>": "<62357C9D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fort O'Virbus"
+      "<DBAF43F0>": "Orvirbus Fortress"
     },
     {
       "$id": 475,
       "<8C7DD24D>": "<07D5C59D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Kismet Crossing"
+      "<DBAF43F0>": "Schicksal Crossroads"
     },
     {
       "$id": 476,
       "<8C7DD24D>": "<14FCBD18>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Helheim Sky Bridge"
+      "<DBAF43F0>": "Helheim Connecting Passage"
     },
     {
       "$id": 477,
       "<8C7DD24D>": "<C0C4C4F9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Propatheon Cathedral"
+      "<DBAF43F0>": "Propatheon Cathedral Front"
     },
     {
       "$id": 478,
@@ -2958,7 +2958,7 @@
       "$id": 491,
       "<8C7DD24D>": "<F9E26222>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ether Mine"
+      "<DBAF43F0>": "Ether Collection Site"
     },
     {
       "$id": 492,
@@ -2994,7 +2994,7 @@
       "$id": 497,
       "<8C7DD24D>": "<A1FED959>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Great Sword Furrow"
+      "<DBAF43F0>": "Dry Valley to the Great Sword"
     },
     {
       "$id": 498,
@@ -3156,7 +3156,7 @@
       "$id": 524,
       "<8C7DD24D>": "<D1E28FF7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Assnal Control Room"
+      "<DBAF43F0>": "Arsenal Control Room"
     },
     {
       "$id": 525,
@@ -3228,7 +3228,7 @@
       "$id": 536,
       "<8C7DD24D>": "<0B4FC7DB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Central Defense"
+      "<DBAF43F0>": "Central Defense Section"
     },
     {
       "$id": 537,
@@ -3264,25 +3264,25 @@
       "$id": 542,
       "<8C7DD24D>": "<252EAB2C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Arms Storage Tower, Lower"
+      "<DBAF43F0>": "Lower Armament Storage Tower"
     },
     {
       "$id": 543,
       "<8C7DD24D>": "<F1D81588>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Arms Storage Tower, Upper"
+      "<DBAF43F0>": "Upper Armament Storage Tower"
     },
     {
       "$id": 544,
       "<8C7DD24D>": "<C0ECBF12>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Amphitheater"
+      "<DBAF43F0>": "Circular Theater"
     },
     {
       "$id": 545,
       "<8C7DD24D>": "<B95F3607>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Great Sword's Hilt"
+      "<DBAF43F0>": "Great Sword's Guard"
     },
     {
       "$id": 546,
@@ -3300,7 +3300,7 @@
       "$id": 548,
       "<8C7DD24D>": "<82662951>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Central Avenue"
+      "<DBAF43F0>": "Sentoru Avenue"
     },
     {
       "$id": 549,
@@ -3312,7 +3312,7 @@
       "$id": 550,
       "<8C7DD24D>": "<7C9A79C6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Praetorian Hill"
+      "<DBAF43F0>": "Praetaria Hill"
     },
     {
       "$id": 551,
@@ -3366,7 +3366,7 @@
       "$id": 559,
       "<8C7DD24D>": "<4B46A644>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Training Ground"
+      "<DBAF43F0>": "Lost Numbers Training Ground"
     },
     {
       "$id": 560,
@@ -3390,7 +3390,7 @@
       "$id": 563,
       "<8C7DD24D>": "<60BA7AEC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Monument of Life"
+      "<DBAF43F0>": "Remembrance Stone"
     },
     {
       "$id": 564,
@@ -3414,7 +3414,7 @@
       "$id": 567,
       "<8C7DD24D>": "<49C05862>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "War Room"
+      "<DBAF43F0>": "Operations Command Room"
     },
     {
       "$id": 568,
@@ -3432,7 +3432,7 @@
       "$id": 570,
       "<8C7DD24D>": "<9B9D0B56>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "The Cavity"
+      "<DBAF43F0>": "Void of Extinguished Light"
     },
     {
       "$id": 571,
@@ -3480,7 +3480,7 @@
       "$id": 578,
       "<8C7DD24D>": "<305F1C79>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Aurora Shelf"
+      "<DBAF43F0>": "Amanecer Plateau"
     },
     {
       "$id": 579,
@@ -3498,7 +3498,7 @@
       "$id": 581,
       "<8C7DD24D>": "<5EAD1F41>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Black Mountains"
+      "<DBAF43F0>": "Black Mountain"
     },
     {
       "$id": 582,
@@ -3534,7 +3534,7 @@
       "$id": 587,
       "<8C7DD24D>": "<5A60B837>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Panorama Camp"
+      "<DBAF43F0>": "Observation Point Camp"
     },
     {
       "$id": 588,
@@ -3558,13 +3558,13 @@
       "$id": 591,
       "<8C7DD24D>": "<76E84885>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Raguel Bridge Camp"
+      "<DBAF43F0>": "Raguel Great Bridge First Tower Camp"
     },
     {
       "$id": 592,
       "<8C7DD24D>": "<1B5546A3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ancient Rooftop Camp"
+      "<DBAF43F0>": "Old City Ruins Camp"
     },
     {
       "$id": 593,
@@ -3600,7 +3600,7 @@
       "$id": 598,
       "<8C7DD24D>": "<E61D0E62>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Inconspicuous Cave"
+      "<DBAF43F0>": "Nameless Cave"
     },
     {
       "$id": 599,
@@ -3624,7 +3624,7 @@
       "$id": 602,
       "<8C7DD24D>": "<59E371BB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony 22, 7th Platoon Camp"
+      "<DBAF43F0>": "Colony 22, 7th Unit Camp"
     },
     {
       "$id": 603,
@@ -3648,7 +3648,7 @@
       "$id": 606,
       "<8C7DD24D>": "<C41ACA3D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Palace of Bal Attas"
+      "<DBAF43F0>": "Bal Arts Palace"
     },
     {
       "$id": 607,
@@ -3660,13 +3660,13 @@
       "$id": 608,
       "<8C7DD24D>": "<64C658D4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ragrinar Passage"
+      "<DBAF43F0>": "Ragrina Avenue"
     },
     {
       "$id": 609,
       "<8C7DD24D>": "<878FC1EB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Pilgrims' Rest Remains"
+      "<DBAF43F0>": "Pilgrims' Stop Ruins"
     },
     {
       "$id": 610,
@@ -3714,19 +3714,19 @@
       "$id": 617,
       "<8C7DD24D>": "<978F304E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "West Planada Panorama"
+      "<DBAF43F0>": "West Planada Observation Point"
     },
     {
       "$id": 618,
       "<8C7DD24D>": "<377611DF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Zalmor's Thawtunnels"
+      "<DBAF43F0>": "Zalmor Thawing Cave"
     },
     {
       "$id": 619,
       "<8C7DD24D>": "<02253AD9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Declessa Cave Temple Ruins"
+      "<DBAF43F0>": "Declessa Cave Monastery Ruins"
     },
     {
       "$id": 620,
@@ -3738,37 +3738,37 @@
       "$id": 621,
       "<8C7DD24D>": "<E98E5E44>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Moonbright Regiment Outpost"
+      "<DBAF43F0>": "Moon-White Division Outpost"
     },
     {
       "$id": 622,
       "<8C7DD24D>": "<DABD5489>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Sullied Temple of Abitalia"
+      "<DBAF43F0>": "Erased Temple Abitalia Ruins"
     },
     {
       "$id": 623,
       "<8C7DD24D>": "<FC73660F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elevator, Upper Landing"
+      "<DBAF43F0>": "Connecting Elevator, Upper Level"
     },
     {
       "$id": 624,
       "<8C7DD24D>": "<F4176C38>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Three-Pillar Transept Ruins"
+      "<DBAF43F0>": "Three-Pillar Megalith Gate Ruins"
     },
     {
       "$id": 625,
       "<8C7DD24D>": "<CF450798>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Pioneer's Point"
+      "<DBAF43F0>": "Pioneer's Outlook"
     },
     {
       "$id": 626,
       "<8C7DD24D>": "<8BD451DB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Echoes of Gran Dell Citadel"
+      "<DBAF43F0>": "Ruined Gran Dell Fortress"
     },
     {
       "$id": 627,
@@ -3798,7 +3798,7 @@
       "$id": 631,
       "<8C7DD24D>": "<5DE42305>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tephra Hill"
+      "<DBAF43F0>": "Tephra Slope"
     },
     {
       "$id": 632,
@@ -3834,7 +3834,7 @@
       "$id": 637,
       "<8C7DD24D>": "<7E66D141>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tephra Cavern, Reshaped"
+      "<DBAF43F0>": "Transformed Tephra Great Cavern Ruins"
     },
     {
       "$id": 638,
@@ -3858,7 +3858,7 @@
       "$id": 641,
       "<8C7DD24D>": "<2EAFF15B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Colony 9, Main Entrance"
+      "<DBAF43F0>": "Colony 9 Front Gate"
     },
     {
       "$id": 642,
@@ -3882,7 +3882,7 @@
       "$id": 645,
       "<8C7DD24D>": "<B768C835>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Bororo Shop"
+      "<DBAF43F0>": "Buroro Shop"
     },
     {
       "$id": 646,
@@ -3942,7 +3942,7 @@
       "$id": 655,
       "<8C7DD24D>": "<4299F15F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Raguel Bridge"
+      "<DBAF43F0>": "Raguel Great Bridge"
     },
     {
       "$id": 656,
@@ -3966,13 +3966,13 @@
       "$id": 659,
       "<8C7DD24D>": "<6B9CE690>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fallen Gate of Ulcaria"
+      "<DBAF43F0>": "Ulcaria Main Gate Ruins"
     },
     {
       "$id": 660,
       "<8C7DD24D>": "<C174C92A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Raguel Bridge - North"
+      "<DBAF43F0>": "Raguel Great Bridge Second Tower"
     },
     {
       "$id": 661,
@@ -3996,13 +3996,13 @@
       "$id": 664,
       "<8C7DD24D>": "<EBCF4289>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Royal Green"
+      "<DBAF43F0>": "Royal Garden"
     },
     {
       "$id": 665,
       "<8C7DD24D>": "<CE8C8E2F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Belgazas' Drifts"
+      "<DBAF43F0>": "Belgazas Great Snowfield"
     },
     {
       "$id": 666,
@@ -4014,7 +4014,7 @@
       "$id": 667,
       "<8C7DD24D>": "<974D95D2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Town of Banerro Ruins"
+      "<DBAF43F0>": "Banerro Old City Ruins"
     },
     {
       "$id": 668,
@@ -4032,13 +4032,13 @@
       "$id": 670,
       "<8C7DD24D>": "<3E2379FC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Argan Cathedral Ruins"
+      "<DBAF43F0>": "Argan Great Temple Ruins"
     },
     {
       "$id": 671,
       "<8C7DD24D>": "<A91A41DF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Kana Peak"
+      "<DBAF43F0>": "Kaana Peak"
     },
     {
       "$id": 672,
@@ -4074,19 +4074,19 @@
       "$id": 677,
       "<8C7DD24D>": "<7E1DDBA1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Prison Terrace"
+      "<DBAF43F0>": "Prison Chamber"
     },
     {
       "$id": 678,
       "<8C7DD24D>": "<084356D6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "The Dragongate"
+      "<DBAF43F0>": "Dragon Gate"
     },
     {
       "$id": 679,
       "<8C7DD24D>": "<7093FD86>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Raxeal Lavaflow"
+      "<DBAF43F0>": "Raxeal Lava Cave"
     },
     {
       "$id": 680,
@@ -4110,7 +4110,7 @@
       "$id": 683,
       "<8C7DD24D>": "<E3342752>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "The Alabaster Throne"
+      "<DBAF43F0>": "White Porcelain Throne"
     },
     {
       "$id": 684,
@@ -4122,13 +4122,13 @@
       "$id": 685,
       "<8C7DD24D>": "<82CD1E20>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Three Sage Tabernacle"
+      "<DBAF43F0>": "Sanctum of the Three Great Sages"
     },
     {
       "$id": 686,
       "<8C7DD24D>": "<30CE2D44>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Third Sanctum"
+      "<DBAF43F0>": "Third Sacred Implements Room"
     },
     {
       "$id": 687,

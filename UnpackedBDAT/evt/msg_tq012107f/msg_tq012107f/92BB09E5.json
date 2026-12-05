@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We have weathered the immediate\ncrisis... so to speak. But things\nhave taken a strange turn."
+      "<DBAF43F0>": "We have weathered the immediate\ncrisis[ML:line len=1 ] so to speak. But things\nhave taken a strange turn."
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Individually, they are nothing but\npuppets, but they overwhelm with numbers,\nand what is more, they do not die."
+      "<DBAF43F0>": "Individually they're just puppets,\nbut when they overwhelm you with\nnumbers and they won't die, either..."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...No, it is not that they do\nnot die. From the start, they\nhad no life to begin with..."
+      "<DBAF43F0>": "...No, it's not that they can't die.\nThey were never alive to begin with[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Whatever R's intentions, if we\nwere forced into a war of attrition,\nour defeat was inevitable."
+      "<DBAF43F0>": "Whatever R's intentions,\nif we were forced into a one-sided war\nof attrition, our defeat was inevitable."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ashera knew that, and perhaps that\nis why she accepted R's demands..."
+      "<DBAF43F0>": "Ashera may have known\nthat when she agreed to R's demands[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So, do you have any\nchance of winning, Ashe[ML:line len=1]"
+      "<DBAF43F0>": "So, do you have any\nchance of winning, Ashe[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, do you know where she[ML:line len=1]"
+      "<DBAF43F0>": "Hey, do you know where she[ML:line len=1 ]"
     },
     {
       "$id": 18,

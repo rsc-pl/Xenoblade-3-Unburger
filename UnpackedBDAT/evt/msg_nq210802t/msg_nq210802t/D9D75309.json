@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You all... Wh- an Commander,\nyou're here too...!?"
+      "<DBAF43F0>": "You all[ML:line len=1 ] Wh- Commander,\nyou're here too[ML:line len=1 ]!?"
     },
     {
       "$id": 2,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There are footprints......\nWe'll go from here."
+      "<DBAF43F0>": "There are footprints...\nWe'll take it from here."
     },
     {
       "$id": 8,

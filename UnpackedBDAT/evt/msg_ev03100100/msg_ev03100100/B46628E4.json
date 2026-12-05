@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<AA8B3197>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wonder if it's gotten a little thinner again..."
+      "<DBAF43F0>": "I wonder if it's faded a little more[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -42,19 +42,19 @@
       "$id": 5,
       "<8C7DD24D>": "<50DEEEC6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I-I think I'll pass today. I didn't\nreally sweat that much..."
+      "<DBAF43F0>": "I-I think I'll pass today. I didn't\nreally sweat that much[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<81D2BD4A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What?! You gotta go when you get the chance!"
+      "<DBAF43F0>": "What?! You should take a bath while you can!"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<0D380D4F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then again, you always smell nice anyway, Mio-chan."
+      "<DBAF43F0>": "Then again, Mio-chan, you smell nice\neven without taking a bath."
     },
     {
       "$id": 8,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<895E799E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You know... I think I will go take that bath after all."
+      "<DBAF43F0>": "[ML:line len=1]You know... I think I will go take that bath after all."
     },
     {
       "$id": 14,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<DFDC66F7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]"
     }
   ]
 }

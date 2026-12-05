@@ -30,13 +30,13 @@
       "$id": 3,
       "<8C7DD24D>": "<14BBBCD7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You smell nice."
+      "<DBAF43F0>": "Smells good."
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<0F4CE630>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Guess I have to go without for a while..."
+      "<DBAF43F0>": "Guess I have to go without for a while[ML:line len=1]"
     },
     {
       "$id": 5,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<8A9C9A07>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I will, I promise."
+      "<DBAF43F0>": "I'll definitely come."
     },
     {
       "$id": 8,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<F922DD04>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Uh..."
+      "<DBAF43F0>": "Uh[ML:line len=1]"
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<CFB43FB5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'll be lonely."
+      "<DBAF43F0>": "I'll miss you."
     },
     {
       "$id": 14,
@@ -150,13 +150,13 @@
       "$id": 23,
       "<8C7DD24D>": "<739E226A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<906B4F03>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     }
   ]
 }

@@ -1,0 +1,330 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05220100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Nnngh..."
+    },
+    {
+      "$id": 2,
+      "label": "ev05220100_0020",
+      "style": 124,
+      "name": "It's beautiful[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05220100_0025",
+      "style": 124,
+      "name": "To think there was a place like this in this world."
+    },
+    {
+      "$id": 4,
+      "label": "ev05220100_0030",
+      "style": 124,
+      "name": "That is because naval battles themselves are rare."
+    },
+    {
+      "$id": 5,
+      "label": "ev05220100_0035",
+      "style": 124,
+      "name": "I guess things aren't as rough here\nas in other regions."
+    },
+    {
+      "$id": 6,
+      "label": "ev05220100_0040",
+      "style": 124,
+      "name": "I see."
+    },
+    {
+      "$id": 7,
+      "label": "ev05220100_0050",
+      "style": 124,
+      "name": "Most deaths in naval battles result from\nIron Giant Gods sinking with their crews aboard[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05220100_0055",
+      "style": 124,
+      "name": "Drowning."
+    },
+    {
+      "$id": 9,
+      "label": "ev05220100_0060",
+      "style": 124,
+      "name": "It is difficult to absorb life with a Blade."
+    },
+    {
+      "$id": 10,
+      "label": "ev05220100_0070",
+      "style": 124,
+      "name": "Thinking about it now, I suppose it\nis only natural there are so few."
+    },
+    {
+      "$id": 11,
+      "label": "ev05220100_0080",
+      "style": 124,
+      "name": "It's ironic."
+    },
+    {
+      "$id": 12,
+      "label": "ev05220100_0081",
+      "style": 124,
+      "name": "To think that's why it's so beautiful[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05220100_0090",
+      "style": 124,
+      "name": "[ML:line len=1]The other half of my reason."
+    },
+    {
+      "$id": 14,
+      "label": "ev05220100_0100",
+      "style": 124,
+      "name": "Huh? Why bring that up all of a sudden?"
+    },
+    {
+      "$id": 15,
+      "label": "ev05220100_0110",
+      "style": 124,
+      "name": "The reason I'm here right now."
+    },
+    {
+      "$id": 16,
+      "label": "ev05220100_0115",
+      "style": 124,
+      "name": "I told you, didn't I? That there was another half."
+    },
+    {
+      "$id": 17,
+      "label": "ev05220100_0120",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05220100_0130",
+      "style": 124,
+      "name": "[ML:line len=1]It's you, Mio."
+    },
+    {
+      "$id": 19,
+      "label": "ev05220100_0140",
+      "style": 124,
+      "name": "M-Me?"
+    },
+    {
+      "$id": 20,
+      "label": "ev05220100_0150",
+      "style": 124,
+      "name": "You want to leave something behind."
+    },
+    {
+      "$id": 21,
+      "label": "ev05220100_0155",
+      "style": 124,
+      "name": "Within us[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05220100_0156",
+      "style": 124,
+      "name": "and in this world[ML:line len=1 ]"
+    },
+    {
+      "$id": 23,
+      "label": "ev05220100_0160",
+      "style": 124,
+      "name": "Am I wrong?"
+    },
+    {
+      "$id": 24,
+      "label": "ev05220100_0170",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev05220100_0180",
+      "style": 124,
+      "name": "I can only imagine what that \"something\" is,"
+    },
+    {
+      "$id": 26,
+      "label": "ev05220100_0185",
+      "style": 124,
+      "name": "and my guess may be wrong."
+    },
+    {
+      "$id": 27,
+      "label": "ev05220100_0190",
+      "style": 124,
+      "name": "But there is one thing I can say for certain."
+    },
+    {
+      "$id": 28,
+      "label": "ev05220100_0200",
+      "style": 124,
+      "name": "You have a little over a month left to live."
+    },
+    {
+      "$id": 29,
+      "label": "ev05220100_0205",
+      "style": 124,
+      "name": "That is a fact we cannot change."
+    },
+    {
+      "$id": 30,
+      "label": "ev05220100_0210",
+      "style": 124,
+      "name": "That is far too little time to leave something behind."
+    },
+    {
+      "$id": 31,
+      "label": "ev05220100_0220",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev05220100_0230",
+      "style": 124,
+      "name": "If... there were a way to extend that time[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev05220100_0235",
+      "style": 124,
+      "name": "If I could give my time to you[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev05220100_0240",
+      "style": 124,
+      "name": "It is not just me."
+    },
+    {
+      "$id": 35,
+      "label": "ev05220100_0243",
+      "style": 124,
+      "name": "Sena, too[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev05220100_0246",
+      "style": 124,
+      "name": "And Noah[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev05220100_0250",
+      "style": 124,
+      "name": "Everyone feels that way."
+    },
+    {
+      "$id": 38,
+      "label": "ev05220100_0260",
+      "style": 124,
+      "name": "Mio?"
+    },
+    {
+      "$id": 39,
+      "label": "ev05220100_0270",
+      "style": 124,
+      "name": "Hey[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev05220100_0275",
+      "style": 124,
+      "name": "Don't say things that make me cry."
+    },
+    {
+      "$id": 41,
+      "label": "ev05220100_0280",
+      "style": 124,
+      "name": "S-Sorry[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev05220100_0285",
+      "style": 124,
+      "name": "I didn't mean to make you cry[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev05220100_0290",
+      "style": 124,
+      "name": "But... thank you."
+    },
+    {
+      "$id": 44,
+      "label": "ev05220100_0295",
+      "style": 124,
+      "name": "Is that Nami-san's influence?"
+    },
+    {
+      "$id": 45,
+      "label": "ev05220100_0300",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 46,
+      "label": "ev05220100_0310",
+      "style": 124,
+      "name": "You were kind to Eunie, too. That side of you."
+    },
+    {
+      "$id": 47,
+      "label": "ev05220100_0320",
+      "style": 124,
+      "name": "W-Was I[ML:line len=1]"
+    },
+    {
+      "$id": 48,
+      "label": "ev05220100_0325",
+      "style": 124,
+      "name": "I had never thought about it[ML:line len=1]"
+    },
+    {
+      "$id": 49,
+      "label": "ev05220100_0330",
+      "style": 124,
+      "name": "When we find the Safroges, we'll have to thank her."
+    },
+    {
+      "$id": 50,
+      "label": "ev05220100_0340",
+      "style": 124,
+      "name": "Safroges?"
+    },
+    {
+      "$id": 51,
+      "label": "ev05220100_0350",
+      "style": 124,
+      "name": "Ah[ML:line len=1]"
+    },
+    {
+      "$id": 52,
+      "label": "ev05220100_0355",
+      "style": 124,
+      "name": "That's an excellent idea."
+    }
+  ]
+}

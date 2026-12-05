@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "To all Iron Trooper units, a directive.\nI order you to release your limiters."
+      "<DBAF43F0>": "Attention, all Iron Machine Soldier units.\nI order you to release your limiters."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Number Seven, these are your orders."
+      "<DBAF43F0>": "Number Seven, this is an order."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nagiri, listen. That guy is[ML:line len=1]"
+      "<DBAF43F0>": "Nagiri, listen. That guy is[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Understood."
+      "<DBAF43F0>": "[ML:line len=1 ]Understood."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nagiri..."
+      "<DBAF43F0>": "Nagiri[ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I understand how you feel, but... right\nnow, we have no choice but to fight, Sena."
+      "<DBAF43F0>": "I understand how you feel, but[ML:line len=1 ] right\nnow, we have no choice but to fight, Sena."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...All units, stand by at the rear."
+      "<DBAF43F0>": "[ML:line len=1 ]All units, stand by at the rear."
     },
     {
       "$id": 11,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmm... I see."
+      "<DBAF43F0>": "Hmm[ML:line len=1 ] I see."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That girl, could it be she is trying\nto keep her comrades from fighting?"
+      "<DBAF43F0>": "Is she trying to keep her\ncompanions from having to fight?"
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Number Seven, for the noble radiance\nof your life, I express my respect."
+      "<DBAF43F0>": "[ML:line len=1 ]Number Seven, I pay tribute\nto the noble radiance of your life."
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"All\" Iron Trooper units, release your limiters."
+      "<DBAF43F0>": "\"All\" Iron Machine Soldier\nunits, release your limiters."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Huh...?"
+      "<DBAF43F0>": "Huh[ML:line len=1 ]?"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nagiri..."
+      "<DBAF43F0>": "Nagiri[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah, Number Seven..."
+      "<DBAF43F0>": "Ah, Number Seven[ML:line len=1 ]"
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are truly wonderful."
+      "<DBAF43F0>": "You truly are magnificent, just as I thought."
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The cry of your soul will lead to the\nrealization of an eternal world..."
+      "<DBAF43F0>": "The cry of your soul will lead to the\nrealization of an eternal world[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sena, first, let's deal with those kids."
+      "<DBAF43F0>": "Sena, those kids come first."
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "We'll definitely save you..."
+      "<DBAF43F0>": "We'll definitely save you[ML:line len=1 ]"
     }
   ]
 }

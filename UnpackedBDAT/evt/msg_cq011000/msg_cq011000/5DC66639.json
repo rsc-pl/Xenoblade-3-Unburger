@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Do you want to change it because you\nare unsatisfied with how things are?"
+      "<DBAF43F0>": "Do you want to change things because you're\ndissatisfied with the way they are now?"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want to change it because how things are is wrong."
+      "<DBAF43F0>": "I want to change it because the way things are now is wrong."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see..."
+      "<DBAF43F0>": "I see[ML:line ]"
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You all wish for better..."
+      "<DBAF43F0>": "You all strive to do better[ML:line len=1]"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "to reach ever higher."
+      "<DBAF43F0>": "and wish to reach ever higher."
     },
     {
       "$id": 16,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You must come to know."
+      "<DBAF43F0>": "You need to know."
     },
     {
       "$id": 21,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are trying to reach a horizon\nthat only the powerful can see."
+      "<DBAF43F0>": "You're trying to reach a horizon\naccessible only to the powerful."
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your words are the words of the strong..."
+      "<DBAF43F0>": "Yours are words only the strong\ncan speak[ML:line len=1]"
     },
     {
       "$id": 26,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You heard it from the Queen of Agnus."
+      "<DBAF43F0>": "You should have heard it from the Queen of Agnus."
     },
     {
       "$id": 35,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "She is likely not lying."
+      "<DBAF43F0>": "She probably isn't lying."
     },
     {
       "$id": 38,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then..."
+      "<DBAF43F0>": "Then[ML:line len=1 ]"
     },
     {
       "$id": 39,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 41,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What if..."
+      "<DBAF43F0>": "What if[ML:line len=1]"
     },
     {
       "$id": 42,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What...?"
+      "<DBAF43F0>": "What[ML:line len=1]?"
     },
     {
       "$id": 45,
@@ -478,7 +478,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What will you do if it was all just a fantasy?"
+      "<DBAF43F0>": "What if it all turns out to be a fantasy?"
     },
     {
       "$id": 46,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Will you bet your lives on sweet-sounding words?"
+      "<DBAF43F0>": "Will you let sweet words persuade\nyou to gamble with your lives?"
     },
     {
       "$id": 47,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-That's..."
+      "<DBAF43F0>": "Th-That's[ML:line len=1]"
     },
     {
       "$id": 49,
@@ -518,7 +518,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I..."
+      "<DBAF43F0>": "I[ML:line len=1]"
     },
     {
       "$id": 50,
@@ -528,7 +528,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I think that would be fine, too."
+      "<DBAF43F0>": "still think that's all right."
     },
     {
       "$id": 51,
@@ -538,7 +538,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh?"
+      "<DBAF43F0>": "Oh[ML:line len=1]"
     },
     {
       "$id": 52,
@@ -578,7 +578,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"This is enough for me.\""
+      "<DBAF43F0>": "\"This is enough for me[ML:line len=1]\""
     },
     {
       "$id": 56,
@@ -658,7 +658,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "When that final moment comes, if I can\nlook back on my life and smile..."
+      "<DBAF43F0>": "When that final moment comes, if I can\nlook back on my life and smile[ML:line len=1 ]"
     },
     {
       "$id": 64,
@@ -668,7 +668,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "then that... will be enough."
+      "<DBAF43F0>": "then that... will be enough[ML:line len=1]"
     },
     {
       "$id": 65,
@@ -678,7 +678,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 66,
@@ -708,7 +708,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... because they cannot choose, people break."
+      "<DBAF43F0>": "But[ML:line len=1 ] when people can't choose,\nthey begin to break down."
     },
     {
       "$id": 69,
@@ -738,7 +738,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "If this world only offers contrived deaths..."
+      "<DBAF43F0>": "If this world only offers contrived deaths[ML:line len=1]"
     },
     {
       "$id": 72,
@@ -768,7 +768,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want..."
+      "<DBAF43F0>": "I[ML:line len=1]"
     },
     {
       "$id": 75,
@@ -798,7 +798,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes."
+      "<DBAF43F0>": "Yes[ML:line len=1]"
     },
     {
       "$id": 78,
@@ -808,7 +808,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Otherwise, the Queen would never have told us such a story."
+      "<DBAF43F0>": "Otherwise the Queen\nwouldn't have told us all that."
     },
     {
       "$id": 79,
@@ -818,7 +818,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everything is as it is, isn't it?"
+      "<DBAF43F0>": "I suppose everything is just as it is[ML:line len=1 ]"
     },
     {
       "$id": 80,
@@ -828,7 +828,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What we can do is limited."
+      "<DBAF43F0>": "There's only so much we can do."
     },
     {
       "$id": 81,
@@ -838,7 +838,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But the will to believe in a slim\npossibility certainly exists."
+      "<DBAF43F0>": "But the desire to believe\nin that slim possibility is real."
     },
     {
       "$id": 82,
@@ -848,7 +848,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That will, as it is..."
+      "<DBAF43F0>": "That feeling, just as it is[ML:line len=1]"
     },
     {
       "$id": 83,
@@ -868,7 +868,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Noah."
+      "<DBAF43F0>": "[ML:line len=1]...Noah."
     },
     {
       "$id": 85,

@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<4BD32473>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Momo!!"
+      "<DBAF43F0>": "[ML:undisp ]Mo-mo!!"
     },
     {
       "$id": 13,
@@ -114,13 +114,13 @@
       "$id": 17,
       "<8C7DD24D>": "<E7B22EC0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's... Ethel."
+      "<DBAF43F0>": "That's[ML:line len=1] Ethel."
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<7C0C8E00>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ethel...?"
+      "<DBAF43F0>": "Ethel[ML:line len=1]"
     },
     {
       "$id": 19,
@@ -138,13 +138,13 @@
       "$id": 21,
       "<8C7DD24D>": "<072FA3B4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even in Agnus, few do not know her name."
+      "<DBAF43F0>": "Even in Agnus, almost everyone knows her name."
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<70AFC13D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Silver Ethel\"... a warrior said to be without equal."
+      "<DBAF43F0>": "\"Silver Ethel\"[ML:line len=1]\na warrior said to be without equal."
     },
     {
       "$id": 23,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<D7D4FF2A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... if it's Ethel..."
+      "<DBAF43F0>": "But... if it's Ethel[ML:line len=1]"
     },
     {
       "$id": 25,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<A658FD65>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If it's that Ethel..."
+      "<DBAF43F0>": "If it's that Ethel[ML:line len=1 ]"
     },
     {
       "$id": 30,
@@ -198,7 +198,7 @@
       "$id": 31,
       "<8C7DD24D>": "<091A867E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It might be no use, but..."
+      "<DBAF43F0>": "It might be no use, but[ML:line len=1]"
     },
     {
       "$id": 32,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<765B2ECB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Some time ago..."
+      "<DBAF43F0>": "Some time ago[ML:line len=1 ]"
     },
     {
       "$id": 37,
@@ -246,7 +246,7 @@
       "$id": 39,
       "<8C7DD24D>": "<A9CF3E1A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You have to remember!"
+      "<DBAF43F0>": "You remember, right?!"
     },
     {
       "$id": 40,
@@ -270,19 +270,19 @@
       "$id": 43,
       "<8C7DD24D>": "<5556B60A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is that so..."
+      "<DBAF43F0>": "Is that so[ML:line len=1]"
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<B9473628>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I have no memory of saving monsters."
+      "<DBAF43F0>": "I don't remember ever saving monsters[ML:line ]"
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<9909629F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "None."
+      "<DBAF43F0>": "not once."
     },
     {
       "$id": 46,
@@ -336,13 +336,13 @@
       "$id": 54,
       "<8C7DD24D>": "<37359826>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They are hiding..."
+      "<DBAF43F0>": "They've gone into hiding[ML:line len=1]"
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<3866F2A3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 56,

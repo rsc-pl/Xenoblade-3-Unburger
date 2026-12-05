@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<60292F04>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 3,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<6CD458AA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If I leave you bastards behind too..."
+      "<DBAF43F0>": "If I leave you lot behind too[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<E16FDA4E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You guys..."
+      "<DBAF43F0>": "You guys[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<B518BA4E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Agyou... Ungyou..."
+      "<DBAF43F0>": "Agyou... Ungyou[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -102,25 +102,25 @@
       "$id": 15,
       "<8C7DD24D>": "<BACE2DD7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Shania..."
+      "<DBAF43F0>": "Shania[ML:line len=1]"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<09D26135>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<DE53E84E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This isn't the end..."
+      "<DBAF43F0>": "This isn't the end[ML:line len=1]"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<A8943699>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I won't let it be the end!"
+      "<DBAF43F0>": "I won't let it end here[ML:line len=1 ]"
     }
   ]
 }

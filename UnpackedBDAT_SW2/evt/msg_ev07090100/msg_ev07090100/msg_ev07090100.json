@@ -1,0 +1,486 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07090100_0010",
+      "style": 124,
+      "name": "Huh? Why are you back here again?"
+    },
+    {
+      "$id": 2,
+      "label": "ev07090100_0020",
+      "style": 124,
+      "name": "Whaaaat?!"
+    },
+    {
+      "$id": 3,
+      "label": "ev07090100_0030",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev07090100_0031",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev07090100_0032",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev07090100_0033",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "label": "ev07090100_0034",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "label": "ev07090100_0035",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 9,
+      "label": "ev07090100_0040",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 10,
+      "label": "ev07090100_0050",
+      "style": 124,
+      "name": "[ML:undisp ]A-ahem[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev07090100_0060",
+      "style": 124,
+      "name": "A gear from Origin[ML:line len=1 ]"
+    },
+    {
+      "$id": 12,
+      "label": "ev07090100_0065",
+      "style": 124,
+      "name": "To think it would guide you[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev07090100_0070",
+      "style": 124,
+      "name": "The Ouroboros and the Sword of the End have guided us, too."
+    },
+    {
+      "$id": 14,
+      "label": "ev07090100_0080",
+      "style": 124,
+      "name": "I'm not surprised."
+    },
+    {
+      "$id": 15,
+      "label": "ev07090100_0090",
+      "style": 124,
+      "name": "I understand."
+    },
+    {
+      "$id": 16,
+      "label": "ev07090100_0095",
+      "style": 124,
+      "name": "If that is the case, I will gladly entrust it to you."
+    },
+    {
+      "$id": 17,
+      "label": "ev07090100_0100",
+      "style": 124,
+      "name": "You knew all along, didn't you?"
+    },
+    {
+      "$id": 18,
+      "label": "ev07090100_0101",
+      "style": 124,
+      "name": "That we would come back here again."
+    },
+    {
+      "$id": 19,
+      "label": "ev07090100_0110",
+      "style": 124,
+      "name": "We have to weave the future with our own hands[ML:line len=1 ]"
+    },
+    {
+      "$id": 20,
+      "label": "ev07090100_0120",
+      "style": 124,
+      "name": "That's what this is about, isn't it?"
+    },
+    {
+      "$id": 21,
+      "label": "ev07090100_0130",
+      "style": 124,
+      "name": "O-Of course."
+    },
+    {
+      "$id": 22,
+      "label": "ev07090100_0140",
+      "style": 124,
+      "name": "The future is not something someone else gives you."
+    },
+    {
+      "$id": 23,
+      "label": "ev07090100_0145",
+      "style": 124,
+      "name": "It is something you must weave with your own hands."
+    },
+    {
+      "$id": 24,
+      "label": "ev07090100_0150",
+      "style": 124,
+      "name": "That's the first one."
+    },
+    {
+      "$id": 25,
+      "label": "ev07090100_0155",
+      "style": 124,
+      "name": "Five more to go."
+    },
+    {
+      "$id": 26,
+      "label": "ev07090100_0160",
+      "style": 124,
+      "name": "We're off to a good start."
+    },
+    {
+      "$id": 27,
+      "label": "ev07090100_0170",
+      "style": 124,
+      "name": "Yeah, not bad."
+    },
+    {
+      "$id": 28,
+      "label": "ev07090100_0175",
+      "style": 124,
+      "name": "Let's keep this up and hurry to the next one."
+    },
+    {
+      "$id": 29,
+      "label": "ev07090100_0180",
+      "style": 124,
+      "name": "Thank you, Queen-sama."
+    },
+    {
+      "$id": 30,
+      "label": "ev07090100_0185",
+      "style": 124,
+      "name": "We won't let this gear go to waste."
+    },
+    {
+      "$id": 31,
+      "label": "ev07090100_0190",
+      "style": 124,
+      "name": "Please wait."
+    },
+    {
+      "$id": 32,
+      "label": "ev07090100_0200",
+      "style": 124,
+      "name": "Assuming the ship is completed,\nhow do you intend to get to Origin?"
+    },
+    {
+      "$id": 33,
+      "label": "ev07090100_0210",
+      "style": 124,
+      "name": "Well[ML:line len=1 ]"
+    },
+    {
+      "$id": 34,
+      "label": "ev07090100_0220",
+      "style": 124,
+      "name": "We'll break through the great sea's vortex and[ML:line len=1 ]"
+    },
+    {
+      "$id": 35,
+      "label": "ev07090100_0230",
+      "style": 124,
+      "name": "And after you break through?"
+    },
+    {
+      "$id": 36,
+      "label": "ev07090100_0240",
+      "style": 124,
+      "name": "Origin is entirely protected by a sturdy outer shell."
+    },
+    {
+      "$id": 37,
+      "label": "ev07090100_0250",
+      "style": 124,
+      "name": "Do you think there will be a dock?"
+    },
+    {
+      "$id": 38,
+      "label": "ev07090100_0260",
+      "style": 124,
+      "name": "I guess there[ML:line len=1 ] wouldn't be one."
+    },
+    {
+      "$id": 39,
+      "label": "ev07090100_0270",
+      "style": 124,
+      "name": "To begin with, what sort of structure\nOrigin has..."
+    },
+    {
+      "$id": 40,
+      "label": "ev07090100_0275",
+      "style": 124,
+      "name": "we don't know."
+    },
+    {
+      "$id": 41,
+      "label": "ev07090100_0280",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 42,
+      "label": "ev07090100_0285",
+      "style": 124,
+      "name": "[ML:undisp ]smiles"
+    },
+    {
+      "$id": 43,
+      "label": "ev07090100_0290",
+      "style": 124,
+      "name": "Take this[ML:line len=1 ]"
+    },
+    {
+      "$id": 44,
+      "label": "ev07090100_0300",
+      "style": 124,
+      "name": "Th-This is[ML:line len=1 ]"
+    },
+    {
+      "$id": 45,
+      "label": "ev07090100_0310",
+      "style": 124,
+      "name": "This is[ML:line len=1 ] Origin?"
+    },
+    {
+      "$id": 46,
+      "label": "ev07090100_0320",
+      "style": 124,
+      "name": "In the construction of Origin on the Agnus side..."
+    },
+    {
+      "$id": 47,
+      "label": "ev07090100_0325",
+      "style": 124,
+      "name": "a certain Nopon engineer was involved."
+    },
+    {
+      "$id": 48,
+      "label": "ev07090100_0330",
+      "style": 124,
+      "name": "These are the earliest design\nschematics he left behind."
+    },
+    {
+      "$id": 49,
+      "label": "ev07090100_0340",
+      "style": 124,
+      "name": "The great sea vortex is likely generated by\nthe force field from this central section and..."
+    },
+    {
+      "$id": 50,
+      "label": "ev07090100_0350",
+      "style": 124,
+      "name": "the synergistic effect of the structures\nsurrounding it."
+    },
+    {
+      "$id": 51,
+      "label": "ev07090100_0360",
+      "style": 124,
+      "name": "This structure was originally"
+    },
+    {
+      "$id": 52,
+      "label": "ev07090100_0370",
+      "style": 124,
+      "name": "a device to deploy a protective field around the main\nbody during the generation of a pan-stasis space."
+    },
+    {
+      "$id": 53,
+      "label": "ev07090100_0380",
+      "style": 124,
+      "name": "Therefore, this central part lacks a sturdy outer\nshell, and could be called Origin's only weak point."
+    },
+    {
+      "$id": 54,
+      "label": "ev07090100_0390",
+      "style": 124,
+      "name": "[ML:undisp ]???"
+    },
+    {
+      "$id": 55,
+      "label": "ev07090100_0400",
+      "style": 124,
+      "name": "So we can get inside from here?"
+    },
+    {
+      "$id": 56,
+      "label": "ev07090100_0410",
+      "style": 124,
+      "name": "Plunge into the vortex, use its\ncurrent to get inside all at once,"
+    },
+    {
+      "$id": 57,
+      "label": "ev07090100_0420",
+      "style": 124,
+      "name": "and once you're in, destroy the force\nfield generator at the center."
+    },
+    {
+      "$id": 58,
+      "label": "ev07090100_0430",
+      "style": 124,
+      "name": "If you do that[ML:line len=1 ]"
+    },
+    {
+      "$id": 59,
+      "label": "ev07090100_0440",
+      "style": 124,
+      "name": "I see[ML:line len=1 ]"
+    },
+    {
+      "$id": 60,
+      "label": "ev07090100_0450",
+      "style": 124,
+      "name": "However, the internal structure of Origin"
+    },
+    {
+      "$id": 61,
+      "label": "ev07090100_0455",
+      "style": 124,
+      "name": "has likely been heavily altered by Z."
+    },
+    {
+      "$id": 62,
+      "label": "ev07090100_0460",
+      "style": 124,
+      "name": "Even if you get inside safely, you\nmust not let your guard down."
+    },
+    {
+      "$id": 63,
+      "label": "ev07090100_0470",
+      "style": 124,
+      "name": "We know. We're prepared for that."
+    },
+    {
+      "$id": 64,
+      "label": "ev07090100_0480",
+      "style": 124,
+      "name": "Still, as expected of the Queen."
+    },
+    {
+      "$id": 65,
+      "label": "ev07090100_0485",
+      "style": 124,
+      "name": "To think you knew even that..."
+    },
+    {
+      "$id": 66,
+      "label": "ev07090100_0490",
+      "style": 124,
+      "name": "I'm surprised."
+    },
+    {
+      "$id": 67,
+      "label": "ev07090100_0500",
+      "style": 124,
+      "name": "Indeed."
+    },
+    {
+      "$id": 68,
+      "label": "ev07090100_0505",
+      "style": 124,
+      "name": "I can't help but be moved."
+    },
+    {
+      "$id": 69,
+      "label": "ev07090100_0510",
+      "style": 124,
+      "name": "You guys have really changed your tune since last time."
+    },
+    {
+      "$id": 70,
+      "label": "ev07090100_0520",
+      "style": 124,
+      "name": "Come to think of it[ML:line len=1 ]"
+    },
+    {
+      "$id": 71,
+      "label": "ev07090100_0530",
+      "style": 124,
+      "name": "After you met [System:Ruby rt=M ]me[/System:Ruby], you were sleeping\nhere this entire time, weren't you?"
+    },
+    {
+      "$id": 72,
+      "label": "ev07090100_0540",
+      "style": 124,
+      "name": "Yes."
+    },
+    {
+      "$id": 73,
+      "label": "ev07090100_0550",
+      "style": 124,
+      "name": "Then how did you know that we had become Ouroboros?"
+    },
+    {
+      "$id": 74,
+      "label": "ev07090100_0555",
+      "style": 124,
+      "name": "It seemed you were aware of what\nhappened at the Castle, too."
+    },
+    {
+      "$id": 75,
+      "label": "ev07090100_0560",
+      "style": 124,
+      "name": "Even while sleeping..."
+    },
+    {
+      "$id": 76,
+      "label": "ev07090100_0565",
+      "style": 124,
+      "name": "all information about what happens\nin the world gathers here."
+    },
+    {
+      "$id": 77,
+      "label": "ev07090100_0570",
+      "style": 124,
+      "name": "Thank you so much, Queen-sama."
+    },
+    {
+      "$id": 78,
+      "label": "ev07090100_0580",
+      "style": 124,
+      "name": "We'll see this through with our own hands, no matter what."
+    }
+  ]
+}

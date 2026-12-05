@@ -1,0 +1,184 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<9DDB2773>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Maxie, mission complete. We've\ndefeated all the monsters."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<B6A841FD>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]! Really?!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<E64AA6D7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Here you go, a piece of the\nmonster. Impressive, isn't it?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<2ED84E68>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is...! I see. No, really,\nyou did well."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<C4C674DD>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I hope this cuts down on the damage\nthe monsters are causing..."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<84DDFC2E>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From here on, it's our job. We will\nnot let your efforts go to waste."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<E9F6EC7F>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And... since you're already helping us,\ncould I ask one more favor?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<22C6E373>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, while we're at it, ask away."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<5B1BBD07>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Could you hand that monster part over\nto the materials procurement squad?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<DF1BE76C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So I give it to Solon, right?\nGot it."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<1FC66A5C>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Materials procurement squad?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<997AA9A6>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's the department that manages all of the\ncolony's supplies. The monster materials we\ncollect are supposed to be handed over to them."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<AFF82DBE>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The squad leader is a soldier named\nSolon. If you tell him I sent you,\nhe'll understand the situation."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<17ABBDB5>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Solon, got it. I'll hand it over."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<D8AF6746>",
+      "<ACF3531A>": "sZ1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Let me thank you again. You have\nmy heartfelt gratitude for your help[ML:line ]!"
+    }
+  ]
+}

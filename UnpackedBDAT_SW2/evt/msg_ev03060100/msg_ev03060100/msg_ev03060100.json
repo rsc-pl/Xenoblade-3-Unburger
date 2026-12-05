@@ -1,0 +1,96 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03060100_0010",
+      "style": 124,
+      "name": "Kamunabi[ML:line len=1] have you heard of him?"
+    },
+    {
+      "$id": 2,
+      "label": "ev03060100_0015",
+      "style": 124,
+      "name": "Kamunabi the Crimson Flame."
+    },
+    {
+      "$id": 3,
+      "label": "ev03060100_0020",
+      "style": 124,
+      "name": "One of Agnus's greatest warriors."
+    },
+    {
+      "$id": 4,
+      "label": "ev03060100_0025",
+      "style": 124,
+      "name": "Commander Ethel's worthy rival."
+    },
+    {
+      "$id": 5,
+      "label": "ev03060100_0040",
+      "style": 124,
+      "name": "I know of him."
+    },
+    {
+      "$id": 6,
+      "label": "ev03060100_0050",
+      "style": 124,
+      "name": "They say no one in Agnus can match his\nskill with a spear or an Iron Giant God."
+    },
+    {
+      "$id": 7,
+      "label": "ev03060100_0060",
+      "style": 124,
+      "name": "I see[ML:line len=1] he was Ethel's rival..."
+    },
+    {
+      "$id": 8,
+      "label": "ev03060100_0070",
+      "style": 124,
+      "name": "We fought against Kamunabi time and time again."
+    },
+    {
+      "$id": 9,
+      "label": "ev03060100_0075",
+      "style": 124,
+      "name": "Many on both sides were wounded."
+    },
+    {
+      "$id": 10,
+      "label": "ev03060100_0080",
+      "style": 124,
+      "name": "One time, the knee joint on his\nIron Giant God just gave out."
+    },
+    {
+      "$id": 11,
+      "label": "ev03060100_0090",
+      "style": 124,
+      "name": "Poor maintenance or something, most likely."
+    },
+    {
+      "$id": 12,
+      "label": "ev03060100_0095",
+      "style": 124,
+      "name": "The Commander had victory within reach."
+    },
+    {
+      "$id": 13,
+      "label": "ev03060100_0100",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    }
+  ]
+}

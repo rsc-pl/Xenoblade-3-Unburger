@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...I suppose I lost after all."
+      "<DBAF43F0>": "[ML:line len=1 ]I suppose I lost after all."
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You..."
+      "<DBAF43F0>": "You[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes... That is the face I wanted to see."
+      "<DBAF43F0>": "Yes[ML:line len=1 ] That is the face I wanted to see."
     },
     {
       "$id": 5,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You will direct your helpless anger"
+      "<DBAF43F0>": "All that anger with nowhere to go..."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "at my dead self."
+      "<DBAF43F0>": "You'll take it out on me once I'm dead."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It will be a very..."
+      "<DBAF43F0>": "Very[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "We..."
+      "<DBAF43F0>": "We[ML:line len=1 ]"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yuzuriha...?"
+      "<DBAF43F0>": "Yuzuriha[ML:line len=1 ]?"
     },
     {
       "$id": 18,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That is why..."
+      "<DBAF43F0>": "That is why[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "we cannot entertain the Consul's amusement."
+      "<DBAF43F0>": "We cannot play along for the Consul's amusement."
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "(Yuzuriha stabs U)"
+      "<DBAF43F0>": "[ML:undisp ](Yuzuriha stabs U)"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah..."
+      "<DBAF43F0>": "Ah[ML:line len=1 ]"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You... you can make a face like that, too..."
+      "<DBAF43F0>": "So you can make a face like that[ML:line len=1 ] too[ML:line len=1 ]"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Was my choice... not a mistake?"
+      "<DBAF43F0>": "Did I make the right choice?"
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...You're right."
+      "<DBAF43F0>": "[ML:line len=1 ]You're right."
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Searching for whether it was right or not...\nthat might also be what it means to live."
+      "<DBAF43F0>": "Maybe trying to figure out whether\nit's right or not is part of living, too."
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes... you're right..."
+      "<DBAF43F0>": "Yes... you're right[ML:line len=1 ]"
     }
   ]
 }

@@ -1,0 +1,78 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03285130_0010",
+      "style": 124,
+      "name": "That is what Nami entrusted to you, isn't it?"
+    },
+    {
+      "$id": 2,
+      "label": "ev03285130_0015",
+      "style": 124,
+      "name": "Keep holding onto it."
+    },
+    {
+      "$id": 3,
+      "label": "ev03285130_0020",
+      "style": 124,
+      "name": "It's[ML:line len=1] my fault."
+    },
+    {
+      "$id": 4,
+      "label": "ev03285130_0025",
+      "style": 124,
+      "name": "Because I was so stubborn[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03285130_0030",
+      "style": 124,
+      "name": "If only I had put forward a more cautious plan[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev03285130_0031",
+      "style": 124,
+      "name": "Because of me, the Chief Strategist[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03285130_0035",
+      "style": 124,
+      "name": "Nami-san[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev03285130_0040",
+      "style": 124,
+      "name": "It is too heavy for me to bear."
+    },
+    {
+      "$id": 9,
+      "label": "ev03285130_0043",
+      "style": 124,
+      "name": "I[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev03285130_0046",
+      "style": 124,
+      "name": "don't deserve it[ML:line len=1]"
+    }
+  ]
+}

@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<B093576B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... well... sort of."
+      "<DBAF43F0>": "Yeah... well[ML:line len=1] sort of."
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<AEE829F6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,13 +54,13 @@
       "$id": 7,
       "<8C7DD24D>": "<EBCDA51A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Really made it up."
+      "<DBAF43F0>": "More firmly than ever."
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<54875F51>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mine too."
+      "<DBAF43F0>": "So have I."
     },
     {
       "$id": 9,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<9F4F019D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](chuckle)"
+      "<DBAF43F0>": "[ML:undisp ]Hehe..."
     },
     {
       "$id": 12,
@@ -108,19 +108,19 @@
       "$id": 16,
       "<8C7DD24D>": "<554EF142>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mhm..."
+      "<DBAF43F0>": "Mhm[ML:line len=1]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<21574CB0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I think that's the right way to be."
+      "<DBAF43F0>": "I think you're right about that."
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<827C40C2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Absolutely right."
+      "<DBAF43F0>": "Absolutely right[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<C9CDF175>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're right... Knowing Ethel, I'm sure..."
+      "<DBAF43F0>": "You're right... Knowing Ethel, I'm sure[ML:line len=1]"
     }
   ]
 }

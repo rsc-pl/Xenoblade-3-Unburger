@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<99553267>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...Whoa!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]Whoa! Whoa!"
     },
     {
       "$id": 3,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<0B2D6B69>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't come crying to me if you slip."
+      "<DBAF43F0>": "Hey, you[ML:line len=1 ] Don't come crying to me if you slip."
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<980074DB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... something like that."
+      "<DBAF43F0>": "Yeah... something like that[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<04A8C65A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ah!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]Ah!"
     },
     {
       "$id": 13,
@@ -108,19 +108,19 @@
       "$id": 16,
       "<8C7DD24D>": "<7D0E1B9D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "My foot just slipped a little, that's all. I'm fine."
+      "<DBAF43F0>": "My foot just slipped a little, that's all. I'm fine[ML:line len=1]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<FA52F9EF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm... still fine."
+      "<DBAF43F0>": "I'm... still fine[ML:line len=1]"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<477141ED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Still\"...?"
+      "<DBAF43F0>": "\"Still\"[ML:line len=1]?"
     },
     {
       "$id": 19,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<F348C892>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 23,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<6F4FE840>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Okay."
+      "<DBAF43F0>": "...Okay[ML:line len=1]"
     },
     {
       "$id": 26,
@@ -174,13 +174,13 @@
       "$id": 27,
       "<8C7DD24D>": "<7C8EBFA3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "N-Not really... that's normal."
+      "<DBAF43F0>": "N-Not really[ML:line len=1] It's nothing unusual."
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<14EA5A67>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Slipping ad-lib)"
+      "<DBAF43F0>": "[ML:undisp ]Whoa!"
     },
     {
       "$id": 29,

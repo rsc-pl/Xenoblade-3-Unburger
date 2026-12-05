@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<30E30208>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This soldier is..."
+      "<DBAF43F0>": "This soldier is[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<CEA16754>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even if that is the case, we must\nfirst analyze the intelligence..."
+      "<DBAF43F0>": "Even if that is the case, we must\nfirst analyze the intelligence[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<A0E11396>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I suppose I could just do it like K did..."
+      "<DBAF43F0>": "I suppose I could just do it like K did[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<7371FAE9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...but I've changed my mind."
+      "<DBAF43F0>": "[ML:line len=1]but I've changed my mind."
     },
     {
       "$id": 11,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<AEB13466>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alright then, Isurugi. Let's begin."
+      "<DBAF43F0>": "Alright then, Isurugi. Let's begin[ML:line len=1]"
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<7F04DCB9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Every emotion buried\ndeep beneath your consciousness!"
+      "<DBAF43F0>": "Every emotion buried\ndeep beneath your consciousness[ML:line len=1]"
     }
   ]
 }

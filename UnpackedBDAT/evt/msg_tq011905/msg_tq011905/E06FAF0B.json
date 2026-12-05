@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, wait. Ahead is[ML:line len=1]"
+      "<DBAF43F0>": "No, wait. Ahead is[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hyahahaha!"
+      "<DBAF43F0>": "[ML:undisp ]Hyahahaha!"
     },
     {
       "$id": 5,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It would be rather inconvenient for me to be dead."
+      "<DBAF43F0>": "I'd rather you didn't\nwrite me off as dead."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Thanks to that, I'm doing just fine..."
+      "<DBAF43F0>": "Thanks to you, here I am[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hey, I was still speaking."
+      "<DBAF43F0>": "Hey, I'm still talking!"
     },
     {
       "$id": 12,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're a coward."
+      "<DBAF43F0>": "I know how underhanded you are."
     },
     {
       "$id": 18,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "My, you have some wi[ML:line len=1]"
+      "<DBAF43F0>": "Oh, so you do have some sense[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "My body is... numb?"
+      "<DBAF43F0>": "My body is[ML:line len=1 ] numb?"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "N-fufufu."
+      "<DBAF43F0>": "[ML:undisp ]N-fufufu."
     },
     {
       "$id": 22,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The target is..."
+      "<DBAF43F0>": "The target is[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Colony 30...?"
+      "<DBAF43F0>": "Colony 30[ML:line len=1 ]?"
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The location is immaterial."
+      "<DBAF43F0>": "It doesn't matter where."
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is important is that a game..."
+      "<DBAF43F0>": "What matters is the water[ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...of fighting over water will commence."
+      "<DBAF43F0>": "A game where people fight over it has to begin."
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're the lowest of the low..."
+      "<DBAF43F0>": "You're disgusting[ML:line len=1 ]"
     },
     {
       "$id": 30,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 33,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "A game in which we recreate your \"killing of a comrade,\""
+      "<DBAF43F0>": "We'll recreate the way\nyou \"killed your own comrades,\""
     },
     {
       "$id": 34,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "and then kill you yourself."
+      "<DBAF43F0>": "and the aim of the game is to kill you."
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Killing a comrade?"
+      "<DBAF43F0>": "Killing comrades?"
     },
     {
       "$id": 36,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Hah... hah..."
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1 ] Haa[ML:line len=1 ]"
     },
     {
       "$id": 37,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh my, you have not told your dear comrades?"
+      "<DBAF43F0>": "Oh? You didn't know, even\nthough you're her comrades?"
     },
     {
       "$id": 39,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "So you are \"not comrades\"?"
+      "<DBAF43F0>": "So you're \"not comrades\"?"
     },
     {
       "$id": 41,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 42,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Too slow!"
+      "<DBAF43F0>": "No use!"
     },
     {
       "$id": 43,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This one here, she wanted to climb the ranks,\nso she killed the previous commander."
+      "<DBAF43F0>": "This woman here wanted to climb the ranks,\nso she killed the previous commander."
     },
     {
       "$id": 45,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "And what's more..."
+      "<DBAF43F0>": "And what's more[ML:line len=1 ]"
     },
     {
       "$id": 47,
@@ -518,7 +518,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Niina..."
+      "<DBAF43F0>": "Niina[ML:line len=1 ]"
     },
     {
       "$id": 50,
@@ -538,7 +538,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "He squandered our allies and resources,"
+      "<DBAF43F0>": "He burned through allies and resources,"
     },
     {
       "$id": 52,
@@ -548,7 +548,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "and clung to outdated tactics..."
+      "<DBAF43F0>": "and clung to outdated tactics[ML:line len=1 ]"
     },
     {
       "$id": 53,
@@ -578,7 +578,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh, how frightening. One never knows when\none's head might be taken in one's sleep."
+      "<DBAF43F0>": "Oh, how frightening. Who knows when\nsomeone might stab me in the back?"
     },
     {
       "$id": 56,
@@ -588,7 +588,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You cannot trust your comrades."
+      "<DBAF43F0>": "You cannot trust your friends."
     },
     {
       "$id": 57,
@@ -608,7 +608,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's right. And so..."
+      "<DBAF43F0>": "That's right. And so[ML:line len=1 ]"
     },
     {
       "$id": 59,
@@ -628,7 +628,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Do not rise to such a cheap provocation. It is not like you."
+      "<DBAF43F0>": "Don't fall for such cheap taunts. It's not like you."
     },
     {
       "$id": 61,
@@ -648,7 +648,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everyone has a bitter past. Even so, I..."
+      "<DBAF43F0>": "Everyone has a bitter past. Even so, I[ML:line len=1 ]"
     },
     {
       "$id": 63,
@@ -658,7 +658,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wish to believe in the you of now."
+      "<DBAF43F0>": "I want to believe in who you are now."
     },
     {
       "$id": 64,

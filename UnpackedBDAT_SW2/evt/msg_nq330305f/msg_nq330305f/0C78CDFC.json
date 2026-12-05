@@ -1,0 +1,404 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<99C9422F>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you so much! With this,\neveryone can eat their fill!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<FFEF7F68>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All that's left is\nthe final challenge!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<5D3F66BB>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The final challenge...?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<7738985C>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you choose one large Armu and one\nlarge Ardun and put them together[ML:line ]..."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<EE8D4012>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...apparently, the day after it\nrains, a little one will be born!"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<9D46F700>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They seem to need to get along, so I'm\ntrying to decide which ones to pick..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<A21DEDD5>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Compatibility... Like with people?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<D005D8CB>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then maybe picking them based\non personality is worth a try."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<4D1F65B9>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Personality, huh[ML:line ]..."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<D7997F10>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Which pair to choose?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<6C49CF4C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "mischievous Ardun & timid Armu"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<9F5D424B>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "How about the mischievous\nArdun and the timid Armu?"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<90296352>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Maybe the Ardun will\nprotect the timid Armu..."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<AF92E39D>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's a great idea!\nVery dependable!"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<9915CCE6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "easygoing Ardun & Fickle Armu"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<C83AAAE5>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "How about the easygoing Ardun\nand the Fickle Armu?"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<ECCA4FA6>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems like they could both live\npeacefully at their own pace."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<C36BC456>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's important that\nthey don't fight!"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<C81C8B32>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "mischievous Ardun & Fickle Armu"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<4EEF7F12>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "How about the mischievous\nArdun and the Fickle Armu?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<87B2234A>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've got nothing to back it up,\nbut I feel like it'll work."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<EAF6E0E3>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see... The intuition\nof a veteran warrior!"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<03629867>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "easygoing Ardun & timid Armu"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<C6E3EE6B>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "How about the easygoing\nArdun and the timid Armu?"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<FCDC08AD>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think an easygoing Ardun wouldn't\ndo anything to scare the Armu."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<D228D7CC>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's true, a sense of\nsecurity is important!"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<C9A1F1D2>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, I think I'll go with\nthe pair you recommended..."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<4290A544>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Is this pair okay?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<13D331F1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Yes"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<3D043FD9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Think again"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<46001371>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you! I'll do that~."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<F79ABA5C>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All that's left is to\nwait for rain, then[ML:line ]..."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<BB5C2183>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Come to think of it, Guu-chan\nmentioned something before..."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<065A34CB>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Apparently, somewhere out there is an\namazing Nopon who can summon rain clouds."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<DA2D6790>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If it comes down to it, asking\nthat Nopon for help might work."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<2D6D6051>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll come check on\nthings after it rains."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<FA6A1084>",
+      "<ACF3531A>": "Zg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll be waiting!"
+    }
+  ]
+}

@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<639200D0>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Equip from Clothing > Attachments.\nUsable class: Swordfighter only."
+      "<DBAF43F0>": "Equip from Fashion > Attachments.\nUsable class: Swordfighter only."
     },
     {
       "$id": 3,
@@ -168,13 +168,13 @@
       "$id": 26,
       "<8C7DD24D>": "<0FB419F4>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Equip from Characters > Clothing.\n(2 for Noah, 1 for Lanz and Eunie.)"
+      "<DBAF43F0>": "Equip from Characters > Fashion.\n(2 for Noah, 1 each for Lanz and Eunie.)"
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<6C8EE77B>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Equip from Characters > Clothing.\n(2 for Mio, 1 for Sena and Taion.)"
+      "<DBAF43F0>": "Equip from Characters > Fashion.\n(2 for Mio, 1 each for Sena and Taion.)"
     }
   ]
 }

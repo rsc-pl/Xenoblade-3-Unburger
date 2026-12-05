@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Aren't these Mechafriend's parts!?"
+      "<DBAF43F0>": "Isn't this one of\nMechafriend's parts!?"
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is this... one of the missing\nparts from Mechafriend?"
+      "<DBAF43F0>": "Is this[ML:line len=1 ]\none of Mechafriend's missing parts?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This... is a part from\nMechafriend, right?"
+      "<DBAF43F0>": "This... is one of\nMechafriend's parts, right?"
     }
   ]
 }

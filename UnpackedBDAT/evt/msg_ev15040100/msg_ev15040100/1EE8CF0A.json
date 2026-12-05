@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<F1C0F38E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el!"
+      "<DBAF43F0>": "Na'el[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<A14C345C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el..."
+      "<DBAF43F0>": "Na'el[ML:line len=1]"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<84F8386B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How did you...?"
+      "<DBAF43F0>": "How did you[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<031C20AA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A wonderful place like this,\nwhere you and I..."
+      "<DBAF43F0>": "A wonderful place like this,\nwhere Matthew and I[ML:line ]"
     },
     {
       "$id": 11,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<51FA36E7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Since when...?"
+      "<DBAF43F0>": "[ML:line len=1]When did they get here...?"
     },
     {
       "$id": 17,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<A7FCB090>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is it snack time yet?"
+      "<DBAF43F0>": "Aren't the snacks ready yet?"
     },
     {
       "$id": 20,
@@ -174,7 +174,7 @@
       "$id": 27,
       "<8C7DD24D>": "<0A5AB729>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<6BBE9A6D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everyone can live here with smiles."
+      "<DBAF43F0>": "Everyone can live here with smiles on their faces."
     },
     {
       "$id": 33,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<20AB0D07>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el..."
+      "<DBAF43F0>": "Na'el[ML:line len=1]"
     },
     {
       "$id": 37,
@@ -240,19 +240,19 @@
       "$id": 38,
       "<8C7DD24D>": "<2F72A946>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He promised me."
+      "<DBAF43F0>": "I was promised."
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<09B8E3BD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He did."
+      "<DBAF43F0>": "By that person."
     },
     {
       "$id": 40,
       "<8C7DD24D>": "<C6D43D75>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"He\"?"
+      "<DBAF43F0>": "\"That person\"?"
     },
     {
       "$id": 41,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<327BD341>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So..."
+      "<DBAF43F0>": "So[ML:line len=1]"
     },
     {
       "$id": 47,
@@ -306,7 +306,7 @@
       "$id": 49,
       "<8C7DD24D>": "<AF05B347>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "A clear blue sky like this feels like it's\nblessing last night's major event."
+      "<DBAF43F0>": "It's as if the clear blue sky is celebrating\nlast night's major event."
     },
     {
       "$id": 50,
@@ -330,7 +330,7 @@
       "$id": 53,
       "<8C7DD24D>": "<A8EECB69>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "the mothership *Icarus* of the Eighth\nPan-Humanity Emigration Project"
+      "<DBAF43F0>": "the mothership Icarus of the Eighth\nPan-Humanity Emigration Project"
     },
     {
       "$id": 54,
@@ -342,13 +342,13 @@
       "$id": 55,
       "<8C7DD24D>": "<A951B1FE>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "*Icarus* is the eighth interstellar emigrant ship\nof the Pan-Humanity Emigration Project,"
+      "<DBAF43F0>": "Icarus is the eighth interstellar emigrant ship\nof the Pan-Humanity Emigration Project,"
     },
     {
       "$id": 56,
       "<8C7DD24D>": "<0C1842FE>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "Including the *Icarus*, the total number\nof emigrants now stands at three million."
+      "<DBAF43F0>": "Including Icarus, the total number\nof emigrants now stands at three million."
     },
     {
       "$id": 57,
@@ -396,7 +396,7 @@
       "$id": 64,
       "<8C7DD24D>": "<2FF0960E>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "we turn to the Saviorite Human Rights Protection\nBill, submitted to the assembly last summer."
+      "<DBAF43F0>": "we turn to the Salvator Human Rights Protection\nBill, submitted to the assembly last summer."
     },
     {
       "$id": 65,
@@ -408,7 +408,7 @@
       "$id": 66,
       "<8C7DD24D>": "<20F0210A>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "the Ministry of Justice's Seventh Special Commission\non Human Rights will deliberate on the bill again,"
+      "<DBAF43F0>": "the Ministry of Justice's Seventh Special Commission\non Human Rights will reassess the bill's merits,"
     },
     {
       "$id": 67,
@@ -420,7 +420,7 @@
       "$id": 68,
       "<8C7DD24D>": "<A6776C95>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "Given how controversial this bill has been, attention now turns\nto the future actions of the government and the commission."
+      "<DBAF43F0>": "Given how controversial this bill has been, we'll be\nwatching what the government and commission do next."
     },
     {
       "$id": 69,
@@ -444,13 +444,13 @@
       "$id": 72,
       "<8C7DD24D>": "<0BC70EB5>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "On this matter, we have received a statement from"
+      "<DBAF43F0>": "Now, regarding this matter, the representative\nfor the Minos Autonomous Zone,"
     },
     {
       "$id": 73,
       "<8C7DD24D>": "<65BF21DB>",
       "<554EE944>": 170,
-      "<DBAF43F0>": "Dimitri Yuriev, representative\nfor the Minos Autonomous Zone,"
+      "<DBAF43F0>": "Dimitri Yuriev-shi, has issued a statement,"
     },
     {
       "$id": 74,

@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<E03F5C17>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You will..."
+      "<DBAF43F0>": "You will[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<5CD55152>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 17,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<673064A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<BBE2C3AB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is..."
+      "<DBAF43F0>": "This is[ML:line len=1]"
     }
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06225100_0010",
+      "style": 124,
+      "name": "Where is this?"
+    },
+    {
+      "$id": 2,
+      "label": "ev06225100_0020",
+      "style": 124,
+      "name": "M struggled until the very end over whether\nto pass the memory of this place on to you."
+    },
+    {
+      "$id": 3,
+      "label": "ev06225100_0030",
+      "style": 124,
+      "name": "But I think I should pass it on after all."
+    },
+    {
+      "$id": 4,
+      "label": "ev06225100_0040",
+      "style": 124,
+      "name": "Because everything about N is here[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06225100_0050",
+      "style": 124,
+      "name": "Everything about N[ML:line len=1]?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06225100_0060",
+      "style": 124,
+      "name": "You see[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev06225100_0065",
+      "style": 124,
+      "name": "this is where the City once was."
+    },
+    {
+      "$id": 8,
+      "label": "ev06225100_0070",
+      "style": 124,
+      "name": "The City?!"
+    },
+    {
+      "$id": 9,
+      "label": "ev06225100_0080",
+      "style": 124,
+      "name": "The old one."
+    },
+    {
+      "$id": 10,
+      "label": "ev06225100_0085",
+      "style": 124,
+      "name": "The City back then was far more prosperous than it is now."
+    },
+    {
+      "$id": 11,
+      "label": "ev06225100_0090",
+      "style": 124,
+      "name": "A great many people lived here."
+    },
+    {
+      "$id": 12,
+      "label": "ev06225100_0100",
+      "style": 124,
+      "name": "Meaning it was an even greater threat to Moebius than it is now?"
+    }
+  ]
+}

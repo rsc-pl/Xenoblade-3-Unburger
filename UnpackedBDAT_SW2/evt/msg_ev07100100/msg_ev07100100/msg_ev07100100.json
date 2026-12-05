@@ -1,0 +1,258 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07100100_0005",
+      "style": 124,
+      "name": "1000 years ago[ML:line ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07100100_0010",
+      "style": 124,
+      "name": "Congratulations."
+    },
+    {
+      "$id": 3,
+      "label": "ev07100100_0020",
+      "style": 124,
+      "name": "You safely made it to the\n\"day you come of age.\""
+    },
+    {
+      "$id": 4,
+      "label": "ev07100100_0030",
+      "style": 124,
+      "name": "But this will not do."
+    },
+    {
+      "$id": 5,
+      "label": "ev07100100_0040",
+      "style": 124,
+      "name": "Your lives shine only when they fall\nupon the battlefield."
+    },
+    {
+      "$id": 6,
+      "label": "ev07100100_0050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ]!?"
+    },
+    {
+      "$id": 7,
+      "label": "ev07100100_0055",
+      "style": 124,
+      "name": "What do you think you're doing, Commander Crys?"
+    },
+    {
+      "$id": 8,
+      "label": "ev07100100_0060",
+      "style": 124,
+      "name": "Please sheathe your Blade, Consul-dono."
+    },
+    {
+      "$id": 9,
+      "label": "ev07100100_0070",
+      "style": 124,
+      "name": "You bastard... Do you mean to rob this one of his radiance?"
+    },
+    {
+      "$id": 10,
+      "label": "ev07100100_0080",
+      "style": 124,
+      "name": "I am saying there is no need to take his life."
+    },
+    {
+      "$id": 11,
+      "label": "ev07100100_0085",
+      "style": 124,
+      "name": "[ML:undisp ](Intimidated ad-lib)"
+    },
+    {
+      "$id": 12,
+      "label": "ev07100100_0090",
+      "style": 124,
+      "name": "His time is almost up[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev07100100_0095",
+      "style": 124,
+      "name": "He knows the radiance of his own life\nbetter than anyone."
+    },
+    {
+      "$id": 14,
+      "label": "ev07100100_0100",
+      "style": 124,
+      "name": "Your actions will never make it shine."
+    },
+    {
+      "$id": 15,
+      "label": "ev07100100_0110",
+      "style": 124,
+      "name": "Y-You[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07100100_0120",
+      "style": 124,
+      "name": "What harm is there, V?"
+    },
+    {
+      "$id": 17,
+      "label": "ev07100100_0130",
+      "style": 124,
+      "name": "M-M[ML:line len=1 ] Why are you here?"
+    },
+    {
+      "$id": 18,
+      "label": "ev07100100_0140",
+      "style": 124,
+      "name": "If his time has come, why not\ngrant him a fitting form?"
+    },
+    {
+      "$id": 19,
+      "label": "ev07100100_0150",
+      "style": 124,
+      "name": "How foolish."
+    },
+    {
+      "$id": 20,
+      "label": "ev07100100_0151",
+      "style": 124,
+      "name": "Then he will not return to the cycle of life!"
+    },
+    {
+      "$id": 21,
+      "label": "ev07100100_0160",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev07100100_0170",
+      "style": 124,
+      "name": "That is what Z desires as well."
+    },
+    {
+      "$id": 23,
+      "label": "ev07100100_0180",
+      "style": 124,
+      "name": "Z!?"
+    },
+    {
+      "$id": 24,
+      "label": "ev07100100_0185",
+      "style": 124,
+      "name": "That cannot be[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "label": "ev07100100_0190",
+      "style": 124,
+      "name": "V-Very well[ML:line len=1 ]"
+    },
+    {
+      "$id": 26,
+      "label": "ev07100100_0195",
+      "style": 124,
+      "name": "Do as you wish."
+    },
+    {
+      "$id": 27,
+      "label": "ev07100100_0200",
+      "style": 124,
+      "name": "Please allow me to \"send him off\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev07100100_0210",
+      "style": 124,
+      "name": "That's a fine tune."
+    },
+    {
+      "$id": 29,
+      "label": "ev07100100_0215",
+      "style": 124,
+      "name": "Is it a Crys original?"
+    },
+    {
+      "$id": 30,
+      "label": "ev07100100_0220",
+      "style": 124,
+      "name": "Well, something like that."
+    },
+    {
+      "$id": 31,
+      "label": "ev07100100_0230",
+      "style": 124,
+      "name": "Maybe I'll start using it, too."
+    },
+    {
+      "$id": 32,
+      "label": "ev07100100_0240",
+      "style": 124,
+      "name": "Noah, you have a tune of your own."
+    },
+    {
+      "$id": 33,
+      "label": "ev07100100_0250",
+      "style": 124,
+      "name": "And it's very good."
+    },
+    {
+      "$id": 34,
+      "label": "ev07100100_0255",
+      "style": 124,
+      "name": "It's truly... wonderful[ML:line len=1 ]"
+    },
+    {
+      "$id": 35,
+      "label": "ev07100100_0260",
+      "style": 124,
+      "name": "Really?"
+    },
+    {
+      "$id": 36,
+      "label": "ev07100100_0265",
+      "style": 124,
+      "name": "I only tweaked the score I learned\nat my old Colony."
+    },
+    {
+      "$id": 37,
+      "label": "ev07100100_0270",
+      "style": 124,
+      "name": "The score isn't what's important."
+    },
+    {
+      "$id": 38,
+      "label": "ev07100100_0275",
+      "style": 124,
+      "name": "It's the feelings you put into the tune."
+    },
+    {
+      "$id": 39,
+      "label": "ev07100100_0280",
+      "style": 124,
+      "name": "Feelings?"
+    },
+    {
+      "$id": 40,
+      "label": "ev07100100_0290",
+      "style": 124,
+      "name": "If you put them into it, they'll reach someone[ML:line len=1 ]"
+    }
+  ]
+}

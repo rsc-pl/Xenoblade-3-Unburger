@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In this operation, we will form\ntwo-person cells and destroy\nthe monsters individually."
+      "<DBAF43F0>": "In this operation, we will pair up our\nmachines and eliminate the monsters\none by one."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The pairings are as follows..."
+      "<DBAF43F0>": "As for the pairings[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That is all."
+      "<DBAF43F0>": "[ML:line len=1 ]That is all."
     },
     {
       "$id": 10,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Number 9, fighting isn't good...?"
+      "<DBAF43F0>": "Number 9, you shouldn't fight, you know...?"
     },
     {
       "$id": 20,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "All personnel, board your Iron Giant Gods.\n...The operation will now commence."
+      "<DBAF43F0>": "All personnel, board your Iron Machine Soldiers\n[ML:line len=1 ]Begin the operation."
     }
   ]
 }

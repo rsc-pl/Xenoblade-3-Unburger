@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hello, you're working hard."
+      "<DBAF43F0>": "Hey. Keeping busy, I see."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yo. How's the progress\non \"that thing\"?"
+      "<DBAF43F0>": "Hey. How's \"that\" coming along?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "P-Progress... is, um, well..."
+      "<DBAF43F0>": "P-Progress... Um, well[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, Sis."
+      "<DBAF43F0>": "Ah, Nee-san."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Not 'Sis'. At work,\nit's 'Chief', right?"
+      "<DBAF43F0>": "Not 'Nee-san'. At work,\nit's 'Chief', right?"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "S-Sor[ML:line len=1] I'm sorry, Chief."
+      "<DBAF43F0>": "S-Sor[ML:line len=1 ] I'm sorry, Chief."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And you newcomers, I believe\nthis is our first time meeting."
+      "<DBAF43F0>": "I haven't met\nyou newcomers yet, have I?"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm Lucille, a mechanic\nfor the Liberators."
+      "<DBAF43F0>": "I'm Reishiru, a mechanic\nfor the Liberators."
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Oh, you're siblings.\nNice to meet you."
+      "<DBAF43F0>": "Oh, so you're his older sister!\nNice to meet you both."
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This child is a prototype, developed as\nan improvement based on the Armament."
+      "<DBAF43F0>": "This one's a prototype developed by\nimproving on the Armament."
     },
     {
       "$id": 17,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This child... is equipped with\nan \"autonomous function.\""
+      "<DBAF43F0>": "This one... is equipped with\nan \"autonomous function.\""
     },
     {
       "$id": 23,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's why we've entrusted its development\nto the skilled Lucille and Hamill."
+      "<DBAF43F0>": "That's why we've entrusted its development\nto the skilled Reishiru and Hamill."
     },
     {
       "$id": 28,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The autonomous function is a real\npain. It just won't get any smarter."
+      "<DBAF43F0>": "The real headache is the crucial autonomous\nfunction. It just won't get any smarter."
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hmm, so that's how it is..."
+      "<DBAF43F0>": "Hmm, I thought as much..."
     },
     {
       "$id": 32,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well then, to check on its progress,\nwould you mind having a bout with it?"
+      "<DBAF43F0>": "Well then, to check its progress,\nwould you mind sparring with it?"
     },
     {
       "$id": 36,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Are you sure? It's still\nincomplete, right?"
+      "<DBAF43F0>": "Will it be all right?\nIt's not finished yet, is it?"
     },
     {
       "$id": 38,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hahaha, don't worry. This child isn't\nfragile. It's a combat weapon, after all."
+      "<DBAF43F0>": "Hahaha, don't worry. This one isn't fragile.\nImperfect as it may be, it's still\na combat weapon."
     },
     {
       "$id": 39,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Got it, Si[ML:line len=1] Chief."
+      "<DBAF43F0>": "Got it, Nee-sa[ML:line len=1 ] Chief."
     }
   ]
 }

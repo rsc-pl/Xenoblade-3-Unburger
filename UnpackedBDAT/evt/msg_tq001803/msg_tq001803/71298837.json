@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "We were all worried about you."
+      "<DBAF43F0>": "We've been worried about you\nthis whole time."
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:line len=1 ]Honestly, can't you be more\nstraightforward at times like this?"
+      "<DBAF43F0>": "[ML:line len=1 ]Good grief. Can't you be honest about your\nfeelings at a time like this, at least?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Senpais, I'm so glad you're safe."
+      "<DBAF43F0>": "I'm very glad you're all safe."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Senpai... I'm really glad."
+      "<DBAF43F0>": "Senpai[ML:line len=1 ] I'm really glad."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmph..."
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... Commander Shidou."
+      "<DBAF43F0>": "Ah[ML:line len=1 ] Commander Shidou."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is good..."
+      "<DBAF43F0>": "It is good[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I apologize, Commander Shidou. We..."
+      "<DBAF43F0>": "I apologize, Commander Shidou. We[ML:line len=1 ]"
     },
     {
       "$id": 17,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You can introduce them to me later."
+      "<DBAF43F0>": "I'd appreciate it if you could\nintroduce them to me later."
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Well then..."
+      "<DBAF43F0>": "Well then[ML:line len=1 ]"
     }
   ]
 }

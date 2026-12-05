@@ -1,0 +1,174 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03250100_0010",
+      "style": 124,
+      "name": "Must be nice, being you[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03250100_0020",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03250100_0030",
+      "style": 124,
+      "name": "That baseless confidence of yours...\nI wish I could borrow some."
+    },
+    {
+      "$id": 4,
+      "label": "ev03250100_0040",
+      "style": 124,
+      "name": "That's tens of thousands of times better than making up\nbullshit arguments and doing nothing in the end."
+    },
+    {
+      "$id": 5,
+      "label": "ev03250100_0050",
+      "style": 124,
+      "name": "Who are you talking about?"
+    },
+    {
+      "$id": 6,
+      "label": "ev03250100_0060",
+      "style": 124,
+      "name": "Who can say[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03250100_0070",
+      "style": 124,
+      "name": "I'm not confident at all."
+    },
+    {
+      "$id": 8,
+      "label": "ev03250100_0080",
+      "style": 124,
+      "name": "I just... have to keep moving[ML:line len=1 ]"
+    },
+    {
+      "$id": 9,
+      "label": "ev03250100_0085",
+      "style": 124,
+      "name": "That's all it is."
+    },
+    {
+      "$id": 10,
+      "label": "ev03250100_0090",
+      "style": 124,
+      "name": "I don't understand you."
+    },
+    {
+      "$id": 11,
+      "label": "ev03250100_0100",
+      "style": 124,
+      "name": "You've got your own reasons for holding back, don't you?"
+    },
+    {
+      "$id": 12,
+      "label": "ev03250100_0110",
+      "style": 124,
+      "name": "[ML:undisp ]!?"
+    },
+    {
+      "$id": 13,
+      "label": "ev03250100_0120",
+      "style": 124,
+      "name": "[ML:line len=1]Are you scared?"
+    },
+    {
+      "$id": 14,
+      "label": "ev03250100_0130",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev03250100_0140",
+      "style": 124,
+      "name": "Noah's always telling me not to\ntry carrying everything alone."
+    },
+    {
+      "$id": 16,
+      "label": "ev03250100_0150",
+      "style": 124,
+      "name": "He understands why I can't stand still."
+    },
+    {
+      "$id": 17,
+      "label": "ev03250100_0160",
+      "style": 124,
+      "name": "And he tells me I'm wrong for it."
+    },
+    {
+      "$id": 18,
+      "label": "ev03250100_0170",
+      "style": 124,
+      "name": "Easy for him to say[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev03250100_0175",
+      "style": 124,
+      "name": "The one I need to make it right with is already gone[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev03250100_0180",
+      "style": 124,
+      "name": "So this is all I can do."
+    },
+    {
+      "$id": 21,
+      "label": "ev03250100_0190",
+      "style": 124,
+      "name": "You're much the same, aren't you?"
+    },
+    {
+      "$id": 22,
+      "label": "ev03250100_0200",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev03250100_0210",
+      "style": 124,
+      "name": "Well, anyway..."
+    },
+    {
+      "$id": 24,
+      "label": "ev03250100_0215",
+      "style": 124,
+      "name": "that cautious side of yours... I don't hate it, you know?"
+    },
+    {
+      "$id": 25,
+      "label": "ev03250100_0220",
+      "style": 124,
+      "name": "That is the exact opposite of what you said a moment ago."
+    },
+    {
+      "$id": 26,
+      "label": "ev03250100_0230",
+      "style": 124,
+      "name": "Then I guess I'm taking it back! Hahahaha!"
+    }
+  ]
+}

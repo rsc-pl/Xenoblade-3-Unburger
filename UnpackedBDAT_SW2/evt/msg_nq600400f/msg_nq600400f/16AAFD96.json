@@ -1,0 +1,544 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<8E4E7080>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Saomi-san, let's just go back...\nWe haven't found anything, have we?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<EDB80662>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, no! It's too early to jump\nto conclusions, Haizen!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<D1AFF6D6>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "According to the map,\nwe should be close!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<05794D9D>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just hold on a little longer!\nI'll figure something out!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<D3393D10>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You said that a little while ago..."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<3E78DE94>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hah... If Rex-san and the others find\nus here, what kind of excuse can I[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<A7346BAA>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What about us?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<5EAB945D>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Uweh! R-Rex-san!?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<4EBCCBE4>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh! Rinka's with you too! What a\ncoincidence, meeting you here~"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<F5C977A3>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ugh... Saomi..."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<40777DB4>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, hey! What's with the 'ugh'!?\nThat's no way to greet an old friend!"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<3E9705FD>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh~ So you're friends with Rinka."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<E3736FBA>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right! We're what\nyou'd call best buds."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<5D6102F5>",
+      "<ACF3531A>": "vp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Anyway, what are you\nall doing here?"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<17FFE6F3>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-Yes. What about your\nduties as Liberators?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<55A455A8>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm so glad you asked!!"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<0198FC28>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You see, I was looking through\nsome relics that were abandoned\nin Colony 9, and..."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<32F018CE>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Would you believe it! I\nfound a \"treasure map\"!"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<0669A1FD>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<FC122EC9>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To be precise, it's something like a map\ndepicting an unknown building."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<4A279641>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, we don't know the details,\nso it's hard to say for sure..."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<9C9BDBF9>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No way! This is a real, bona-fide\ntreasure map! There's no mistaking it!"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<4958D6F4>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's just your imagination..."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<2CB07431>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's not my imagination, Rinka!\nI've got evidence, you know."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<B7B1B7EA>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As proof, enclosed with the map was\na \"crest\" that looked just the part."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<53165C2F>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A crest?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<0E62E1E8>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right! A map showing a location\ncombined with a mystery item means[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<1415C576>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The crest is the key to\nunlocking the treasure's seal?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<2C3398EB>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Exactly! That's how\nthese things always go!"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<98E5AA4D>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "See, it is just your imagination!"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<29EBE4E0>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm... could I see that map\nand crest for a moment?"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<D2BAD605>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sure, for 100G a look."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<A338D222>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, Saomi-san!"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<09D4FA4A>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just kidding. Here you go."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<A9BC8E65>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I see. This is definitely\na map of Valak Snow Mountain."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<A9F9FBA4>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Judging from the terrain... Yes, it\nshouldn't be too far from here."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<7180C61C>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's over there... Banerro Old City Ruins.\nIt's probably around there."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<F0403960>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "R-Really?"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<E5172902>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "See! Just like I said!"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<5F2D2285>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But that doesn't change the fact\nthat we're lost, does it!?"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<38436AC3>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's fine! With enough spirit\nand grit, we can manage!"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<C761C315>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...What should we do, Sensei?"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<F84071EE>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It'd be a problem if we left them alone\nand they got stranded... Let's help them out."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<F0F47418>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And what's the real reason?"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<DB3CCCF9>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm also interested\nin the treasure!"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<C2593A3E>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's Rinka's Sensei-san for you!\nYou catch on quick. That saves me trouble!"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<6850A31D>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, we're counting on your help! Oh,\nand we'll split the treasure evenly, 'kay?"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<1C434ECA>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Honestly... You're so glib."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<8A89E9EC>",
+      "<ACF3531A>": "jq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "According to the map, the entrance\nto the building has the same\npattern as that crest on it."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<71DA0C94>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see. So that's the landmark."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<864E1C22>",
+      "<ACF3531A>": "kq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right then, let's get to\nit and start searchin'!"
+    }
+  ]
+}

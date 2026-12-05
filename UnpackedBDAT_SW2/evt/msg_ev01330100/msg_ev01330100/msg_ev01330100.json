@@ -1,0 +1,222 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01330100_0010",
+      "style": 124,
+      "name": "Is that[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev01330100_0020",
+      "style": 124,
+      "name": "Yeah. My time."
+    },
+    {
+      "$id": 3,
+      "label": "ev01330100_0030",
+      "style": 124,
+      "name": "It'd be bad if I just forgot about it\nand my time suddenly came, right?"
+    },
+    {
+      "$id": 4,
+      "label": "ev01330100_0040",
+      "style": 124,
+      "name": "As of today, I have exactly three months left."
+    },
+    {
+      "$id": 5,
+      "label": "ev01330100_0050",
+      "style": 124,
+      "name": "In three more months, I will disappear from this world."
+    },
+    {
+      "$id": 6,
+      "label": "ev01330100_0060",
+      "style": 124,
+      "name": "I've been thinking about it for a long time."
+    },
+    {
+      "$id": 7,
+      "label": "ev01330100_0070",
+      "style": 124,
+      "name": "What can I accomplish? What can I leave behind?[ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "label": "ev01330100_0080",
+      "style": 124,
+      "name": "People who felt that way[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev01330100_0085",
+      "style": 124,
+      "name": "...I've sent off so many of them."
+    },
+    {
+      "$id": 10,
+      "label": "ev01330100_0090",
+      "style": 124,
+      "name": "Is that why you believed the words of [System:Ruby rt=that man ]Guernica[/System:Ruby]?"
+    },
+    {
+      "$id": 11,
+      "label": "ev01330100_0100",
+      "style": 124,
+      "name": "Do you want to live longer?"
+    },
+    {
+      "$id": 12,
+      "label": "ev01330100_0110",
+      "style": 124,
+      "name": "I wonder[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev01330100_0115",
+      "style": 124,
+      "name": "I'm fine either way."
+    },
+    {
+      "$id": 14,
+      "label": "ev01330100_0120",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev01330100_0130",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev01330100_0140",
+      "style": 124,
+      "name": "...you and I, being together like this..."
+    },
+    {
+      "$id": 17,
+      "label": "ev01330100_0150",
+      "style": 124,
+      "name": "...I think that's something incredible."
+    },
+    {
+      "$id": 18,
+      "label": "ev01330100_0160",
+      "style": 124,
+      "name": "If there truly is hope in the place that man spoke of[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev01330100_0170",
+      "style": 124,
+      "name": "Is that what *you* want to leave behind?"
+    },
+    {
+      "$id": 20,
+      "label": "ev01330100_0175",
+      "style": 124,
+      "name": "[ML:undisp ](Smiling ad-lib)"
+    },
+    {
+      "$id": 21,
+      "label": "ev01330100_0180",
+      "style": 124,
+      "name": "\"Mio\" is fine."
+    },
+    {
+      "$id": 22,
+      "label": "ev01330100_0190",
+      "style": 124,
+      "name": "Those who managed to leave something behind[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev01330100_0195",
+      "style": 124,
+      "name": "...I wonder if they were satisfied in the end."
+    },
+    {
+      "$id": 24,
+      "label": "ev01330100_0200",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 25,
+      "label": "ev01330100_0210",
+      "style": 124,
+      "name": "And those who were left behind[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev01330100_0215",
+      "style": 124,
+      "name": "...I wonder if they were ever able to truly accept it."
+    },
+    {
+      "$id": 27,
+      "label": "ev01330100_0220",
+      "style": 124,
+      "name": "That's an interesting question."
+    },
+    {
+      "$id": 28,
+      "label": "ev01330100_0230",
+      "style": 124,
+      "name": "It's something I think about constantly."
+    },
+    {
+      "$id": 29,
+      "label": "ev01330100_0235",
+      "style": 124,
+      "name": "Those who leave something behind, and those left behind[ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev01330100_0240",
+      "style": 124,
+      "name": "...and the meaning of the connection between them[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev01330100_0250",
+      "style": 124,
+      "name": "A connection, huh[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev01330100_0260",
+      "style": 124,
+      "name": "It's heavy[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev01330100_0270",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev01330100_0280",
+      "style": 124,
+      "name": "Because[ML:line len=1] it's about life."
+    }
+  ]
+}

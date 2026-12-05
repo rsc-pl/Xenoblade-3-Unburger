@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06250110_0010",
+      "style": 124,
+      "name": "Even if you throw yourself in,"
+    },
+    {
+      "$id": 2,
+      "label": "ev06250110_0015",
+      "style": 124,
+      "name": "you cannot disappear[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev06250110_0020",
+      "style": 124,
+      "name": "That is the fate of a Moebius."
+    },
+    {
+      "$id": 4,
+      "label": "ev06250110_0025",
+      "style": 124,
+      "name": "You should know that."
+    },
+    {
+      "$id": 5,
+      "label": "ev06250110_0030",
+      "style": 124,
+      "name": "You[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06250110_0040",
+      "style": 124,
+      "name": "We met once before, back when you were human."
+    },
+    {
+      "$id": 7,
+      "label": "ev06250110_0050",
+      "style": 124,
+      "name": "Your[ML:line len=1] Majesty..."
+    },
+    {
+      "$id": 8,
+      "label": "ev06250110_0060",
+      "style": 124,
+      "name": "I will now enter a long sleep."
+    },
+    {
+      "$id": 9,
+      "label": "ev06250110_0070",
+      "style": 124,
+      "name": "To escape from Z's grasp[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev06250110_0080",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev06250110_0090",
+      "style": 124,
+      "name": "Take this[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev06250110_0100",
+      "style": 124,
+      "name": "When I awaken once more,"
+    },
+    {
+      "$id": 13,
+      "label": "ev06250110_0105",
+      "style": 124,
+      "name": "that will be when the world changes."
+    },
+    {
+      "$id": 14,
+      "label": "ev06250110_0110",
+      "style": 124,
+      "name": "Until then, please..."
+    },
+    {
+      "$id": 15,
+      "label": "ev06250110_0115",
+      "style": 124,
+      "name": "entrust it to the ones meant to carry it."
+    },
+    {
+      "$id": 16,
+      "label": "ev06250110_0120",
+      "style": 124,
+      "name": "The ones meant to carry it?"
+    },
+    {
+      "$id": 17,
+      "label": "ev06250110_0130",
+      "style": 124,
+      "name": "They will surely appear before you."
+    },
+    {
+      "$id": 18,
+      "label": "ev06250110_0140",
+      "style": 124,
+      "name": "Why me?"
+    },
+    {
+      "$id": 19,
+      "label": "ev06250110_0150",
+      "style": 124,
+      "name": "Because you[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev06250110_0155",
+      "style": 124,
+      "name": "No. You two, I'm sure[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev06250110_0160",
+      "style": 124,
+      "name": "your \"true selves\"..."
+    },
+    {
+      "$id": 22,
+      "label": "ev06250110_0165",
+      "style": 124,
+      "name": "you should be able to meet them[ML:line len=1]"
+    }
+  ]
+}

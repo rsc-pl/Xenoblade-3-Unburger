@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<C0DDC253>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<8CDEA28F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But these only seem to be from the search party's boots."
+      "<DBAF43F0>": "But these footprints seem to be from the search party's boots."
     },
     {
       "$id": 5,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<FE189AE2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There should be something from the City survivors, right?"
+      "<DBAF43F0>": "There should be tracks from the City survivors too, right?"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<C0C4908E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There is something..."
+      "<DBAF43F0>": "There are some[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<0683B348>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 13,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<EF30BBEC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     }
   ]
 }

@@ -1,0 +1,104 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<9F996512>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 89,
+      "<DBAF43F0>": "House Rhodes"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<04D59B68>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 89,
+      "<DBAF43F0>": "The founder, a soldier of Agnus, met the other\nfounders during a life-or-death battle with the\nfounder of House Ortiz, a soldier of Keves[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<A7D6E66C>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 89,
+      "<DBAF43F0>": "Freed from the shackles of the\nFire Clock of Life, she joined\nthe battle against Moebius."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<89A74704>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 89,
+      "<DBAF43F0>": "Although a soldier, she is\nsaid to have been a very gentle\nand kind-hearted person."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<38BAC53A>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 89,
+      "<DBAF43F0>": "She was also highly skilled in medicine and greatly\ninfluenced its later development in the City."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<1A15AC59>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 89,
+      "<DBAF43F0>": "After the restoration of the City,\ndespite being a soldier of Agnus[ML:line ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<2D260D0D>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 89,
+      "<DBAF43F0>": "it is said that she lived to be\nover 80 years old, and how she was\nable to do so remains a mystery."
+    }
+  ]
+}

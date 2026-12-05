@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...His pulse is slow. At this\nrate, it's quite dangerous."
+      "<DBAF43F0>": "[ML:line ]His pulse is slow.\nAt this rate, he's in serious danger."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wh-!? No way, man!\nWhy so suddenly...?"
+      "<DBAF43F0>": "What?! No way!\nHow could this happen so suddenly...?!"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "H-How should I know!\nI'm not a doctor..."
+      "<DBAF43F0>": "H-How should I know?!\nI'm no army doctor[ML:line ]"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Dammit! No time to hesitate! We have\nto get Hamahama to Colony 4, and fast!"
+      "<DBAF43F0>": "...Dammit! No time to hesitate! I'm taking\nHamahama to Colony 4, and fast!"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Captain Olesha will know what\nto do! She's our only hope!"
+      "<DBAF43F0>": "Squad Leader Olesha is bound to know what to do!\nShe's the only one I can turn to!"
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah! I know you're always helping us out,\nbut this time I'm really asking you!"
+      "<DBAF43F0>": "Yeah! I know you're always helping us\nout, but this time we really need you!"
     }
   ]
 }

@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<84598302>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An Attacker armed with a large\nsword whose refined technique\nbalances offense and defense."
+      "<DBAF43F0>": "An Attacker who uses refined\ngreatsword attacks. Balances offense\nand defense and initiates attacks."
     },
     {
       "$id": 2,
@@ -36,55 +36,55 @@
       "$id": 4,
       "<8C7DD24D>": "<26F2B9AB>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A Healer, specializing in dazzling\nfoes and offering support by using\nspell tags."
+      "<DBAF43F0>": "A Healer who bewilders foes with\nspell tags, specializing in supporting\nallies and disrupting enemies."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<ABDC08EF>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A Defender who protects allies with\na huge weapon and Arts to focus\nthe enemies' attention."
+      "<DBAF43F0>": "A Defender who protects allies with\na huge weapon and excels at Arts\nthat draw enemies' attention."
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<104E4467>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An Attacker who smashes through\nfoes' defenses with a huge hammer\nand unstoppable Arts."
+      "<DBAF43F0>": "An Attacker who crushes foes with an extremely heavy\nhammer. Their powerful Arts leave enemies no chance\nto guard."
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<9BF3C868>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An Attacker, pressuring foes with\na dual-sword style and felling them\nin short, vicious bouts."
+      "<DBAF43F0>": "An Attacker who overwhelms foes with\nslashes from two blades and excels at\nshort battles, dispatching enemies swiftly."
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<1D778B88>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Protean Attacker class that exploits\nenemy weak points and uses\ndebuffs to alter the tide of battle."
+      "<DBAF43F0>": "A versatile Attacker adept at tricky\ntactics, weakening foes with debuffs\nto turn the tide of battle."
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<3E074683>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An adroit, tactical Healer who uses\nspecial guns to aid allies in various\nways, as well as weakening foes."
+      "<DBAF43F0>": "A tactical Healer who uses a special gun\nto support allies and weaken enemies,\ncapable of filling various roles."
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<51997563>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A special Healer, raising allies'\nattack frequency and strengthening\nthem greatly with flute-playing."
+      "<DBAF43F0>": "A special Healer who raises allies' attack\nfrequency and greatly strengthens all\nallies with the sound of a flute."
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<2E57DC17>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A bold Attacker, trading wounds\nfor augmentation of an already\nformidable offensive power."
+      "<DBAF43F0>": "A bold Attacker whose overwhelming\noffense causes self-damage, then\nturns even that damage into power."
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<ECE39C0A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A stout Defender, guarding allies\nall around with shield and Arts,\nwhile crushing foes with a mace."
+      "<DBAF43F0>": "A powerful Defender: a huge shield\nand Arts to guard nearby allies;\na mace to crush foes."
     },
     {
       "$id": 13,
@@ -96,31 +96,31 @@
       "$id": 14,
       "<8C7DD24D>": "<5FAC144A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A fearsome Attacker combining\ndynamic elemental attacks with\nreliable support."
+      "<DBAF43F0>": "An extremely powerful Attacker wielding\nelements, with overwhelming attack power\nand support abilities."
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<47C215CC>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An invaluable Healer who ensures\nthe party's continued survival with\nhealing and buffs."
+      "<DBAF43F0>": "An invaluable Healer on the battlefield,\nhelping the party keep fighting\nthrough healing and buffs."
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<F5A44E73>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A Defender whose skills shine even\nbrighter in the face of adversity. A\nray of hope on the field of battle."
+      "<DBAF43F0>": "A Defender whose abilities increase\nin adversity, offering hope to\nallies on the battlefield."
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<6609C125>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A Healer with a belligerent bent.\nBatters enemies with powerful\ncombos while soothing ailing allies."
+      "<DBAF43F0>": "A Healer adept at both healing and\nattacking, striking foes hard while\nhealing allies."
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<BB9BCD90>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An elegant Attacker, whose\nexquisite sword grows even keener\nwith critical hits."
+      "<DBAF43F0>": "An Attacker who cuts foes to pieces\nwith exquisite swordplay, whose blade\ngrows keener with critical hits."
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<43CB2A4E>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An aggressive Defender whose\nswift, deadly slash strikes draw\nfoes in, only to mow them down."
+      "<DBAF43F0>": "A highly offensive Defender who swings their\nweapon in swift, powerful slashes to draw\nenemy attention."
     },
     {
       "$id": 21,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<A8D463C3>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A special Healer excelling at\nsupport, using buffs to inspirit allies\nwith courage and strength."
+      "<DBAF43F0>": "A special Healer excelling at\nsupport, using buffs to boost allies'\nabilities."
     },
     {
       "$id": 23,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<37C2E7E6>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A martial artist Attacker who\npounds foes into dust with a\ncIzeless torrent of blows."
+      "<DBAF43F0>": "An Attacker who crushes foes with rapid\nmartial arts strikes, giving them no time\nto counter."
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<E8A7AE98>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Attacks foes in a wide area with\ntwin guns and drones, the shots\ngrowing deadlier with each hit."
+      "<DBAF43F0>": "Attacks foes in a wide area with\ntwin guns and Flaps, their shots\ngrowing more refined with each hit."
     },
     {
       "$id": 26,
@@ -192,31 +192,31 @@
       "$id": 30,
       "<8C7DD24D>": "<B2D24438>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A twin-greatsword Attacker who\nminces foes with relentless strikes\nand savage, far-reaching critical hits."
+      "<DBAF43F0>": "A twin-greatsword Attacker who unleashes\ncountless slashes and pulverizes all enemies\nwith powerful critical hits."
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<63916A3D>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A combat-proficient Healer, harrying\nenemies with a slim sword. Can also\ninvalidate enemy attacks for a time."
+      "<DBAF43F0>": "An offensive Healer who corners enemies\nwith sharp slashes. A special power lets them\nnullify enemy attacks for a time."
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<F5DE1191>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A Defender commanding a self-made\nweapon. Can deploy various effects\nwhile blocking enemy attacks."
+      "<DBAF43F0>": "A Defender wielding a transformable\nweapon. Can deploy various effects\nwhen guarding enemy attacks."
     },
     {
       "$id": 33,
       "<8C7DD24D>": "<A27FCF33>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A support Healer who soothes allies\nwith melodic music. Applies different\nsupport effects that vary by tune."
+      "<DBAF43F0>": "A Healer who plays music to heal\nand support allies. Melodies provide\na variety of support effects."
     },
     {
       "$id": 34,
       "<8C7DD24D>": "<F677DFEA>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An Attacker who blasts Ether out of\nan accelerator device. Suppresses\nfoes with powerful ranged attacks."
+      "<DBAF43F0>": "An Attacker who fires Ether from an\naccelerator. Corners foes with\npowerful long-range attacks."
     }
   ]
 }

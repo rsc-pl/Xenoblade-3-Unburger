@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A lot of people come and go through the\nmaintenance bay. Sorry, I don't know."
+      "<DBAF43F0>": "A lot of people come and go through the\nmaintenance area. Sorry, I don't know."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That is right, have\nyou all seen Ubebee?"
+      "<DBAF43F0>": "Oh, right. Have you all seen Ubebee?"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We have not seen him... If we do, we\nwill tell him Ven was looking for him."
+      "<DBAF43F0>": "No, haven't seen him... If we run into him,\nwe'll tell him you're looking for him, Ven."
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There were days he seemed down, too. If\nhe is worried about something, as his\nfriend, I would like to listen to him..."
+      "<DBAF43F0>": "There were days he seemed down, too. If\nsomething's troubling him, I want to hear him\nout as a friend[ML:line len=1 ]"
     }
   ]
 }

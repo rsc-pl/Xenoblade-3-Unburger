@@ -1,0 +1,108 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02180100_0010",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev02180100_0020",
+      "style": 124,
+      "name": "Hey, Taion?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02180100_0030",
+      "style": 124,
+      "name": "Were you hit?"
+    },
+    {
+      "$id": 4,
+      "label": "ev02180100_0040",
+      "style": 124,
+      "name": "No[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev02180100_0050",
+      "style": 124,
+      "name": "Then what is it?"
+    },
+    {
+      "$id": 6,
+      "label": "ev02180100_0060",
+      "style": 124,
+      "name": "The enemy's acting differently than before. Something's off."
+    },
+    {
+      "$id": 7,
+      "label": "ev02180100_0070",
+      "style": 124,
+      "name": "Strange how?"
+    },
+    {
+      "$id": 8,
+      "label": "ev02180100_0080",
+      "style": 124,
+      "name": "Even when a battle begins, the other\nsoldiers don't move to support them."
+    },
+    {
+      "$id": 9,
+      "label": "ev02180100_0090",
+      "style": 124,
+      "name": "It feels like they're each acting independently."
+    },
+    {
+      "$id": 10,
+      "label": "ev02180100_0100",
+      "style": 124,
+      "name": "Isn't it just your imagination?"
+    },
+    {
+      "$id": 11,
+      "label": "ev02180100_0110",
+      "style": 124,
+      "name": "I thought so as well at first, but[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev02180100_0120",
+      "style": 124,
+      "name": "Hey, Noah?"
+    },
+    {
+      "$id": 13,
+      "label": "ev02180100_0130",
+      "style": 124,
+      "name": "Yeah, I feel it too, somehow."
+    },
+    {
+      "$id": 14,
+      "label": "ev02180100_0135",
+      "style": 124,
+      "name": "Their movements are definitely getting sluggish."
+    },
+    {
+      "$id": 15,
+      "label": "ev02180100_0140",
+      "style": 124,
+      "name": "It can't be[ML:line len=1]"
+    }
+  ]
+}

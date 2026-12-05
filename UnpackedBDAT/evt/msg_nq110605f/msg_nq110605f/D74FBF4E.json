@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I have to get this to the\nmedical team right away..."
+      "<DBAF43F0>": "I have to get this to the\nmedical team right away[ML:line ]"
     },
     {
       "$id": 3,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Could you accompany me to the\nmedical team's location...?"
+      "<DBAF43F0>": "Could you walk with me to\nthe medical squad...?"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well... I'm quite late in\ndelivering the supplies..."
+      "<DBAF43F0>": "Well... I'm already quite late\ndelivering the supplies, so..."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You think Olesha will\nget mad at you again?"
+      "<DBAF43F0>": "You think Olesha-san will\nget mad at you again?"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Please give me the courage\nto face her! Please!!"
+      "<DBAF43F0>": "Please give me the courage\nto take a scolding! Please!!"
     },
     {
       "$id": 12,

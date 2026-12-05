@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<A32DBD5A>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Background Lineup"
+      "<DBAF43F0>": "Menu Formation Settings"
     },
     {
       "$id": 9,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<743FB0BC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Camera reset speed"
+      "<DBAF43F0>": "Camera Reset Interp. Speed"
     },
     {
       "$id": 12,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<53E10B3F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Camera position"
+      "<DBAF43F0>": "Camera Focus Point"
     },
     {
       "$id": 15,
@@ -114,13 +114,13 @@
       "$id": 17,
       "<8C7DD24D>": "<BE01F69E>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Adjust camera on enemy target"
+      "<DBAF43F0>": "Auto-adjust camera distance\non enemy target"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<89D5F811>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Adjust camera upon Interlink"
+      "<DBAF43F0>": "Auto-adjust camera distance\nupon Interlink"
     },
     {
       "$id": 19,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<AF45D37B>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Choose the position of the camera."
+      "<DBAF43F0>": "Choose the position of the\ncamera's focus point."
     },
     {
       "$id": 25,
@@ -174,13 +174,13 @@
       "$id": 27,
       "<8C7DD24D>": "<1374B353>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Automatically adjusts camera distance when targeting\nan enemy."
+      "<DBAF43F0>": "Set automatic camera distance\nadjustment when targeting an enemy."
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<65D90A8F>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Automatically adjusts camera distance upon Interlink\nbeing activated."
+      "<DBAF43F0>": "Set automatic camera distance\nadjustment upon Interlink."
     },
     {
       "$id": 29,
@@ -348,7 +348,7 @@
       "$id": 56,
       "<8C7DD24D>": "<49E6D446>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Training Drills"
+      "<DBAF43F0>": "Training"
     },
     {
       "$id": 57,
@@ -396,7 +396,7 @@
       "$id": 64,
       "<8C7DD24D>": "<D24100E2>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Show training drill-related notifications."
+      "<DBAF43F0>": "Show Training-related notifications."
     },
     {
       "$id": 65,
@@ -474,7 +474,7 @@
       "$id": 77,
       "<8C7DD24D>": "<50007873>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Show the mini-map."
+      "<DBAF43F0>": "Set the mini-map display."
     },
     {
       "$id": 78,
@@ -624,7 +624,7 @@
       "$id": 102,
       "<8C7DD24D>": "<17F72CBD>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "For those who want moderately-difficult,\ngenerously-balanced combat."
+      "<DBAF43F0>": "For players who want to enjoy\na balanced combat experience."
     },
     {
       "$id": 103,
@@ -714,13 +714,13 @@
       "$id": 117,
       "<8C7DD24D>": "<54545570>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Lets you select how the characters are arranged\nin the background of the main menu."
+      "<DBAF43F0>": "Select the main menu formation."
     },
     {
       "$id": 118,
       "<8C7DD24D>": "<80E5235E>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Select how the background of the main menu will look."
+      "<DBAF43F0>": "Select a formation."
     },
     {
       "$id": 119,
@@ -936,7 +936,7 @@
       "$id": 154,
       "<8C7DD24D>": "<585A780F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Union"
+      "<DBAF43F0>": "Unity"
     },
     {
       "$id": 155,
@@ -984,7 +984,7 @@
       "$id": 162,
       "<8C7DD24D>": "<0997E70F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "X-Reader sensor volume"
+      "<DBAF43F0>": "X-Device Sensor Volume"
     },
     {
       "$id": 163,
@@ -996,7 +996,7 @@
       "$id": 164,
       "<8C7DD24D>": "<7E737F61>",
       "<554EE944>": 59,
-      "<DBAF43F0>": "Set the volume of the X-Reader's sensor-related\naudio notifications."
+      "<DBAF43F0>": "Set the volume of the X-Device's detection sound."
     },
     {
       "$id": 165,

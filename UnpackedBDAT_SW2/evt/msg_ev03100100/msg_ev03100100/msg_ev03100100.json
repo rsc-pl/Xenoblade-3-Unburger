@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03100100_0010",
+      "style": 124,
+      "name": "I wonder if it's faded a little more[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03100100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Ahh~"
+    },
+    {
+      "$id": 3,
+      "label": "ev03100100_0025",
+      "style": 124,
+      "name": "That was a good bath."
+    },
+    {
+      "$id": 4,
+      "label": "ev03100100_0030",
+      "style": 124,
+      "name": "Hm? What about you, Mio-chan? Been in already?"
+    },
+    {
+      "$id": 5,
+      "label": "ev03100100_0040",
+      "style": 124,
+      "name": "I-I think I'll pass today. I didn't\nreally sweat that much[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev03100100_0050",
+      "style": 124,
+      "name": "What?! You should take a bath while you can!"
+    },
+    {
+      "$id": 7,
+      "label": "ev03100100_0060",
+      "style": 124,
+      "name": "Then again, Mio-chan, you smell nice\neven without taking a bath."
+    },
+    {
+      "$id": 8,
+      "label": "ev03100100_0110",
+      "style": 124,
+      "name": "Are you... worried about the other people?"
+    },
+    {
+      "$id": 9,
+      "label": "ev03100100_0120",
+      "style": 124,
+      "name": "If that's it, don't worry."
+    },
+    {
+      "$id": 10,
+      "label": "ev03100100_0130",
+      "style": 124,
+      "name": "Ethel-san set aside a time for us\nwhen no one else would be here."
+    },
+    {
+      "$id": 11,
+      "label": "ev03100100_0140",
+      "style": 124,
+      "name": "Ah... right."
+    },
+    {
+      "$id": 12,
+      "label": "ev03100100_0145",
+      "style": 124,
+      "name": "I knew that."
+    },
+    {
+      "$id": 13,
+      "label": "ev03100100_0150",
+      "style": 124,
+      "name": "[ML:line len=1]You know... I think I will go take that bath after all."
+    },
+    {
+      "$id": 14,
+      "label": "ev03100100_0160",
+      "style": 124,
+      "name": "Yeah, you should."
+    },
+    {
+      "$id": 15,
+      "label": "ev03100100_0170",
+      "style": 124,
+      "name": "Okay, I'm going now. Don't wait up."
+    },
+    {
+      "$id": 16,
+      "label": "ev03100100_0180",
+      "style": 124,
+      "name": "Alright. Take your time."
+    },
+    {
+      "$id": 17,
+      "label": "ev03100100_0190",
+      "style": 124,
+      "name": "Night!"
+    },
+    {
+      "$id": 18,
+      "label": "ev03100100_0200",
+      "style": 124,
+      "name": "Mm. Good night, Sena."
+    },
+    {
+      "$id": 19,
+      "label": "ev03100100_0210",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    }
+  ]
+}

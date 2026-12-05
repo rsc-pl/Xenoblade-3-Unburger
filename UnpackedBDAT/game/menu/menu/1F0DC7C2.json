@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<B109E185>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Build Info"
+      "<DBAF43F0>": "Equipment Details"
     },
     {
       "$id": 14,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<8C45D922>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Colony Status Display"
+      "<DBAF43F0>": "Show All Colony Statuses"
     },
     {
       "$id": 24,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<33292B17>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Show Basic Profile"
+      "<DBAF43F0>": "Show Details"
     },
     {
       "$id": 26,
@@ -486,7 +486,7 @@
       "$id": 79,
       "<8C7DD24D>": "<DEC65CA9>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "To Land of Challenge"
+      "<DBAF43F0>": "Return to Land of Challenge"
     },
     {
       "$id": 80,
@@ -516,7 +516,7 @@
       "$id": 84,
       "<8C7DD24D>": "<0B990A70>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Party Formation"
+      "<DBAF43F0>": "Save Party Formation"
     },
     {
       "$id": 85,
@@ -612,7 +612,7 @@
       "$id": 100,
       "<8C7DD24D>": "<B7C53834>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "To Current Location"
+      "<DBAF43F0>": "Return to Current Location"
     }
   ]
 }

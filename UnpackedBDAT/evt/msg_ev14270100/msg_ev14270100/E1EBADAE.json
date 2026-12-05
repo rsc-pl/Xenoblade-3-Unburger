@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<2D3D22F6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](heavy panting)"
+      "<DBAF43F0>": "[ML:undisp ]Hah[ML:line len=1 ] Hah[ML:line len=1 ] Hah[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<C1AE8F6D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 5,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<2F4E6535>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Grandad...!"
+      "<DBAF43F0>": "Grandad[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<06AA4F5F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el... the future..."
+      "<DBAF43F0>": "Na'el[ML:line len=1 ] the future[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<00E88DC4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](A scream of agony and loss)"
+      "<DBAF43F0>": "[ML:undisp ]Uwaaargh!"
     }
   ]
 }

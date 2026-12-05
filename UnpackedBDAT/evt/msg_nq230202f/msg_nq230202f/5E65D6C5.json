@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...A communication?"
+      "<DBAF43F0>": "...A transmission?"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! Is this a soldier\nfrom Tsoren's unit?"
+      "<DBAF43F0>": "...! Is this a soldier\nfrom Team Tsoren?"
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Anger... no, is this righteous\nindignation? And impatience,\nand a sense of duty..."
+      "<DBAF43F0>": "Anger[ML:line ] No, is this righteous indignation?\nAnd impatience, and a sense of duty..."
     },
     {
       "$id": 9,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! How did you... No, if you\nalready know that, then..."
+      "<DBAF43F0>": "...! How did you[ML:line ]\nNo, if you already know that..."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But... it's no use. Command of the\noperation lies with the Captain..."
+      "<DBAF43F0>": "But I can't. The Captain\nis in command of the operation..."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...If you're that insistent,\nthen come here directly."
+      "<DBAF43F0>": "...If you insist, come\nhere yourselves."
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even right at this very\nmoment. Hehehe..."
+      "<DBAF43F0>": "Even as we speak. Hehehe..."
     },
     {
       "$id": 17,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...They said if we want to talk to Tsoren,\nwe have to come to them directly."
+      "<DBAF43F0>": "...She said if we want to talk to Tsoren,\nwe have to come in person."
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Come to where?"
+      "<DBAF43F0>": "Come where, exactly?"
     },
     {
       "$id": 21,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You've gotta be kidding me.\nIsn't this area too wide?"
+      "<DBAF43F0>": "You're kidding, right?\nThat's a huge area to search!"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That smug...! If that's how it\nis, I'll find her if I have to\nsearch under every rock...!"
+      "<DBAF43F0>": "She's got some nerve...! I'll find her\nif I have to turn over every stone!"
     }
   ]
 }

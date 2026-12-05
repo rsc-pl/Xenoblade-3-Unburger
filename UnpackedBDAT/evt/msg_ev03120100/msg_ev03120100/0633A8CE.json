@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<93F0C8E1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's not fair!"
+      "<DBAF43F0>": "[ML:line len=1]It's not fair!"
     },
     {
       "$id": 2,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<5C7BFE73>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Not fair?"
+      "<DBAF43F0>": "Not fair[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<3A8D4810>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "When we Interlink, they're the ones in control."
+      "<DBAF43F0>": "Even when we Interlink,\nthey're the ones in control, right?"
     },
     {
       "$id": 8,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<6B97C9E7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah, that kind of unfair."
+      "<DBAF43F0>": "Yeah, that's kind of unfair."
     },
     {
       "$id": 10,
@@ -78,13 +78,13 @@
       "$id": 11,
       "<8C7DD24D>": "<1356DB5B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wouldn't call it unfair, but..."
+      "<DBAF43F0>": "I wouldn't call it unfair, but[ML:line len=1]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<2C58663A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I do sometimes think, \"Ah, that move\nshould have been to the right...\""
+      "<DBAF43F0>": "I do sometimes think, 'No, you shouldn't go right there...'"
     },
     {
       "$id": 13,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<CC4F5B80>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want to be... useful to everyone."
+      "<DBAF43F0>": "I want to be[ML:line len=1 ] useful to everyone."
     },
     {
       "$id": 17,
@@ -120,19 +120,19 @@
       "$id": 18,
       "<8C7DD24D>": "<36C124FA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I think you'll be fine, though."
+      "<DBAF43F0>": "[ML:line len=1]I think you'll be fine, though."
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<4467108E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"The desire to protect\"... that was it, right?"
+      "<DBAF43F0>": "\"The desire to protect\"[ML:line len=1] that was it, right?"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<03840328>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What Noah said? Yes."
+      "<DBAF43F0>": "Noah said that?\nYeah."
     },
     {
       "$id": 21,

@@ -1,0 +1,96 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02130100_0010",
+      "style": 124,
+      "name": "Don't let it get to you."
+    },
+    {
+      "$id": 2,
+      "label": "ev02130100_0020",
+      "style": 124,
+      "name": "Idiots like that are always the\nfirst to die on the battlefield."
+    },
+    {
+      "$id": 3,
+      "label": "ev02130100_0030",
+      "style": 124,
+      "name": "It's not bothering me, but..."
+    },
+    {
+      "$id": 4,
+      "label": "ev02130100_0035",
+      "style": 124,
+      "name": "...it's true that I can't summon my weapon."
+    },
+    {
+      "$id": 5,
+      "label": "ev02130100_0040",
+      "style": 124,
+      "name": "That just makes me a burden to everyone."
+    },
+    {
+      "$id": 6,
+      "label": "ev02130100_0050",
+      "style": 124,
+      "name": "I've never once thought of you as a burden."
+    },
+    {
+      "$id": 7,
+      "label": "ev02130100_0060",
+      "style": 124,
+      "name": "Thanks."
+    },
+    {
+      "$id": 8,
+      "label": "ev02130100_0065",
+      "style": 124,
+      "name": "I'm happy to hear you say that, even if it's a lie."
+    },
+    {
+      "$id": 9,
+      "label": "ev02130100_0070",
+      "style": 124,
+      "name": "It's not a lie!"
+    },
+    {
+      "$id": 10,
+      "label": "ev02130100_0080",
+      "style": 124,
+      "name": "Where are you going?"
+    },
+    {
+      "$id": 11,
+      "label": "ev02130100_0090",
+      "style": 124,
+      "name": "I'm going to see Riku.\nThis broke, you see."
+    },
+    {
+      "$id": 12,
+      "label": "ev02130100_0100",
+      "style": 124,
+      "name": "The mock battle's tomorrow, right?"
+    },
+    {
+      "$id": 13,
+      "label": "ev02130100_0105",
+      "style": 124,
+      "name": "I need to have him make me a new weapon."
+    }
+  ]
+}

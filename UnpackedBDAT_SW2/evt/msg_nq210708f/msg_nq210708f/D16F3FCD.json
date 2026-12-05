@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<32AEE0D8>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "......Looks like that\nwas the last of them."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<E0425814>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is it finally over? Just\nhow many were there?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<B26D73D0>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now we just need to go\nand report, right?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<ACA180E8>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're right. We should just\ngo to the Commander's Office."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<67D048FB>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "......But I wonder why they\ntargeted Colony Lambda."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<A29CC8A0>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What do you mean, Taion?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<2F862CBE>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I just don't understand the reason\nfor deliberately attacking a colony\nthat excels in defense like Lambda."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<1E9E24D7>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "......Ether, perhaps?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<FA7C8775>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I can see that. But if so, why did they\nchoose to attack from the air[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<E16A3B69>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're overthinking it. They just\nhappened to use Levnises, right?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<1884EB8C>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I hope that's the case[ML:line len=1 ]"
+    }
+  ]
+}

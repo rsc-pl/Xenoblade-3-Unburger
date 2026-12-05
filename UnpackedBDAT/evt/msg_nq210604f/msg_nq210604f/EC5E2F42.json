@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then this area is suitable. Besides, there are\nautonomous Levnises nearby. There should be no\nproblem installing it without much thought."
+      "<DBAF43F0>": "Then this area makes sense. There are autonomous\nLevnises nearby anyway, so we don't need\nto overthink the placement."
     },
     {
       "$id": 5,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now we just need to see if\nit can be operated stably."
+      "<DBAF43F0>": "Now we just need it to operate reliably."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You're right. Since Lambda is\nfocused on defense, it's\nunlikely to fail so easily..."
+      "<DBAF43F0>": "You're right. Lambda takes its defenses seriously,\nso it shouldn't fail that easily[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A small trouble. They want me to\ncome to the Old Cliffside Way."
+      "<DBAF43F0>": "A minor problem. They want me to come\nto the Old Cliffside Way."
     },
     {
       "$id": 15,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's a great help."
+      "<DBAF43F0>": "Thanks, that helps."
     }
   ]
 }

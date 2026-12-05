@@ -1,0 +1,72 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03160100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]She was the one who taught me how to plan\nstrategies... and how to use [System:Ruby rt=these things ]Mondo[/System:Ruby]."
+    },
+    {
+      "$id": 2,
+      "label": "ev03160100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03160100_0030",
+      "style": 124,
+      "name": "Sorry[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev03160100_0040",
+      "style": 124,
+      "name": "It's fine."
+    },
+    {
+      "$id": 5,
+      "label": "ev03160100_0050",
+      "style": 124,
+      "name": "But why did she give that picture... to me[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev03160100_0060",
+      "style": 124,
+      "name": "Maybe she wanted to pass on her feelings to you."
+    },
+    {
+      "$id": 7,
+      "label": "ev03160100_0070",
+      "style": 124,
+      "name": "Pass on... her feelings[ML:line len=1 ]?"
+    },
+    {
+      "$id": 8,
+      "label": "ev03160100_0080",
+      "style": 124,
+      "name": "Yeah... that kind of thing happens[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev03160100_0090",
+      "style": 124,
+      "name": "Noah[ML:line len=1]?"
+    }
+  ]
+}

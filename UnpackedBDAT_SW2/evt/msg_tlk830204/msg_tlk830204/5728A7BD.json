@@ -1,0 +1,104 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<ABA6C249>",
+      "<ACF3531A>": "up1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thanks to you all, I've managed\nto earn a tidy sum mo!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<8F477740>",
+      "<ACF3531A>": "up1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But my sales have finally plateaued...\nAt last, \"that time\" has come, mo."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<95BD5170>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Are you setting out for\nthe next place?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<9785FD6F>",
+      "<ACF3531A>": "up1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's the plan, mo. That's\nthe caravan way of life, mo."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<19E61329>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, since it's a closing sale, how about\nmaking things a little cheaper[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<A2FCCAEF>",
+      "<ACF3531A>": "up1",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Shirushiru's pride won't allow it, mo! I'd die\nbefore putting up a half-price sticker, mo!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<5FE0DADF>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "S-sorry. It was just a joke..."
+    }
+  ]
+}

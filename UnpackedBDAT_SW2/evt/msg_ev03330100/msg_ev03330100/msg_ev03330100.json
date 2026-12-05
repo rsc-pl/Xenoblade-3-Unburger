@@ -1,0 +1,294 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03330100_0010",
+      "style": 124,
+      "name": "Taion[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03330100_0020",
+      "style": 124,
+      "name": "[ML:line len=1 ]So that is what happened..."
+    },
+    {
+      "$id": 3,
+      "label": "ev03330100_0030",
+      "style": 124,
+      "name": "Sorry. I don't remember any of it."
+    },
+    {
+      "$id": 4,
+      "label": "ev03330100_0035",
+      "style": 124,
+      "name": "Apart from what that Consul looked like[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03330100_0040",
+      "style": 124,
+      "name": "[ML:line len=1]Did I... say anything?"
+    },
+    {
+      "$id": 6,
+      "label": "ev03330100_0050",
+      "style": 124,
+      "name": "To you[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03330100_0055",
+      "style": 124,
+      "name": "Anything cruel to any of you[ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "label": "ev03330100_0060",
+      "style": 124,
+      "name": "Nothing[ML:line len=1 ]\nYou were the same Commander as ever."
+    },
+    {
+      "$id": 9,
+      "label": "ev03330100_0070",
+      "style": 124,
+      "name": "The Commander we were all proud of."
+    },
+    {
+      "$id": 10,
+      "label": "ev03330100_0080",
+      "style": 124,
+      "name": "Taion[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev03330100_0090",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev03330100_0095",
+      "style": 124,
+      "name": "I am sorry."
+    },
+    {
+      "$id": 13,
+      "label": "ev03330100_0100",
+      "style": 124,
+      "name": "That's[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev03330100_0110",
+      "style": 124,
+      "name": "Nami[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev03330100_0115",
+      "style": 124,
+      "name": "she was always looking out for you."
+    },
+    {
+      "$id": 16,
+      "label": "ev03330100_0120",
+      "style": 124,
+      "name": "You have an extraordinary gift for insight."
+    },
+    {
+      "$id": 17,
+      "label": "ev03330100_0125",
+      "style": 124,
+      "name": "You will become a far greater\nstrategist than someone like me."
+    },
+    {
+      "$id": 18,
+      "label": "ev03330100_0130",
+      "style": 124,
+      "name": "Nami said that almost every day."
+    },
+    {
+      "$id": 19,
+      "label": "ev03330100_0140",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev03330100_0150",
+      "style": 124,
+      "name": "Was it because you were called a coward?"
+    },
+    {
+      "$id": 21,
+      "label": "ev03330100_0155",
+      "style": 124,
+      "name": "That is not it, is it?"
+    },
+    {
+      "$id": 22,
+      "label": "ev03330100_0160",
+      "style": 124,
+      "name": "You are kind[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev03330100_0170",
+      "style": 124,
+      "name": "So kind that..."
+    },
+    {
+      "$id": 24,
+      "label": "ev03330100_0175",
+      "style": 124,
+      "name": "you put the other person's feelings before your own."
+    },
+    {
+      "$id": 25,
+      "label": "ev03330100_0180",
+      "style": 124,
+      "name": "Am I wrong?"
+    },
+    {
+      "$id": 26,
+      "label": "ev03330100_0190",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev03330100_0200",
+      "style": 124,
+      "name": "She told me..."
+    },
+    {
+      "$id": 28,
+      "label": "ev03330100_0210",
+      "style": 124,
+      "name": "you'd lead us to"
+    },
+    {
+      "$id": 29,
+      "label": "ev03330100_0215",
+      "style": 124,
+      "name": "a victory won through kindness,"
+    },
+    {
+      "$id": 30,
+      "label": "ev03330100_0220",
+      "style": 124,
+      "name": "and she wanted to see it someday[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev03330100_0230",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev03330100_0240",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev03330100_0250",
+      "style": 124,
+      "name": "Even if the burden is too great[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev03330100_0255",
+      "style": 124,
+      "name": "I want you to keep this."
+    },
+    {
+      "$id": 35,
+      "label": "ev03330100_0260",
+      "style": 124,
+      "name": "And with it... someday[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev03330100_0265",
+      "style": 124,
+      "name": "I want you to go see Nami."
+    },
+    {
+      "$id": 37,
+      "label": "ev03330100_0270",
+      "style": 124,
+      "name": "See... Nami-san?"
+    },
+    {
+      "$id": 38,
+      "label": "ev03330100_0275",
+      "style": 124,
+      "name": "At the edge of Cadensia[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev03330100_0280",
+      "style": 124,
+      "name": "past the Faaren Underpass..."
+    },
+    {
+      "$id": 40,
+      "label": "ev03330100_0285",
+      "style": 124,
+      "name": "there is a place where Safroge flowers bloom in abundance."
+    },
+    {
+      "$id": 41,
+      "label": "ev03330100_0290",
+      "style": 124,
+      "name": "Nami loved those flowers."
+    },
+    {
+      "$id": 42,
+      "label": "ev03330100_0300",
+      "style": 124,
+      "name": "At the roots of the one blooming most brilliantly..."
+    },
+    {
+      "$id": 43,
+      "label": "ev03330100_0305",
+      "style": 124,
+      "name": "I want you to bury it for her."
+    },
+    {
+      "$id": 44,
+      "label": "ev03330100_0310",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev03330100_0320",
+      "style": 124,
+      "name": "Kindness will prevail."
+    },
+    {
+      "$id": 46,
+      "label": "ev03330100_0325",
+      "style": 124,
+      "name": "I want you to prove it[ML:line len=1]"
+    }
+  ]
+}

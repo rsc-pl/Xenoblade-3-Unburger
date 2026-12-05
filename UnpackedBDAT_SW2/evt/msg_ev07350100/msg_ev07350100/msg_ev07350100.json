@@ -1,0 +1,312 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07350100_0010",
+      "style": 124,
+      "name": "This world has endured\nthrough the taking of lives."
+    },
+    {
+      "$id": 2,
+      "label": "ev07350100_0020",
+      "style": 124,
+      "name": "To deny that is to run away from reality,\nand it leads ultimately to suicide."
+    },
+    {
+      "$id": 3,
+      "label": "ev07350100_0030",
+      "style": 124,
+      "name": "One cannot simply look away."
+    },
+    {
+      "$id": 4,
+      "label": "ev07350100_0040",
+      "style": 124,
+      "name": "To watch with eyes wide open is the\ntrue calling of a living being."
+    },
+    {
+      "$id": 5,
+      "label": "ev07350100_0050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev07350100_0060",
+      "style": 124,
+      "name": "The source of [System:Ruby rt=Moebius ]our[/System:Ruby] power—the wellspring of life—lies there."
+    },
+    {
+      "$id": 7,
+      "label": "ev07350100_0070",
+      "style": 124,
+      "name": "The young, who whittle away each other's lives, aiming ever\nhigher from yesterday to today, from today to tomorrow..."
+    },
+    {
+      "$id": 8,
+      "label": "ev07350100_0080",
+      "style": 124,
+      "name": "That explosive driving force, which we do not possess..."
+    },
+    {
+      "$id": 9,
+      "label": "ev07350100_0090",
+      "style": 124,
+      "name": "That is life."
+    },
+    {
+      "$id": 10,
+      "label": "ev07350100_0100",
+      "style": 124,
+      "name": "We exist here as embodiments of life itself."
+    },
+    {
+      "$id": 11,
+      "label": "ev07350100_0110",
+      "style": 124,
+      "name": "I see[ML:line len=1 ]\nSo that's what this is about[ML:line len=1 ]"
+    },
+    {
+      "$id": 12,
+      "label": "ev07350100_0120",
+      "style": 124,
+      "name": "So you forced those two to choose\nwhen they had no choice at all?"
+    },
+    {
+      "$id": 13,
+      "label": "ev07350100_0130",
+      "style": 124,
+      "name": "Is that why you turned Joran and Crys into Moebius?"
+    },
+    {
+      "$id": 14,
+      "label": "ev07350100_0140",
+      "style": 124,
+      "name": "[ML:line len=1 ]Of course."
+    },
+    {
+      "$id": 15,
+      "label": "ev07350100_0150",
+      "style": 124,
+      "name": "And the reason is[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07350100_0160",
+      "style": 124,
+      "name": "it's so very amusing."
+    },
+    {
+      "$id": 17,
+      "label": "ev07350100_0170",
+      "style": 124,
+      "name": "[ML:undisp ]Ghk[ML:line len=1 ]!"
+    },
+    {
+      "$id": 18,
+      "label": "ev07350100_0180",
+      "style": 124,
+      "name": "The drama of life you display...\nwe are its audience."
+    },
+    {
+      "$id": 19,
+      "label": "ev07350100_0190",
+      "style": 124,
+      "name": "Now, show me.\nWhat is the next act?"
+    },
+    {
+      "$id": 20,
+      "label": "ev07350100_0200",
+      "style": 124,
+      "name": "Loss of a loved one? Revenge?"
+    },
+    {
+      "$id": 21,
+      "label": "ev07350100_0205",
+      "style": 124,
+      "name": "A revolution would do as well."
+    },
+    {
+      "$id": 22,
+      "label": "ev07350100_0210",
+      "style": 124,
+      "name": "This world never grows dull."
+    },
+    {
+      "$id": 23,
+      "label": "ev07350100_0220",
+      "style": 124,
+      "name": "Because your lives are what give it color."
+    },
+    {
+      "$id": 24,
+      "label": "ev07350100_0230",
+      "style": 124,
+      "name": "These bastards[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "label": "ev07350100_0240",
+      "style": 124,
+      "name": "I understand now[ML:line len=1 ]"
+    },
+    {
+      "$id": 26,
+      "label": "ev07350100_0250",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 27,
+      "label": "ev07350100_0260",
+      "style": 124,
+      "name": "\"Fight in order to live\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev07350100_0265",
+      "style": 124,
+      "name": "Those words Miyabi taught me..."
+    },
+    {
+      "$id": 29,
+      "label": "ev07350100_0270",
+      "style": 124,
+      "name": "I understand now that they were for this very moment."
+    },
+    {
+      "$id": 30,
+      "label": "ev07350100_0280",
+      "style": 124,
+      "name": "Yeah... Mio is right."
+    },
+    {
+      "$id": 31,
+      "label": "ev07350100_0290",
+      "style": 124,
+      "name": "At first, I didn't think much of it[ML:line len=1 ]"
+    },
+    {
+      "$id": 32,
+      "label": "ev07350100_0300",
+      "style": 124,
+      "name": "After we gained the power of Ouroboros, I just sort\nof hoped our lifespans would get longer."
+    },
+    {
+      "$id": 33,
+      "label": "ev07350100_0305",
+      "style": 124,
+      "name": "That was about it."
+    },
+    {
+      "$id": 34,
+      "label": "ev07350100_0310",
+      "style": 124,
+      "name": "But[ML:line ]"
+    },
+    {
+      "$id": 35,
+      "label": "ev07350100_0311",
+      "style": 124,
+      "name": "it's different now."
+    },
+    {
+      "$id": 36,
+      "label": "ev07350100_0320",
+      "style": 124,
+      "name": "I learned that for so many people,\nthere are no choices at all."
+    },
+    {
+      "$id": 37,
+      "label": "ev07350100_0330",
+      "style": 124,
+      "name": "I learned that they've been taken away by a select few."
+    },
+    {
+      "$id": 38,
+      "label": "ev07350100_0340",
+      "style": 124,
+      "name": "The strength you speak of is nothing but a facade."
+    },
+    {
+      "$id": 39,
+      "label": "ev07350100_0350",
+      "style": 124,
+      "name": "That's not what real strength is."
+    },
+    {
+      "$id": 40,
+      "label": "ev07350100_0360",
+      "style": 124,
+      "name": "That's right."
+    },
+    {
+      "$id": 41,
+      "label": "ev07350100_0370",
+      "style": 124,
+      "name": "Sometimes standing together, sometimes\nentrusting things to one another[ML:line len=1 ]"
+    },
+    {
+      "$id": 42,
+      "label": "ev07350100_0380",
+      "style": 124,
+      "name": "to walk together, and one day choose your true self[ML:line len=1 ]"
+    },
+    {
+      "$id": 43,
+      "label": "ev07350100_0390",
+      "style": 124,
+      "name": "That is strength."
+    },
+    {
+      "$id": 44,
+      "label": "ev07350100_0400",
+      "style": 124,
+      "name": "And finding that answer[ML:line ]"
+    },
+    {
+      "$id": 45,
+      "label": "ev07350100_0401",
+      "style": 124,
+      "name": "is the real fight."
+    },
+    {
+      "$id": 46,
+      "label": "ev07350100_0410",
+      "style": 124,
+      "name": "The will to choose, moment by moment."
+    },
+    {
+      "$id": 47,
+      "label": "ev07350100_0420",
+      "style": 124,
+      "name": "If you try to nip that will in the bud[ML:line ]"
+    },
+    {
+      "$id": 48,
+      "label": "ev07350100_0421",
+      "style": 124,
+      "name": "then we will fight."
+    },
+    {
+      "$id": 49,
+      "label": "ev07350100_0430",
+      "style": 124,
+      "name": "To live on toward a future apart from yours."
+    }
+  ]
+}

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "M-Mumba..."
+      "<DBAF43F0>": "M-Mumba[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hakuto..."
+      "<DBAF43F0>": "Hakuto[ML:line len=1]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Are they..."
+      "<DBAF43F0>": "Regenerated[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "regenerated?"
+      "<DBAF43F0>": "were they?"
     },
     {
       "$id": 7,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's Lanz, do you recognize me?"
+      "<DBAF43F0>": "It's Lanz. Do you recognize me?"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch!"
+      "<DBAF43F0>": "[ML:undisp ]Ngh!"
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kamunabi now?!"
+      "<DBAF43F0>": "Now Kamunabi too?!"
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This melody...?"
+      "<DBAF43F0>": "This melody[ML:line len=1]?"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Miyabi..."
+      "<DBAF43F0>": "Miyabi[ML:line len=1 ]"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Miyabi-chan..."
+      "<DBAF43F0>": "Miyabi-chan[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y..."
+      "<DBAF43F0>": "Y[ML:line len=1]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's... Y..."
+      "<DBAF43F0>": "That's... Y[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "So, come with us[ML:line len=1]"
+      "<DBAF43F0>": "So, come with us[ML:line len=1 ]"
     },
     {
       "$id": 24,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "And they fight through the ten\nyears until their Coming-of-Age."
+      "<DBAF43F0>": "And they fight through the ten\nyears until they come of age."
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 32,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "And you've taken that from them..."
+      "<DBAF43F0>": "And you've taken that from them[ML:line len=1]"
     },
     {
       "$id": 37,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You all simply wish to find\nmeaning in that mere information,"
+      "<DBAF43F0>": "You want to find meaning\nin what is merely information,"
     },
     {
       "$id": 44,
@@ -478,7 +478,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 46,
@@ -528,7 +528,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because that is what Z desires..."
+      "<DBAF43F0>": "Because that is what Z desires[ML:line len=1]"
     },
     {
       "$id": 51,
@@ -538,7 +538,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Z..."
+      "<DBAF43F0>": "Z[ML:line len=1]"
     },
     {
       "$id": 52,
@@ -548,7 +548,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Z is the logic of this world."
+      "<DBAF43F0>": "Z is the law of this world."
     },
     {
       "$id": 53,
@@ -638,7 +638,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Fire Clock of Life of life is I, myself."
+      "<DBAF43F0>": "The Fire Clock of Life is none other than me."
     },
     {
       "$id": 62,
@@ -648,7 +648,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Fire Clocks of Life of Ethel and\nKamunabi were also one of my masterpieces."
+      "<DBAF43F0>": "Ethel and Kamunabi's Fire Clock of Life\nwas also one of my masterpieces."
     },
     {
       "$id": 63,
@@ -668,7 +668,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That exchange of life."
+      "<DBAF43F0>": "That life-or-death struggle."
     },
     {
       "$id": 65,
@@ -678,7 +678,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ahh..."
+      "<DBAF43F0>": "[ML:undisp ]Ahh[ML:line len=1 ]"
     },
     {
       "$id": 66,
@@ -698,7 +698,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Both flame and person shine brightest at\ntheir end, emitting a brilliant sparkle."
+      "<DBAF43F0>": "Flames and people alike burn brightest\nat the end, giving off a brilliant light."
     },
     {
       "$id": 68,
@@ -708,7 +708,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This..."
+      "<DBAF43F0>": "This[ML:line len=1]"
     },
     {
       "$id": 69,
@@ -728,7 +728,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch...!"
+      "<DBAF43F0>": "[ML:undisp ]Ngh[ML:line len=1]!"
     },
     {
       "$id": 71,
@@ -738,7 +738,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes..."
+      "<DBAF43F0>": "Yes[ML:line len=1]"
     },
     {
       "$id": 72,
@@ -748,7 +748,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This Fire Clock of Life could be\ncalled my greatest masterpiece."
+      "<DBAF43F0>": "This Fire Clock of Life is what\nI'd call my masterpiece."
     },
     {
       "$id": 73,
@@ -788,7 +788,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The final year..."
+      "<DBAF43F0>": "The final year[ML:line len=1]"
     },
     {
       "$id": 77,
@@ -798,7 +798,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "So that's why."
+      "<DBAF43F0>": "So that's why..."
     },
     {
       "$id": 78,
@@ -808,7 +808,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why both Mumba and Kamunabi were regenerated\nso close to their Coming-of-Age."
+      "<DBAF43F0>": "Why both Mumba and Kamunabi were regenerated\nso close to coming of age."
     },
     {
       "$id": 79,
@@ -818,7 +818,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y..."
+      "<DBAF43F0>": "Y[ML:line len=1]"
     },
     {
       "$id": 80,
@@ -828,7 +828,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is this guy...?"
+      "<DBAF43F0>": "What the hell is with this guy[ML:line len=1 ]"
     },
     {
       "$id": 81,
@@ -848,7 +848,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah, more than any other Moebius."
+      "<DBAF43F0>": "Yeah, he pisses me off more than any other Moebius."
     },
     {
       "$id": 83,
@@ -908,7 +908,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This guy..."
+      "<DBAF43F0>": "This guy[ML:line len=1]"
     },
     {
       "$id": 89,

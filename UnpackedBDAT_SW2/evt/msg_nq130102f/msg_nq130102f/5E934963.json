@@ -1,0 +1,604 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<D0AFF542>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So this is the storehouse..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<DD2ADFFC>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No way..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<D4F3FB8D>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All of this is supplies...?\nAre you serious?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<687357E5>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Seriously. And we used to\nhave even more than this."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<C75BF0C3>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Allow me to introduce you again.\nThis is Mikage. I have entrusted\nthe management of supplies to her."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<CC656410>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mikage, as we already discussed[ML:line ]..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<F73049C0>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From now on, I'll be leaving supplies\nwith them too. Keep that in mind."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<6C4BDE67>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I do not mind. This is a\nnecessary cost too[ML:line ]..."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<0E931474>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]The more eyes watching, the better."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<9D733D33>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Watching? ...Who is watching whom?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<9D99EE36>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All of you would be\nwatching me[ML:line ]"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<9D06A69D>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Under the rule of the Fire Clock of Life,\nfriend and foe were easy to tell apart."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<0EA85A18>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Anyone you could earn life's fire from\nwas an enemy... Very simple."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<39AE6E8D>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But from now on, that criterion\nwon't apply anymore."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<1EF6C522>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Both friend... and foe..."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<8330DA7D>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because that can change\ndepending on you[ML:line ]?"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<77AE709D>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I see. Forcing us to fight is only\none aspect of the Fire Clock of Life[ML:line ]..."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<0A7E759D>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You could also say that the\nFire Clock of Life served to\nkeep our actions in line[ML:line ]..."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<34E6EF85>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<2FE51A78>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There's more chance of \"traitors\" emerging\nfrom now on. It's dangerous to give\none person power over everyone else."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<8F2FABF1>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You do not trust them?\nYour own friends..."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<5BD16F02>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, I do trust them. My people\nare very capable, after all."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<DBF3FD84>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You only trust their abilities?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<4B57D884>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let me ask you in return, would you\nentrust heavy labor to a weak researcher?"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<A4EA49D3>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Would you order a soldier who cannot\nhandle a Levnis to pilot one?"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<12FA56A9>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "......"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<D8C65A9F>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In strategy, what matters is individual\nskill. That's all you need to believe in."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<008186BA>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Do you have any objections?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<ADE0004A>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Niina[ML:line ]... you[ML:line ]..."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<C0C1F200>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "She's quite a difficult person,\nisn't she?"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<12FFFC91>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, Mikage[ML:line ]..."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<3BA77CED>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, I see it as\na wise decision."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<D6434A55>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No one knows what the future\nholds for the world[ML:line ]..."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<8465175E>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Whether I am being watched or not, I will\nsimply remain by Niina-sama's side."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<308F6608>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...You really care about\nNiina, don't you?"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<A8A8D7D2>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, very much."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<43BCD20B>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However... I am in my tenth term,\nso my remaining time is short."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<C3F759AF>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "More than anything,\nNiina-sama needs allies[ML:line ]..."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<3C49493D>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'd really like you all to get\nalong with Niina-sama."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<3B02902E>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Please don't talk about that."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<8D017753>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "About your remaining time..."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<684FEAAF>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]You're right."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<0EEA02EB>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've gone on too long. Now, we'll be\nsending supplies to Colony 4, but..."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<D45ADF54>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "First, take this."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<E42AD8B6>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Supply distribution\nauthority granted."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<D8CA2980>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...What was that?"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<DE82E892>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Access rights to the supplies."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<235BF398>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Would it make more sense if I said\nwe've unlocked a new function\nof the Collepedia Cards?"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<AA8AD842>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They had another function[ML:line ]...?"
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<DE5FE848>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm glad you're surprised."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<EC8E6890>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm not surprised.\nI'm exasperated."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<F07A060A>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's easy to use. Select the commander\nof the colony you want to send supplies to[ML:line ]"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<E1C5B571>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then just select the\nsupplies, and you are done."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<D903554B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But, Colony 4's commander is..."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<7F8EC884>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There is no need for concern."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<B4E8BBD6>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We've already made arrangements\nwith Bolearis, their acting representative.\nIf you select him this time..."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<8EA92997>",
+      "<ACF3531A>": "_a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then[ML:line ] \"You learn best by doing.\"\nGo ahead and give it a try now."
+    }
+  ]
+}

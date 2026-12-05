@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<00CABF24>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sena... right?"
+      "<DBAF43F0>": "Sena[ML:line len=1] right?"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<CC9D7AA4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Huh? Ah... um, you're..."
+      "<DBAF43F0>": "Huh? Ah[ML:line len=1] um, you're[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,19 +42,19 @@
       "$id": 5,
       "<8C7DD24D>": "<3E3BFE52>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "S-Sorry! I couldn't remember your name right away..."
+      "<DBAF43F0>": "S-Sorry! I couldn't remember your name right away[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<4F60E8AC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "N-No, same here... n-nice to meet you."
+      "<DBAF43F0>": "L-Likewise[ML:line len=1] n-nice to meet you."
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<BB8D4DC7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "U-Um..."
+      "<DBAF43F0>": "U-Um[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<56361A99>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm pretty confident in my speed, but..."
+      "<DBAF43F0>": "I'm pretty confident in my speed, but[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<5E40029B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-That's not true! I'm just normal... normal!"
+      "<DBAF43F0>": "Th-That's not true! I'm just average[ML:line len=1] Just average!"
     },
     {
       "$id": 15,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<FA734568>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Are you sure? With someone like me...?"
+      "<DBAF43F0>": "Are you sure? With someone like me[ML:line len=1]"
     },
     {
       "$id": 18,
@@ -132,13 +132,13 @@
       "$id": 20,
       "<8C7DD24D>": "<DA3F5186>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "W-Well, if you're okay with me..."
+      "<DBAF43F0>": "W-Well, if you're okay with me[ML:line len=1]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<95410B2C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Please."
+      "<DBAF43F0>": "I'd love to[ML:line len=1 ]"
     },
     {
       "$id": 22,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<031CBAA5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... Thank you."
+      "<DBAF43F0>": "Yeah[ML:line len=1] Thank you."
     }
   ]
 }

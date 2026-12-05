@@ -18,31 +18,31 @@
       "$id": 1,
       "<8C7DD24D>": "<51E768BF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]*pant, pant, pant*"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<905CAEFB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<4E36251F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<026A99FC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... thanks."
+      "<DBAF43F0>": "Th-Thanks[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<40BB2F75>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It smells nice."
+      "<DBAF43F0>": "It smells nice[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<EA828699>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is a Sirius Anemone."
+      "<DBAF43F0>": "It is a Sirius Anemone[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<A79A546C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What's this? Didn't know you had hobbies."
+      "<DBAF43F0>": "Oh, so you do have a hobby!"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<C99D1E73>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmph. It has practical uses too."
+      "<DBAF43F0>": "Hmph[ML:line len=1 ] It has practical uses too."
     },
     {
       "$id": 11,
@@ -102,13 +102,13 @@
       "$id": 15,
       "<8C7DD24D>": "<67EA8FB4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You noticed?"
+      "<DBAF43F0>": "You knew?"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<691B3411>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because I..."
+      "<DBAF43F0>": "[ML:line len=1]Because I..."
     },
     {
       "$id": 17,
@@ -132,49 +132,49 @@
       "$id": 20,
       "<8C7DD24D>": "<ABB78620>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "and think... \"that's it for today.\""
+      "<DBAF43F0>": "\"That's it for today,\"[ML:line len=1] I think."
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<150D71A1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then I think about tomorrow, and the anxiety returns."
+      "<DBAF43F0>": "Then I think about tomorrow, and I start to worry."
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<0ABB0AA3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Will I see those same faces again?"
+      "<DBAF43F0>": "Will I see those same faces tomorrow[ML:line len=1 ]"
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<F14525CC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Will I even still be here?"
+      "<DBAF43F0>": "\"Will I even still be here?\"[ML:line len=1]"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<F83BEB28>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The mark makes it easier, you know?\nAt least you know when it's coming."
+      "<DBAF43F0>": "[ML:line len=1 ]The mark makes it easier, you know?\nAt least you know when it's coming."
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<CF3D3788>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But the fighting..."
+      "<DBAF43F0>": "But the fighting[ML:line len=1]"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<2F5C151F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even as that [System:Ruby rt=moment]time[/System:Ruby] draws near... can you\nreally still feel that way?"
+      "<DBAF43F0>": "Even as that [System:Ruby rt=moment]time[/System:Ruby] draws near... can you\nreally still feel that way[ML:line len=1]"
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<17F177D3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?"
     },
     {
       "$id": 28,
@@ -192,25 +192,25 @@
       "$id": 30,
       "<8C7DD24D>": "<D5FCA48F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Whether what waits there is satisfaction...\nor fear."
+      "<DBAF43F0>": "Whether we'll find satisfaction there...\nor fear[ML:line len=1]"
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<8D21B88A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I wouldn't want it to be scary..."
+      "<DBAF43F0>": "I wouldn't want[ML:line len=1] to be afraid."
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<433B52B7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Me neither."
+      "<DBAF43F0>": "[ML:line len=1]Me neither."
     },
     {
       "$id": 33,
       "<8C7DD24D>": "<D35EB4B1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's exactly why..."
+      "<DBAF43F0>": "That's exactly why[ML:line len=1]"
     }
   ]
 }

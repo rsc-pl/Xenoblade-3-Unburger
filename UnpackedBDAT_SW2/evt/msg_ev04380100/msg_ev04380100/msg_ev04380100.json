@@ -1,0 +1,342 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04380100_0010",
+      "style": 124,
+      "name": "It's even bigger up close[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04380100_0020",
+      "style": 124,
+      "name": "Noah, that's the Auto-Balancer."
+    },
+    {
+      "$id": 3,
+      "label": "ev04380100_0030",
+      "style": 124,
+      "name": "Right. Just like in the schematics."
+    },
+    {
+      "$id": 4,
+      "label": "ev04380100_0040",
+      "style": 124,
+      "name": "Alright then, shall we do it, Sena?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04380100_0050",
+      "style": 124,
+      "name": "I'm on it!"
+    },
+    {
+      "$id": 6,
+      "label": "ev04380100_0060",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 7,
+      "label": "ev04380100_0065",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 8,
+      "label": "ev04380100_0070",
+      "style": 124,
+      "name": "Sorry, but I'm not letting you destroy this thing."
+    },
+    {
+      "$id": 9,
+      "label": "ev04380100_0080",
+      "style": 124,
+      "name": "You're...!?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04380100_0090",
+      "style": 124,
+      "name": "Yo. Been a while."
+    },
+    {
+      "$id": 11,
+      "label": "ev04380100_0100",
+      "style": 124,
+      "name": "Moebius[ML:line len=1 ] How did you find us[ML:line len=1 ]?"
+    },
+    {
+      "$id": 12,
+      "label": "ev04380100_0110",
+      "style": 124,
+      "name": "You guys are pretty dumb, aren't you?"
+    },
+    {
+      "$id": 13,
+      "label": "ev04380100_0120",
+      "style": 124,
+      "name": "Sure, because of the fog, we couldn't\nfigure out your exact location."
+    },
+    {
+      "$id": 14,
+      "label": "ev04380100_0125",
+      "style": 124,
+      "name": "But we could figure out the general area."
+    },
+    {
+      "$id": 15,
+      "label": "ev04380100_0130",
+      "style": 124,
+      "name": "When your signal popped up in the Castle area[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev04380100_0140",
+      "style": 124,
+      "name": "...it was obvious you weren't just passing through."
+    },
+    {
+      "$id": 17,
+      "label": "ev04380100_0145",
+      "style": 124,
+      "name": "Any idiot would know that."
+    },
+    {
+      "$id": 18,
+      "label": "ev04380100_0150",
+      "style": 124,
+      "name": "[ML:undisp ]Tch!"
+    },
+    {
+      "$id": 19,
+      "label": "ev04380100_0160",
+      "style": 124,
+      "name": "Eunie? What's wrong?"
+    },
+    {
+      "$id": 20,
+      "label": "ev04380100_0170",
+      "style": 124,
+      "name": "N[ML:line len=1] No[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev04380100_0180",
+      "style": 124,
+      "name": "That guy really grates on me[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev04380100_0190",
+      "style": 124,
+      "name": "He's so condescending, mo."
+    },
+    {
+      "$id": 23,
+      "label": "ev04380100_0200",
+      "style": 124,
+      "name": "You're just not on the same wavelength, right?\nGood for you."
+    },
+    {
+      "$id": 24,
+      "label": "ev04380100_0210",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh...![ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev04380100_0220",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh kuh kuh[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev04380100_0230",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 27,
+      "label": "ev04380100_0240",
+      "style": 124,
+      "name": "Joran[ML:line len=1 ] So you were \"there\" too[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev04380100_0250",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh..."
+    },
+    {
+      "$id": 29,
+      "label": "ev04380100_0260",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev04380100_0270",
+      "style": 124,
+      "name": "Is that your real face[ML:line len=1]?"
+    },
+    {
+      "$id": 31,
+      "label": "ev04380100_0280",
+      "style": 124,
+      "name": "What do you think? Not bad, right?"
+    },
+    {
+      "$id": 32,
+      "label": "ev04380100_0290",
+      "style": 124,
+      "name": "So it really was a trap[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev04380100_0300",
+      "style": 124,
+      "name": "I don't think \"trap\" is quite the right word, though."
+    },
+    {
+      "$id": 34,
+      "label": "ev04380100_0305",
+      "style": 124,
+      "name": "Well, ask N for the details."
+    },
+    {
+      "$id": 35,
+      "label": "ev04380100_0310",
+      "style": 124,
+      "name": "N?"
+    },
+    {
+      "$id": 36,
+      "label": "ev04380100_0320",
+      "style": 124,
+      "name": "Heard you took down P and O?"
+    },
+    {
+      "$id": 37,
+      "label": "ev04380100_0325",
+      "style": 124,
+      "name": "Not bad."
+    },
+    {
+      "$id": 38,
+      "label": "ev04380100_0330",
+      "style": 124,
+      "name": "They were idiots, after all."
+    },
+    {
+      "$id": 39,
+      "label": "ev04380100_0335",
+      "style": 124,
+      "name": "Interlinking \"past the time limit\" and all that..."
+    },
+    {
+      "$id": 40,
+      "label": "ev04380100_0340",
+      "style": 124,
+      "name": "That's about as stupid as it gets."
+    },
+    {
+      "$id": 41,
+      "label": "ev04380100_0350",
+      "style": 124,
+      "name": "\"Time limit\"[ML:line len=1] Just as I thought."
+    },
+    {
+      "$id": 42,
+      "label": "ev04380100_0360",
+      "style": 124,
+      "name": "Well, if you've already fought those two,\nthat'll save me some explaining."
+    },
+    {
+      "$id": 43,
+      "label": "ev04380100_0370",
+      "style": 124,
+      "name": "That's about the size of it."
+    },
+    {
+      "$id": 44,
+      "label": "ev04380100_0380",
+      "style": 124,
+      "name": "Yep. That's how it is."
+    },
+    {
+      "$id": 45,
+      "label": "ev04380100_0390",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev04380100_0400",
+      "style": 124,
+      "name": "So? We're cooler than those two, right?"
+    },
+    {
+      "$id": 47,
+      "label": "ev04380100_0405",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh!"
+    },
+    {
+      "$id": 48,
+      "label": "ev04380100_0410",
+      "style": 124,
+      "name": "Can we win this time for sure, mo?"
+    },
+    {
+      "$id": 49,
+      "label": "ev04380100_0420",
+      "style": 124,
+      "name": "We won't know until we try."
+    },
+    {
+      "$id": 50,
+      "label": "ev04380100_0430",
+      "style": 124,
+      "name": "\"Won't know until we try\"? Half of it is Joran, you know!"
+    },
+    {
+      "$id": 51,
+      "label": "ev04380100_0440",
+      "style": 124,
+      "name": "I'm well aware of that."
+    },
+    {
+      "$id": 52,
+      "label": "ev04380100_0450",
+      "style": 124,
+      "name": "N-Noah!?"
+    },
+    {
+      "$id": 53,
+      "label": "ev04380100_0460",
+      "style": 124,
+      "name": "We don't have time to hesitate."
+    },
+    {
+      "$id": 54,
+      "label": "ev04380100_0465",
+      "style": 124,
+      "name": "We have to destroy the Annihilator\nfor Ethel's sake, too!"
+    }
+  ]
+}

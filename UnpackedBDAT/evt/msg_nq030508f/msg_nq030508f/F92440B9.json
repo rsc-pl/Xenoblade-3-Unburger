@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "When we were there, Number 9 would\nsortie even when not on missions, and\nfrequently patrolled the area..."
+      "<DBAF43F0>": "When we were there, Number 9 would\nsortie even off duty and frequently\npatrol the area[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If my memory is correct, it\nwas around that time that Number\n9 became more aggressive."
+      "<DBAF43F0>": "If Number 8 remembers correctly, it\nwas around that time that Number 9\nbecame more aggressive."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No... she was always aggressive, but I\nfeel her emotions became more unstable..."
+      "<DBAF43F0>": "No... she was always aggressive, but she\nbecame more emotionally unstable[ML:line len=1 ] I think."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I don't know the reason, but it\nseems certain that something happened."
+      "<DBAF43F0>": "...I don't know why, but it seems\nclear that something happened."
     },
     {
       "$id": 12,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's not what I meant...\nB-But, thank you..."
+      "<DBAF43F0>": "In that sense...\nB-But, thank you..."
     }
   ]
 }

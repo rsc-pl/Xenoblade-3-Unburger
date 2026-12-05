@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "These guys are...!"
+      "<DBAF43F0>": "These guys are[ML:line len=1 ]!"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What is it? Are you trying\nto get in our way again!?"
+      "<DBAF43F0>": "What? You trying to get\nin our way again?!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If so, then here...!"
+      "<DBAF43F0>": "If so, then here[ML:line len=1 ]!"
     }
   ]
 }

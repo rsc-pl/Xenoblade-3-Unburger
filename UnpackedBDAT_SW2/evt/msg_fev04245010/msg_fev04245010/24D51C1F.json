@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<EF95986A>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey... are we really\ncrossing here...?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<84745D21>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There wasn't any other path that looked\nlike it led to the Castle, was there?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<C4E042AE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I want to get there as quickly\nas possible. Anyway, let's\nbe careful crossing."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<1C294991>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ugh... Seriously...?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<2D551CBA>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Afraid of heights?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<519DE83E>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's way beyond that! One fall\nfrom here and you're dead on the spot!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<9A5B5386>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's think about all the delicious food\nwaiting on the other side and do our\nbest, mo!"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<A69CACA4>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we cross here, we'll be out\nof Morukuna Great Forest soon."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<5DE20BA1>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That means we're just one last push\naway from Keves Castle, right?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<66FD0E2C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We might even get a good view\nof the Castle from over there."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<CD381DBD>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright, I get it!!\nC'mon, let's go!!"
+    }
+  ]
+}

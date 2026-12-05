@@ -1,0 +1,594 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<95240AF6>",
+      "<ACF3531A>": "xi1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Damn it, they're strong...!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<54F11E9D>",
+      "<ACF3531A>": "yi1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Retreat! Retreat!!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<0EE76FCC>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We survived[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<EE46C12B>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mashiro!?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<E98E30A3>",
+      "<ACF3531A>": "@f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Shiro-chan~~!!"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<CAA65A03>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ichika-chan, everyone..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<DA310E5C>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you for being alive."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<723A9B14>",
+      "<ACF3531A>": "_f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's... of course!!"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<BA8D4F31>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We promised, remember? We'd\nalways be together, no matter what."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<05E45F0C>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "…………"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<198B5051>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Lanz-san, everyone!!"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<D987ACD7>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you for saving us!"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<57FFBE20>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wh-What is it? Don't shout so loud."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<63A4707D>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because you were about to leave...!\nI want to thank you properly."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<09278231>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even if you all are[ML:line ]\nthe rebel Ouroboros."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<137804E0>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...But..."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<1E1C00FC>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No \"buts.\"\nYou're our benefactors!"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<6F8C992C>",
+      "<ACF3531A>": "zf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right! You even\nhealed our injuries!"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<1439790F>",
+      "<ACF3531A>": "_f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And you do not seem\nlike bad people!"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<22950724>",
+      "<ACF3531A>": "@f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah~!"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<0FB6B9BB>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Besides, fighting alongside you made me\nrealize how much you all trust each other."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<F80CBF14>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's why..."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<61C99796>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]You've made up your mind, Mashiro."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<AC5C5705>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Yeah."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<748D5446>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That is why I want to\ntry trusting, too."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<88F5662F>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I want to destroy the Fire Clock\nof Life. Could I ask you to lend\nme your strength once more?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<0E9EF738>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...That is fine, but\nwhy so suddenly?"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<2AC4D2E0>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have heard about the liberated\nColonies from a Nopon merchant."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<BACB277E>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And it made me think. Just fighting\nwith all my might is not enough."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<2477D36E>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"Being ready to die and going\nto die are different\"..."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<6C612318>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You are not just saying\nthis on a whim, are you?"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<333DFE08>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I want to change. I want to change\nmyself and the way things are now."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<56CF08C2>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hah[ML:line ] Fine by me!"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<9B8A3AAF>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's decided then."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<11AD0BD9>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You... trust me?"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<009C5BA4>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You have the same look on your\nface as when we first met."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<58EE9E5F>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's written all over your face. 'I have\nto protect my friends no matter what.'"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<337A9E32>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...!"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<AE32B56F>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, let's\nhurry to Colony Mu!"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<1EA340B9>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...It is not that simple, which is\nwhy she is hesitating, is it not?"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<63ECD75E>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...So you noticed.\nThat makes this easier."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<1EFB5497>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There are two big problems with this\nplan. How to outsmart the Consul, and[ML:line ]"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<28B94E2A>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "only that Consul knows where the\nactual Fire Clock of Life is."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<E1C0CFE6>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh? You mean you don't know where it is...?"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<7F23E7CC>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To be honest, the one you\ncan see now... is a fake."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<1CEE4118>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh?! What the heck?!"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<F87929C5>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But, the Consul is not here now, so\nif we are going to make a move[ML:line ]!"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<243CEB01>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mashiro, this isn't the place\nto talk about that."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<01B6D43B>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, sorry[ML:line ]"
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<B95C5470>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Anyway, let's talk\ndetails at the Colony."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<4DFFB2BB>",
+      "<ACF3531A>": "yf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Everyone must be at their\nlimit. We need to regroup."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<B53C117A>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Um... If you would like,\nplease take this!"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<ABC27B98>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was happy that you sent\neveryone off for me."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<C7A4CEB6>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You've helped me feel ready\nto look ahead again. Really...\nThank you so much."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<96E23C06>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm sorry for all the\nsudden requests."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<605D8CE5>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We will be waiting at Colony\nMu! We'll be counting on you!"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02260100_0010",
+      "style": 124,
+      "name": "The Consul we just fought[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev02260100_0030",
+      "style": 124,
+      "name": "What about him?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02260100_0040",
+      "style": 124,
+      "name": "He looked very similar to our own Consul[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev02260100_0050",
+      "style": 124,
+      "name": "Well, your side must have them too, right? Consuls."
+    },
+    {
+      "$id": 5,
+      "label": "ev02260100_0060",
+      "style": 124,
+      "name": "I said \"similar,\" but I need to correct that."
+    },
+    {
+      "$id": 6,
+      "label": "ev02260100_0070",
+      "style": 124,
+      "name": "They are the same."
+    },
+    {
+      "$id": 7,
+      "label": "ev02260100_0080",
+      "style": 124,
+      "name": "The same[ML:line len=1 ]? Are you sure?"
+    },
+    {
+      "$id": 8,
+      "label": "ev02260100_0090",
+      "style": 124,
+      "name": "Our Colonies are hostile to one another."
+    },
+    {
+      "$id": 9,
+      "label": "ev02260100_0095",
+      "style": 124,
+      "name": "But if the same Consul governs both..."
+    },
+    {
+      "$id": 10,
+      "label": "ev02260100_0100",
+      "style": 124,
+      "name": "Then what[ML:line len=1]?"
+    },
+    {
+      "$id": 11,
+      "label": "ev02260100_0110",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev02260100_0120",
+      "style": 124,
+      "name": "What's wrong? If you have something to say, say it."
+    },
+    {
+      "$id": 13,
+      "label": "ev02260100_0130",
+      "style": 124,
+      "name": "Consuls are just, y'know..."
+    },
+    {
+      "$id": 14,
+      "label": "ev02260100_0140",
+      "style": 124,
+      "name": "Aren't they like Nopon? You see 'em everywhere."
+    },
+    {
+      "$id": 15,
+      "label": "ev02260100_0150",
+      "style": 124,
+      "name": "I won't let that 'everywhere' remark slide, mo."
+    },
+    {
+      "$id": 16,
+      "label": "ev02260100_0160",
+      "style": 124,
+      "name": "That's right, mo!"
+    },
+    {
+      "$id": 17,
+      "label": "ev02260100_0170",
+      "style": 124,
+      "name": "Nopon are a rare species the world can't\ndo without, mo! We ought to be protected, mo!"
+    },
+    {
+      "$id": 18,
+      "label": "ev02260100_0180",
+      "style": 124,
+      "name": "Well, leaving the Nopon aside[ML:line ]"
+    },
+    {
+      "$id": 19,
+      "label": "ev02260100_0181",
+      "style": 124,
+      "name": "So basically, you're saying it's incredibly suspicious?"
+    },
+    {
+      "$id": 20,
+      "label": "ev02260100_0190",
+      "style": 124,
+      "name": "Yeah. They might be closely connected."
+    },
+    {
+      "$id": 21,
+      "label": "ev02260100_0200",
+      "style": 124,
+      "name": "Connected to what?"
+    },
+    {
+      "$id": 22,
+      "label": "ev02260100_0210",
+      "style": 124,
+      "name": "To our fate as people forced to fight[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev02260100_0220",
+      "style": 124,
+      "name": "Our fate[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev02260100_0230",
+      "style": 124,
+      "name": "What about the Queens? Don't tell me they're identical too?"
+    },
+    {
+      "$id": 25,
+      "label": "ev02260100_0240",
+      "style": 124,
+      "name": "What was your Queen like?"
+    },
+    {
+      "$id": 26,
+      "label": "ev02260100_0250",
+      "style": 124,
+      "name": "I think I've only seen her once."
+    },
+    {
+      "$id": 27,
+      "label": "ev02260100_0255",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 28,
+      "label": "ev02260100_0260",
+      "style": 124,
+      "name": "Yeah, at a Coming-of-Age Ceremony."
+    },
+    {
+      "$id": 29,
+      "label": "ev02260100_0265",
+      "style": 124,
+      "name": "She had long, silver hair[ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev02260100_0270",
+      "style": 124,
+      "name": "...and her wings were beautiful. She had an air of dignity."
+    },
+    {
+      "$id": 31,
+      "label": "ev02260100_0280",
+      "style": 124,
+      "name": "Wings? Like yours, Eunie?"
+    },
+    {
+      "$id": 32,
+      "label": "ev02260100_0290",
+      "style": 124,
+      "name": "Whiter and more radiant than mine."
+    },
+    {
+      "$id": 33,
+      "label": "ev02260100_0300",
+      "style": 124,
+      "name": "Our Queen is..."
+    },
+    {
+      "$id": 34,
+      "label": "ev02260100_0303",
+      "style": 124,
+      "name": "...a very modest[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev02260100_0306",
+      "style": 124,
+      "name": "...and refined person."
+    },
+    {
+      "$id": 36,
+      "label": "ev02260100_0310",
+      "style": 124,
+      "name": "And her ears are very long."
+    },
+    {
+      "$id": 37,
+      "label": "ev02260100_0320",
+      "style": 124,
+      "name": "About this long."
+    },
+    {
+      "$id": 38,
+      "label": "ev02260100_0330",
+      "style": 124,
+      "name": "Hmm[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev02260100_0335",
+      "style": 124,
+      "name": "As for the Queens, it seems they're different."
+    },
+    {
+      "$id": 40,
+      "label": "ev02260100_0340",
+      "style": 124,
+      "name": "A Consul is basically a subordinate to the Queen, right?"
+    },
+    {
+      "$id": 41,
+      "label": "ev02260100_0350",
+      "style": 124,
+      "name": "Of the Castle[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev02260100_0360",
+      "style": 124,
+      "name": "In other words, a Consul's duty is to convey the Queen's\nwill to each Colony, and to manage and evaluate them."
+    },
+    {
+      "$id": 43,
+      "label": "ev02260100_0370",
+      "style": 124,
+      "name": "What? So if we explain things to\nthe Queen, she might understand[ML:line len=1 ]?"
+    },
+    {
+      "$id": 44,
+      "label": "ev02260100_0380",
+      "style": 124,
+      "name": "Yeah, pretty much."
+    },
+    {
+      "$id": 45,
+      "label": "ev02260100_0390",
+      "style": 124,
+      "name": "I doubt there's much hope of that."
+    },
+    {
+      "$id": 46,
+      "label": "ev02260100_0400",
+      "style": 124,
+      "name": "You think so?"
+    },
+    {
+      "$id": 47,
+      "label": "ev02260100_0410",
+      "style": 124,
+      "name": "The Queen stands above all others."
+    },
+    {
+      "$id": 48,
+      "label": "ev02260100_0420",
+      "style": 124,
+      "name": "So you're saying she wouldn't give a damn about us?"
+    },
+    {
+      "$id": 49,
+      "label": "ev02260100_0430",
+      "style": 124,
+      "name": "I mean that she may be the same as the Consuls."
+    },
+    {
+      "$id": 50,
+      "label": "ev02260100_0440",
+      "style": 124,
+      "name": "Huh[ML:line len=1]?"
+    },
+    {
+      "$id": 51,
+      "label": "ev02260100_0450",
+      "style": 124,
+      "name": "And that Consul... became a Moebius."
+    },
+    {
+      "$id": 52,
+      "label": "ev02260100_0460",
+      "style": 124,
+      "name": "You could also say..."
+    },
+    {
+      "$id": 53,
+      "label": "ev02260100_0465",
+      "style": 124,
+      "name": "...that the Moebius was the Consul[ML:line len=1 ]"
+    },
+    {
+      "$id": 54,
+      "label": "ev02260100_0470",
+      "style": 124,
+      "name": "Things are strange enough as it is.\nWe'd best not get our hopes up."
+    },
+    {
+      "$id": 55,
+      "label": "ev02260100_0480",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

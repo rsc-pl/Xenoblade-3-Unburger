@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "S-Sorry to bother you. It's\njust... about Number 9..."
+      "<DBAF43F0>": "S-Sorry to bother you. It's\njust... about Number 9[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A little while ago, Number 9\nwas here... with you... Um..."
+      "<DBAF43F0>": "A little while ago, Number 9\nwas here... with you... Um[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "She's been worried about\nsomething for a while now,\nand that's made her on edge..."
+      "<DBAF43F0>": "Something's been worrying her for a while now,\nand it's put her on edge..."
     },
     {
       "$id": 9,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I don't know... If I ask her, I'll\nprobably just make her angry..."
+      "<DBAF43F0>": "I don't know... If I ask Number 9,\nI'll probably just make her angry..."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Um... hey. If it's\nalright with you..."
+      "<DBAF43F0>": "Um... hey. If it's\nalright with you[ML:line len=1 ]"
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh? Me...?"
+      "<DBAF43F0>": "Huh? Number 3...?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah. I figure if we can solve\nwhatever's bothering her, the\nmisunderstanding with us might clear up, too."
+      "<DBAF43F0>": "Yeah. I thought if we helped Number 9 with her\nproblem, she might stop misunderstanding us."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You want to make up with\nNumber 9 too... right?"
+      "<DBAF43F0>": "You want to make up with\nNumber 9 too[ML:line len=1 ], right?"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Y-Yes! If Number 9 is in trouble...\nI want to help her too...!"
+      "<DBAF43F0>": "Y-Yes! If Number 9 is in trouble...\nNumber 3 wants to help too...!"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But, what should we do...?"
+      "<DBAF43F0>": "But what on earth should we do...?"
     },
     {
       "$id": 20,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you noticed a change in\nNumber 9, then others might\nhave noticed something, too."
+      "<DBAF43F0>": "If Number 3 noticed a change in Number 9,\nthe others might have noticed something, too."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "How about we ask around? ...Without\nNumber 9 finding out, of course."
+      "<DBAF43F0>": "How about asking them about it? ...Without\nNumber 9 finding out, of course."
     },
     {
       "$id": 23,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...We've already gotten this involved.\nThere's no point in talking about\nnot getting in too deep now."
+      "<DBAF43F0>": "...We're already this deeply involved.\nIt's a little late to worry about\ngetting in too deep."
     },
     {
       "$id": 25,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "R-Roger... that!"
+      "<DBAF43F0>": "R-Roger...!"
     }
   ]
 }

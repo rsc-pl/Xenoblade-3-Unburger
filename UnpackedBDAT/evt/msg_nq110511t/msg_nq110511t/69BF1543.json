@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're looking for clues about\nthe culprit now. Could you tell\nus if you know anything?"
+      "<DBAF43F0>": "We're looking for clues to who did it.\nCould you tell us anything you know?"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "First, about the meat you all ate,\nit was procured by the tactics squad\nand was a relatively large Armu."
+      "<DBAF43F0>": "First, the meat you ate was from a relatively\nlarge Armu procured by the tactics squad."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Normally, such a catch is first\ninspected by us, and then handed\nover to Kukucha of the culinary squad."
+      "<DBAF43F0>": "Normally, we inspect the catch first, then\nhand it over to Kukucha of the culinary squad."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "At that point, there were no\nsuspicious activities, like\nlacing the Armu meat with poison."
+      "<DBAF43F0>": "At that point, there was nothing suspicious,\nlike anyone trying to poison the Armu meat."
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is just a guess, but... if poison\nwere to be mixed in, it would be after\nwe handed over the Armu meat..."
+      "<DBAF43F0>": "This is just a guess, but... if poison\nwere to be mixed in, it would be after\nwe handed over the Armu meat[ML:line ]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...meaning it's highly likely it\nhappened during the cooking process?"
+      "<DBAF43F0>": "So you're saying it most likely happened\nwhile the meal was being prepared?"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then, it really was Laszlo..."
+      "<DBAF43F0>": "Then, it really was Laszlo[ML:line ]"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's not decided yet. There\nmust be other clues..."
+      "<DBAF43F0>": "We don't know that yet.\nThere must be other clues..."
     }
   ]
 }

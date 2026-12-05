@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<E724CDAA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alright, then... I guess I'll turn in for the night."
+      "<DBAF43F0>": "Well[ML:line len=1] shall we call it a night?"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<83CE2E7D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sorry..."
+      "<DBAF43F0>": "Sorry[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<F84ECD8A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Yeah..."
+      "<DBAF43F0>": "[ML:undisp ]Yeah[ML:line len=1 ]"
     },
     {
       "$id": 7,

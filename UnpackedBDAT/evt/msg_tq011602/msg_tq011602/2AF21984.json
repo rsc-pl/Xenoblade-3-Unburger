@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Now the Curegrass won't be eaten."
+      "<DBAF43F0>": "Now the Curegrass won't be disturbed, either."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Levnises, too..."
+      "<DBAF43F0>": "The Levnises, too[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Rudi-san, look, desu mo."
+      "<DBAF43F0>": "Rudi-san, look, mo."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The flowers are so pretty, desu mo~!"
+      "<DBAF43F0>": "The flowers are so pretty, mo~!"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]!"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Did those things we fought earlier get to them?"
+      "<DBAF43F0>": "Did that thing from earlier get to them?"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, that flower is from the Invidian Mountains..."
+      "<DBAF43F0>": "No, that flower is from the Invidia Mountains[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Ansels must have carried the seeds here."
+      "<DBAF43F0>": "The Ansels must have carried\nthe flower seeds here."
     },
     {
       "$id": 16,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "All they can do is decide whether to bloom here or not."
+      "<DBAF43F0>": "All they can do is decide\nwhether to bloom here or not."
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "On their own..."
+      "<DBAF43F0>": "On their own[ML:line len=1 ]"
     },
     {
       "$id": 23,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Without giving up..."
+      "<DBAF43F0>": "Without giving up[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The world..."
+      "<DBAF43F0>": "The world[ML:line len=1 ]"
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Does that make you happy, desu mo?"
+      "<DBAF43F0>": "Does that make you happy, mo?"
     },
     {
       "$id": 29,

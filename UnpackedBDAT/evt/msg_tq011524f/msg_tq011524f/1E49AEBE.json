@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's not even human, is it!?\nThat's why you can treat us like..."
+      "<DBAF43F0>": "That's not even human, is it!?\nThat's why you can treat us like[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...She *is* human!"
+      "<DBAF43F0>": "[ML:line len=1 ]She *is* human!"
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Mio..."
+      "<DBAF43F0>": "Mio[ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Because she wants to understand\nyou... Because she wants to live\nin the same time as you!"
+      "<DBAF43F0>": "Because she wants to know you...\nBecause she wants to live alongside you!"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even if she lives a long time,\nshe's no different from you..."
+      "<DBAF43F0>": "However long she's lived,\nshe's no different from you[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, I did. She's so\ncarefree, it made me sick."
+      "<DBAF43F0>": "Yeah, I did. She was so\ncarefree it made me angry."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...You're the one who's not human."
+      "<DBAF43F0>": "...You're the heartless one here."
     },
     {
       "$id": 20,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...You have realized that a righteousness\ngiven to you by someone else can\nmeasure nothing, have you not?"
+      "<DBAF43F0>": "...You've realized that you can't judge\nanything by a sense of right and wrong\nsomeone else gave you, have you not?"
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you say you cannot live without\nhating someone, then you may hate me."
+      "<DBAF43F0>": "If you say you cannot live without\nhating someone, then hate me."
     },
     {
       "$id": 26,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Just as you and your\ncomrades once did..."
+      "<DBAF43F0>": "Just as you and your\ncompanions once did..."
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That's... already...\nit's too late for that..."
+      "<DBAF43F0>": "...It's too late for that now...\nThere's no undoing it..."
     },
     {
       "$id": 29,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Besides, being unable to do anything\nbut watch... is far more unbearable."
+      "<DBAF43F0>": "Besides, being unable to do anything\nbut watch... is far harder to bear."
     },
     {
       "$id": 34,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Everyone's sadness, their regret, their\nanger... I will never forget it."
+      "<DBAF43F0>": "Everyone's sadness, their frustration,\ntheir anger... I will never forget it."
     },
     {
       "$id": 36,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now... let us head to\nthe next location."
+      "<DBAF43F0>": "Now[ML:line len=1 ] let us head to\nthe next location."
     }
   ]
 }

@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What's the situation? Even for\ncombat training, two Levnises\nagainst one soldier is..."
+      "<DBAF43F0>": "What's going on? Even for combat training,\ntwo Levnises against one soldier[ML:line ]"
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Aaargh! Dammit all!"
+      "<DBAF43F0>": "[ML:line ]Aaargh! Dammit all!"
     },
     {
       "$id": 8,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Yeah. I thought you might."
+      "<DBAF43F0>": "...Yeah. I thought you'd say that."
     }
   ]
 }

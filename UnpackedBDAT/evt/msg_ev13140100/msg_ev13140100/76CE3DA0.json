@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<986F2809>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -30,19 +30,19 @@
       "$id": 3,
       "<8C7DD24D>": "<7FB28F8B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<4E1ADE72>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<64C10653>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<F1A9F6FB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<0D902FE2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...This is wrong."
+      "<DBAF43F0>": "[ML:line len=1]This is wrong."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<E5AD3E86>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el..."
+      "<DBAF43F0>": "Na'el[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<3E5709DD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Just us should be enough."
+      "<DBAF43F0>": "We should be enough on our own."
     },
     {
       "$id": 16,
@@ -114,13 +114,13 @@
       "$id": 17,
       "<8C7DD24D>": "<53830EB7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<07F7E9B5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ghh!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]Ghh!"
     }
   ]
 }

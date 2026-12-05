@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The girl we transferred here, she just\nregained consciousness a moment ago."
+      "<DBAF43F0>": "The girl we transferred here regained\nconsciousness just a moment ago."
     },
     {
       "$id": 3,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What is it? You're\nmaking me curious."
+      "<DBAF43F0>": "Come on, now I'm curious."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The Sensei told me not to pry. Well,\nwhy don't you just go see her?"
+      "<DBAF43F0>": "Sensei told me not to pry. Well,\nwhy don't you just go see her?"
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We ended up protecting her,\nbut... what do we do now?"
+      "<DBAF43F0>": "We ended up taking her in,\nbut... what do we do now?"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "First, let's try talking to her. She\nmight have her own circumstances."
+      "<DBAF43F0>": "First, let's try talking to her.\nThere may be more to this."
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It should be Eunie, right? She seems\ngood at dealing with injured people."
+      "<DBAF43F0>": "It's got to be Eunie. Looks like she'd be\ngood at dealing with the injured and all."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I'll go."
+      "<DBAF43F0>": "[ML:line len=1 ]I'll go."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You, Sena? Why so suddenly?"
+      "<DBAF43F0>": "You, Sena? Where's this coming from?"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well... this happened\nprobably because of me."
+      "<DBAF43F0>": "Well... This is probably my fault."
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's not that, it's more like, if I\ndon't do this, I'll have a... uh..."
+      "<DBAF43F0>": "It's not that, it's more like, if I\ndon't do this, I'll have a... uh[ML:line len=1 ]"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Bad night's sleep?"
+      "<DBAF43F0>": "...Bad sleeping posture?"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Close. The correct phrase\nis \"bad conscience.\""
+      "<DBAF43F0>": "Close. The phrase is\n\"I won't sleep easy.\""
     },
     {
       "$id": 25,

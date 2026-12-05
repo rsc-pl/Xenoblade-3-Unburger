@@ -1,0 +1,498 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04260100_0010",
+      "style": 124,
+      "name": "Good thing there's running water,\neven in a place like this[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04260100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Ah!"
+    },
+    {
+      "$id": 3,
+      "label": "ev04260100_0030",
+      "style": 124,
+      "name": "Are you alright?"
+    },
+    {
+      "$id": 4,
+      "label": "ev04260100_0040",
+      "style": 124,
+      "name": "Y-Yeah... My hand slipped."
+    },
+    {
+      "$id": 5,
+      "label": "ev04260100_0050",
+      "style": 124,
+      "name": "I need to wash it again."
+    },
+    {
+      "$id": 6,
+      "label": "ev04260100_0060",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev04260100_0070",
+      "style": 124,
+      "name": "Are my senses[ML:line len=1] starting to dull[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev04260100_0080",
+      "style": 124,
+      "name": "[ML:line len=1]Tomorrow, we'll finally enter the Castle area."
+    },
+    {
+      "$id": 9,
+      "label": "ev04260100_0090",
+      "style": 124,
+      "name": "I want us to go in fully prepared."
+    },
+    {
+      "$id": 10,
+      "label": "ev04260100_0100",
+      "style": 124,
+      "name": "Shouldn't we inspect everyone's equipment?"
+    },
+    {
+      "$id": 11,
+      "label": "ev04260100_0110",
+      "style": 124,
+      "name": "Must be nice, for you."
+    },
+    {
+      "$id": 12,
+      "label": "ev04260100_0115",
+      "style": 124,
+      "name": "You have so much time[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev04260100_0120",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 14,
+      "label": "ev04260100_0130",
+      "style": 124,
+      "name": "When I do what I want like this...\nthe land of the Great Sword keeps getting farther away[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev04260100_0140",
+      "style": 124,
+      "name": "Mio?"
+    },
+    {
+      "$id": 16,
+      "label": "ev04260100_0150",
+      "style": 124,
+      "name": "What am I doing[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev04260100_0160",
+      "style": 124,
+      "name": "You still have two months left, don't you?"
+    },
+    {
+      "$id": 18,
+      "label": "ev04260100_0170",
+      "style": 124,
+      "name": "If we take care of this, we can\nkeep the Colony safe too."
+    },
+    {
+      "$id": 19,
+      "label": "ev04260100_0180",
+      "style": 124,
+      "name": "We might even be able to bring the Castle to our side."
+    },
+    {
+      "$id": 20,
+      "label": "ev04260100_0190",
+      "style": 124,
+      "name": "That would surely make getting to\nthe land of the Great Sword much easier[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev04260100_0200",
+      "style": 124,
+      "name": "\"Still\"?"
+    },
+    {
+      "$id": 22,
+      "label": "ev04260100_0202",
+      "style": 124,
+      "name": "It's \"already\"[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev04260100_0205",
+      "style": 124,
+      "name": "for me[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev04260100_0210",
+      "style": 124,
+      "name": "\"Already\"[ML:line len=1]? But you agreed to go to the Castle, didn't you?"
+    },
+    {
+      "$id": 25,
+      "label": "ev04260100_0220",
+      "style": 124,
+      "name": "Well[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev04260100_0225",
+      "style": 124,
+      "name": "I know I did, but[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev04260100_0230",
+      "style": 124,
+      "name": "True..."
+    },
+    {
+      "$id": 28,
+      "label": "ev04260100_0231",
+      "style": 124,
+      "name": "this did come up suddenly."
+    },
+    {
+      "$id": 29,
+      "label": "ev04260100_0232",
+      "style": 124,
+      "name": "Of course you're feeling rushed."
+    },
+    {
+      "$id": 30,
+      "label": "ev04260100_0240",
+      "style": 124,
+      "name": "For now..."
+    },
+    {
+      "$id": 31,
+      "label": "ev04260100_0241",
+      "style": 124,
+      "name": "let's get a good night's rest\nand clear our heads[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev04260100_0250",
+      "style": 124,
+      "name": "Am I not supposed to rush?"
+    },
+    {
+      "$id": 33,
+      "label": "ev04260100_0253",
+      "style": 124,
+      "name": "What does \"for now\" mean?"
+    },
+    {
+      "$id": 34,
+      "label": "ev04260100_0256",
+      "style": 124,
+      "name": "Rest today, rest tomorrow[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev04260100_0260",
+      "style": 124,
+      "name": "And while we do that, it will come."
+    },
+    {
+      "$id": 36,
+      "label": "ev04260100_0265",
+      "style": 124,
+      "name": "That time[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev04260100_0270",
+      "style": 124,
+      "name": "I know that, but[ML:line len=1]"
+    },
+    {
+      "$id": 38,
+      "label": "ev04260100_0280",
+      "style": 124,
+      "name": "You don't get it. Not at all."
+    },
+    {
+      "$id": 39,
+      "label": "ev04260100_0290",
+      "style": 124,
+      "name": "What do you mean[ML:line len=1 ]"
+    },
+    {
+      "$id": 40,
+      "label": "ev04260100_0300",
+      "style": 124,
+      "name": "Noah... are you a perfect person?"
+    },
+    {
+      "$id": 41,
+      "label": "ev04260100_0310",
+      "style": 124,
+      "name": "Of course I'm not perfect. I'm just an ordinary person."
+    },
+    {
+      "$id": 42,
+      "label": "ev04260100_0320",
+      "style": 124,
+      "name": "Right? Mio-chan is the same."
+    },
+    {
+      "$id": 43,
+      "label": "ev04260100_0325",
+      "style": 124,
+      "name": "She's just like everyone else."
+    },
+    {
+      "$id": 44,
+      "label": "ev04260100_0330",
+      "style": 124,
+      "name": "She's actually really scared[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev04260100_0335",
+      "style": 124,
+      "name": "She wants someone to tell her that's okay\nand push her forward."
+    },
+    {
+      "$id": 46,
+      "label": "ev04260100_0340",
+      "style": 124,
+      "name": "She wants that from you, Noah[ML:line len=1]"
+    },
+    {
+      "$id": 47,
+      "label": "ev04260100_0350",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 48,
+      "label": "ev04260100_0360",
+      "style": 124,
+      "name": "That's the first time I've seen..."
+    },
+    {
+      "$id": 49,
+      "label": "ev04260100_0365",
+      "style": 124,
+      "name": "That side of Mio-chan[ML:line len=1]"
+    },
+    {
+      "$id": 50,
+      "label": "ev04260100_0370",
+      "style": 124,
+      "name": "So she says things like that... to you."
+    },
+    {
+      "$id": 51,
+      "label": "ev04260100_0380",
+      "style": 124,
+      "name": "I know how Mio really feels."
+    },
+    {
+      "$id": 52,
+      "label": "ev04260100_0390",
+      "style": 124,
+      "name": "No, no. That's not how she really feels."
+    },
+    {
+      "$id": 53,
+      "label": "ev04260100_0395",
+      "style": 124,
+      "name": "That was her venting."
+    },
+    {
+      "$id": 54,
+      "label": "ev04260100_0400",
+      "style": 124,
+      "name": "Venting?"
+    },
+    {
+      "$id": 55,
+      "label": "ev04260100_0410",
+      "style": 124,
+      "name": "I'm a little envious."
+    },
+    {
+      "$id": 56,
+      "label": "ev04260100_0420",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 57,
+      "label": "ev04260100_0430",
+      "style": 124,
+      "name": "For a Sender, you're pretty dense about this stuff."
+    },
+    {
+      "$id": 58,
+      "label": "ev04260100_0440",
+      "style": 124,
+      "name": "What's that \"for a Sender\" supposed to mean[ML:line len=1]"
+    },
+    {
+      "$id": 59,
+      "label": "ev04260100_0450",
+      "style": 124,
+      "name": "Make sure you apologize to her properly later."
+    },
+    {
+      "$id": 60,
+      "label": "ev04260100_0460",
+      "style": 124,
+      "name": "Okay? That's a promise."
+    },
+    {
+      "$id": 61,
+      "label": "ev04260100_0470",
+      "style": 124,
+      "name": "Ah... yeah[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev04260100_0480",
+      "style": 124,
+      "name": "Man, that kind of thing looks like a pain."
+    },
+    {
+      "$id": 63,
+      "label": "ev04260100_0490",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 64,
+      "label": "ev04260100_0495",
+      "style": 124,
+      "name": "But, a little[ML:line len=1]"
+    },
+    {
+      "$id": 65,
+      "label": "ev04260100_0500",
+      "style": 124,
+      "name": "A little[ML:line len=1 ] what?"
+    },
+    {
+      "$id": 66,
+      "label": "ev04260100_0510",
+      "style": 124,
+      "name": "I-It's nothing[ML:line len=1]"
+    },
+    {
+      "$id": 67,
+      "label": "ev04260100_0511",
+      "style": 124,
+      "name": "Either way, we still know what we have to do."
+    },
+    {
+      "$id": 68,
+      "label": "ev04260100_0520",
+      "style": 124,
+      "name": "[ML:line len=1]Right."
+    },
+    {
+      "$id": 69,
+      "label": "ev04260100_0525",
+      "style": 124,
+      "name": "Let's get this over with quick and head for the City."
+    },
+    {
+      "$id": 70,
+      "label": "ev04260100_0530",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 71,
+      "label": "ev04260100_0531",
+      "style": 124,
+      "name": "For Mio's sake, too."
+    },
+    {
+      "$id": 72,
+      "label": "ev04260100_0540",
+      "style": 124,
+      "name": "[ML:undisp ]Hehehe[ML:line len=1]"
+    },
+    {
+      "$id": 73,
+      "label": "ev04260100_0550",
+      "style": 124,
+      "name": "[ML:undisp ]Hm?"
+    },
+    {
+      "$id": 74,
+      "label": "ev04260100_0560",
+      "style": 124,
+      "name": "That's the first time you and I have agreed on something."
+    },
+    {
+      "$id": 75,
+      "label": "ev04260100_0570",
+      "style": 124,
+      "name": "Is it?"
+    },
+    {
+      "$id": 76,
+      "label": "ev04260100_0580",
+      "style": 124,
+      "name": "Hey[ML:line len=1]"
+    },
+    {
+      "$id": 77,
+      "label": "ev04260100_0590",
+      "style": 124,
+      "name": "What is that for?"
+    },
+    {
+      "$id": 78,
+      "label": "ev04260100_0600",
+      "style": 124,
+      "name": "It's what you're supposed to do at a time like this, right?"
+    },
+    {
+      "$id": 79,
+      "label": "ev04260100_0610",
+      "style": 124,
+      "name": "I-I don't do things like that on principle."
+    },
+    {
+      "$id": 80,
+      "label": "ev04260100_0620",
+      "style": 124,
+      "name": "What? You're no fun[ML:line len=1]"
+    }
+  ]
+}

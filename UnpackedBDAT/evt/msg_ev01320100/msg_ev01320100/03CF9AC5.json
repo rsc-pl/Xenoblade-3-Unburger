@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<968145E2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This one is full of food, desu mo!"
+      "<DBAF43F0>": "This one is full of food, mo!"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<DE43A21C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "My arms are itching to cook, desu mo!"
+      "<DBAF43F0>": "I'm itching to get cooking, mo!"
     },
     {
       "$id": 4,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<07C8EA5E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This... the fabric is rather thin, isn't it?\nIt does not feel very reassuring."
+      "<DBAF43F0>": "Isn't the fabric rather thin?\nI don't feel very well protected in this[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<9B8B9E7E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Some of 'em are like... \"how do you even put this on?\""
+      "<DBAF43F0>": "Some make you wonder how to\nput them on, though[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<9B01F28E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh, right..."
+      "<DBAF43F0>": "Oh, right[ML:line len=1]"
     },
     {
       "$id": 25,
@@ -180,13 +180,13 @@
       "$id": 28,
       "<8C7DD24D>": "<7EEAE67F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah, y-yeah... I-I'm changing!"
+      "<DBAF43F0>": "Y-yeah... I-I'll change."
     },
     {
       "$id": 29,
       "<8C7DD24D>": "<DFFF0A55>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Should I... maybe ch-change my boots, too?"
+      "<DBAF43F0>": "Should I... maybe ch-change my boots, too[ML:line len=1]"
     },
     {
       "$id": 30,
@@ -216,13 +216,13 @@
       "$id": 34,
       "<8C7DD24D>": "<75E07020>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Going all the way over there for it..."
+      "<DBAF43F0>": "Going all the way over there for it[ML:line len=1]"
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<7B8E807C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Who knows..."
+      "<DBAF43F0>": "Who knows[ML:line len=1]"
     }
   ]
 }

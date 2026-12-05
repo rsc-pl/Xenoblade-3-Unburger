@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Shall we suspend the acquisition\nof Komehikari and switch to\ninvestigating this attack incident?"
+      "<DBAF43F0>": "Shall we suspend the collection of Komehikari\nand switch to investigating this attack?"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is an inference based on your\npast behavior patterns. I believe\nyou would think to do so, Sena."
+      "<DBAF43F0>": "That's an inference based on your past behavior.\nI thought that was how you'd think, Sena."
     },
     {
       "$id": 8,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's catch the culprits who\nattacked the transport convoy, and\nget the Komehikari back that way!"
+      "<DBAF43F0>": "Let's catch whoever attacked the transport convoy.\nThat way, we can get the Komehikari back, too!"
     },
     {
       "$id": 12,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Alright, now that that's\ndecided, what we can do is..."
+      "<DBAF43F0>": "Alright, now that that's\ndecided, what we can do is[ML:line len=1 ]"
     },
     {
       "$id": 14,

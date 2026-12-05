@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<88F00722>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A was the one who nursed me back then."
+      "<DBAF43F0>": "A was the one who took care of me back then."
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<E6DD1CC5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<AEA300EC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So that's why..."
+      "<DBAF43F0>": "So that's why[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<E812AE27>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Him, too..."
+      "<DBAF43F0>": "That one, too[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<7A430F3E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That Moebius."
+      "<DBAF43F0>": "That Moebius, too."
     },
     {
       "$id": 10,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<56BB5A5F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...with my own hands..."
+      "<DBAF43F0>": "...with my own hands[ML:line len=1]"
     }
   ]
 }

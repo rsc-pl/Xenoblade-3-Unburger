@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What a pain this all is. It takes\nway too long to get anything done."
+      "<DBAF43F0>": "What a hassle. It takes way too long\njust to do what you want."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Indeed... I can see why\nyou would think so."
+      "<DBAF43F0>": "Indeed[ML:line len=1 ]... I can see why\nyou would think so."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For now, shall we return to Sifuu? I'm\nsure he's been waiting anxiously."
+      "<DBAF43F0>": "For now, shall we return to Shifuu? I'm\nsure he's been waiting anxiously."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's."
+      "<DBAF43F0>": "Let's do that."
     }
   ]
 }

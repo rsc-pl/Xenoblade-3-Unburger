@@ -1,0 +1,534 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<021EA487>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Grr[ML:line ] We can't win,\neven with a Levnis..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<30CA7FAB>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is everyone alright?!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<99DA6A13>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Th-This is[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A7F886B3>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Shiki... I never thought\nyou'd come here too."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<A83E00D3>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Yeah, we're fine.\nBut Dana and the others[ML:line ]"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<B73A45B4>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What have you done..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<07044551>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You were in the Internal Affairs Bureau!\nYou should know that better than anyone!"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<ECDA8BC8>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We don't have much to spare\nourselves, so why are you\ngiving supplies to prisoners?!"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<5CFE0F44>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Until now, you've been having\nthose prisoners make food and\nsupplies for you, haven't you?!"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<65972C12>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It doesn't matter how many of those\noutside Agnus are lost! Am I wrong?!"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<4351FDA7>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "............"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<2DA490CE>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Some things we can only achieve together.\nAnd we can only understand each other\nby showing good faith."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<9CE6DB88>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...What?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<95D650C4>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we don't cooperate, we can't\nescape our suffering[ML:line ]"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<99235AFE>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Why can't you understand?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<9537B60F>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That holding the people of the City as\nprisoners was wrong from the start!"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<A6A4DAD8>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That we shouldn't have blindly\nbelieved the Consul's words,\nthat there was a sham Queen!"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<18E27A28>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you can't understand that, so be it.\nBut[ML:line ]"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<EAC26DA4>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I can never forgive anyone who stands\nin the way of those trying to forge a new path."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<DDA98A37>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Forgive? Don't be ridiculous! We're\ntrying to protect the Castle[ML:line ]"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<8CB3E0A6>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And worse still[ML:line ] attacking\nand killing innocent people..."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<02B72860>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You should be ashamed."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<0305D677>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Please take them away."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<E9C1FC91>",
+      "<ACF3531A>": "zj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wh-[ML:line ] Shiki!\nWhat authority do you have to[ML:line ]"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<A2F20E16>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I never thought it would come to this...\nI was too naive..."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<3441F117>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This isn't your fault, Shiki."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<01DD11D0>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Not only could I not deliver the\nsupplies, but I let a passenger die."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<8FA4B740>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I am the one who should be ashamed."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<689ADC03>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This isn't the time to argue. We\nneed to do what must be done."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<66CDBE1E>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're right. I will collect\nthe supplies and return."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<72DAE95B>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Everyone, thank you\nfor your cooperation."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<04C20FFD>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah..."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<B905EBE9>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Damn it. You had to go and die\nin a place like this..."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<6A397388>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ghondor..."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<3A84DBFA>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Dana always acted carefree, but\nshe'd never failed a mission."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<AF6EB8AF>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If she had returned with Koly and the\nothers then, this wouldn't have happened."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<48FDBEA3>",
+      "<ACF3531A>": "Q",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...At least we've got to bring her belongings\nback to the City[ML:line ] Come on, let's go."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<2F71631E>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I can't believe this happened."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<443DD7D9>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes... We have to tell Ghondor\nthat Dana has passed away."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<CAE38F45>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll bring back the things\nDana-san was wearing."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<245F75C2>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I intend to give them to Ghondor-san\nand explain what happened."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<D78660D5>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then we'll[ML:line ]"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<46AD4498>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No... this is something\nI must do myself."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<1896098B>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I can't shift the blame for\nmy own failure onto someone else."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<D323ED50>",
+      "<ACF3531A>": "rj1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I will go back first. Everyone, I\nam truly sorry for all the trouble."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<C4A1779E>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I wonder if he'll be okay."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<3D0D0052>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If it's Shiki and Ghondor,\nthey'll surely be fine."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<B3A256C5>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, Ghondor may not look\nit, but she's got a fairly level head."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<FB95A767>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's frustrating, but we can't\nsettle this on our own."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<63F4DDD6>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, let's leave\nthe rest to Shiki."
+    }
+  ]
+}

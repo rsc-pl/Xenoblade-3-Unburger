@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01070100_0003",
+      "style": 124,
+      "name": "A certain honor is bestowed upon them."
+    },
+    {
+      "$id": 2,
+      "label": "ev01070100_0005",
+      "style": 124,
+      "name": "That is the Coming-of-Age Ceremony."
+    },
+    {
+      "$id": 3,
+      "label": "ev01070100_0010",
+      "style": 124,
+      "name": "Morning, Joran."
+    },
+    {
+      "$id": 4,
+      "label": "ev01070100_0020",
+      "style": 124,
+      "name": "Noah[ML:line len=1] morning."
+    },
+    {
+      "$id": 5,
+      "label": "ev01070100_0030",
+      "style": 124,
+      "name": "And Lanz[ML:line len=1 ] g-good morning[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev01070100_0040",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev01070100_0045",
+      "style": 124,
+      "name": "[ML:undisp ](Dejected ad-lib)"
+    },
+    {
+      "$id": 8,
+      "label": "ev01070100_0050",
+      "style": 124,
+      "name": "Hurry up."
+    },
+    {
+      "$id": 9,
+      "label": "ev01070100_0060",
+      "style": 124,
+      "name": "We're gonna miss the Coming-of-Age Ceremony."
+    },
+    {
+      "$id": 10,
+      "label": "ev01070100_0070",
+      "style": 124,
+      "name": "I hear this is the first one they've had here?"
+    },
+    {
+      "$id": 11,
+      "label": "ev01070100_0080",
+      "style": 124,
+      "name": "Yeah. It's incredible."
+    }
+  ]
+}

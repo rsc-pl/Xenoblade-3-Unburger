@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is the transport to Mulus\nDepot in the Cadensia Region.\nPassengers, please board here."
+      "<DBAF43F0>": "This is the transport to Mulus Terminal in the\nCadensia Region. Passengers, please board here."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Will you board?"
+      "<DBAF43F0>": "Are you boarding?"
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We will now depart for the Ascension\nGrounds at Agnus Castle. All\npassengers, please inform us."
+      "<DBAF43F0>": "We're heading to the Heavenly Return Execution\nGrounds at Agnus Castle. Please let us know\nif you'd like to board."
     }
   ]
 }

@@ -1,0 +1,426 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01020100_0005",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaah!"
+    },
+    {
+      "$id": 2,
+      "label": "ev01020100_0010",
+      "style": 124,
+      "name": "What does it take to live?"
+    },
+    {
+      "$id": 3,
+      "label": "ev01020100_0013",
+      "style": 124,
+      "name": "[ML:undisp ]Aaargh!"
+    },
+    {
+      "$id": 4,
+      "label": "ev01020100_0016",
+      "style": 124,
+      "name": "[ML:undisp ]Guah!"
+    },
+    {
+      "$id": 5,
+      "label": "ev01020100_0020",
+      "style": 124,
+      "name": "Water? Food?"
+    },
+    {
+      "$id": 6,
+      "label": "ev01020100_0025",
+      "style": 124,
+      "name": "[ML:undisp ]Guooah!"
+    },
+    {
+      "$id": 7,
+      "label": "ev01020100_0030",
+      "style": 124,
+      "name": "No. That's not it[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev01020100_0040",
+      "style": 124,
+      "name": "What's needed here..."
+    },
+    {
+      "$id": 9,
+      "label": "ev01020100_0050",
+      "style": 124,
+      "name": "...is human life."
+    },
+    {
+      "$id": 10,
+      "label": "ev01020100_0055",
+      "style": 124,
+      "name": "[ML:undisp ]Guah!"
+    },
+    {
+      "$id": 11,
+      "label": "ev01020100_0060",
+      "style": 124,
+      "name": "We whittle away at one another's lives,"
+    },
+    {
+      "$id": 12,
+      "label": "ev01020100_0062",
+      "style": 124,
+      "name": "[ML:undisp ]All units, wedge formation!"
+    },
+    {
+      "$id": 13,
+      "label": "ev01020100_0065",
+      "style": 124,
+      "name": "[ML:undisp ](Zeon's ad-lib)"
+    },
+    {
+      "$id": 14,
+      "label": "ev01020100_0070",
+      "style": 124,
+      "name": "and the lives we take become our own[ML:line len=1 ]"
+    },
+    {
+      "$id": 15,
+      "label": "ev01020100_0071",
+      "style": 124,
+      "name": "[ML:undisp ]Let's gooo!"
+    },
+    {
+      "$id": 16,
+      "label": "ev01020100_0072",
+      "style": 124,
+      "name": "[ML:undisp ]Wooooah!"
+    },
+    {
+      "$id": 17,
+      "label": "ev01020100_0073",
+      "style": 124,
+      "name": "[ML:undisp ]Wooooah!"
+    },
+    {
+      "$id": 18,
+      "label": "ev01020100_0074",
+      "style": 124,
+      "name": "[ML:undisp ]Wooooah!"
+    },
+    {
+      "$id": 19,
+      "label": "ev01020100_0075",
+      "style": 124,
+      "name": "[ML:undisp ]Waaaaah!"
+    },
+    {
+      "$id": 20,
+      "label": "ev01020100_0076",
+      "style": 124,
+      "name": "[ML:undisp ]Wooooah!"
+    },
+    {
+      "$id": 21,
+      "label": "ev01020100_0077",
+      "style": 124,
+      "name": "[ML:undisp ]Wooooah!"
+    },
+    {
+      "$id": 22,
+      "label": "ev01020100_0080",
+      "style": 124,
+      "name": "And those whose lives have been drained..."
+    },
+    {
+      "$id": 23,
+      "label": "ev01020100_0083",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaaaah!"
+    },
+    {
+      "$id": 24,
+      "label": "ev01020100_0086",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaaaah!"
+    },
+    {
+      "$id": 25,
+      "label": "ev01020100_0090",
+      "style": 124,
+      "name": "...they become nothing but remains[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev01020100_0091",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaah!"
+    },
+    {
+      "$id": 27,
+      "label": "ev01020100_0092",
+      "style": 124,
+      "name": "[ML:undisp ]Guwaaaaah!"
+    },
+    {
+      "$id": 28,
+      "label": "ev01020100_0093",
+      "style": 124,
+      "name": "[ML:undisp ]Guwaaaaah!"
+    },
+    {
+      "$id": 29,
+      "label": "ev01020100_0094",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaaaah!"
+    },
+    {
+      "$id": 30,
+      "label": "ev01020100_0095",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaaaah!"
+    },
+    {
+      "$id": 31,
+      "label": "ev01020100_0096",
+      "style": 124,
+      "name": "[ML:undisp ]Guwaaaaah!"
+    },
+    {
+      "$id": 32,
+      "label": "ev01020100_0097",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaaaah!"
+    },
+    {
+      "$id": 33,
+      "label": "ev01020100_0098",
+      "style": 124,
+      "name": "[ML:undisp ]Aaargh!"
+    },
+    {
+      "$id": 34,
+      "label": "ev01020100_0100",
+      "style": 124,
+      "name": "Gunners, what are you doing?!"
+    },
+    {
+      "$id": 35,
+      "label": "ev01020100_0110",
+      "style": 124,
+      "name": "If you blow the soldiers to bits along with it,\nwe cannot take their lives!"
+    },
+    {
+      "$id": 36,
+      "label": "ev01020100_0120",
+      "style": 124,
+      "name": "Cripple it! Aim for the legs!"
+    },
+    {
+      "$id": 37,
+      "label": "ev01020100_0130",
+      "style": 124,
+      "name": "Y-Yes, sir! Aiming for the legs!"
+    },
+    {
+      "$id": 38,
+      "label": "ev01020100_0140",
+      "style": 124,
+      "name": "We fight to live."
+    },
+    {
+      "$id": 39,
+      "label": "ev01020100_0145",
+      "style": 124,
+      "name": "We live to fight."
+    },
+    {
+      "$id": 40,
+      "label": "ev01020100_0150",
+      "style": 124,
+      "name": "That is our world."
+    },
+    {
+      "$id": 41,
+      "label": "ev01020100_0155",
+      "style": 124,
+      "name": "Aionion."
+    },
+    {
+      "$id": 42,
+      "label": "ev01020100_0160",
+      "style": 124,
+      "name": "Despite its name, which means \"eternity,\""
+    },
+    {
+      "$id": 43,
+      "label": "ev01020100_0170",
+      "style": 124,
+      "name": "this world is slowly dying."
+    },
+    {
+      "$id": 44,
+      "label": "ev01020100_0180",
+      "style": 124,
+      "name": "And we..."
+    },
+    {
+      "$id": 45,
+      "label": "ev01020100_0181",
+      "style": 124,
+      "name": "...are not yet aware of that reality[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev01020100_0182",
+      "style": 124,
+      "name": "[ML:undisp ](Noah running ad-lib)"
+    },
+    {
+      "$id": 47,
+      "label": "ev01020100_0183",
+      "style": 124,
+      "name": "[ML:undisp ](Noah holding weapon ad-lib)"
+    },
+    {
+      "$id": 48,
+      "label": "ev01020100_0184",
+      "style": 124,
+      "name": "[ML:undisp ](Noah running ad-lib)"
+    },
+    {
+      "$id": 49,
+      "label": "ev01020100_0185",
+      "style": 124,
+      "name": "[ML:undisp ](Noah attacking ad-lib)"
+    },
+    {
+      "$id": 50,
+      "label": "ev01020100_0186",
+      "style": 124,
+      "name": "[ML:undisp ](Soldier damage ad-lib)"
+    },
+    {
+      "$id": 51,
+      "label": "ev01020100_0187",
+      "style": 124,
+      "name": "[ML:undisp ](Soldier damage ad-lib)"
+    },
+    {
+      "$id": 52,
+      "label": "ev01020100_0188",
+      "style": 124,
+      "name": "[ML:undisp ][ML:undisp ](Noah attacking ad-lib)"
+    },
+    {
+      "$id": 53,
+      "label": "ev01020100_0189",
+      "style": 124,
+      "name": "[ML:undisp ](Noah attacking ad-lib)"
+    },
+    {
+      "$id": 54,
+      "label": "ev01020100_0190",
+      "style": 124,
+      "name": "[ML:undisp ](Soldier attacking ad-lib)"
+    },
+    {
+      "$id": 55,
+      "label": "ev01020100_0191",
+      "style": 124,
+      "name": "[ML:undisp ](Noah defending ad-lib)"
+    },
+    {
+      "$id": 56,
+      "label": "ev01020100_0192",
+      "style": 124,
+      "name": "[ML:undisp ](Lanz attacking ad-lib)"
+    },
+    {
+      "$id": 57,
+      "label": "ev01020100_0193",
+      "style": 124,
+      "name": "[ML:undisp ](Soldier damage ad-lib)"
+    },
+    {
+      "$id": 58,
+      "label": "ev01020100_0194",
+      "style": 124,
+      "name": "[ML:undisp ](Soldier damage ad-lib)"
+    },
+    {
+      "$id": 59,
+      "label": "ev01020100_0195",
+      "style": 124,
+      "name": "[ML:undisp ](Lanz taking damage ad-lib)"
+    },
+    {
+      "$id": 60,
+      "label": "ev01020100_0196",
+      "style": 124,
+      "name": "Lanz!"
+    },
+    {
+      "$id": 61,
+      "label": "ev01020100_0200",
+      "style": 124,
+      "name": "Forget about me, Noah!"
+    },
+    {
+      "$id": 62,
+      "label": "ev01020100_0201",
+      "style": 124,
+      "name": "[ML:undisp ](Soldier damage ad-lib)"
+    },
+    {
+      "$id": 63,
+      "label": "ev01020100_0205",
+      "style": 124,
+      "name": "I'm not done yet!"
+    },
+    {
+      "$id": 64,
+      "label": "ev01020100_0210",
+      "style": 124,
+      "name": "But..."
+    },
+    {
+      "$id": 65,
+      "label": "ev01020100_0215",
+      "style": 124,
+      "name": "[ML:undisp ](Noah defending ad-lib)"
+    },
+    {
+      "$id": 66,
+      "label": "ev01020100_0216",
+      "style": 124,
+      "name": "[ML:undisp ](Soldier damage ad-lib)"
+    },
+    {
+      "$id": 67,
+      "label": "ev01020100_0220",
+      "style": 124,
+      "name": "Tch, you two! No time for chatting!"
+    },
+    {
+      "$id": 68,
+      "label": "ev01020100_0230",
+      "style": 124,
+      "name": "Yeah... Reinforcements are here."
+    }
+  ]
+}

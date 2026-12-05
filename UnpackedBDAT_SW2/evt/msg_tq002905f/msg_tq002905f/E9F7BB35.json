@@ -1,0 +1,804 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<BE009542>",
+      "<ACF3531A>": "pk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, it's fixed!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<A97677C3>",
+      "<ACF3531A>": "pr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now we can get back to the colony[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<7BDFB705>",
+      "<ACF3531A>": "pk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's all thanks to you! Thank you!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<B31610AB>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]How was that?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<F36A175A>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh? How was what?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<023FE628>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Being thanked[ML:line ] and accomplishing\nsomething with your comrades.\nDon't you think that's a good thing?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<12B61B2E>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think it was a good thing."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<F91C0BB2>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you hadn't spoken to me back then,\nI don't think I'd have heard[ML:line ]\nthose people say \"thank you.\""
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<ED2D6918>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<D4A92372>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, Kaguya, what are you going to do now?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<4E135102>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you've got a colony to go\nback to, we'll take you there."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<4C639E46>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm stationed at the Castle."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<94C43EA7>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "!"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<4A6830B6>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "O-oh, right. I'd heard rumors\nthe Castle had been liberated[ML:line ]"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<017FDEE8>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's how you became free too, Kaguya-chan."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<74BCD279>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. I returned from a reconnaissance mission\nto find everyone at the Castle had changed[ML:line ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<6371D34D>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then I started wanting to see\nthings with my own eyes too."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<57DFDD96>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"See things with your own eyes,\" huh? I see."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<E6E660A3>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "With that in mind, let me ask again:\nWhere did you plan to go\nafter leaving the Castle?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<224DB835>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have no destination in mind. There's\njust something I want to know."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<ABADF715>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Something you want to know?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<99B7E423>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The world's[ML:line ] truth."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<9BC6C688>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh[ML:line ] how interesting."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<CEBA0117>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Are you suggesting what you\nsee before you isn't the truth[ML:line ]?"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<F08E0074>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes[ML:line ]"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<82549064>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Or rather, I want to know\nabout the \"things\" we can't see."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<1C6D7561>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I used to access only the data\nnecessary for my missions."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<315385D0>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But freed from the Fire Clock of Life,\nI found myself losing track of time,\ndiving into the depths of the sea of data."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<0BA4C0A1>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sounds a bit like an addiction, doesn't it?"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<9C66ABDD>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is that what they call curiosity[ML:line ]?"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<B34A0D32>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, probably. When I concentrate, I can\ndive as far as I like[ML:line ] And I found something."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<1AAF7728>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A dark domain where most of the data\nwas sealed away countless ages ago[ML:line ]"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<C07A0349>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Countless ages? You mean our ten terms,\nover and over, dozens or even hundreds of times?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<EF63B64C>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Come on! Whatever happened that long\nago has nothing to do with us, right?"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<7C160ADB>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. Yet somehow I couldn't see it as\nsomething that had nothing to do with me[ML:line ]"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<875833EF>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "True. I've never heard of a soldier\nreaching data from that far back."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<FE12886A>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right. Spend your time on that, and\nten terms would be over in no time."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<67643E3B>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes[ML:line ] No one would even try\nto reach that domain of data."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<8F75EE0C>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So it should have been perfectly\nfine to leave that data alone[ML:line ]"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<7E7E2EE6>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yet someone went to great lengths to\ndelete that data[ML:line ] That's what bothers me."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<535F26EE>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You think there's information\nsomeone doesn't want us to know?"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<306E99D5>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "My intuition told me the truth of the world\nmight lie hidden in this forbidden domain."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<26058DAD>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<760E5EAF>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<14864213>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was hoping there'd be a logical reason,\nbut you're relying on a hunch after all?"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<4AB1ABF3>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Intuition is sometimes just a\nfancy word for a baseless hunch."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<F59D62EF>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yet sometimes, when accumulated knowledge\nand experience are processed rapidly\nin the subconscious,"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<C7542742>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "it lets you skip the intermediate steps\nand arrive at a conclusion."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<BD5C2291>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Taion[ML:line ]"
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<AAC06967>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We know Kaguya has the\nability to see into the future."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<9F2F468E>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Taion-san[ML:line ]"
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<77AA0759>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Her intuition is on an entirely different level\nfrom most people's. I consider it\nan ability worthy of our trust."
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<2457CE0C>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Right?"
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<E4101B99>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Th-thank you very much!"
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<7341B1BF>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]But how do we actually investigate it?"
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<D9E06068>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Kaguya's practically the only one\nwho can access that domain, right?"
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<0C4026CA>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Frustrating as it is, I guess we'll\njust have to leave it to Kaguya?"
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<9C2A3E83>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well[ML:line ] I can't either.\nI tried accessing it several times,\nbut it made my Iris malfunction."
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<A8EB60BA>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If I venture in carelessly, there's a risk my\nconsciousness will be trapped in the system[ML:line ]"
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<9D9E1383>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So it's an intricately laid trap[ML:line ]"
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<070C92D7>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The system was certainly\ndesigned that way on purpose."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<060146E5>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. That's why I've been searching for and\ncollecting fragments of data saved externally."
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<56A1A077>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Each piece of data is only a fragment,\nbut if we put them together[ML:line ]"
+    },
+    {
+      "$id": 64,
+      "<8C7DD24D>": "<663E95A3>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The truth of the world might come to light[ML:line ] right?"
+    },
+    {
+      "$id": 65,
+      "<8C7DD24D>": "<3D7CD1EB>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sounds interesting!"
+    },
+    {
+      "$id": 66,
+      "<8C7DD24D>": "<6791BB60>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah! It's like a treasure hunt. I'm getting excited!"
+    },
+    {
+      "$id": 67,
+      "<8C7DD24D>": "<070967D6>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right. Looks like we'll need\nto try the simulator first."
+    },
+    {
+      "$id": 68,
+      "<8C7DD24D>": "<DDD309E7>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The simulator is nothing more than an\nextension of the tactical manual, you know?!"
+    },
+    {
+      "$id": 69,
+      "<8C7DD24D>": "<E6BDF714>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I doubt it contains any of the\n\"sealed data\" Kaguya mentioned[ML:line ]"
+    },
+    {
+      "$id": 70,
+      "<8C7DD24D>": "<ABC63DD9>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But we might find some \"fragments of data,\" right?\nWe might see something if we collect them all.\nThat's the idea, isn't it?"
+    },
+    {
+      "$id": 71,
+      "<8C7DD24D>": "<35181F99>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Right?"
+    },
+    {
+      "$id": 72,
+      "<8C7DD24D>": "<1BEA5823>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah."
+    },
+    {
+      "$id": 73,
+      "<8C7DD24D>": "<1173F56C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Kaguya, would you let us help you\nsearch for the truth of the world?"
+    },
+    {
+      "$id": 74,
+      "<8C7DD24D>": "<6CCB2A95>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "O-of course!"
+    },
+    {
+      "$id": 75,
+      "<8C7DD24D>": "<8A22B4D5>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The forbidden domain[ML:line ] If it\nwas Moebius who sealed it[ML:line ]"
+    },
+    {
+      "$id": 76,
+      "<8C7DD24D>": "<B88069BF>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It might contain information they\ndon't want anyone to know."
+    },
+    {
+      "$id": 77,
+      "<8C7DD24D>": "<53D5AC5C>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Perhaps it's worth looking into[ML:line ]"
+    }
+  ]
+}

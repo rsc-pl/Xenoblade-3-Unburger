@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, look over there!"
+      "<DBAF43F0>": "[ML:line len=1 ]Hey, look over there!"
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They aren't much of an\nopponent one-on-one, but..."
+      "<DBAF43F0>": "They're not much of a threat\nindividually, but[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "! You guys...!"
+      "<DBAF43F0>": "! You guys[ML:line len=1 ]"
     },
     {
       "$id": 8,

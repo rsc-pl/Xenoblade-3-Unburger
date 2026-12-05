@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, you from before. What\ncan I do for you today?"
+      "<DBAF43F0>": "Ah, it's you from the other day.\nWhat can I do for you today?"
     },
     {
       "$id": 2,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "When we came before, you should\nhave had a considerable stockpile."
+      "<DBAF43F0>": "But you had quite a stockpile when\nwe came here last time, didn't you?"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Recently, there have been\nfrequent incidents of our\ntransport convoys being attacked..."
+      "<DBAF43F0>": "There have been frequent attacks\non our transport convoys lately[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For the detailed situation, you'll\nhave to ask the chief of logistics..."
+      "<DBAF43F0>": "We'd have to ask the chief\nof logistics for the details..."
     }
   ]
 }

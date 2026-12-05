@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<03659B80>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hiek!"
+      "<DBAF43F0>": "[ML:undisp ]Eek!"
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<652DBDC2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]!"
     },
     {
       "$id": 6,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<EFCCAF3E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ugh...!"
+      "<DBAF43F0>": "[ML:undisp ]Ugh[ML:line ]!"
     },
     {
       "$id": 14,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<25A6A89C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Whew..."
+      "<DBAF43F0>": "[ML:undisp ]Whew[ML:line ]"
     },
     {
       "$id": 17,
@@ -132,19 +132,19 @@
       "$id": 20,
       "<8C7DD24D>": "<282B54E5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Right. Then let's regroup with the main unit and[ML:line len=1]"
+      "<DBAF43F0>": "Right. Then let's regroup with the main unit and[ML:line ]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<F2264854>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]!"
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<AFC9A3DF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A Kevesi soldier!?"
+      "<DBAF43F0>": "A Keves Soldier!?"
     },
     {
       "$id": 23,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<E49B5B15>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ugh... uh..."
+      "<DBAF43F0>": "[ML:undisp ]Ugh... uh[ML:line ]"
     },
     {
       "$id": 27,

@@ -30,31 +30,31 @@
       "$id": 3,
       "<8C7DD24D>": "<923E47BA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's... my fault."
+      "<DBAF43F0>": "It's[ML:line len=1] my fault."
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<02AFB17F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because I was so stubborn..."
+      "<DBAF43F0>": "Because I was so stubborn[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<DC7C20C8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If only I had put forward a more cautious plan..."
+      "<DBAF43F0>": "If only I had put forward a more cautious plan[ML:line len=1 ]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<E9C06CAE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because of me, the Chief Strategist..."
+      "<DBAF43F0>": "Because of me, the Chief Strategist[ML:line len=1 ]"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<2D965387>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nami-san..."
+      "<DBAF43F0>": "Nami-san[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<9B5B7018>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I am not..."
+      "<DBAF43F0>": "I[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<E0882CBE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I am not worthy of it..."
+      "<DBAF43F0>": "don't deserve it[ML:line len=1]"
     }
   ]
 }

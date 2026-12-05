@@ -1,0 +1,904 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "talker",
+      "type": 7
+    },
+    {
+      "name": "talkattr",
+      "type": 2
+    },
+    {
+      "name": "talkattr2",
+      "type": 3
+    },
+    {
+      "name": "talkattr3",
+      "type": 3
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "tq002903_msg0001",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Oh, it's fixed!"
+    },
+    {
+      "$id": 2,
+      "label": "tq002903_msg0002",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "N-now we can get back to the colony[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "label": "tq002903_msg0003",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "It's all thanks to you! Thank you!"
+    },
+    {
+      "$id": 4,
+      "label": "tq002903_msg0004",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "[ML:line ]Feels good, doesn't it?"
+    },
+    {
+      "$id": 5,
+      "label": "tq002903_msg0005",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Huh?"
+    },
+    {
+      "$id": 6,
+      "label": "tq002903_msg0006",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Being thanked by someone[ML:line ]"
+    },
+    {
+      "$id": 7,
+      "label": "tq002903_msg0007",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "And accomplishing something with your comrades."
+    },
+    {
+      "$id": 8,
+      "label": "tq002903_msg0008",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yes[ML:line ] it does."
+    },
+    {
+      "$id": 9,
+      "label": "tq002903_msg0009",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "If you hadn't spoken to me back then[ML:line ]"
+    },
+    {
+      "$id": 10,
+      "label": "tq002903_msg0010",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I wouldn't have heard[ML:line ] those people say thank you."
+    },
+    {
+      "$id": 11,
+      "label": "tq002903_msg0011",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Hey, Kaguya, what are you going to do now?"
+    },
+    {
+      "$id": 12,
+      "label": "tq002903_msg0012",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "If you've got a colony to go\nback to, we'll take you there."
+    },
+    {
+      "$id": 13,
+      "label": "tq002903_msg0013",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I'm stationed at the Castle."
+    },
+    {
+      "$id": 14,
+      "label": "tq002903_msg0014",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "!"
+    },
+    {
+      "$id": 15,
+      "label": "tq002903_msg0015",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Oh, right. We liberated Agnus Castle[ML:line ]"
+    },
+    {
+      "$id": 16,
+      "label": "tq002903_msg0016",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "That's how you became free too, Kaguya."
+    },
+    {
+      "$id": 17,
+      "label": "tq002903_msg0017",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yes. I returned from a reconnaissance mission\nto find everyone at the Castle had changed[ML:line ]"
+    },
+    {
+      "$id": 18,
+      "label": "tq002903_msg0018",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I started wanting to see\nthings with my own eyes too."
+    },
+    {
+      "$id": 19,
+      "label": "tq002903_msg0019",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Then let me ask you again."
+    },
+    {
+      "$id": 20,
+      "label": "tq002903_msg0020",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Where do you intend to go\nnow that you've left the Castle?"
+    },
+    {
+      "$id": 21,
+      "label": "tq002903_msg0021",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I have no destination in mind. There's\njust something I want to know."
+    },
+    {
+      "$id": 22,
+      "label": "tq002903_msg0022",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Something you want to know?"
+    },
+    {
+      "$id": 23,
+      "label": "tq002903_msg0023",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "The world's[ML:line ] truth."
+    },
+    {
+      "$id": 24,
+      "label": "tq002903_msg0024",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Hmm, that's interesting."
+    },
+    {
+      "$id": 25,
+      "label": "tq002903_msg0025",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "What you see before you isn't the truth[ML:line ]"
+    },
+    {
+      "$id": 26,
+      "label": "tq002903_msg0026",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Is that what you came to believe?"
+    },
+    {
+      "$id": 27,
+      "label": "tq002903_msg0027",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yes[ML:line ]"
+    },
+    {
+      "$id": 28,
+      "label": "tq002903_msg0028",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Or rather, what I want to know is what I can't see."
+    },
+    {
+      "$id": 29,
+      "label": "tq002903_msg0029",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Back when I still had the Fire Clock of Life[ML:line ]"
+    },
+    {
+      "$id": 30,
+      "label": "tq002903_msg0030",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I only accessed data I needed\nfor my military duties."
+    },
+    {
+      "$id": 31,
+      "label": "tq002903_msg0031",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "But once I was free, I went diving through\nthe sea of data, as far as I could go."
+    },
+    {
+      "$id": 32,
+      "label": "tq002903_msg0032",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "When I concentrate, I can dive far\ndeeper than an ordinary soldier[ML:line ]"
+    },
+    {
+      "$id": 33,
+      "label": "tq002903_msg0033",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "And I found something from countless ages ago[ML:line ]"
+    },
+    {
+      "$id": 34,
+      "label": "tq002903_msg0034",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "A dark domain where most of\nthe data has been sealed away[ML:line ]"
+    },
+    {
+      "$id": 35,
+      "label": "tq002903_msg0035",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Countless ages?!"
+    },
+    {
+      "$id": 36,
+      "label": "tq002903_msg0036",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "How many times would you have to live\nout our ten terms to go back that far?"
+    },
+    {
+      "$id": 37,
+      "label": "tq002903_msg0037",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Whatever happened that long\nago has nothing to do with us."
+    },
+    {
+      "$id": 38,
+      "label": "tq002903_msg0038",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yes, I agree. Yet somehow I couldn't feel that way[ML:line ]"
+    },
+    {
+      "$id": 39,
+      "label": "tq002903_msg0039",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Well, no ordinary soldier\ncould trace data back that far."
+    },
+    {
+      "$id": 40,
+      "label": "tq002903_msg0040",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Right. Spend your time on that, and\nten terms would be over in no time."
+    },
+    {
+      "$id": 41,
+      "label": "tq002903_msg0041",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Exactly."
+    },
+    {
+      "$id": 42,
+      "label": "tq002903_msg0042",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "And yet someone erased the data."
+    },
+    {
+      "$id": 43,
+      "label": "tq002903_msg0043",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Normally no one could reach\nit. It could have been left alone[ML:line ]"
+    },
+    {
+      "$id": 44,
+      "label": "tq002903_msg0044",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "But someone went to great\nlengths to delete that data[ML:line ]"
+    },
+    {
+      "$id": 45,
+      "label": "tq002903_msg0045",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "That's what bothers me."
+    },
+    {
+      "$id": 46,
+      "label": "tq002903_msg0046",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I thought the truth of the world might\nlie hidden in this forbidden domain."
+    },
+    {
+      "$id": 47,
+      "label": "tq002903_msg0047",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "That was my intuition."
+    },
+    {
+      "$id": 48,
+      "label": "tq002903_msg0048",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "[ML:line ]"
+    },
+    {
+      "$id": 49,
+      "label": "tq002903_msg0049",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "[ML:line ]"
+    },
+    {
+      "$id": 50,
+      "label": "tq002903_msg0050",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Intuition[ML:line ] Sometimes that's just a\nfancy word for a baseless hunch."
+    },
+    {
+      "$id": 51,
+      "label": "tq002903_msg0051",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yet sometimes, when accumulated knowledge\nand experience are processed rapidly\nin the subconscious[ML:line ]"
+    },
+    {
+      "$id": 52,
+      "label": "tq002903_msg0052",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "it lets you skip the intermediate steps\nand arrive at a conclusion."
+    },
+    {
+      "$id": 53,
+      "label": "tq002903_msg0053",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Taion[ML:line ]"
+    },
+    {
+      "$id": 54,
+      "label": "tq002903_msg0054",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Kaguya has shown me that\nshe has an exceptional ability."
+    },
+    {
+      "$id": 55,
+      "label": "tq002903_msg0055",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Her intuition is on an entirely\ndifferent level from most people's."
+    },
+    {
+      "$id": 56,
+      "label": "tq002903_msg0056",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "It's an ability worthy of our trust."
+    },
+    {
+      "$id": 57,
+      "label": "tq002903_msg0057",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "[ML:line ]That's my assessment."
+    },
+    {
+      "$id": 58,
+      "label": "tq002903_msg0058",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Taion[ML:line ] Th-thank you."
+    },
+    {
+      "$id": 59,
+      "label": "tq002903_msg0059",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Eek!"
+    },
+    {
+      "$id": 60,
+      "label": "tq002903_msg0060",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Oh, sorry! Wrong person."
+    },
+    {
+      "$id": 61,
+      "label": "tq002903_msg0061",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I meant to smack Taion."
+    },
+    {
+      "$id": 62,
+      "label": "tq002903_msg0062",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Why do I have to get smacked?!"
+    },
+    {
+      "$id": 63,
+      "label": "tq002903_msg0063",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "You said something nice, so it's a sign of gratitude!"
+    },
+    {
+      "$id": 64,
+      "label": "tq002903_msg0064",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Right, everyone?"
+    },
+    {
+      "$id": 65,
+      "label": "tq002903_msg0065",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "[ML:line ]So how exactly do we investigate it?"
+    },
+    {
+      "$id": 66,
+      "label": "tq002903_msg0066",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Kaguya's practically the only one\nwho can access that domain, right?"
+    },
+    {
+      "$id": 67,
+      "label": "tq002903_msg0067",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Frustrating as it is, I guess we'll\nhave to leave it to Kaguya?"
+    },
+    {
+      "$id": 68,
+      "label": "tq002903_msg0068",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Well[ML:line ] even I can't investigate it through my Iris."
+    },
+    {
+      "$id": 69,
+      "label": "tq002903_msg0069",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "There are several system errors\nin the forbidden domain\nthat cause the Iris to malfunction."
+    },
+    {
+      "$id": 70,
+      "label": "tq002903_msg0070",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "If I venture in carelessly, I risk being\nunable to regain consciousness[ML:line ]"
+    },
+    {
+      "$id": 71,
+      "label": "tq002903_msg0071",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "That's even more suspicious."
+    },
+    {
+      "$id": 72,
+      "label": "tq002903_msg0072",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yes. I think it's a system someone\ndesigned that way on purpose[ML:line ]"
+    },
+    {
+      "$id": 73,
+      "label": "tq002903_msg0073",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "S-so I've been searching for and collecting\nfragments of data saved externally."
+    },
+    {
+      "$id": 74,
+      "label": "tq002903_msg0074",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Each piece of data is only a fragment,\nbut if we put them together[ML:line ]"
+    },
+    {
+      "$id": 75,
+      "label": "tq002903_msg0075",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "The truth of the world might come to light[ML:line ] right?"
+    },
+    {
+      "$id": 76,
+      "label": "tq002903_msg0076",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Sounds interesting!"
+    },
+    {
+      "$id": 77,
+      "label": "tq002903_msg0077",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yeah! It's like a treasure hunt. Exciting, isn't it?"
+    },
+    {
+      "$id": 78,
+      "label": "tq002903_msg0078",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "The key is the past, countless ages ago[ML:line ]"
+    },
+    {
+      "$id": 79,
+      "label": "tq002903_msg0079",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "If we find out what happened back then, we\nshould be able to shed light on the sealed domain."
+    },
+    {
+      "$id": 80,
+      "label": "tq002903_msg0080",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Yes. Let's bring it into the light."
+    },
+    {
+      "$id": 81,
+      "label": "tq002903_msg0081",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Right, let's start by trying the\nsimulator in various locations."
+    },
+    {
+      "$id": 82,
+      "label": "tq002903_msg0082",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "The simulator is nothing more than\nan extension of the tactical manual."
+    },
+    {
+      "$id": 83,
+      "label": "tq002903_msg0083",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "I doubt it contains any sealed data[ML:line ]"
+    },
+    {
+      "$id": 84,
+      "label": "tq002903_msg0084",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "Even so, if we gather little bits of information,\nsomething might come into view."
+    },
+    {
+      "$id": 85,
+      "label": "tq002903_msg0085",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "The forbidden domain[ML:line ] If it\nwas Moebius who sealed it[ML:line ]"
+    },
+    {
+      "$id": 86,
+      "label": "tq002903_msg0086",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "There might be a record of\nMoebius's weaknesses in there[ML:line ]"
+    },
+    {
+      "$id": 87,
+      "label": "tq002903_msg0087",
+      "talker": "",
+      "talkattr": 33024,
+      "talkattr2": 16513,
+      "talkattr3": 1072,
+      "style": 126,
+      "name": "It should be worth looking into[ML:line ]"
+    }
+  ]
+}

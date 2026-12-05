@@ -1,0 +1,60 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07420100_0010",
+      "style": 124,
+      "name": "The feelings of the young as they try to weave a future..."
+    },
+    {
+      "$id": 2,
+      "label": "ev07420100_0015",
+      "style": 124,
+      "name": "That is the power necessary to move the world forward."
+    },
+    {
+      "$id": 3,
+      "label": "ev07420100_0020",
+      "style": 124,
+      "name": "I understand how scary it is to take that first step."
+    },
+    {
+      "$id": 4,
+      "label": "ev07420100_0030",
+      "style": 124,
+      "name": "But you know, every young person who\nmoved the world forward in the past..."
+    },
+    {
+      "$id": 5,
+      "label": "ev07420100_0035",
+      "style": 124,
+      "name": "they all overcame that fear."
+    },
+    {
+      "$id": 6,
+      "label": "ev07420100_0040",
+      "style": 124,
+      "name": "In the future[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "label": "ev07420100_0045",
+      "style": 124,
+      "name": "Believing that \"you all would be there.\"[ML:line len=1 ]"
+    }
+  ]
+}

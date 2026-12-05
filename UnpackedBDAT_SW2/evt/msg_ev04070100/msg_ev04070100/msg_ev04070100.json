@@ -1,0 +1,78 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04070100_0010",
+      "style": 124,
+      "name": "Is that[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04070100_0020",
+      "style": 124,
+      "name": "That's Keves Castle. First time seeing it?"
+    },
+    {
+      "$id": 3,
+      "label": "ev04070100_0030",
+      "style": 124,
+      "name": "Yeah..."
+    },
+    {
+      "$id": 4,
+      "label": "ev04070100_0040",
+      "style": 124,
+      "name": "It's so big, it rivals Agnus Castle, mo!"
+    },
+    {
+      "$id": 5,
+      "label": "ev04070100_0050",
+      "style": 124,
+      "name": "You can see the Great Sword on the left, too, mo."
+    },
+    {
+      "$id": 6,
+      "label": "ev04070100_0060",
+      "style": 124,
+      "name": "Are we going to keep going straight?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04070100_0070",
+      "style": 124,
+      "name": "No, that would be too dangerous."
+    },
+    {
+      "$id": 8,
+      "label": "ev04070100_0080",
+      "style": 124,
+      "name": "Security around the Castle is tight. I think we should\nhead down the slope and take the forest route."
+    },
+    {
+      "$id": 9,
+      "label": "ev04070100_0090",
+      "style": 124,
+      "name": "Morukuna Great Forest, huh[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev04070100_0100",
+      "style": 124,
+      "name": "That sounds alright."
+    }
+  ]
+}

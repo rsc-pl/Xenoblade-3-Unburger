@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems you understand. Then stand\naside. Your disposal will come later."
+      "<DBAF43F0>": "It seems you understand. Then stand aside.\nI'll deal with you lot later."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "First, you. \"Former\" Commander\nAshera... step forward."
+      "<DBAF43F0>": "First, you. \"Former\" Commander\nAshera[ML:line len=1 ] step forward."
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With all due respect, Consul-dono, you\nreferred to us as traitors just now..."
+      "<DBAF43F0>": "With all due respect, Consul-dono, you\nreferred to us as traitors just now[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Putting them aside, why am I also being\ncharged with the crime of rebellion...?"
+      "<DBAF43F0>": "Leaving them aside,\nwhy am I too being accused of treason...?"
     },
     {
       "$id": 12,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Still the same flippant tongue...\nThen I shall tell you once more."
+      "<DBAF43F0>": "Still as insolent as ever... Then\nI shall teach you once more."
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Unauthorized intervention on the\nbattlefield, deviant combat actions,\npublic violations of military regulations...!"
+      "<DBAF43F0>": "Unauthorized battlefield intervention,\ncombat outside your remit, blatant\nviolations of military regulations[ML:line len=1 ]!"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And, most sinful of all...\nyour countless, unforgivable\ninsults towards us Consuls!"
+      "<DBAF43F0>": "And the gravest offense of all...\nyour countless, unforgivable\ninsults to us Consuls[ML:line ]!"
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As a result, we have offered\nmany victories to Keves."
+      "<DBAF43F0>": "As a result, we have won\nmany victories for Keves."
     },
     {
       "$id": 18,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "How awful...! To talk about\nsoldiers like that...!"
+      "<DBAF43F0>": "How awful...! To talk about\nsoldiers like that[ML:line len=1 ]!"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But... that said."
+      "<DBAF43F0>": "But[ML:line len=1 ] that said."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It would be unwise to discard a\n\"Silver\" Colony, even if it is rotten."
+      "<DBAF43F0>": "Even in its current state, it's still a\n\"Silver\" Colony. It would be unwise\nto just leave it unattended."
     },
     {
       "$id": 24,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hmph. A \"suicidal battle maniac\"\nshould be honored to be struck\ndown by her own comrades, no?"
+      "<DBAF43F0>": "Hmph. For a \"battle maniac with a death wish,\"\nbeing struck down by her own comrades\nshould be just what she wants, no?"
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This one...! If you let her talk..."
+      "<DBAF43F0>": "This jerk...! If she keeps running her mouth[ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To this day, Colony 11 has rushed to\nany battlefield you commanded us to."
+      "<DBAF43F0>": "To this day, Colony 11 has rushed to every\nbattlefield you've ordered us to fight on."
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "However... that was always\nof our own volition."
+      "<DBAF43F0>": "However... We chose all of that\nof our own free will."
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is only when the battlefield we\nseek is there that our soldiers will\nfight with all their might..."
+      "<DBAF43F0>": "Our soldiers will fight to the end\nwith all their might precisely because\nthat's the battlefield we seek[ML:line len=1 ]"
     },
     {
       "$id": 33,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That is all they wish\nfor. They, and I."
+      "<DBAF43F0>": "That is the only wish they[ML:line len=1 ]\nand I share."
     },
     {
       "$id": 34,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even if it means fighting\nagainst yesterday's allies..."
+      "<DBAF43F0>": "Even if it means fighting\nagainst yesterday's allies[ML:line len=1 ]"
     },
     {
       "$id": 37,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wha...! What is the\nmeaning of that!"
+      "<DBAF43F0>": "Wha...! What do you\nmean by that?!"
     },
     {
       "$id": 39,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "St-Stop your nonsense!\nRight now! You are to me[ML:line len=1]"
+      "<DBAF43F0>": "E-enough of this nonsense! Here\nyou are, right now, doing as I[ML:line len=1 ]"
     },
     {
       "$id": 42,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ahh... This is getting tedious.\nCan we just be done with this...?"
+      "<DBAF43F0>": "Ahh... This is getting tedious.\nCan we just be done with this[ML:line len=1 ]"
     },
     {
       "$id": 43,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hurry up and come kill\nme... you incompetent."
+      "<DBAF43F0>": "Hurry up and come kill me[ML:line len=1 ] you incompetent fool."
     },
     {
       "$id": 44,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "H..."
+      "<DBAF43F0>": "H[ML:line len=1 ]"
     },
     {
       "$id": 47,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Fuhahaha! Ahahaha! Ahahahaha!"
+      "<DBAF43F0>": "Fuhahaha! Ahahaha! Ahahahaha[ML:line len=1 ]!"
     },
     {
       "$id": 48,
@@ -558,7 +558,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ashera, you should not take her\nlightly. She is on a different\nlevel from a regular soldier."
+      "<DBAF43F0>": "Ashera, don't underestimate her.\nThis isn't like fighting soldiers."
     },
     {
       "$id": 54,
@@ -568,7 +568,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, it would seem so. Well\nthen, Ouroboros friends!"
+      "<DBAF43F0>": "Yes, it would seem so. Well\nthen, Ouroboros!"
     },
     {
       "$id": 55,
@@ -578,7 +578,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let us have the decisive battle\nwe've all been waiting for!"
+      "<DBAF43F0>": "Let us have the decisive battle\nwe've all been waiting for[ML:line ]!"
     }
   ]
 }

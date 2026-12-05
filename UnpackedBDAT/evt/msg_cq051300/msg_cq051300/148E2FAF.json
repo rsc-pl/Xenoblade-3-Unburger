@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Like leader, like subordinate."
+      "<DBAF43F0>": "The higher-ups are no better than their underlings."
     },
     {
       "$id": 6,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-What in the world... The Consul-sama..."
+      "<DBAF43F0>": "Wh-What in the world[ML:line len=1 ] C-Consul-sama[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "has vanished..."
+      "<DBAF43F0>": "has vanished[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Consul-sama..."
+      "<DBAF43F0>": "Consul-sama[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Consul-sama..."
+      "<DBAF43F0>": "Consul-sama[ML:line len=1]"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What... What should I do..."
+      "<DBAF43F0>": "What... What should I do[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]U... Uwaaaaaaah!"
+      "<DBAF43F0>": "[ML:undisp ]U[ML:line len=1] Uwaaaaaaah!"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 19,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ah..."
+      "<DBAF43F0>": "[ML:undisp ]Ah[ML:line len=1 ]"
     },
     {
       "$id": 23,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"You don't have to fight\"... I don't understand."
+      "<DBAF43F0>": "I don't get this \"we don't have to fight\" stuff."
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "If that's gone, what are we supposed to do?"
+      "<DBAF43F0>": "If that's gone, what are we supposed to do?[ML:line len=1]"
     },
     {
       "$id": 32,

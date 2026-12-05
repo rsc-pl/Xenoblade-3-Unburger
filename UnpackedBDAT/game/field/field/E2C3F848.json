@@ -24,79 +24,79 @@
       "$id": 2,
       "<8C7DD24D>": "<982CA465>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Item Retriever"
+      "<DBAF43F0>": "Item Collection Master"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<1A1C51D1>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Cylinder Enthusiast"
+      "<DBAF43F0>": "Cylinder Mania"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<7236B8A3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Silent Steps"
+      "<DBAF43F0>": "Stealth Master"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<9E9C7D5B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Shiny-Hunter"
+      "<DBAF43F0>": "Sparkle Hunter"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<3F05DFE1>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Slow Digestion"
+      "<DBAF43F0>": "Food Fighter"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<C9F208E1>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Channeling Focus"
+      "<DBAF43F0>": "Channel Master"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<C488FFE9>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Swift Swimmer"
+      "<DBAF43F0>": "Speed Swimmer"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<AE721137>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "EXP Boost"
+      "<DBAF43F0>": "Level EXP Up"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<E0C881FD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "CP Boost"
+      "<DBAF43F0>": "Class EXP Up"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<ACAD0FA5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Caravan Call"
+      "<DBAF43F0>": "Caravan Visit"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<11FB76EA>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Enemy Gold Boost"
+      "<DBAF43F0>": "Enemy G Up"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<4EC2525C>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Enemy Drop Boost"
+      "<DBAF43F0>": "Enemy Drop Rate Up"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<76AFAAC0>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Collectible Boost"
+      "<DBAF43F0>": "Collectible Quantity Up"
     },
     {
       "$id": 15,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<EC10FFDB>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Increases maximum number of\nether cylinders you can carry."
+      "<DBAF43F0>": "Increases maximum number of\nEther Cylinders you can carry."
     },
     {
       "$id": 18,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<E43DEE1F>",
       "<554EE944>": 52,
-      "<DBAF43F0>": "Increases Class Points (CP) gained\nwhen defeating enemies."
+      "<DBAF43F0>": "Increases Class EXP gained\nwhen defeating enemies."
     },
     {
       "$id": 26,
@@ -180,13 +180,13 @@
       "$id": 28,
       "<8C7DD24D>": "<C2F21710>",
       "<554EE944>": 52,
-      "<DBAF43F0>": "Increases chance of obtaining an\nextra collectible when harvesting."
+      "<DBAF43F0>": "Chance to obtain one extra\ncollectible when harvesting."
     },
     {
       "$id": 29,
       "<8C7DD24D>": "<5A876EF2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Combat Streak EXP+"
+      "<DBAF43F0>": "Consecutive Kill EXP Up"
     },
     {
       "$id": 30,

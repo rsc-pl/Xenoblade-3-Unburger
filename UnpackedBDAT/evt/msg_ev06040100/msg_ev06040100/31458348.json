@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<9F4F558B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<D07FF7EF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<2F43FBBB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... Morning..."
+      "<DBAF43F0>": "Yeah[ML:line len=1] Morning[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<2C50FA2F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh, right... You don't like eating right after waking up, do you?"
+      "<DBAF43F0>": "Oh, right[ML:line len=1] You don't like eating right after waking up, do you?"
     },
     {
       "$id": 8,
@@ -66,19 +66,19 @@
       "$id": 9,
       "<8C7DD24D>": "<EBA6218E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Tomorrow's finally it... our decisive battle with Moebius."
+      "<DBAF43F0>": "Tomorrow's finally the decisive\nbattle with Moebius, isn't it?"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<F577ADE1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Our long journey will finally come to an end."
+      "<DBAF43F0>": "Our long journey will finally come to an end[ML:line len=1 ]"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<96062592>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 12,

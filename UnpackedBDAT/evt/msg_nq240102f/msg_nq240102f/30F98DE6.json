@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's see... The spare\nether cylinder is..."
+      "<DBAF43F0>": "Let's see... The spare\nEther Cylinder is..."
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Grr... If only we hadn't run out\nof supplies, we would have won..."
+      "<DBAF43F0>": "Grr... If only we hadn't run out of\nsupplies partway through, we would have won..."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I don't consider this a loss! If\nwe do it again, I'm sure...!"
+      "<DBAF43F0>": "I don't consider this a loss! If\nwe do it again, I'm sure[ML:line len=1 ]!"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Stop it... We must humbly admit our\nmistake of being unprepared..."
+      "<DBAF43F0>": "Stop it... We have to admit we made\na mistake by failing to prepare..."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Of course. A Castle soldier\nwho can't learn from their\nfailures is unfit for duty."
+      "<DBAF43F0>": "Of course. Any Castle soldier who can't\nlearn from failure is unfit for duty."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's right! I'm going to be just like\nthe Guard Captain, no matter what!"
+      "<DBAF43F0>": "That's right! I'm going to be just like the\nCaptain of the Guard, no matter what!"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This competition was frustrating,\nbut it was good training. For\nthat, I thank you."
+      "<DBAF43F0>": "Much as I hate to admit it,\nthat competition was good training.\nThank you for that."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "When are you coming back? We won't\nlet you get away with this win!"
+      "<DBAF43F0>": "When are you coming back? We won't\nlet you quit while you're ahead!"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You guys..."
+      "<DBAF43F0>": "You guys[ML:line len=1 ]"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They're trying to learn in their own\nway. We should learn from them as well."
+      "<DBAF43F0>": "They're figuring things out through\ntrial and error in their own way.\nWe should follow their example."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems your reckless idea was\nuseful in training our juniors."
+      "<DBAF43F0>": "It seems even your reckless idea\nhelped train our juniors."
     },
     {
       "$id": 20,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Juniors, huh... Come to think\nof it, I've never thought of the\npeople in Colony 9 that way."
+      "<DBAF43F0>": "Juniors, huh... Come to think of it, I've\nnever thought of the people in Colony 9\nthat way."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm not really the senior type, but...\nif it's not like this, it's not fun!"
+      "<DBAF43F0>": "I'm not really cut out to be anyone's senior,\nbut this is what makes things fun!"
     },
     {
       "$id": 23,

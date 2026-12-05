@@ -1,0 +1,674 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<0ADB4B6D>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Phew, we managed somehow."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<5B7285A1>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So…… Why were you\nfighting the Agnus army?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<2891E1C5>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We were looking for a place\nwe could use as a base."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A5F8C63E>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Captain liked that island,\nso we made it our base, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<132FCA43>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But there've been more and more monsters,\nand we're getting sick of the food."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<01FF9179>",
+      "<ACF3531A>": "pf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Lately it's been Yum-Yum Coconuts\nfrom morning till night, every day."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<169C518F>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh!? Yum-Yum Coconuts are delicious!\nAre you dissing Yum-Cocos!?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<83FA964D>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Oh, right! I almost forgot my promise to that guy."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<3A71C634>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, you all! We're looking\nfor someone. Help us out!"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<6C1C2775>",
+      "<ACF3531A>": "vf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Who are you looking for?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<20BD9787>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Have you finished things on your end too?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<5FA2EB45>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah!"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<6F3EDC7E>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wh-[ML:line len=1 ] Moebius!?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<953AD2C6>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "These people are Lost Numbers,\nright? In that case……"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<C78E0A9E>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, they're probably the people\nShino asked us to find."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<0AEF6982>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They said they're looking for someone.\nWe should help the Captain too[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<65E388F5>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, that's taken care of already."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<5572C7E4>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Whaaat?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<7A1FD4B9>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ouroboros……! What is\nthe meaning of this?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<7710463C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Actually[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<8D99E302>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see. So Shino sent\na request for help……"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<29649FA2>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We owe a great debt to you\nand to those from Colony 15."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<2F7602B2>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "By the way, why were you with them?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<6E35AB27>",
+      "<ACF3531A>": "rf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They were being attacked by the\nAgnus army, so we helped them out."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<D1EA1642>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "……Huh? Now that I get a good look at you,\naren't you guys with the Keves army!?"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<1BDD8590>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You just noticed?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<6854C39A>",
+      "<ACF3531A>": "pf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You were fighting Agnus,\nso I just assumed……"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<CF8787B7>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Regardless of the reason, the\nfact remains that you saved us."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<878B17CA>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We are truly grateful\nto you. Thank you."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<1E827CB2>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Heh! Don't you forget\nhow much you owe us!"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<989204C2>",
+      "<ACF3531A>": "vf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, I guess we'll be going."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<D0740D8A>",
+      "<ACF3531A>": "vf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This seems to be Agnus territory, so\nit doesn't look suitable for a base."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<2A29D205>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah…… A shame."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<DBBB66F6>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wait!"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<89065BB1>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We can't just let you leave like this."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<B68F7607>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hm? If this is about thanking us,\nthere's no need[ML:line len=1 ]"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<C9F48EE5>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We can't let people who've seen us\nwalk away alive."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<3355812F>",
+      "<ACF3531A>": "vf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "……What do you mean by that?"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<9CEB78AA>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You saved our lives, so I apologize,\nbut we'll have to take you into custody."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<BA3CC6BD>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Haha! Oh, come on! You don't\nhave to go that far to thank us!"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<C7F7E677>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Come on. This doesn't exactly\nfeel like a thank-you……"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<6FB58C68>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That is quite an interesting\nway to repay a debt."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<CE70D44C>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I am the type who cannot rest at\nnight if I owe someone a debt."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<5144B38C>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I could die at any moment. I want\nto keep my regrets to a minimum."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<71C8C553>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I get it. If you don't act while you have the\nchance, there might not be a next time."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<047B798F>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright, you lot! Just do what he says\nand don't make a fuss! Got it!?"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<ED07BA91>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eeh~ But Captain[ML:line len=1 ]"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<8231DF62>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we go to the City, we'll get good food!\nWe can worry about the little stuff after we eat!"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<1551F290>",
+      "<ACF3531A>": "pf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Food!?"
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<600DA9FD>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "……What are you plotting?"
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<1F090325>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Unfortunately, he isn't thinking at all."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<C96F4DAF>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh?"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<C9CCC17B>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Repay a favor right away!\nI like that spirit! Let's have a drink\nof some good booze, eh!"
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<F03C7DA5>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What a strange Moebius. To think\nsomeone like this exists……"
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<851A02AC>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sorry, Hirachi."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<B3B90C9A>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "……No. He is an interesting fellow."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<E0F5F8FE>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I am sorry, but I would like\nyou all to bring them\nto the Operations Command Room."
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<80C061AB>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Us?"
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<2ACFBB3F>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we, the Lost Numbers, were to bring\nback a Moebius, it would cause unnecessary\nconfusion. ……You understand, right?"
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<DC0D6146>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yeah……"
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<233306DC>",
+      "<ACF3531A>": "hl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then, let us meet\nagain in the City!"
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<C3384DCC>",
+      "<ACF3531A>": "pf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I wonder what they'll feed us?"
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<55DF9F45>",
+      "<ACF3531A>": "qf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We gotta go get Apipi and the others\nwaiting back at the colony!"
+    },
+    {
+      "$id": 64,
+      "<8C7DD24D>": "<792AB26B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is it really okay to bring\nthese guys along……?"
+    }
+  ]
+}

@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's true... This is\njust speculation, but..."
+      "<DBAF43F0>": "That's true... This is\njust speculation, but[ML:line ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "By destroying our Fire Clock of\nLife, you've made it so we no\nlonger need to continue the war."
+      "<DBAF43F0>": "Since you destroyed our Fire Clock of Life,\nwe no longer need to keep fighting the war."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If this fact becomes public, it\ncould be a trigger to end the war."
+      "<DBAF43F0>": "If this fact becomes public, it could\nprovide an opportunity to end the war."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...So this attack was the work of\nthose who are not happy about that?"
+      "<DBAF43F0>": "...So this attack was carried out by people\nwho don't want that to happen?"
     },
     {
       "$id": 6,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Don't die."
+      "<DBAF43F0>": "[ML:line ]Don't die."
     }
   ]
 }

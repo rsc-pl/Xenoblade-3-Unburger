@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, you all arrived earlier, desu mo."
+      "<DBAF43F0>": "Yes, you all arrived first, mo."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Captain is very slow at these things, desu mo."
+      "<DBAF43F0>": "The Captain's really bad at this sort of thing, mo."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Grh... We were late again..."
+      "<DBAF43F0>": "Grh[ML:line len=1] We were late again..."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Captain, you are too slow, desu mo. Our\nguests are tired of waiting, desu mo."
+      "<DBAF43F0>": "Captain, you are too slow, mo. Our\nguests are tired of waiting, mo."
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The winner of this contest is our guest[ML:line len=1]"
+      "<DBAF43F0>": "Our guests win this round[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Three Trials of the Man of the Seaaa..."
+      "<DBAF43F0>": "The Three Trials of the Man of the Seaaa[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The final battle is a fistfight. Whoever wins that gets..."
+      "<DBAF43F0>": "The final battle is a fistfight.\nWhoever wins that gets[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Right, let's fight."
+      "<DBAF43F0>": "All right, let's have a fistfight!"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't be ridiculous. You said it was a three-round contest."
+      "<DBAF43F0>": "Don't be ridiculous. You said\nit was a three-round contest."
     },
     {
       "$id": 18,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Heh..."
+      "<DBAF43F0>": "Heh[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "A man does not go back on his word, but..."
+      "<DBAF43F0>": "A man does not go back on his word, but[ML:line len=1]"
     },
     {
       "$id": 22,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-This guy... He's talking nonsense."
+      "<DBAF43F0>": "Th-This guy[ML:line len=1 ] He's talking nonsense."
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...! Lanz!"
+      "<DBAF43F0>": "[ML:line len=1 ]! Lanz!"
     },
     {
       "$id": 26,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Gah...!?"
+      "<DBAF43F0>": "[ML:undisp ]Gah[ML:line len=1]!?"
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why did you suddenly attack? You bastard..."
+      "<DBAF43F0>": "Why'd you suddenly take a swing\nat me, you bastard[ML:line len=1]"
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Carelessness is forbidden on the sea."
+      "<DBAF43F0>": "Never let your guard down at sea."
     },
     {
       "$id": 33,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Once the Captain's like this, he can't be stopped, desu mo."
+      "<DBAF43F0>": "Once the Captain's like this,\nhe can't be stopped, mo."
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everyone, step back so you don't get involved, desu mo."
+      "<DBAF43F0>": "Everyone, stand back so\nyou don't get caught up in it, mo."
     },
     {
       "$id": 36,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Dammit... what's with that Unreasonable Punch."
+      "<DBAF43F0>": "Dammit[ML:line len=1] what's with that Unreasonable Punch."
     },
     {
       "$id": 37,

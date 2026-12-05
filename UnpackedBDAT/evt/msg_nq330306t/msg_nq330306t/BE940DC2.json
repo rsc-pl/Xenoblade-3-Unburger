@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Rain, rain, come and play..."
+      "<DBAF43F0>": "Rain, rain, fall, fall[ML:line ]..."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...This song, you ask, desu mo? It's a\nsong to call the rain clouds, desu mo!"
+      "<DBAF43F0>": "[ML:line ]...This song, mo? It's a song\nto call Raincloud-san, mo!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Meamee loves the rain, desu mo. I\nlove it so much, the rain clouds\nand I are best friends, desu mo."
+      "<DBAF43F0>": "Meamee loves the rain, mo. I love it\nso much that Raincloud-san and I\nare good friends, mo."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...You want to call the rain clouds,\ndesu mo? If you give me an allowance,\nI'll do my best, desu mo."
+      "<DBAF43F0>": "[ML:line ]You want to call Raincloud-san, mo?\nGive me some pocket money\nand I'll do my best, mo."
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Pay 10000G and ask."
+      "<DBAF43F0>": "Pay 10,000G for rain"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Understood, desu mo! I'll put my\nheart into calling them, desu mo!"
+      "<DBAF43F0>": "Understood, mo! I'll do my best\nto call Raincloud-san, mo~"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16897,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Rain..."
+      "<DBAF43F0>": "Rain[ML:line ]..."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...rain..."
+      "<DBAF43F0>": "Rain[ML:line ]..."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...come..."
+      "<DBAF43F0>": "Fall[ML:line ]..."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...and play!"
+      "<DBAF43F0>": "Fall[ML:line ]!"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It worked, desu mo! The power\nof friendship, desu mo!"
+      "<DBAF43F0>": "It worked, mo! The power\nof friendship, mo~"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm sorry, desu mo. The rain clouds\nare out right now, desu mo..."
+      "<DBAF43F0>": "I'm sorry, mo. Raincloud-san\nis out right now, mo..."
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is that so, desu mo? Please\ncome again later, desu mo!"
+      "<DBAF43F0>": "Is that so, mo? Please\ncome again another time, mo!"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 19,
-      "<DBAF43F0>": "Pay 1000G and ask."
+      "<DBAF43F0>": "Pay 1,000G for rain"
     }
   ]
 }

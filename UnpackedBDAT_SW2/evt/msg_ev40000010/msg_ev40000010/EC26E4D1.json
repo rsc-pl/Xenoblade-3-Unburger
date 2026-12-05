@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<4C4A6D36>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "What is this place? It looks much older than Colony 9..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<B11ECFF9>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Simply put, they are ruins from long ago.\nIncredibly long ago."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<C6E13D8D>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Hmm...? Stone buildings are awfully primitive."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<FD04CB8D>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Hey, the fact that those primitive buildings are\nstill standing at all is a miracle, you know?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<EF24D6B7>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Well, compared to the last time I saw it,\nonly part of it remains..."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<AF26B766>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Still, how do I put it... You can feel\nthe romance of history here!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<372FF650>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Hmph. If you say so."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<7E4C12A3>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "...Right. You're not interested.\nYeah, figures..."
+    }
+  ]
+}

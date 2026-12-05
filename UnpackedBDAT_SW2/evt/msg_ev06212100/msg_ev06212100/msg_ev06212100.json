@@ -1,0 +1,96 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06212100_0030",
+      "style": 124,
+      "name": "I-In a single strike[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06212100_0040",
+      "style": 124,
+      "name": "That sword[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev06212100_0043",
+      "style": 124,
+      "name": "No doubt about it."
+    },
+    {
+      "$id": 4,
+      "label": "ev06212100_0046",
+      "style": 124,
+      "name": "Who gave him something like that[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06212100_0050",
+      "style": 124,
+      "name": "Petty tricks won't do you any good."
+    },
+    {
+      "$id": 6,
+      "label": "ev06212100_0055",
+      "style": 124,
+      "name": "The Castle is ours now."
+    },
+    {
+      "$id": 7,
+      "label": "ev06212100_0070",
+      "style": 124,
+      "name": "Petty tricks[ML:line len=1] huh?"
+    },
+    {
+      "$id": 8,
+      "label": "ev06212100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev06212100_0085",
+      "style": 124,
+      "name": "You think you've won?"
+    },
+    {
+      "$id": 10,
+      "label": "ev06212100_0090",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 11,
+      "label": "ev06212100_0100",
+      "style": 124,
+      "name": "Hey, know what a \"parting fart\" is?"
+    },
+    {
+      "$id": 12,
+      "label": "ev06212100_0105",
+      "style": 124,
+      "name": "It's crude, not really my style, but[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06212100_0110",
+      "style": 124,
+      "name": "this is exactly that!"
+    }
+  ]
+}

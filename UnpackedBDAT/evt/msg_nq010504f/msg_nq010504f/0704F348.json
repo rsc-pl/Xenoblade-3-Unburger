@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We got a message from Colony 4 saying they\nwant to learn the cultivation method."
+      "<DBAF43F0>": "Colony 4 got in touch. They want\nto know how to grow the crops."
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This time, I'm thinking of\nasking Eastman and Trish."
+      "<DBAF43F0>": "This time, I'm thinking of\nasking Ist and Trish."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Eastman is very meticulous about\ntending the field, so I think he's\nthe right person for the job."
+      "<DBAF43F0>": "Ist is very meticulous about\ntending the field, so I think he's\nthe right person for the job."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "He can be a bit quiet, but with Trish\nthere, she can provide support."
+      "<DBAF43F0>": "He's not great with words, but\nTrish can cover for him."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With those two, there's no doubt."
+      "<DBAF43F0>": "Those two won't let us down."
     },
     {
       "$id": 9,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We'll get it done in two seconds..."
+      "<DBAF43F0>": "We'll get it done in two seconds[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...is what he's saying, but he's very\nsincere in his work, so don't worry."
+      "<DBAF43F0>": "[ML:line len=1 ]That's what he says, but he takes his work\nseriously, so don't worry."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Also... you were concerned about it\nbeing an unfamiliar food, right?"
+      "<DBAF43F0>": "Also[ML:line len=1 ] they were concerned about it\nbeing an unfamiliar food, right?"
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "How about we introduce some\nrecommended recipes along with it?"
+      "<DBAF43F0>": "How about including some\nrecipe recommendations?"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In that case, you can leave\nit to Manana, desu mo."
+      "<DBAF43F0>": "In that case, you can leave\nit to Manana, mo."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I will show them that Spongy Spuds\nare ve~ry delicious, desu mo."
+      "<DBAF43F0>": "I will show them that Chewy Potatoes\nare ve~ry delicious, mo."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But, just steaming\nthem is enough..."
+      "<DBAF43F0>": "But they're plenty good\njust steamed[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With a little ingenuity, Spongy Spuds can\nbecome even more delicious, desu mo!!"
+      "<DBAF43F0>": "With a little ingenuity, Chewy Potatoes\ncan taste even, even better, mo!!"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Manana's chef's intuition\nis telling me so, desu mo!"
+      "<DBAF43F0>": "Manana's instincts as a chef\nare telling her so, mo!"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well then... for example..."
+      "<DBAF43F0>": "Well then[ML:line len=1 ] for example[ML:line len=1 ]"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "How about proposing an original\nrecipe that matches the\ncolony's characteristics?"
+      "<DBAF43F0>": "How about suggesting an original recipe\ntailored to the colony?"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We could incorporate their preferences\nand what they're looking for. I think it\nwould make it a bit more acceptable..."
+      "<DBAF43F0>": "We'll incorporate their preferences and what\nthey're looking for. I think that would make\nit easier for them to accept."
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see, desu mo. I'll\ngive it a try, desu mo!"
+      "<DBAF43F0>": "I see, mo. I'll\ngive it a try, mo!"
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"Acceptability,\" huh... I'm surprised\nyou'd be concerned about that..."
+      "<DBAF43F0>": "\"Easier to accept,\" huh... Never thought\nyou'd care about that sort of thing..."
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Stop it... I don't\nknow how to react."
+      "<DBAF43F0>": "Stop it[ML:line len=1 ] I don't\nknow how to react."
     },
     {
       "$id": 29,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Shall we investigate\ntheir preferences?"
+      "<DBAF43F0>": "Shall we find out\nwhat they like to eat?"
     },
     {
       "$id": 31,

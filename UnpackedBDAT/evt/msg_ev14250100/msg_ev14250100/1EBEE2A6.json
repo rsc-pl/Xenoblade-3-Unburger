@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<1CEEA008>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why would you do this?"
+      "<DBAF43F0>": "[ML:line len=1]Why would you do this?"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<E084C1E1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<3394FFB5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I told you back then, didn't I?\nI told you to find allies...!"
+      "<DBAF43F0>": "I told you back then, didn't I?\nI told you to find allies[ML:line ]"
     },
     {
       "$id": 4,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<0984B707>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el...?"
+      "<DBAF43F0>": "Na'el[ML:line len=1]?"
     },
     {
       "$id": 7,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<7308B45C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "N... is that what you're called?"
+      "<DBAF43F0>": "N[ML:line len=1] is that what you're called?"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<294D1B0D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You... what are you?"
+      "<DBAF43F0>": "You[ML:line len=1 ] Who are you?"
     },
     {
       "$id": 10,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<755A02A8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "An [System:Ruby rt=entity ]existence[/System:Ruby] trying to erase this world."
+      "<DBAF43F0>": "A [System:Ruby rt=thing ]being[/System:Ruby] trying to erase this world."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<F9AC3CE3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]What...!?"
+      "<DBAF43F0>": "[ML:undisp ]What[ML:line len=1 ]!?"
     },
     {
       "$id": 14,
@@ -126,31 +126,31 @@
       "$id": 19,
       "<8C7DD24D>": "<5B68087C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<F3536B5D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Us Moebius..."
+      "<DBAF43F0>": "Our lives as Moebius and[ML:line len=1]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<DFF9BC5F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "and every soldier living in this world."
+      "<DBAF43F0>": "those of every soldier living in this world."
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<879AC233>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-That's..."
+      "<DBAF43F0>": "Th-That's[ML:line len=1]"
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<452BF855>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And for that, you'd do all this...?"
+      "<DBAF43F0>": "And for that, you'd do all this[ML:line len=1 ]"
     },
     {
       "$id": 24,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<5787E7AF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I will..."
+      "<DBAF43F0>": "I will[ML:line len=1]"
     },
     {
       "$id": 26,
@@ -174,7 +174,7 @@
       "$id": 27,
       "<8C7DD24D>": "<8E553BB8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This moment..."
+      "<DBAF43F0>": "This moment[ML:line len=1]"
     },
     {
       "$id": 28,

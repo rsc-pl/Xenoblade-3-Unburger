@@ -1,0 +1,204 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<9272662E>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, just in time!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<445251D6>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Actually, I found this on the\ncoast. What do you think it is?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<B42AAA02>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is[ML:line ] a doll, isn't it? It looks\nlike the ones Joran used to make[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<BE1A324B>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A doll?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<A3708405>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Apparently, you make them\nlook like things you like."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<76955BC8>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh... So maybe it was something\nimportant to someone..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<725EB046>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...If so, the fact that one of\nits shoes is missing is starting\nto really bother me..."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<32F4E0A6>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You found it on the coast, right?\nMaybe the shoe washed up somewhere?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<5851755B>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Should we look for it?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<22F0917B>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Really!? Thank you~!"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<6C057960>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then, while I wait, I'll\nclean this little one up!"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<854B63BA>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even a doll would probably\nwant to wear both its shoes."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<0047263D>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you find a shoe that looks like it might be\nthe one, I'd be happy if you brought it to me!"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<5911574F>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You found it!? Wow~~ Thank you~~!"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<F0CCD94E>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now this little one can rest easy! I\nwish we could return it to its owner..."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<9D0D7CC5>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Then again, I don't even know whether\nits owner is alive. I guess I'll have to\ntake good care of it instead."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<082BAA6C>",
+      "<ACF3531A>": "bg1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh yeah, I reported it to Tarou too!\nI'm gonna catch up from here~~!"
+    }
+  ]
+}

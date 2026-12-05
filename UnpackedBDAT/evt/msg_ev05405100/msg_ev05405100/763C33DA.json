@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<E01FB6F6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Noah and..."
+      "<DBAF43F0>": "Noah and[ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<004E441A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mio..."
+      "<DBAF43F0>": "Mio[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,25 +42,25 @@
       "$id": 5,
       "<8C7DD24D>": "<DC3B528F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-What does this mean?"
+      "<DBAF43F0>": "Wh-What does this mean[ML:line len=1]?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<59DF222A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How...?"
+      "<DBAF43F0>": "How[ML:line len=1 ]?"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<66533014>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Who is he...?"
+      "<DBAF43F0>": "Who is he[ML:line len=1 ]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<43D1B0FA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's not just that he looks like him..."
+      "<DBAF43F0>": "It's not just that he looks like him[ML:line ]"
     },
     {
       "$id": 9,
@@ -72,19 +72,19 @@
       "$id": 10,
       "<8C7DD24D>": "<18598414>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And also..."
+      "<DBAF43F0>": "And also[ML:line len=1]"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<9AE38BCE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "she has the same face... as me."
+      "<DBAF43F0>": "she has the same face... as me[ML:line len=1 ]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<9C39C4F7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Heheheh..."
+      "<DBAF43F0>": "[ML:undisp ]Heheheh[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<C7A0E49C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Shania..."
+      "<DBAF43F0>": "Shania[ML:line len=1]"
     },
     {
       "$id": 15,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<6C1C0987>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 18,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<2352277B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "and your mother, Monica, as the City's elder."
+      "<DBAF43F0>": "and your mother, Monica, the City's Elder."
     },
     {
       "$id": 29,
@@ -198,13 +198,13 @@
       "$id": 31,
       "<8C7DD24D>": "<443CBE22>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<7F2750A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...We're not the same."
+      "<DBAF43F0>": "[ML:line len=1]We're not the same at all."
     },
     {
       "$id": 33,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<F467760E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmph..."
+      "<DBAF43F0>": "Hmph[ML:line len=1]"
     },
     {
       "$id": 37,
@@ -240,13 +240,13 @@
       "$id": 38,
       "<8C7DD24D>": "<BFB2ED98>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You've got a pretty untroubled look on your face now."
+      "<DBAF43F0>": "You look awfully carefree all of a sudden."
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<94CA56A4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Did your friends console you?"
+      "<DBAF43F0>": "Did your friends cheer you up or something?"
     },
     {
       "$id": 40,
@@ -258,13 +258,13 @@
       "$id": 41,
       "<8C7DD24D>": "<2264FDFB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I just understood, even if only a little..."
+      "<DBAF43F0>": "Everyone's just like me[ML:line len=1 ]"
     },
     {
       "$id": 42,
       "<8C7DD24D>": "<41E4DF3C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...that everyone is the same as I am."
+      "<DBAF43F0>": "That's what I came to understand, if only a little."
     },
     {
       "$id": 43,
@@ -276,19 +276,19 @@
       "$id": 44,
       "<8C7DD24D>": "<CBF946DA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For me and the world both."
+      "<DBAF43F0>": "Both me and the world."
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<B92821BE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I won't let it change."
+      "<DBAF43F0>": "I won't let you change things[ML:line len=1]"
     },
     {
       "$id": 46,
       "<8C7DD24D>": "<68B5CCB4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 47,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<8C05B738>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If it doesn't change, we'll keep\nrepeating the same thing!"
+      "<DBAF43F0>": "If we don't change things,\nit'll just keep happening again and again!"
     },
     {
       "$id": 49,
@@ -312,13 +312,13 @@
       "$id": 50,
       "<8C7DD24D>": "<3B251DF4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Shania..."
+      "<DBAF43F0>": "Shania[ML:line len=1]"
     },
     {
       "$id": 51,
       "<8C7DD24D>": "<003DCCD4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So that's what you call a \"natural\" life?"
+      "<DBAF43F0>": "So what is a 'natural' life, then?"
     },
     {
       "$id": 52,
@@ -360,7 +360,7 @@
       "$id": 58,
       "<8C7DD24D>": "<BE6B10B6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If that's the case..."
+      "<DBAF43F0>": "If that's the case[ML:line len=1]"
     },
     {
       "$id": 59,
@@ -384,7 +384,7 @@
       "$id": 62,
       "<8C7DD24D>": "<D2E9C743>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You... you're willing to go that far...?"
+      "<DBAF43F0>": "You... you're willing to go that far[ML:line len=1]"
     },
     {
       "$id": 63,
@@ -402,7 +402,7 @@
       "$id": 65,
       "<8C7DD24D>": "<3949C8D2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Every single day..."
+      "<DBAF43F0>": "Every single day[ML:line len=1 ]"
     },
     {
       "$id": 66,
@@ -414,7 +414,7 @@
       "$id": 67,
       "<8C7DD24D>": "<ED25CEB2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Either way..."
+      "<DBAF43F0>": "Either way[ML:line len=1]"
     },
     {
       "$id": 68,
@@ -426,13 +426,13 @@
       "$id": 69,
       "<8C7DD24D>": "<4E9D344A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 70,
       "<8C7DD24D>": "<BEE9CC22>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Am I wrong?"
+      "<DBAF43F0>": "Strange?"
     },
     {
       "$id": 71,
@@ -456,13 +456,13 @@
       "$id": 74,
       "<8C7DD24D>": "<C612365F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 75,
       "<8C7DD24D>": "<4613084B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 76,
@@ -474,7 +474,7 @@
       "$id": 77,
       "<8C7DD24D>": "<2DABC2BB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Twenty on the left."
+      "<DBAF43F0>": "Twenty on the left[ML:line len=1]"
     },
     {
       "$id": 78,
@@ -492,19 +492,19 @@
       "$id": 80,
       "<8C7DD24D>": "<060F7781>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Patulia Bay is... to the left."
+      "<DBAF43F0>": "Patulia Bay is[ML:line len=1] to the left."
     },
     {
       "$id": 81,
       "<8C7DD24D>": "<86F93247>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ghondor!"
+      "<DBAF43F0>": "Ghondor[ML:line len=1]"
     },
     {
       "$id": 82,
       "<8C7DD24D>": "<944C5DA2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 83,
@@ -522,7 +522,7 @@
       "$id": 85,
       "<8C7DD24D>": "<396CE283>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Noah... you..."
+      "<DBAF43F0>": "Noah[ML:line len=1] you..."
     },
     {
       "$id": 86,
@@ -534,7 +534,7 @@
       "$id": 87,
       "<8C7DD24D>": "<0F070361>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm going to attack the Levnises on the left flank."
+      "<DBAF43F0>": "I'm going to attack the Levnis on the left flank."
     },
     {
       "$id": 88,
@@ -552,7 +552,7 @@
       "$id": 90,
       "<8C7DD24D>": "<A00ED9F2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we're doin' this, we're doin' it too!"
+      "<DBAF43F0>": "If you're gonna fight, so are we[ML:line len=1]"
     },
     {
       "$id": 91,
@@ -564,7 +564,7 @@
       "$id": 92,
       "<8C7DD24D>": "<6A93931E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 93,
@@ -576,7 +576,7 @@
       "$id": 94,
       "<8C7DD24D>": "<03A7D7AC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... one unit, we can manage."
+      "<DBAF43F0>": "But we can handle a single unit."
     },
     {
       "$id": 95,
@@ -594,7 +594,7 @@
       "$id": 97,
       "<8C7DD24D>": "<4CF0189F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Have the courage to abandon.\""
+      "<DBAF43F0>": "\"Have the courage to let go.\"[ML:line len=1]"
     },
     {
       "$id": 98,
@@ -606,13 +606,13 @@
       "$id": 99,
       "<8C7DD24D>": "<44ABC98F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-That was..."
+      "<DBAF43F0>": "Th-That was[ML:line len=1]"
     },
     {
       "$id": 100,
       "<8C7DD24D>": "<34ACCD75>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Now is that time."
+      "<DBAF43F0>": "Now's the time."
     },
     {
       "$id": 101,
@@ -630,7 +630,7 @@
       "$id": 103,
       "<8C7DD24D>": "<7AE44DAF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Noah, you bastard..."
+      "<DBAF43F0>": "Noah, you[ML:line len=1]"
     },
     {
       "$id": 104,

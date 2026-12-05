@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What's up, you lot? Tsoren's\nunit left a while ago."
+      "<DBAF43F0>": "What's up, you lot? Team Tsoren\nleft a while ago."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Left? To where?"
+      "<DBAF43F0>": "They left? Where'd they go?"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Where else? Colony Lambda. They're\nfinally going to launch their\nattack... Wait, you didn't hear?"
+      "<DBAF43F0>": "Where else? Colony Lambda. They're finally\ngoing to attack[ML:line ] You hadn't heard?"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hold on. You're saying they're\nattacking Colony Lambda?"
+      "<DBAF43F0>": "Hold on. You're going\nto attack Colony Lambda?!"
     },
     {
       "$id": 8,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ugh, is this place really filled with\nnothing but battle-crazed maniacs?!"
+      "<DBAF43F0>": "Ugh, are there seriously nothing\nbut battle maniacs here?!"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Right! We have to stop this\nfight, no matter what."
+      "<DBAF43F0>": "Right! We've got to find a way\nto stop them from fighting."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Sheesh, if this is how it starts, I'm\nalready worried about what's next..."
+      "<DBAF43F0>": "[ML:line ]Sheesh. If this is how it starts,\nI dread to think what comes next..."
     }
   ]
 }

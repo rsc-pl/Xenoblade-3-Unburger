@@ -1,0 +1,108 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01180100_0010",
+      "style": 124,
+      "name": "Are you sure this is the area?"
+    },
+    {
+      "$id": 2,
+      "label": "ev01180100_0015",
+      "style": 124,
+      "name": "There's nothing here."
+    },
+    {
+      "$id": 3,
+      "label": "ev01180100_0020",
+      "style": 124,
+      "name": "Shh[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev01180100_0030",
+      "style": 124,
+      "name": "The Agnus army."
+    },
+    {
+      "$id": 5,
+      "label": "ev01180100_0040",
+      "style": 124,
+      "name": "Seriously?!"
+    },
+    {
+      "$id": 6,
+      "label": "ev01180100_0050",
+      "style": 124,
+      "name": "They're still a ways off. They haven't spotted us."
+    },
+    {
+      "$id": 7,
+      "label": "ev01180100_0060",
+      "style": 124,
+      "name": "Should we engage?"
+    },
+    {
+      "$id": 8,
+      "label": "ev01180100_0070",
+      "style": 124,
+      "name": "We haven't been cleared to engage."
+    },
+    {
+      "$id": 9,
+      "label": "ev01180100_0075",
+      "style": 124,
+      "name": "Besides, our mission is to destroy the target."
+    },
+    {
+      "$id": 10,
+      "label": "ev01180100_0078",
+      "style": 124,
+      "name": "\"Communications disabled due to Black Fog.\""
+    },
+    {
+      "$id": 11,
+      "label": "ev01180100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 12,
+      "label": "ev01180100_0090",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 13,
+      "label": "ev01180100_0100",
+      "style": 124,
+      "name": "Enemy forces detected at two o'clock. Inform the main force."
+    },
+    {
+      "$id": 14,
+      "label": "ev01180100_0110",
+      "style": 124,
+      "name": "I'm worried about Mumba and the others\nwho went ahead. We're pressing on."
+    },
+    {
+      "$id": 15,
+      "label": "ev01180100_0120",
+      "style": 124,
+      "name": "Understood. Leave it to me."
+    }
+  ]
+}

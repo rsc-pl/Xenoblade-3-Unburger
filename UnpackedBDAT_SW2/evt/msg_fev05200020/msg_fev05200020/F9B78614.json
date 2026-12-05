@@ -1,0 +1,554 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<CD949AE8>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Momo, I've been waiting,\nmo! The ship is ready, mo."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<474260B0>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm counting on you. Go pull Ghondor\nout of that prison facility."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<DB8A279B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Counting on us?... You're\nnot coming, Monica?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<FF88E10A>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I will accompany you part of the way,\nbut I want to entrust the infiltration\nof the prison facility to you."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<A3423AE7>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is not the only mission the Lost\nNumbers are currently undertaking."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<177F0C50>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I believe this is a mission you are fully capable\nof accomplishing on your own... but if you say\nyou need my strength, I will go with you."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<56810F29>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I will accompany you part of the\nway, but I wish to entrust the\ninfiltration mission to you."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<DA119389>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is not the only mission the Lost\nNumbers are currently undertaking."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<FE05276A>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I am entrusting command during the\ninfiltration mission to Jansen."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<E0227661>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Understood."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<2905B235>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Try not to drag us\ndown, \"Ouroboros.\""
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<2BD9F582>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right back at you."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<C06B82A3>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Samon, let's discuss the route."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<2DD212DD>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Momo."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<0D50BB66>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ahem, mo!"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<095F34D9>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As I said before, you will take this Boundary\nacross the Eltia Sea and head for the prison\nfacility directly beneath the Castle, mo."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<9EE3B44B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The plan is to advance under the\ncover of the Black Fog, right?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<BDB5E5AB>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Momo! But this next\npart is important, mo."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<8F10AAB6>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even if you arrive safely,\nthe island is completely\nsurrounded by sheer cliffs, mo."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<0E2FF113>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Boundary is for water travel\nonly[ML:line len=1 ] From there, you'll have\nto manage on your own, mo."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<E775C11E>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, we just have to try our best to\nclimb the cliff without being spotted?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<F16F0252>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It would be nice if you could climb\nit just by trying your best, but..."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<36E3CE74>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's pretty much impossible."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<F6D55CD9>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Since the prison facility is at Agnus\nCastle, its security is likely a cut\nabove that of any ordinary colony..."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<D13BED4D>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And that's where this comes in[ML:line len=1 ]"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<29AA9F3D>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Before heading to the prison facility,\nwe'll meet a soldier we've stationed\nundercover on nearby Binning Island."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<43D3C18E>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Before you head to the prison facility, I\nwant you to go and meet a soldier we have\nin hiding on the nearby Binning Island."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<D1C37ACF>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Her name is \"Kisame.\" She is\nthe only soldier who managed\nto escape from Hope's Hill."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<BA6589BB>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So if we hear the story of her escape,\nwe might be able to use it to find a\nway to infiltrate. Is that it?"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<B06F6053>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Binning Island is on our route. I figured it\nwould be better to meet and talk in person than\nstruggle with communication interference."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<D972D191>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That makes sense."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<0E3FA675>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, let us be off."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<4FA359BA>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That is all I have to say. Begin\nyour preparations for departure."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<A438C08D>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<F00FEC8C>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo mo. Good luck, mo."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<D1DFCC2B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh? Aren't you the one\npiloting this, Samon-san?"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<E1C1FC66>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Samon is exhausted from working\nall night, mo. Please don't\noverwork me any more, mo."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<EF29D8FB>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then who's going to pilot it...?"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<E4BFE340>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have sent the piloting guide to\nall of your \"Irises,\" mo. Whoever\nwants to do it can do it, mo."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<A16D5F66>",
+      "<ACF3531A>": "gl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But I'll never forgive you\nif you break the Boundary, mo."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<5748E40B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's just ridiculous..."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<529327D7>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...No choice, mo.\nRiku will do it, mo."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<49EA4D39>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You think you can handle it?"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<75B805F0>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's easier than operating\na Levnis, mo."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<6ED62E29>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Riku was a mechanic at our colony."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<72855581>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "He's used to this sort of thing, so\nI don't think there will be any\nproblem leaving it to him, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<9EDD2DAA>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Can we count on you?"
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<5DD3A01D>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Momo. You're in good hands, mo."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<6AEA846C>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Very well."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<FADB8FEA>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's do our best, mo~!"
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<6DF5EA8F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ghondor, in the prison facility, is\nthe key to finding the true queen[ML:line len=1 ]"
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<4D1ACCEA>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's make absolutely sure\nthis rescue mission succeeds."
+    }
+  ]
+}

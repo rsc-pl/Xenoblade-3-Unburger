@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<86310D0A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want you lot to use the commotion\nto deal with them."
+      "<DBAF43F0>": "I want you lot to use the commotion\nto take care of the guards."
     },
     {
       "$id": 6,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<67C708D8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then we'll break through the west gate in one push."
+      "<DBAF43F0>": "Then we'll make a concentrated push\nthrough the west gate."
     },
     {
       "$id": 13,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<17D330B3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "She's your mother."
+      "<DBAF43F0>": "She's your mother, isn't she?"
     },
     {
       "$id": 20,
@@ -144,19 +144,19 @@
       "$id": 22,
       "<8C7DD24D>": "<55F24920>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Understand\" is a strong word. It's so simple..."
+      "<DBAF43F0>": "There's nothing to understand. It's too simple..."
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<153CCF43>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...it's questionable whether one\ncould even call it a \"plan.\""
+      "<DBAF43F0>": "...I'm not sure this even counts as a plan."
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<A75C2B15>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1]"
     },
     {
       "$id": 25,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<73976932>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The rendezvous point is in front of the first\nwatchtower. Once you're past the gate, scatter."
+      "<DBAF43F0>": "The rendezvous point is in front of Watchtower No. 1.\nOnce you're past the gate, split into small groups."
     },
     {
       "$id": 29,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<FDA9259B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ghondor."
+      "<DBAF43F0>": "Ghondor[ML:line len=1]"
     },
     {
       "$id": 34,

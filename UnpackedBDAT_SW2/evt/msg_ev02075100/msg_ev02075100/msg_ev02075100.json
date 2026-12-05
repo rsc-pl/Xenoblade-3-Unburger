@@ -1,0 +1,240 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02075100_0010",
+      "style": 124,
+      "name": "What are you looking at?"
+    },
+    {
+      "$id": 2,
+      "label": "ev02075100_0020",
+      "style": 124,
+      "name": "Nothing in particular. It's just a habit."
+    },
+    {
+      "$id": 3,
+      "label": "ev02075100_0030",
+      "style": 124,
+      "name": "Checking on our comrades, the state of the\nwar... any new information[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev02075100_0040",
+      "style": 124,
+      "name": "[ML:line len=1]Although..."
+    },
+    {
+      "$id": 5,
+      "label": "ev02075100_0050",
+      "style": 124,
+      "name": "...I suppose we won't be getting\nany more reports from the Colony."
+    },
+    {
+      "$id": 6,
+      "label": "ev02075100_0060",
+      "style": 124,
+      "name": "Hm[ML:line len=1]?"
+    },
+    {
+      "$id": 7,
+      "label": "ev02075100_0070",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 8,
+      "label": "ev02075100_0080",
+      "style": 124,
+      "name": "An icon has appeared above your head, Mio."
+    },
+    {
+      "$id": 9,
+      "label": "ev02075100_0090",
+      "style": 124,
+      "name": "Eh?"
+    },
+    {
+      "$id": 10,
+      "label": "ev02075100_0100",
+      "style": 124,
+      "name": "You're right."
+    },
+    {
+      "$id": 11,
+      "label": "ev02075100_0105",
+      "style": 124,
+      "name": "And I can see your icon now, too."
+    },
+    {
+      "$id": 12,
+      "label": "ev02075100_0110",
+      "style": 124,
+      "name": "I wonder when they started appearing."
+    },
+    {
+      "$id": 13,
+      "label": "ev02075100_0120",
+      "style": 124,
+      "name": "I never noticed until now."
+    },
+    {
+      "$id": 14,
+      "label": "ev02075100_0130",
+      "style": 124,
+      "name": "Only Mio's icon isn't locked[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev02075100_0140",
+      "style": 124,
+      "name": "[ML:undisp ]Wha-[ML:line len=1]!"
+    },
+    {
+      "$id": 16,
+      "label": "ev02075100_0150",
+      "style": 124,
+      "name": "Eh!?"
+    },
+    {
+      "$id": 17,
+      "label": "ev02075100_0160",
+      "style": 124,
+      "name": "Mo-mo-mo!?"
+    },
+    {
+      "$id": 18,
+      "label": "ev02075100_0170",
+      "style": 124,
+      "name": "Why did Noah's clothes change?!"
+    },
+    {
+      "$id": 19,
+      "label": "ev02075100_0180",
+      "style": 124,
+      "name": "It seems this isn't all we can do."
+    },
+    {
+      "$id": 20,
+      "label": "ev02075100_0190",
+      "style": 124,
+      "name": "That's Mio-chan's[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev02075100_0200",
+      "style": 124,
+      "name": "What's going on?"
+    },
+    {
+      "$id": 22,
+      "label": "ev02075100_0210",
+      "style": 124,
+      "name": "I've never held a Blade like this before, yet how to wield it,\nhow to move with it... it's all just flowing into my mind."
+    },
+    {
+      "$id": 23,
+      "label": "ev02075100_0220",
+      "style": 124,
+      "name": "It's strange[ML:line len=1] This isn't like learning\nhow to fight by watching someone."
+    },
+    {
+      "$id": 24,
+      "label": "ev02075100_0230",
+      "style": 124,
+      "name": "It's like my body knew how to\nmove with it from the start."
+    },
+    {
+      "$id": 25,
+      "label": "ev02075100_0240",
+      "style": 124,
+      "name": "It looks like I can't bring out\nthe same equipment as Mio-chan."
+    },
+    {
+      "$id": 26,
+      "label": "ev02075100_0250",
+      "style": 124,
+      "name": "Hmm... This one?"
+    },
+    {
+      "$id": 27,
+      "label": "ev02075100_0255",
+      "style": 124,
+      "name": "[ML:undisp ](Surprised ad-lib)"
+    },
+    {
+      "$id": 28,
+      "label": "ev02075100_0260",
+      "style": 124,
+      "name": "Why'd I get his, and not Noah's?"
+    },
+    {
+      "$id": 29,
+      "label": "ev02075100_0270",
+      "style": 124,
+      "name": "Same here. It seems your class\nis the only one I can select."
+    },
+    {
+      "$id": 30,
+      "label": "ev02075100_0280",
+      "style": 124,
+      "name": "Whoa[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev02075100_0285",
+      "style": 124,
+      "name": "Swinging this thing around without a\nPower Assist... you're incredible."
+    },
+    {
+      "$id": 32,
+      "label": "ev02075100_0290",
+      "style": 124,
+      "name": "I don't really get it, but it's pretty convenient."
+    },
+    {
+      "$id": 33,
+      "label": "ev02075100_0300",
+      "style": 124,
+      "name": "Is this another Ouroboros ability[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev02075100_0310",
+      "style": 124,
+      "name": "If it broadens our tactical options,\nthere is no reason not to use it."
+    },
+    {
+      "$id": 35,
+      "label": "ev02075100_0320",
+      "style": 124,
+      "name": "I want to try fighting with a new Blade, too!"
+    },
+    {
+      "$id": 36,
+      "label": "ev02075100_0330",
+      "style": 124,
+      "name": "We're heading south from here, right?"
+    },
+    {
+      "$id": 37,
+      "label": "ev02075100_0340",
+      "style": 124,
+      "name": "Let's test how well we can use these on the way."
+    }
+  ]
+}

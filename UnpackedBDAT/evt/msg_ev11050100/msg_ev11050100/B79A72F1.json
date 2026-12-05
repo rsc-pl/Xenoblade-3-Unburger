@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<265E2A5B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa[ML:line ] Haa[ML:line ] Haa[ML:line ]"
     },
     {
       "$id": 2,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<A5940368>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](gasp)"
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]"
     },
     {
       "$id": 5,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<902A1EE8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Grandad...!"
+      "<DBAF43F0>": "Grandad[ML:line len=1]"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<731E916B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el... and the future..."
+      "<DBAF43F0>": "Na'el[ML:line len=1 ] and the future[ML:line len=1 ]"
     },
     {
       "$id": 8,

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That was quite fun, but..."
+      "<DBAF43F0>": "That was quite fun, but[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "We are surrounded..."
+      "<DBAF43F0>": "We are surrounded[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]...Hk..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]Hk..."
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "As if I would let you[ML:line len=1]"
+      "<DBAF43F0>": "As if I would let you[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "More outsiders have shown up, but this is our fight."
+      "<DBAF43F0>": "More outsiders have shown\nup, but this is our fight."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But, you are injured[ML:line len=1]"
+      "<DBAF43F0>": "But you're hurt[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's okay... I can still fight."
+      "<DBAF43F0>": "It's okay[ML:line len=1 ] I can still fight."
     },
     {
       "$id": 21,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Everyone..."
+      "<DBAF43F0>": "Everyone[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Trust your comrades."
+      "<DBAF43F0>": "Trust your friends."
     },
     {
       "$id": 26,

@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Of course you have not. This\nis...an abandoned Colony."
+      "<DBAF43F0>": "Of course you haven't.\nThis is[ML:line len=1 ] an abandoned Colony."
     },
     {
       "$id": 3,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The flame in your clock is running\nlow, isn't it? We can do something\nabout that. So please..."
+      "<DBAF43F0>": "The flame in your clock is running\nlow, isn't it? We can do something\nabout that. So please[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...They are still on their guard. We\nshould not let ours down either."
+      "<DBAF43F0>": "...They still seem wary of us.\nLet's stay on our guard, too."
     }
   ]
 }

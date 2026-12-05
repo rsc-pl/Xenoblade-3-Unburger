@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Whose courtesy might this be?"
+      "<DBAF43F0>": "Who do we have to thank for it?"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We were about to check\nthe contents..."
+      "<DBAF43F0>": "We were just about to check inside[ML:line ]..."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! All units, to your\nintercept positions..."
+      "<DBAF43F0>": "[ML:line ]! All units, get into position\nto intercept[ML:line ]!"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Leave this to us!"
+      "<DBAF43F0>": "[ML:line ]Leave it to us!"
     }
   ]
 }

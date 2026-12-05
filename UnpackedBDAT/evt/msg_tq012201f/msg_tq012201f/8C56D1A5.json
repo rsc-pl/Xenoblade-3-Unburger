@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But you remembered this much,\nright? If so, then here..."
+      "<DBAF43F0>": "But you remembered this much,\nright? If so, then here[ML:line ]"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I forgot to ask, but why did you\nremember something from so long ago?"
+      "<DBAF43F0>": "I never got the chance to ask, but what made\nyou remember something from so long ago?"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I just suddenly remembered...\nthis unfulfilled feeling..."
+      "<DBAF43F0>": "I just suddenly remembered...\nthis unfulfilled feeling[ML:line ]"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Was Manana's food not\ndelicious, desu mo?"
+      "<DBAF43F0>": "Didn't Manana's food taste good, mo?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's not it. I'm the type who\nfinds everything delicious."
+      "<DBAF43F0>": "That's not it. I'm the type who\nenjoys eating anything."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah... yes... I remember now.\nWhen we were attacked by a Ropl,\nhe took out the pot and..."
+      "<DBAF43F0>": "Ah[ML:line ] yes... I remember now.\nWhen we were attacked by a Libra,\nhe took out the pot and[ML:line ]"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "He was muttering something\nabout... \"fermentation\"..."
+      "<DBAF43F0>": "spouted something\nabout \"[System:Ruby rt=fermentation / light emission ]hakkou[/System:Ruby]\"[ML:line ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Fermentation? What's that? Was\nthere something shiny inside?"
+      "<DBAF43F0>": "Hakkou? What's that? Did\nhe put something that glows in there?"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Why was he always looking\ninside a pot like that, anyway[ML:line len=1]"
+      "<DBAF43F0>": "Why was he always looking\ninside a pot like that, anyway[ML:line ]"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!? Isn't that a\nRopl right there!?"
+      "<DBAF43F0>": "[ML:line ]!? Isn't that a\nLibra right there!?"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Ready yourselves, everyone!"
+      "<DBAF43F0>": "[ML:line ]Ready yourselves, everyone!"
     }
   ]
 }

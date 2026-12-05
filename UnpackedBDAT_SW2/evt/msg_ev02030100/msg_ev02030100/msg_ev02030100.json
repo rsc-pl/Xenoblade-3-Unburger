@@ -1,0 +1,360 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02030100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Nnhaaaaaah!"
+    },
+    {
+      "$id": 2,
+      "label": "ev02030100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Yaaaaaah!"
+    },
+    {
+      "$id": 3,
+      "label": "ev02030100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]Huuuuuurgh!"
+    },
+    {
+      "$id": 4,
+      "label": "ev02030100_0040",
+      "style": 124,
+      "name": "[ML:undisp ]Woryaaaaah!"
+    },
+    {
+      "$id": 5,
+      "label": "ev02030100_0050",
+      "style": 124,
+      "name": "[ML:line len=1]What are you all doing?"
+    },
+    {
+      "$id": 6,
+      "label": "ev02030100_0060",
+      "style": 124,
+      "name": "Ah, Taion. Morning."
+    },
+    {
+      "$id": 7,
+      "label": "ev02030100_0070",
+      "style": 124,
+      "name": "Yo! Did we wake you?"
+    },
+    {
+      "$id": 8,
+      "label": "ev02030100_0080",
+      "style": 124,
+      "name": "Screaming like that this early in\nthe morning would wake anyone up."
+    },
+    {
+      "$id": 9,
+      "label": "ev02030100_0090",
+      "style": 124,
+      "name": "[ML:line len=1]So?"
+    },
+    {
+      "$id": 10,
+      "label": "ev02030100_0100",
+      "style": 124,
+      "name": "Oh, this?"
+    },
+    {
+      "$id": 11,
+      "label": "ev02030100_0110",
+      "style": 124,
+      "name": "We were wondering if we could become like Noah and Mio."
+    },
+    {
+      "$id": 12,
+      "label": "ev02030100_0120",
+      "style": 124,
+      "name": "\"Like them\"... You mean that Ouroboros?"
+    },
+    {
+      "$id": 13,
+      "label": "ev02030100_0130",
+      "style": 124,
+      "name": "Yeah! Wasn't that thing amazing?"
+    },
+    {
+      "$id": 14,
+      "label": "ev02030100_0140",
+      "style": 124,
+      "name": "We figured if we could do it too, our\nchances of survival might go up."
+    },
+    {
+      "$id": 15,
+      "label": "ev02030100_0150",
+      "style": 124,
+      "name": "What made you think you could?"
+    },
+    {
+      "$id": 16,
+      "label": "ev02030100_0160",
+      "style": 124,
+      "name": "Huh? Well[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev02030100_0170",
+      "style": 124,
+      "name": "I'm asking how you arrived at that conclusion."
+    },
+    {
+      "$id": 18,
+      "label": "ev02030100_0180",
+      "style": 124,
+      "name": "Maybe only Mio and Noah can take that form."
+    },
+    {
+      "$id": 19,
+      "label": "ev02030100_0190",
+      "style": 124,
+      "name": "But that Moebius... he said \"you all,\" didn't he?"
+    },
+    {
+      "$id": 20,
+      "label": "ev02030100_0200",
+      "style": 124,
+      "name": "So[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev02030100_0210",
+      "style": 124,
+      "name": "...you assumed you could do it as well?"
+    },
+    {
+      "$id": 22,
+      "label": "ev02030100_0220",
+      "style": 124,
+      "name": "And why that specific combination in the first place?"
+    },
+    {
+      "$id": 23,
+      "label": "ev02030100_0230",
+      "style": 124,
+      "name": "Even if it were possible, it might\njust as easily be me and Lanz."
+    },
+    {
+      "$id": 24,
+      "label": "ev02030100_0240",
+      "style": 124,
+      "name": "That was[ML:line len=1 ] just a feeling, I guess[ML:line len=1 ]"
+    },
+    {
+      "$id": 25,
+      "label": "ev02030100_0250",
+      "style": 124,
+      "name": "A gut feeling. It was a gut feeling, right?"
+    },
+    {
+      "$id": 26,
+      "label": "ev02030100_0260",
+      "style": 124,
+      "name": "Something wrong with that?"
+    },
+    {
+      "$id": 27,
+      "label": "ev02030100_0270",
+      "style": 124,
+      "name": "No, there's nothing wrong with that."
+    },
+    {
+      "$id": 28,
+      "label": "ev02030100_0280",
+      "style": 124,
+      "name": "In that case, I suppose I would be with her."
+    },
+    {
+      "$id": 29,
+      "label": "ev02030100_0290",
+      "style": 124,
+      "name": "[ML:line len=1 ]I am truly envious."
+    },
+    {
+      "$id": 30,
+      "label": "ev02030100_0300",
+      "style": 124,
+      "name": "Envious of what?"
+    },
+    {
+      "$id": 31,
+      "label": "ev02030100_0310",
+      "style": 124,
+      "name": "Let's drop it. I don't want us arguing this early."
+    },
+    {
+      "$id": 32,
+      "label": "ev02030100_0320",
+      "style": 124,
+      "name": "We're supposed to 'share a common destiny,' apparently."
+    },
+    {
+      "$id": 33,
+      "label": "ev02030100_0330",
+      "style": 124,
+      "name": "I can guess[ML:line len=1] you were thinking\nsomething mean again, weren't you?"
+    },
+    {
+      "$id": 34,
+      "label": "ev02030100_0340",
+      "style": 124,
+      "name": "I'll leave that to your imagination."
+    },
+    {
+      "$id": 35,
+      "label": "ev02030100_0350",
+      "style": 124,
+      "name": "[ML:line len=1]You know, they might actually be right."
+    },
+    {
+      "$id": 36,
+      "label": "ev02030100_0360",
+      "style": 124,
+      "name": "Mio[ML:line len=1]?"
+    },
+    {
+      "$id": 37,
+      "label": "ev02030100_0370",
+      "style": 124,
+      "name": "We were all in that place together."
+    },
+    {
+      "$id": 38,
+      "label": "ev02030100_0380",
+      "style": 124,
+      "name": "There was no difference between us there, was there?"
+    },
+    {
+      "$id": 39,
+      "label": "ev02030100_0390",
+      "style": 124,
+      "name": "However..."
+    },
+    {
+      "$id": 40,
+      "label": "ev02030100_0400",
+      "style": 124,
+      "name": "If there *was* a difference[ML:line len=1]"
+    },
+    {
+      "$id": 41,
+      "label": "ev02030100_0410",
+      "style": 124,
+      "name": "...it's that in that moment, I wanted\nto protect Mio. To protect everyone."
+    },
+    {
+      "$id": 42,
+      "label": "ev02030100_0420",
+      "style": 124,
+      "name": "And when I felt that, we became that form."
+    },
+    {
+      "$id": 43,
+      "label": "ev02030100_0430",
+      "style": 124,
+      "name": "Is that the difference you mean?"
+    },
+    {
+      "$id": 44,
+      "label": "ev02030100_0440",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev02030100_0450",
+      "style": 124,
+      "name": "Are you saying we can become that form\nif our feelings grow strong enough?"
+    },
+    {
+      "$id": 46,
+      "label": "ev02030100_0460",
+      "style": 124,
+      "name": "Probably."
+    },
+    {
+      "$id": 47,
+      "label": "ev02030100_0470",
+      "style": 124,
+      "name": "I guess it won't work as long as\nthere are hard feelings, huh?"
+    },
+    {
+      "$id": 48,
+      "label": "ev02030100_0480",
+      "style": 124,
+      "name": "Me?"
+    },
+    {
+      "$id": 49,
+      "label": "ev02030100_0490",
+      "style": 124,
+      "name": "It's obvious just by watching you."
+    },
+    {
+      "$id": 50,
+      "label": "ev02030100_0500",
+      "style": 124,
+      "name": "And you don't?"
+    },
+    {
+      "$id": 51,
+      "label": "ev02030100_0510",
+      "style": 124,
+      "name": "Me?"
+    },
+    {
+      "$id": 52,
+      "label": "ev02030100_0515",
+      "style": 124,
+      "name": "Hah! Like that's ever gonna happen."
+    },
+    {
+      "$id": 53,
+      "label": "ev02030100_0520",
+      "style": 124,
+      "name": "Eunie[ML:line len=1]"
+    },
+    {
+      "$id": 54,
+      "label": "ev02030100_0530",
+      "style": 124,
+      "name": "I mean, come on[ML:line len=1]"
+    },
+    {
+      "$id": 55,
+      "label": "ev02030100_0540",
+      "style": 124,
+      "name": "It might be too much to expect everyone\nto feel the same way right away."
+    },
+    {
+      "$id": 56,
+      "label": "ev02030100_0550",
+      "style": 124,
+      "name": "But... there's no harm in holding\non to a little hope, is there?"
+    },
+    {
+      "$id": 57,
+      "label": "ev02030100_0560",
+      "style": 124,
+      "name": "Well[ML:line len=1] if you feel that strongly about it..."
+    }
+  ]
+}

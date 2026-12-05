@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Fields...... I see. So this\nis how you can grow food."
+      "<DBAF43F0>": "Fields... I see.\nSo this is how you grow food."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yuzuriha... and you all too......"
+      "<DBAF43F0>": "Yuzuriha[ML:line len=1 ] and you all too......"
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're so busy I'd accept help from a\nTirkin, so there's no reason to refuse."
+      "<DBAF43F0>": "We're so busy we'd even welcome help\nfrom the Tirkins. Why would we turn you down?"
     },
     {
       "$id": 8,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So? Are you willing to\nlend us your strength?"
+      "<DBAF43F0>": "So? Can I ask for your help?"
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm counting on you. If we all do it\ntogether, it should be over soon."
+      "<DBAF43F0>": "I'm counting on you. If we all pitch\nin, we should be done in no time."
     }
   ]
 }

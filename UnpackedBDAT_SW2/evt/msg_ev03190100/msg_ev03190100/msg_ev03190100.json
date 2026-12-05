@@ -1,0 +1,102 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03190100_0010",
+      "style": 124,
+      "name": "Hey! Everyone, over here!"
+    },
+    {
+      "$id": 2,
+      "label": "ev03190100_0020",
+      "style": 124,
+      "name": "Is this[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev03190100_0030",
+      "style": 124,
+      "name": "a Gold-rank Fire Clock of Life[ML:line len=1] in ruins?"
+    },
+    {
+      "$id": 4,
+      "label": "ev03190100_0035",
+      "style": 124,
+      "name": "I've never seen one before[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03190100_0040",
+      "style": 124,
+      "name": "So this is... Gold-rank[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev03190100_0050",
+      "style": 124,
+      "name": "Don't you think something's off?"
+    },
+    {
+      "$id": 7,
+      "label": "ev03190100_0060",
+      "style": 124,
+      "name": "Gold-rank is supposed to be the\npinnacle of all the Colonies."
+    },
+    {
+      "$id": 8,
+      "label": "ev03190100_0070",
+      "style": 124,
+      "name": "And this is what happened to it?"
+    },
+    {
+      "$id": 9,
+      "label": "ev03190100_0080",
+      "style": 124,
+      "name": "This is a Kevesi one, right?"
+    },
+    {
+      "$id": 10,
+      "label": "ev03190100_0090",
+      "style": 124,
+      "name": "Yeah. No mistaking it."
+    },
+    {
+      "$id": 11,
+      "label": "ev03190100_0100",
+      "style": 124,
+      "name": "And yet, there are no Agnian\nsoldiers or weapons to be found."
+    },
+    {
+      "$id": 12,
+      "label": "ev03190100_0110",
+      "style": 124,
+      "name": "What does that mean?"
+    },
+    {
+      "$id": 13,
+      "label": "ev03190100_0120",
+      "style": 124,
+      "name": "What could they have possibly fought to end up like this?"
+    },
+    {
+      "$id": 14,
+      "label": "ev03190100_0130",
+      "style": 124,
+      "name": "H-Hey... don't tell me... not again!?"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<EA2F19B5>",
+      "<ACF3531A>": "rf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sorry about what\nhappened with Torton."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<655AE5B8>",
+      "<ACF3531A>": "rf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We've also been thinking we'd like\nto repay the City's kindness."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<F8DF0C8E>",
+      "<ACF3531A>": "rf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But it's not going well[ML:line ]\nSome people still don't look kindly on us[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<22AE97AC>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They didn't accept us right away\neither. So I don't think there's\nany need to rush, is there?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<DAC51CF6>",
+      "<ACF3531A>": "rf1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're right[ML:line ] I'll try to think\nabout what we can do for sure."
+    }
+  ]
+}

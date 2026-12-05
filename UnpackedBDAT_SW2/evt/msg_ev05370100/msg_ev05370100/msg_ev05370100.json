@@ -1,0 +1,138 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05370100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]About the Ouroboros selection test..."
+    },
+    {
+      "$id": 2,
+      "label": "ev05370100_0015",
+      "style": 124,
+      "name": "I hear you failed again."
+    },
+    {
+      "$id": 3,
+      "label": "ev05370100_0020",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev05370100_0030",
+      "style": 124,
+      "name": "In the final match[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05370100_0035",
+      "style": 124,
+      "name": "I couldn't win[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05370100_0040",
+      "style": 124,
+      "name": "Why'd you use a cestus?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05370100_0045",
+      "style": 124,
+      "name": "Your specialty is something \"different,\" isn't it?"
+    },
+    {
+      "$id": 8,
+      "label": "ev05370100_0050",
+      "style": 124,
+      "name": "Because[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev05370100_0055",
+      "style": 124,
+      "name": "I thought if I did the same as Ghondor, I'd have\nmore attacks and it would give me an advantage[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05370100_0060",
+      "style": 124,
+      "name": "Don't call me by that name."
+    },
+    {
+      "$id": 11,
+      "label": "ev05370100_0070",
+      "style": 124,
+      "name": "And is that another excuse?"
+    },
+    {
+      "$id": 12,
+      "label": "ev05370100_0080",
+      "style": 124,
+      "name": "Those gloves, too."
+    },
+    {
+      "$id": 13,
+      "label": "ev05370100_0085",
+      "style": 124,
+      "name": "Why do you only ever copy me?"
+    },
+    {
+      "$id": 14,
+      "label": "ev05370100_0090",
+      "style": 124,
+      "name": "Are you an idiot?"
+    },
+    {
+      "$id": 15,
+      "label": "ev05370100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev05370100_0110",
+      "style": 124,
+      "name": "Giving me the silent treatment now?"
+    },
+    {
+      "$id": 17,
+      "label": "ev05370100_0120",
+      "style": 124,
+      "name": "Aargh! This is so damn irritating!"
+    },
+    {
+      "$id": 18,
+      "label": "ev05370100_0130",
+      "style": 124,
+      "name": "Don't you have a mind of your own?!"
+    },
+    {
+      "$id": 19,
+      "label": "ev05370100_0140",
+      "style": 124,
+      "name": "That's why you lose."
+    },
+    {
+      "$id": 20,
+      "label": "ev05370100_0145",
+      "style": 124,
+      "name": "And that's why you don't get chosen."
+    }
+  ]
+}

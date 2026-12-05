@@ -96,25 +96,25 @@
       "$id": 14,
       "<8C7DD24D>": "<1AC1E1E8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hey, you know?"
+      "<DBAF43F0>": "Did you know?"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<458D5059>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The meat quality in the [System:Ruby rt=rations ]field provisions[/System:Ruby]\nfor Bronze rank... they use Ardun."
+      "<DBAF43F0>": "The meat in the [System:Ruby rt=rations ]field provisions[/System:Ruby]...\nBronze-rank gets Ardun, you know?"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<167B9698>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh yeah? And what about Dirt rank?"
+      "<DBAF43F0>": "Oh yeah[ML:line len=1]? And what about Dirt rank?"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<0361C790>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're happier not knowing."
+      "<DBAF43F0>": "You're better off not knowing."
     },
     {
       "$id": 18,
@@ -150,13 +150,13 @@
       "$id": 23,
       "<8C7DD24D>": "<BD537E31>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What? Ah!"
+      "<DBAF43F0>": "[ML:line len=1 ]What? Ah!"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<906F340B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This hardship is due to my failings."
+      "<DBAF43F0>": "My own failings have caused you all such hardship."
     },
     {
       "$id": 25,
@@ -174,7 +174,7 @@
       "$id": 27,
       "<8C7DD24D>": "<0A64D7A4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Please forget our idle talk! We, from the\nbottom of our hearts, believe the Commander is[ML:line len=1]"
+      "<DBAF43F0>": "Please forget that foolish remark!\nWe sincerely believe the Commander is[ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<BCC2F919>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-Yes! Very much so! It was my favorite!"
+      "<DBAF43F0>": "Y[ML:line len=1] yes! Very much so! It was my favorite!"
     },
     {
       "$id": 30,
@@ -252,13 +252,13 @@
       "$id": 40,
       "<8C7DD24D>": "<BAE403DA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Haha! You've got a point..."
+      "<DBAF43F0>": "Haha! You've got a point[ML:line len=1]"
     },
     {
       "$id": 41,
       "<8C7DD24D>": "<9E8FE728>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They certainly cleared out."
+      "<DBAF43F0>": "It's been quite a while."
     },
     {
       "$id": 42,
@@ -282,13 +282,13 @@
       "$id": 45,
       "<8C7DD24D>": "<A1C699B2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes. Five minutes until the scheduled arrival..."
+      "<DBAF43F0>": "Yes. Five minutes until the scheduled arrival[ML:line len=1]"
     },
     {
       "$id": 46,
       "<8C7DD24D>": "<05DAAAA3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Oh?"
+      "<DBAF43F0>": "Oh[ML:line len=1]?"
     },
     {
       "$id": 47,

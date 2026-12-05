@@ -1,0 +1,324 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01060100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 2,
+      "label": "ev01060100_0013",
+      "style": 124,
+      "name": "Why'd you stop me?"
+    },
+    {
+      "$id": 3,
+      "label": "ev01060100_0016",
+      "style": 124,
+      "name": "If he hadn't butted in..."
+    },
+    {
+      "$id": 4,
+      "label": "ev01060100_0020",
+      "style": 124,
+      "name": "Could you have taken it?"
+    },
+    {
+      "$id": 5,
+      "label": "ev01060100_0025",
+      "style": 124,
+      "name": "Their attack?"
+    },
+    {
+      "$id": 6,
+      "label": "ev01060100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]Ngh...![ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev01060100_0040",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev01060100_0045",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 9,
+      "label": "ev01060100_0050",
+      "style": 124,
+      "name": "Joran made the right call."
+    },
+    {
+      "$id": 10,
+      "label": "ev01060100_0060",
+      "style": 124,
+      "name": "If Joran hadn't used his power back there,\nyou'd have been the first one down."
+    },
+    {
+      "$id": 11,
+      "label": "ev01060100_0070",
+      "style": 124,
+      "name": "Even so[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev01060100_0075",
+      "style": 124,
+      "name": "He didn't have to go out there and get himself beaten!"
+    },
+    {
+      "$id": 13,
+      "label": "ev01060100_0080",
+      "style": 124,
+      "name": "Joran wanted to protect you."
+    },
+    {
+      "$id": 14,
+      "label": "ev01060100_0100",
+      "style": 124,
+      "name": "He drew Gessel's team in..."
+    },
+    {
+      "$id": 15,
+      "label": "ev01060100_0105",
+      "style": 124,
+      "name": "...and even gave us an opening to counter."
+    },
+    {
+      "$id": 16,
+      "label": "ev01060100_0090",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev01060100_0110",
+      "style": 124,
+      "name": "Not taking advantage of it"
+    },
+    {
+      "$id": 18,
+      "label": "ev01060100_0115",
+      "style": 124,
+      "name": "was on us[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev01060100_0120",
+      "style": 124,
+      "name": "But..."
+    },
+    {
+      "$id": 20,
+      "label": "ev01060100_0130",
+      "style": 124,
+      "name": "That's enough!"
+    },
+    {
+      "$id": 21,
+      "label": "ev01060100_0140",
+      "style": 124,
+      "name": "Stop fighting[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev01060100_0150",
+      "style": 124,
+      "name": "It's my fault[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev01060100_0160",
+      "style": 124,
+      "name": "If I'd just been more dependable[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev01060100_0170",
+      "style": 124,
+      "name": "...we wouldn't have lost[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev01060100_0175",
+      "style": 124,
+      "name": "[ML:undisp ]Sniff..."
+    },
+    {
+      "$id": 26,
+      "label": "ev01060100_0180",
+      "style": 124,
+      "name": "Joran[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev01060100_0190",
+      "style": 124,
+      "name": "And we'd even made it to the finals[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev01060100_0195",
+      "style": 124,
+      "name": "I'm sorry[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev01060100_0200",
+      "style": 124,
+      "name": "And today was supposed to be a special day[ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev01060100_0210",
+      "style": 124,
+      "name": "I'm so sorry[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev01060100_0220",
+      "style": 124,
+      "name": "A special day?"
+    },
+    {
+      "$id": 32,
+      "label": "ev01060100_0230",
+      "style": 124,
+      "name": "A birthday."
+    },
+    {
+      "$id": 33,
+      "label": "ev01060100_0240",
+      "style": 124,
+      "name": "A birthday?"
+    },
+    {
+      "$id": 34,
+      "label": "ev01060100_0250",
+      "style": 124,
+      "name": "Yours, obviously. Your second term starts today, right?"
+    },
+    {
+      "$id": 35,
+      "label": "ev01060100_0260",
+      "style": 124,
+      "name": "Don't you forget it."
+    },
+    {
+      "$id": 36,
+      "label": "ev01060100_0270",
+      "style": 124,
+      "name": "Ah[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev01060100_0280",
+      "style": 124,
+      "name": "I wanted to start it with a win."
+    },
+    {
+      "$id": 38,
+      "label": "ev01060100_0285",
+      "style": 124,
+      "name": "You were really fired up for it, weren't you, Lanz?"
+    },
+    {
+      "$id": 39,
+      "label": "ev01060100_0290",
+      "style": 124,
+      "name": "Shut up[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev01060100_0300",
+      "style": 124,
+      "name": "Hey."
+    },
+    {
+      "$id": 41,
+      "label": "ev01060100_0310",
+      "style": 124,
+      "name": "What?"
+    },
+    {
+      "$id": 42,
+      "label": "ev01060100_0320",
+      "style": 124,
+      "name": "You should really apologize to him."
+    },
+    {
+      "$id": 43,
+      "label": "ev01060100_0330",
+      "style": 124,
+      "name": "[ML:line len=1]If I feel like it."
+    },
+    {
+      "$id": 44,
+      "label": "ev01060100_0340",
+      "style": 124,
+      "name": "Our lifespan is ten years."
+    },
+    {
+      "$id": 45,
+      "label": "ev01060100_0350",
+      "style": 124,
+      "name": "From the moment we're born, we count them as terms...\nfirst, second... until our last, the tenth."
+    },
+    {
+      "$id": 46,
+      "label": "ev01060100_0360",
+      "style": 124,
+      "name": "For those ten years..."
+    },
+    {
+      "$id": 47,
+      "label": "ev01060100_0365",
+      "style": 124,
+      "name": "...we keep fighting."
+    },
+    {
+      "$id": 48,
+      "label": "ev01060100_0370",
+      "style": 124,
+      "name": "To be precise, few of us can keep\nfighting for the full ten years."
+    },
+    {
+      "$id": 49,
+      "label": "ev01060100_0380",
+      "style": 124,
+      "name": "Most, before they reach their tenth term..."
+    },
+    {
+      "$id": 50,
+      "label": "ev01060100_0385",
+      "style": 124,
+      "name": "...lose their lives on the battlefield."
+    },
+    {
+      "$id": 51,
+      "label": "ev01060100_0390",
+      "style": 124,
+      "name": "But for those who do manage to safely\nreach the end of their lifespan..."
+    }
+  ]
+}

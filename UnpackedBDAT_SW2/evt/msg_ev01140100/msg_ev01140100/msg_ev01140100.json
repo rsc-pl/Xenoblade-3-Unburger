@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01140100_0010",
+      "style": 124,
+      "name": "Lanz. Eunie[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev01140100_0020",
+      "style": 124,
+      "name": "Yeah?"
+    },
+    {
+      "$id": 3,
+      "label": "ev01140100_0030",
+      "style": 124,
+      "name": "On this mission..."
+    },
+    {
+      "$id": 4,
+      "label": "ev01140100_0035",
+      "style": 124,
+      "name": "...no pushing it, and no reckless moves."
+    },
+    {
+      "$id": 5,
+      "label": "ev01140100_0040",
+      "style": 124,
+      "name": "Hey, hey, hey! Half of me's made of pushing\nmy limits and doing reckless stuff!"
+    },
+    {
+      "$id": 6,
+      "label": "ev01140100_0050",
+      "style": 124,
+      "name": "Without that, our combat strength'll\ntake a massive hit[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev01140100_0060",
+      "style": 124,
+      "name": "[ML:line len=1]Lanz."
+    },
+    {
+      "$id": 8,
+      "label": "ev01140100_0070",
+      "style": 124,
+      "name": "[ML:line len=1]you know."
+    },
+    {
+      "$id": 9,
+      "label": "ev01140100_0080",
+      "style": 124,
+      "name": "Lanz."
+    },
+    {
+      "$id": 10,
+      "label": "ev01140100_0085",
+      "style": 124,
+      "name": "Don't try to carry it all yourself."
+    },
+    {
+      "$id": 11,
+      "label": "ev01140100_0090",
+      "style": 124,
+      "name": "[ML:line len=1 ]I-It was a joke."
+    },
+    {
+      "$id": 12,
+      "label": "ev01140100_0091",
+      "style": 124,
+      "name": "Don't look at me like that."
+    },
+    {
+      "$id": 13,
+      "label": "ev01140100_0100",
+      "style": 124,
+      "name": "Is it that obvious?"
+    },
+    {
+      "$id": 14,
+      "label": "ev01140100_0110",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev01140100_0115",
+      "style": 124,
+      "name": "Something feels... off."
+    },
+    {
+      "$id": 16,
+      "label": "ev01140100_0120",
+      "style": 124,
+      "name": "It's not[ML:line len=1] a good feeling."
+    },
+    {
+      "$id": 17,
+      "label": "ev01140100_0130",
+      "style": 124,
+      "name": "Noah's hunches are always right."
+    },
+    {
+      "$id": 18,
+      "label": "ev01140100_0140",
+      "style": 124,
+      "name": "You'd better listen to what he says, mo."
+    },
+    {
+      "$id": 19,
+      "label": "ev01140100_0150",
+      "style": 124,
+      "name": "...Got it[ML:line len=1]"
+    }
+  ]
+}

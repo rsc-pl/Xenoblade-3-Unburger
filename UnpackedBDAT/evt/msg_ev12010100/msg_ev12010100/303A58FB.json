@@ -18,25 +18,25 @@
       "$id": 1,
       "<8C7DD24D>": "<90DFCDED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Um..."
+      "<DBAF43F0>": "Um[ML:line ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<08E7EF9A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Um..."
+      "<DBAF43F0>": "Um[ML:line ]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<2E97E326>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmm?"
+      "<DBAF43F0>": "[ML:undisp ]Hmm[ML:line ]?"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<904984A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Um... well..."
+      "<DBAF43F0>": "Um[ML:line ] well[ML:line ]"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<ADB081B9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]*Yaaawn*..."
+      "<DBAF43F0>": "[ML:undisp ]Yaaawn[ML:line ]"
     },
     {
       "$id": 7,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<AA36A41B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That person..."
+      "<DBAF43F0>": "That person[ML:line ]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<5A866363>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Seriously?"
+      "<DBAF43F0>": "[ML:line ]Seriously?"
     }
   ]
 }

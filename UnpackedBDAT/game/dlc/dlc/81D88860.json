@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<314AED44>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "An event will occur in the next stage."
+      "<DBAF43F0>": "A Happening will occur in the next stage."
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<478053AE>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "A lucky event will occur in the next\nstage."
+      "<DBAF43F0>": "A lucky Happening will occur in the next\nstage."
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<48B551E9>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Either lucky monsters or Moebius\nwill pay you a visit in the next stage."
+      "<DBAF43F0>": "Either a lucky monster or an interfering\nMoebius will appear in the next stage."
     },
     {
       "$id": 4,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<2E32F05A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "All items in the next shop will\nhave Legendary rarity."
+      "<DBAF43F0>": "All items in the next shop will\nhave Epic rarity."
     },
     {
       "$id": 10,
@@ -102,13 +102,13 @@
       "$id": 15,
       "<8C7DD24D>": "<BB9CA47A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Receive a Shuffle Ticket, but lose\none block of Launch Charge."
+      "<DBAF43F0>": "Receive a Shuffle Ticket, but lose\none block of Rising Charge."
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<B34E5190>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Receive one block of Launch Charge,\nbut lose one Shuffle Ticket."
+      "<DBAF43F0>": "Receive one block of Rising Charge,\nbut lose one Shuffle Ticket."
     },
     {
       "$id": 17,

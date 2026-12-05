@@ -1,0 +1,114 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03170100_0010",
+      "style": 124,
+      "name": "This soldier is[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03170100_0015",
+      "style": 124,
+      "name": "Taion?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03170100_0020",
+      "style": 124,
+      "name": "You mean... these people, sir?"
+    },
+    {
+      "$id": 4,
+      "label": "ev03170100_0030",
+      "style": 124,
+      "name": "Yep. You'll take care of it for me, won't you?"
+    },
+    {
+      "$id": 5,
+      "label": "ev03170100_0040",
+      "style": 124,
+      "name": "Why?"
+    },
+    {
+      "$id": 6,
+      "label": "ev03170100_0045",
+      "style": 124,
+      "name": "Because they are colluding with enemy soldiers?"
+    },
+    {
+      "$id": 7,
+      "label": "ev03170100_0050",
+      "style": 124,
+      "name": "Even if that is the case, we must\nfirst analyze the intelligence[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev03170100_0060",
+      "style": 124,
+      "name": "Ugh, you're such a pain."
+    },
+    {
+      "$id": 9,
+      "label": "ev03170100_0065",
+      "style": 124,
+      "name": "I suppose I could just do it like K did[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev03170100_0070",
+      "style": 124,
+      "name": "[ML:line len=1]but I've changed my mind."
+    },
+    {
+      "$id": 11,
+      "label": "ev03170100_0075",
+      "style": 124,
+      "name": "This is no fun."
+    },
+    {
+      "$id": 12,
+      "label": "ev03170100_0080",
+      "style": 124,
+      "name": "\"This time\"... let's try a different method."
+    },
+    {
+      "$id": 13,
+      "label": "ev03170100_0090",
+      "style": 124,
+      "name": "C-Consul?"
+    },
+    {
+      "$id": 14,
+      "label": "ev03170100_0100",
+      "style": 124,
+      "name": "Alright then, Isurugi. Let's begin[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev03170100_0110",
+      "style": 124,
+      "name": "Now, let it all spill out."
+    },
+    {
+      "$id": 16,
+      "label": "ev03170100_0120",
+      "style": 124,
+      "name": "Every emotion buried\ndeep beneath your consciousness[ML:line len=1]"
+    }
+  ]
+}

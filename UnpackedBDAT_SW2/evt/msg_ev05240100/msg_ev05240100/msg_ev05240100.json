@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05240100_0010",
+      "style": 124,
+      "name": "Sena[ML:line len=1] right?"
+    },
+    {
+      "$id": 2,
+      "label": "ev05240100_0020",
+      "style": 124,
+      "name": "Huh? Ah[ML:line len=1] um, you're[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05240100_0030",
+      "style": 124,
+      "name": "I'm Mio, from the third term."
+    },
+    {
+      "$id": 4,
+      "label": "ev05240100_0040",
+      "style": 124,
+      "name": "Nice to meet you properly, I guess?"
+    },
+    {
+      "$id": 5,
+      "label": "ev05240100_0050",
+      "style": 124,
+      "name": "S-Sorry! I couldn't remember your name right away[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05240100_0060",
+      "style": 124,
+      "name": "L-Likewise[ML:line len=1] n-nice to meet you."
+    },
+    {
+      "$id": 7,
+      "label": "ev05240100_0070",
+      "style": 124,
+      "name": "U-Um[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05240100_0080",
+      "style": 124,
+      "name": "Right now, I'm looking for a partner for a mock battle."
+    },
+    {
+      "$id": 9,
+      "label": "ev05240100_0090",
+      "style": 124,
+      "name": "For a mock battle?"
+    },
+    {
+      "$id": 10,
+      "label": "ev05240100_0100",
+      "style": 124,
+      "name": "I'm pretty confident in my speed, but[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05240100_0105",
+      "style": 124,
+      "name": "when it comes to strength, I'm hopeless."
+    },
+    {
+      "$id": 12,
+      "label": "ev05240100_0110",
+      "style": 124,
+      "name": "The squad leader recommended you to me."
+    },
+    {
+      "$id": 13,
+      "label": "ev05240100_0115",
+      "style": 124,
+      "name": "He said you're incredibly strong."
+    },
+    {
+      "$id": 14,
+      "label": "ev05240100_0120",
+      "style": 124,
+      "name": "Th-That's not true! I'm just average[ML:line len=1] Just average!"
+    },
+    {
+      "$id": 15,
+      "label": "ev05240100_0130",
+      "style": 124,
+      "name": "What do you think? Want to team up?"
+    },
+    {
+      "$id": 16,
+      "label": "ev05240100_0140",
+      "style": 124,
+      "name": "Team up?"
+    },
+    {
+      "$id": 17,
+      "label": "ev05240100_0150",
+      "style": 124,
+      "name": "Are you sure? With someone like me[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05240100_0160",
+      "style": 124,
+      "name": "I'm the one asking you, you know."
+    },
+    {
+      "$id": 19,
+      "label": "ev05240100_0165",
+      "style": 124,
+      "name": "The choice is yours."
+    },
+    {
+      "$id": 20,
+      "label": "ev05240100_0170",
+      "style": 124,
+      "name": "W-Well, if you're okay with me[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev05240100_0175",
+      "style": 124,
+      "name": "I'd love to[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05240100_0180",
+      "style": 124,
+      "name": "Really? Yay!"
+    },
+    {
+      "$id": 23,
+      "label": "ev05240100_0190",
+      "style": 124,
+      "name": "Then it's decided."
+    },
+    {
+      "$id": 24,
+      "label": "ev05240100_0200",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] Thank you."
+    }
+  ]
+}

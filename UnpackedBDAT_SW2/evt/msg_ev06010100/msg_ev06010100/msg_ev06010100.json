@@ -1,0 +1,96 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06010100_0010",
+      "style": 124,
+      "name": "You made a choice."
+    },
+    {
+      "$id": 2,
+      "label": "ev06010100_0020",
+      "style": 124,
+      "name": "Are you satisfied with how it ended?"
+    },
+    {
+      "$id": 3,
+      "label": "ev06010100_0025",
+      "style": 124,
+      "name": "Is this the future you wanted?"
+    },
+    {
+      "$id": 4,
+      "label": "ev06010100_0030",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 5,
+      "label": "ev06010100_0040",
+      "style": 124,
+      "name": "Where[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06010100_0050",
+      "style": 124,
+      "name": "You've lived through countless versions of yourself."
+    },
+    {
+      "$id": 7,
+      "label": "ev06010100_0060",
+      "style": 124,
+      "name": "Just as this world has."
+    },
+    {
+      "$id": 8,
+      "label": "ev06010100_0070",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev06010100_0080",
+      "style": 124,
+      "name": "Once again, you've lost something precious."
+    },
+    {
+      "$id": 10,
+      "label": "ev06010100_0090",
+      "style": 124,
+      "name": "Are you sad?"
+    },
+    {
+      "$id": 11,
+      "label": "ev06010100_0095",
+      "style": 124,
+      "name": "If you could, would you start over?"
+    },
+    {
+      "$id": 12,
+      "label": "ev06010100_0100",
+      "style": 124,
+      "name": "Or[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06010100_0110",
+      "style": 124,
+      "name": "do you want to remain in the \"eternal now\"?"
+    }
+  ]
+}

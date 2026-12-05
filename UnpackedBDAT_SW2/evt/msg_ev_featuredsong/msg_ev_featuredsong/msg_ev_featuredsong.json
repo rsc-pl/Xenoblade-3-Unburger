@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "featured_lyrics0010",
+      "style": 170,
+      "name": "I just gaze at my palm"
+    },
+    {
+      "$id": 2,
+      "label": "featured_lyrics0020",
+      "style": 170,
+      "name": "Remembering the warmth of your hand"
+    },
+    {
+      "$id": 3,
+      "label": "featured_lyrics0030",
+      "style": 170,
+      "name": "I thought I could always protect you, no matter what"
+    },
+    {
+      "$id": 4,
+      "label": "featured_lyrics0040",
+      "style": 170,
+      "name": "I had convinced myself that was what you wished for"
+    },
+    {
+      "$id": 5,
+      "label": "featured_lyrics0050",
+      "style": 170,
+      "name": "There is nothing left between us"
+    },
+    {
+      "$id": 6,
+      "label": "featured_lyrics0060",
+      "style": 170,
+      "name": "I was running from that truth"
+    },
+    {
+      "$id": 7,
+      "label": "featured_lyrics0070",
+      "style": 170,
+      "name": "Even after you left, those feelings enfold me"
+    },
+    {
+      "$id": 8,
+      "label": "featured_lyrics0080",
+      "style": 170,
+      "name": "Having lost everything, I need you"
+    },
+    {
+      "$id": 9,
+      "label": "featured_lyrics0100",
+      "style": 170,
+      "name": "When I lost sight of the path ahead and didn't know what to do"
+    },
+    {
+      "$id": 10,
+      "label": "featured_lyrics0110",
+      "style": 170,
+      "name": "You appeared and guided me, and yet"
+    },
+    {
+      "$id": 11,
+      "label": "featured_lyrics0120",
+      "style": 170,
+      "name": "Until now, I had been sure I could do anything"
+    },
+    {
+      "$id": 12,
+      "label": "featured_lyrics0130",
+      "style": 170,
+      "name": "That mistaken belief only makes me more miserable"
+    }
+  ]
+}

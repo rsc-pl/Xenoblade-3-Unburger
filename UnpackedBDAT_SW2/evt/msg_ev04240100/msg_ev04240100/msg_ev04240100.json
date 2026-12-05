@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04240100_0010",
+      "style": 124,
+      "name": "To think we would meet again like this."
+    },
+    {
+      "$id": 2,
+      "label": "ev04240100_0015",
+      "style": 124,
+      "name": "It's ironic."
+    },
+    {
+      "$id": 3,
+      "label": "ev04240100_0020",
+      "style": 124,
+      "name": "This, too, is en."
+    },
+    {
+      "$id": 4,
+      "label": "ev04240100_0025",
+      "style": 124,
+      "name": "That is how I see it."
+    },
+    {
+      "$id": 5,
+      "label": "ev04240100_0030",
+      "style": 124,
+      "name": "En[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev04240100_0033",
+      "style": 124,
+      "name": "That sounds just like you."
+    },
+    {
+      "$id": 7,
+      "label": "ev04240100_0036",
+      "style": 124,
+      "name": "If I recall, the meaning is[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev04240100_0040",
+      "style": 124,
+      "name": "Fate[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev04240100_0045",
+      "style": 124,
+      "name": "In your people's words, yes."
+    },
+    {
+      "$id": 10,
+      "label": "ev04240100_0050",
+      "style": 124,
+      "name": "Fate, is it[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev04240100_0060",
+      "style": 124,
+      "name": "Why did you accept this mission?"
+    },
+    {
+      "$id": 12,
+      "label": "ev04240100_0065",
+      "style": 124,
+      "name": "For your colony's revival?"
+    },
+    {
+      "$id": 13,
+      "label": "ev04240100_0070",
+      "style": 124,
+      "name": "You knew?"
+    },
+    {
+      "$id": 14,
+      "label": "ev04240100_0080",
+      "style": 124,
+      "name": "I heard rumors... that after your colony\nwas seized, you were blamed and imprisoned."
+    },
+    {
+      "$id": 15,
+      "label": "ev04240100_0090",
+      "style": 124,
+      "name": "A natural result."
+    },
+    {
+      "$id": 16,
+      "label": "ev04240100_0100",
+      "style": 124,
+      "name": "Perhaps it would have been better if\nI had cut you down then and there[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev04240100_0110",
+      "style": 124,
+      "name": "That is something to decide"
+    },
+    {
+      "$id": 18,
+      "label": "ev04240100_0113",
+      "style": 124,
+      "name": "when this life of mine ends."
+    },
+    {
+      "$id": 19,
+      "label": "ev04240100_0116",
+      "style": 124,
+      "name": "For now, I am grateful[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev04240100_0120",
+      "style": 124,
+      "name": "now that I have been given an Iron Giant God."
+    },
+    {
+      "$id": 21,
+      "label": "ev04240100_0125",
+      "style": 124,
+      "name": "Because now, I have an \"opportunity.\""
+    },
+    {
+      "$id": 22,
+      "label": "ev04240100_0130",
+      "style": 124,
+      "name": "An \"opportunity,\" huh[ML:line len=1]"
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03295100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Haa[ML:line len=1] Haa[ML:line len=1] Haa[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03295100_0020",
+      "style": 124,
+      "name": "Please... stop it, Commander[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev03295100_0030",
+      "style": 124,
+      "name": "We have no reason to fight you."
+    },
+    {
+      "$id": 4,
+      "label": "ev03295100_0040",
+      "style": 124,
+      "name": "But if you still want a life[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03295100_0045",
+      "style": 124,
+      "name": "then please, take mine."
+    },
+    {
+      "$id": 6,
+      "label": "ev03295100_0050",
+      "style": 124,
+      "name": "Taion!?"
+    },
+    {
+      "$id": 7,
+      "label": "ev03295100_0060",
+      "style": 124,
+      "name": "If that will satisfy you[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev03295100_0070",
+      "style": 124,
+      "name": "If it will put Nami-san's resentment to rest, then I[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev03295100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Heh heh heh heh[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev03295100_0085",
+      "style": 124,
+      "name": "[ML:undisp ]Ahahahahahaha![ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev03295100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Wh-[ML:line len=1]!?"
+    },
+    {
+      "$id": 12,
+      "label": "ev03295100_0100",
+      "style": 124,
+      "name": "Th-the Commander?!"
+    },
+    {
+      "$id": 13,
+      "label": "ev03295100_0110",
+      "style": 124,
+      "name": "He turned into mud, mo!"
+    },
+    {
+      "$id": 14,
+      "label": "ev03295100_0120",
+      "style": 124,
+      "name": "[ML:line len=1 ]Do you know what it's like to feel so nostalgic\nthat you start trembling?"
+    },
+    {
+      "$id": 15,
+      "label": "ev03295100_0130",
+      "style": 124,
+      "name": "Th-That voice[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev03295100_0140",
+      "style": 124,
+      "name": "It's been a while[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev03295100_0143",
+      "style": 124,
+      "name": "I had forgotten[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev03295100_0146",
+      "style": 124,
+      "name": "How nostalgic[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev03295100_0150",
+      "style": 124,
+      "name": "Words that let you feel time passing..."
+    },
+    {
+      "$id": 20,
+      "label": "ev03295100_0155",
+      "style": 124,
+      "name": "When you only live ten years or so,\nthey're just words, aren't they?"
+    },
+    {
+      "$id": 21,
+      "label": "ev03295100_0160",
+      "style": 124,
+      "name": "You never really feel them."
+    },
+    {
+      "$id": 22,
+      "label": "ev03295100_0170",
+      "style": 124,
+      "name": "But now[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev03295100_0180",
+      "style": 124,
+      "name": "N-No, it cannot be[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev03295100_0190",
+      "style": 124,
+      "name": "Noah[ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev03295100_0193",
+      "style": 124,
+      "name": "Eunie[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev03295100_0196",
+      "style": 124,
+      "name": "Riku[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev03295100_0199",
+      "style": 124,
+      "name": "Lanz..."
+    },
+    {
+      "$id": 28,
+      "label": "ev03295100_0200",
+      "style": 124,
+      "name": "Right now, I even find it moving[ML:line len=1 ]"
+    },
+    {
+      "$id": 29,
+      "label": "ev03295100_0210",
+      "style": 124,
+      "name": "Joran..."
+    },
+    {
+      "$id": 30,
+      "label": "ev03295100_0220",
+      "style": 124,
+      "name": "Truly[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev03295100_0225",
+      "style": 124,
+      "name": "I feel like I could cry."
+    },
+    {
+      "$id": 32,
+      "label": "ev03295100_0230",
+      "style": 124,
+      "name": "Joran[ML:line len=1]"
+    },
+    {
+      "$id": 33,
+      "label": "ev03295100_0235",
+      "style": 124,
+      "name": "You[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev03295100_0240",
+      "style": 124,
+      "name": "Joran?"
+    },
+    {
+      "$id": 35,
+      "label": "ev03295100_0250",
+      "style": 124,
+      "name": "Do you know him?"
+    },
+    {
+      "$id": 36,
+      "label": "ev03295100_0260",
+      "style": 124,
+      "name": "No[ML:line len=1] wait, I do know him[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev03295100_0270",
+      "style": 124,
+      "name": "Yes, Joran[ML:line len=1]\nAmidst the rubble and the flames[ML:line len=1]"
+    },
+    {
+      "$id": 38,
+      "label": "ev03295100_0280",
+      "style": 124,
+      "name": "He died in a battle with Agnus[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev03295100_0285",
+      "style": 124,
+      "name": "An old friend[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev03295100_0290",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 41,
+      "label": "ev03295100_0295",
+      "style": 124,
+      "name": "Is this for real!?"
+    },
+    {
+      "$id": 42,
+      "label": "ev03295100_0300",
+      "style": 124,
+      "name": "How is that possible[ML:line len=1]!?"
+    },
+    {
+      "$id": 43,
+      "label": "ev03295100_0310",
+      "style": 124,
+      "name": "Unless that memory is wrong[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev03295100_0320",
+      "style": 124,
+      "name": "Noah[ML:line len=1]?"
+    },
+    {
+      "$id": 45,
+      "label": "ev03295100_0330",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev03295100_0340",
+      "style": 124,
+      "name": "Joran..."
+    },
+    {
+      "$id": 47,
+      "label": "ev03295100_0350",
+      "style": 124,
+      "name": "Are you... *that* Joran!?"
+    },
+    {
+      "$id": 48,
+      "label": "ev03295100_0355",
+      "style": 124,
+      "name": "Y-You were alive!?"
+    },
+    {
+      "$id": 49,
+      "label": "ev03295100_0360",
+      "style": 124,
+      "name": "Alive?"
+    },
+    {
+      "$id": 50,
+      "label": "ev03295100_0365",
+      "style": 124,
+      "name": "No, that's not it."
+    },
+    {
+      "$id": 51,
+      "label": "ev03295100_0370",
+      "style": 124,
+      "name": "I died back then."
+    },
+    {
+      "$id": 52,
+      "label": "ev03295100_0380",
+      "style": 124,
+      "name": "That's exactly why I can be here now."
+    },
+    {
+      "$id": 53,
+      "label": "ev03295100_0390",
+      "style": 124,
+      "name": "My name is J."
+    },
+    {
+      "$id": 54,
+      "label": "ev03295100_0400",
+      "style": 124,
+      "name": "I[ML:line len=1]"
+    },
+    {
+      "$id": 55,
+      "label": "ev03295100_0410",
+      "style": 124,
+      "name": "I became Moebius."
+    },
+    {
+      "$id": 56,
+      "label": "ev03295100_0420",
+      "style": 124,
+      "name": "Wh-What[ML:line len=1 ] Moebius!?"
+    },
+    {
+      "$id": 57,
+      "label": "ev03295100_0430",
+      "style": 124,
+      "name": "J-Joran[ML:line len=1]"
+    },
+    {
+      "$id": 58,
+      "label": "ev03295100_0440",
+      "style": 124,
+      "name": "That's how I got this power."
+    },
+    {
+      "$id": 59,
+      "label": "ev03295100_0450",
+      "style": 124,
+      "name": "You see, I can take people's memories..."
+    },
+    {
+      "$id": 60,
+      "label": "ev03295100_0455",
+      "style": 124,
+      "name": "and transfer them into Mud Dolls."
+    },
+    {
+      "$id": 61,
+      "label": "ev03295100_0460",
+      "style": 124,
+      "name": "Into Mud Dolls[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev03295100_0470",
+      "style": 124,
+      "name": "you can transfer them?"
+    },
+    {
+      "$id": 63,
+      "label": "ev03295100_0492",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 64,
+      "label": "ev03295100_0493",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 65,
+      "label": "ev03295100_0500",
+      "style": 124,
+      "name": "N-No[ML:line len=1 ] I still[ML:line len=1 ]"
+    },
+    {
+      "$id": 66,
+      "label": "ev03295100_0510",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 67,
+      "label": "ev03295100_0511",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 68,
+      "label": "ev03295100_0512",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 69,
+      "label": "ev03295100_0513",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 70,
+      "label": "ev03295100_0514",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 71,
+      "label": "ev03295100_0515",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 72,
+      "label": "ev03295100_0520",
+      "style": 124,
+      "name": "I don't want to die. I don't want\nto die in a place like this!"
+    },
+    {
+      "$id": 73,
+      "label": "ev03295100_0530",
+      "style": 124,
+      "name": "That's why I said I didn't want to do this[ML:line len=1]\nbut you forced me[ML:line len=1]"
+    },
+    {
+      "$id": 74,
+      "label": "ev03295100_0540",
+      "style": 124,
+      "name": "It's awful[ML:line len=1]\nmaking only us fight[ML:line len=1]"
+    },
+    {
+      "$id": 75,
+      "label": "ev03295100_0550",
+      "style": 124,
+      "name": "Their bodies may be mud, but their feelings\nare exactly those of the originals."
+    },
+    {
+      "$id": 76,
+      "label": "ev03295100_0560",
+      "style": 124,
+      "name": "They have no hearts, though, so\nthey speak with brutal honesty."
+    },
+    {
+      "$id": 77,
+      "label": "ev03295100_0570",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 78,
+      "label": "ev03295100_0580",
+      "style": 124,
+      "name": "Joran[ML:line len=1]"
+    },
+    {
+      "$id": 79,
+      "label": "ev03295100_0590",
+      "style": 124,
+      "name": "To be perfectly honest..."
+    },
+    {
+      "$id": 80,
+      "label": "ev03295100_0593",
+      "style": 124,
+      "name": "it wasn't small-fry like these,"
+    },
+    {
+      "$id": 81,
+      "label": "ev03295100_0596",
+      "style": 124,
+      "name": "It was Noah, Eunie, and Lanz..."
+    },
+    {
+      "$id": 82,
+      "label": "ev03295100_0599",
+      "style": 124,
+      "name": "that I wanted to make into my dolls."
+    },
+    {
+      "$id": 83,
+      "label": "ev03295100_0600",
+      "style": 124,
+      "name": "What words would come out of those\ncool, composed faces of yours..."
+    },
+    {
+      "$id": 84,
+      "label": "ev03295100_0605",
+      "style": 124,
+      "name": "I so wanted to hear them[ML:line len=1]"
+    },
+    {
+      "$id": 85,
+      "label": "ev03295100_0610",
+      "style": 124,
+      "name": "If only you hadn't become Ouroboros[ML:line len=1]"
+    },
+    {
+      "$id": 86,
+      "label": "ev03295100_0615",
+      "style": 124,
+      "name": "[ML:undisp ]Heh heh heh[ML:line len=1]"
+    },
+    {
+      "$id": 87,
+      "label": "ev03295100_0620",
+      "style": 124,
+      "name": "Y-You[ML:line len=1 ]"
+    },
+    {
+      "$id": 88,
+      "label": "ev03295100_0630",
+      "style": 124,
+      "name": "You were never like this. What happened to you!?"
+    },
+    {
+      "$id": 89,
+      "label": "ev03295100_0640",
+      "style": 124,
+      "name": "What did you ever know about me?"
+    },
+    {
+      "$id": 90,
+      "label": "ev03295100_0645",
+      "style": 124,
+      "name": "You didn't know anything."
+    },
+    {
+      "$id": 91,
+      "label": "ev03295100_0650",
+      "style": 124,
+      "name": "This is who I am, Eunie."
+    },
+    {
+      "$id": 92,
+      "label": "ev03295100_0655",
+      "style": 124,
+      "name": "The real me."
+    },
+    {
+      "$id": 93,
+      "label": "ev03295100_0660",
+      "style": 124,
+      "name": "There's no need to hide anymore."
+    },
+    {
+      "$id": 94,
+      "label": "ev03295100_0665",
+      "style": 124,
+      "name": "I can just be myself."
+    },
+    {
+      "$id": 95,
+      "label": "ev03295100_0670",
+      "style": 124,
+      "name": "Since becoming Moebius,\nI've been at my absolute peak."
+    },
+    {
+      "$id": 96,
+      "label": "ev03295100_0680",
+      "style": 124,
+      "name": "So feel it!"
+    },
+    {
+      "$id": 97,
+      "label": "ev03295100_0685",
+      "style": 124,
+      "name": "Feel my joy!"
+    },
+    {
+      "$id": 98,
+      "label": "ev03295100_0690",
+      "style": 124,
+      "name": "Feel this elation of mine!"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06210100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Hngh[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06210100_0015",
+      "style": 124,
+      "name": "[ML:undisp ]HRAAAAAAGH!"
+    },
+    {
+      "$id": 3,
+      "label": "ev06210100_0020",
+      "style": 124,
+      "name": "Sword of [System:Ruby rt=Origin ]the End[/System:Ruby][ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06210100_0021",
+      "style": 124,
+      "name": "You intend to sever everything?"
+    },
+    {
+      "$id": 5,
+      "label": "ev06210100_0030",
+      "style": 124,
+      "name": "To sever [System:Ruby rt=Moebius ]us[/System:Ruby], who are sustained by life itself?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06210100_0035",
+      "style": 124,
+      "name": "This very world?"
+    },
+    {
+      "$id": 7,
+      "label": "ev06210100_0040",
+      "style": 124,
+      "name": "If the world binds life, then I'll sever the world."
+    },
+    {
+      "$id": 8,
+      "label": "ev06210100_0045",
+      "style": 124,
+      "name": "That's all."
+    },
+    {
+      "$id": 9,
+      "label": "ev06210100_0050",
+      "style": 124,
+      "name": "You could never sever it!"
+    },
+    {
+      "$id": 10,
+      "label": "ev06210100_0051",
+      "style": 124,
+      "name": "That is the path I—the path we could never walk!"
+    },
+    {
+      "$id": 11,
+      "label": "ev06210100_0060",
+      "style": 124,
+      "name": "What path?! You never walked it. You ran away!"
+    },
+    {
+      "$id": 12,
+      "label": "ev06210100_0070",
+      "style": 124,
+      "name": "What did you say?!"
+    },
+    {
+      "$id": 13,
+      "label": "ev06210100_0080",
+      "style": 124,
+      "name": "If you'd really meant it,\nyou could've moved forward!"
+    },
+    {
+      "$id": 14,
+      "label": "ev06210100_0090",
+      "style": 124,
+      "name": "You never tried to move forward. The world[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev06210100_0095",
+      "style": 124,
+      "name": "Life... what the hell do you know about any of it?!"
+    },
+    {
+      "$id": 16,
+      "label": "ev06210100_0100",
+      "style": 124,
+      "name": "[ML:undisp ]GUAAAAAAAAARGH!!"
+    },
+    {
+      "$id": 17,
+      "label": "ev06210100_0115",
+      "style": 124,
+      "name": "[ML:undisp ]Guh!"
+    },
+    {
+      "$id": 18,
+      "label": "ev06210100_0120",
+      "style": 124,
+      "name": "Do you know why she traded places with me?"
+    },
+    {
+      "$id": 19,
+      "label": "ev06210100_0130",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev06210100_0140",
+      "style": 124,
+      "name": "That prison[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev06210100_0150",
+      "style": 124,
+      "name": "that was[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev06210100_0155",
+      "style": 124,
+      "name": "you."
+    },
+    {
+      "$id": 23,
+      "label": "ev06210100_0160",
+      "style": 124,
+      "name": "Eternal rule, built on reaping countless lives."
+    },
+    {
+      "$id": 24,
+      "label": "ev06210100_0170",
+      "style": 124,
+      "name": "Rule[ML:line len=1]?"
+    },
+    {
+      "$id": 25,
+      "label": "ev06210100_0180",
+      "style": 124,
+      "name": "She never wanted that."
+    },
+    {
+      "$id": 26,
+      "label": "ev06210100_0190",
+      "style": 124,
+      "name": "She simply wanted to live out her limited time\nwith you."
+    },
+    {
+      "$id": 27,
+      "label": "ev06210100_0200",
+      "style": 124,
+      "name": "And that should already have come true[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev06210100_0210",
+      "style": 124,
+      "name": "Is that why she gave her life to you[ML:line len=1]?"
+    },
+    {
+      "$id": 29,
+      "label": "ev06210100_0220",
+      "style": 124,
+      "name": "Even if it meant rejecting me[ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev06210100_0230",
+      "style": 124,
+      "name": "It wasn't a rejection."
+    },
+    {
+      "$id": 31,
+      "label": "ev06210100_0235",
+      "style": 124,
+      "name": "She understood you."
+    },
+    {
+      "$id": 32,
+      "label": "ev06210100_0240",
+      "style": 124,
+      "name": "To put an end to your sorrow..."
+    },
+    {
+      "$id": 33,
+      "label": "ev06210100_0245",
+      "style": 124,
+      "name": "she gave this body to me."
+    },
+    {
+      "$id": 34,
+      "label": "ev06210100_0250",
+      "style": 124,
+      "name": "By disappearing herself..."
+    },
+    {
+      "$id": 35,
+      "label": "ev06210100_0255",
+      "style": 124,
+      "name": "she wanted to live the \"now\" with you, not eternity[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev06210100_0260",
+      "style": 124,
+      "name": "That's what she wanted to pass on to you[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev06210100_0270",
+      "style": 124,
+      "name": "She left me behind and died, and you call that \"now\"?"
+    },
+    {
+      "$id": 38,
+      "label": "ev06210100_0280",
+      "style": 124,
+      "name": "You call that \"living together\"?!"
+    },
+    {
+      "$id": 39,
+      "label": "ev06210100_0285",
+      "style": 124,
+      "name": "Once she's gone, it all amounts to nothing[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev06210100_0290",
+      "style": 124,
+      "name": "You're the one who drove her to it."
+    },
+    {
+      "$id": 41,
+      "label": "ev06210100_0300",
+      "style": 124,
+      "name": "Please, realize that[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev06210100_0305",
+      "style": 124,
+      "name": "You're \"Noah,\" aren't you?"
+    },
+    {
+      "$id": 43,
+      "label": "ev06210100_0310",
+      "style": 124,
+      "name": "Why[ML:line len=1 ]"
+    },
+    {
+      "$id": 44,
+      "label": "ev06210100_0311",
+      "style": 124,
+      "name": "Why won't my feelings reach you?"
+    },
+    {
+      "$id": 45,
+      "label": "ev06210100_0320",
+      "style": 124,
+      "name": "[ML:undisp ]Gnh[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev06210100_0325",
+      "style": 124,
+      "name": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
+    },
+    {
+      "$id": 47,
+      "label": "ev06210100_0330",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 48,
+      "label": "ev06210100_0350",
+      "style": 124,
+      "name": "Damage to his Core?"
+    },
+    {
+      "$id": 49,
+      "label": "ev06210100_0355",
+      "style": 124,
+      "name": "Tch. Useless fool[ML:line len=1]"
+    },
+    {
+      "$id": 50,
+      "label": "ev06210100_0360",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 51,
+      "label": "ev06210100_0363",
+      "style": 124,
+      "name": "N is the wielder of the Sword of [System:Ruby rt=Origin ]the End[/System:Ruby][ML:line len=1]"
+    },
+    {
+      "$id": 52,
+      "label": "ev06210100_0366",
+      "style": 124,
+      "name": "We can't have him disappearing here."
+    },
+    {
+      "$id": 53,
+      "label": "ev06210100_0370",
+      "style": 124,
+      "name": "Isn't that right?"
+    },
+    {
+      "$id": 54,
+      "label": "ev06210100_0375",
+      "style": 124,
+      "name": "Z[ML:line len=1]"
+    },
+    {
+      "$id": 55,
+      "label": "ev06210100_0380",
+      "style": 124,
+      "name": "Can't be helped. If it's come to this[ML:line len=1]"
+    },
+    {
+      "$id": 56,
+      "label": "ev06210100_0390",
+      "style": 124,
+      "name": "[ML:undisp ]GWOOOOOOOH!"
+    },
+    {
+      "$id": 57,
+      "label": "ev06210100_0400",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 58,
+      "label": "ev06210100_0401",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 59,
+      "label": "ev06210100_0402",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 60,
+      "label": "ev06210100_0403",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 61,
+      "label": "ev06210100_0404",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 62,
+      "label": "ev06210100_0405",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 63,
+      "label": "ev06210100_0410",
+      "style": 124,
+      "name": "Look, the Queen!"
+    },
+    {
+      "$id": 64,
+      "label": "ev06210100_0420",
+      "style": 124,
+      "name": "Is that[ML:line len=1]"
+    },
+    {
+      "$id": 65,
+      "label": "ev06210100_0425",
+      "style": 124,
+      "name": "the Queen's true form?"
+    },
+    {
+      "$id": 66,
+      "label": "ev06210100_0430",
+      "style": 124,
+      "name": "Just as I thought. A machine, same as Keves."
+    },
+    {
+      "$id": 67,
+      "label": "ev06210100_0440",
+      "style": 124,
+      "name": "Bingo!"
+    },
+    {
+      "$id": 68,
+      "label": "ev06210100_0450",
+      "style": 124,
+      "name": "You couldn't put a dent in her in Keves, could you?"
+    },
+    {
+      "$id": 69,
+      "label": "ev06210100_0460",
+      "style": 124,
+      "name": "This time, you won't escape!"
+    }
+  ]
+}

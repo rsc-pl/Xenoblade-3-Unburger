@@ -1,0 +1,48 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev10030100_0010",
+      "style": 124,
+      "name": "Hmph. To think you'd all come strolling in\nhere. You've got nerve, Ouroboros."
+    },
+    {
+      "$id": 2,
+      "label": "ev10030100_0020",
+      "style": 124,
+      "name": "X."
+    },
+    {
+      "$id": 3,
+      "label": "ev10030100_0030",
+      "style": 124,
+      "name": "I won't let you get to Z."
+    },
+    {
+      "$id": 4,
+      "label": "ev10030100_0040",
+      "style": 124,
+      "name": "Don't you dare underestimate me."
+    },
+    {
+      "$id": 5,
+      "label": "ev10030100_0050",
+      "style": 124,
+      "name": "We can't afford to lose this fight."
+    }
+  ]
+}

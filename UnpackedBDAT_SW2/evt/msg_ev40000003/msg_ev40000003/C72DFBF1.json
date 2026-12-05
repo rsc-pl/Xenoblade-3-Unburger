@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<A37AE3D5>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "As always, you can see the \"Great Sword\" of the\nCadensia Region clearly even from here."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<82E2BF25>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "The Great Sword..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<2CE160A6>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Right now, that place is a fierce battleground\nbetween Keves and Agnus, isn't it?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<B1B26A04>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Um... yes, that's what I've heard."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<C6FE0D24>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I heard there was another large-scale\nbattle there recently..."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<10EFB0BA>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Well, that place is a key strategic point where\nthe Castles face each other down."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<45E28608>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I guess Keves and Agnus are both after it\nfor its strategic value."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<A837CB4A>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "...No matter the era, that Great Sword\nis always caught up in conflict."
+    }
+  ]
+}

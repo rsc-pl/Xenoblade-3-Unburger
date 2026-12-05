@@ -1,0 +1,234 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04210100_0010",
+      "style": 124,
+      "name": "Why, Your Majesty?"
+    },
+    {
+      "$id": 2,
+      "label": "ev04210100_0015",
+      "style": 124,
+      "name": "Why is our Colony 4 being targeted!?"
+    },
+    {
+      "$id": 3,
+      "label": "ev04210100_0020",
+      "style": 124,
+      "name": "You came into contact with Ouroboros."
+    },
+    {
+      "$id": 4,
+      "label": "ev04210100_0030",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 5,
+      "label": "ev04210100_0040",
+      "style": 124,
+      "name": "In a manner of speaking[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev04210100_0045",
+      "style": 124,
+      "name": "it is the removal of a contaminated target."
+    },
+    {
+      "$id": 7,
+      "label": "ev04210100_0050",
+      "style": 124,
+      "name": "C-Contaminated[ML:line len=1]?"
+    },
+    {
+      "$id": 8,
+      "label": "ev04210100_0060",
+      "style": 124,
+      "name": "Are you sayin' that we've been contaminated!?"
+    },
+    {
+      "$id": 9,
+      "label": "ev04210100_0070",
+      "style": 124,
+      "name": "Are you not?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04210100_0080",
+      "style": 124,
+      "name": "You're no longer under the Fire Clock of Life's protection,\nso you don't have to fight to the death."
+    },
+    {
+      "$id": 11,
+      "label": "ev04210100_0090",
+      "style": 124,
+      "name": "[ML:line len=1]Those who do not fight shall not live."
+    },
+    {
+      "$id": 12,
+      "label": "ev04210100_0100",
+      "style": 124,
+      "name": "That is our nation's law...\nand its truth, Ethel."
+    },
+    {
+      "$id": 13,
+      "label": "ev04210100_0110",
+      "style": 124,
+      "name": "Your[ML:line len=1] Majesty[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev04210100_0120",
+      "style": 124,
+      "name": "[ML:line len=1]But surely you'd regret being\neliminated out of hand."
+    },
+    {
+      "$id": 15,
+      "label": "ev04210100_0130",
+      "style": 124,
+      "name": "So[ML:line len=1] I shall give you an opportunity."
+    },
+    {
+      "$id": 16,
+      "label": "ev04210100_0140",
+      "style": 124,
+      "name": "An opportunity?"
+    },
+    {
+      "$id": 17,
+      "label": "ev04210100_0150",
+      "style": 124,
+      "name": "The annihilation of Ouroboros."
+    },
+    {
+      "$id": 18,
+      "label": "ev04210100_0160",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 19,
+      "label": "ev04210100_0163",
+      "style": 124,
+      "name": "Noah and the others[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev04210100_0166",
+      "style": 124,
+      "name": "Me[ML:line len=1]?"
+    },
+    {
+      "$id": 21,
+      "label": "ev04210100_0170",
+      "style": 124,
+      "name": "Of course, I am well aware that\nthey are troublesome opponents."
+    },
+    {
+      "$id": 22,
+      "label": "ev04210100_0180",
+      "style": 124,
+      "name": "I have no intention of telling you to kill them alone."
+    },
+    {
+      "$id": 23,
+      "label": "ev04210100_0190",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 24,
+      "label": "ev04210100_0200",
+      "style": 124,
+      "name": "K-Kamunabi!?"
+    },
+    {
+      "$id": 25,
+      "label": "ev04210100_0205",
+      "style": 124,
+      "name": "Wh[ML:line len=1 ]Why are you here[ML:line len=1 ]"
+    },
+    {
+      "$id": 26,
+      "label": "ev04210100_0210",
+      "style": 124,
+      "name": "Ethel[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev04210100_0220",
+      "style": 124,
+      "name": "Wh-Why[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "label": "ev04210100_0225",
+      "style": 124,
+      "name": "Why is Kamunabi, our enemy, here[ML:line len=1]?"
+    },
+    {
+      "$id": 29,
+      "label": "ev04210100_0230",
+      "style": 124,
+      "name": "A little entertainment."
+    },
+    {
+      "$id": 30,
+      "label": "ev04210100_0240",
+      "style": 124,
+      "name": "Entertainment?"
+    },
+    {
+      "$id": 31,
+      "label": "ev04210100_0250",
+      "style": 124,
+      "name": "Against those freed from the Fire\nClock of Life, the Iris of Moebius has no effect."
+    },
+    {
+      "$id": 32,
+      "label": "ev04210100_0260",
+      "style": 124,
+      "name": "To bring them back under our control,\nwe would have no choice but to make them undergo \"Rebirth.\""
+    },
+    {
+      "$id": 33,
+      "label": "ev04210100_0270",
+      "style": 124,
+      "name": "But that would be no fun[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev04210100_0280",
+      "style": 124,
+      "name": "You two possess strength that\nsurpasses even a Consul."
+    },
+    {
+      "$id": 35,
+      "label": "ev04210100_0285",
+      "style": 124,
+      "name": "I expect great things."
+    },
+    {
+      "$id": 36,
+      "label": "ev04210100_0290",
+      "style": 124,
+      "name": "Ethel. Kamunabi[ML:line len=1]"
+    }
+  ]
+}

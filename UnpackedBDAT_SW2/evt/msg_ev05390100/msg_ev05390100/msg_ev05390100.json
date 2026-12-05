@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05390100_0010",
+      "style": 124,
+      "name": "It's started. Let's take out\nthe guards as planned."
+    },
+    {
+      "$id": 2,
+      "label": "ev05390100_0020",
+      "style": 124,
+      "name": "Yes, yes... the \"plan.\"[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05390100_0030",
+      "style": 124,
+      "name": "You're still fixated on that?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05390100_0040",
+      "style": 124,
+      "name": "Of course I am."
+    },
+    {
+      "$id": 5,
+      "label": "ev05390100_0045",
+      "style": 124,
+      "name": "This is not beautiful."
+    },
+    {
+      "$id": 6,
+      "label": "ev05390100_0050",
+      "style": 124,
+      "name": "So like you."
+    },
+    {
+      "$id": 7,
+      "label": "ev05390100_0055",
+      "style": 124,
+      "name": "Well, if it succeeds, you won't have any complaints, right?"
+    },
+    {
+      "$id": 8,
+      "label": "ev05390100_0060",
+      "style": 124,
+      "name": "If it succeeds."
+    },
+    {
+      "$id": 9,
+      "label": "ev05390100_0070",
+      "style": 124,
+      "name": "We'll be the ones to make it succeed."
+    },
+    {
+      "$id": 10,
+      "label": "ev05390100_0075",
+      "style": 124,
+      "name": "Let's go!"
+    },
+    {
+      "$id": 11,
+      "label": "ev05390100_0080",
+      "style": 124,
+      "name": "Yes, yes[ML:line len=1]"
+    }
+  ]
+}

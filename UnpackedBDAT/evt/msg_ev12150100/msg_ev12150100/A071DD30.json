@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<BEE4F590>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<83DDBF05>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Over there!"
+      "<DBAF43F0>": "[ML:line len=1]Over there!"
     },
     {
       "$id": 7,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<020D82B7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 14,

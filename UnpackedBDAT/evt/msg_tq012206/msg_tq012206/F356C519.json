@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Heh, so this is the pot..."
+      "<DBAF43F0>": "Heh, so this is the pot[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah, this is..."
+      "<DBAF43F0>": "Yeah, this is[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "............"
+      "<DBAF43F0>": "[ML:undisp ]............"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I... don't know."
+      "<DBAF43F0>": "No[ML:line len=1 ] I don't know."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mo-mo!? This smell is..."
+      "<DBAF43F0>": "Mo-mo!? This smell is[ML:line len=1 ]"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's miso, desu mo."
+      "<DBAF43F0>": "It's miso, mo."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mi...so...?"
+      "<DBAF43F0>": "Mi...so[ML:line len=1 ]?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's right, desu mo! It's great with meat or fish, and it's a\nversatile seasoning for stir-frying with vegetables, desu mo!"
+      "<DBAF43F0>": "That's right, mo! It's an all-purpose seasoning, good\non meat and fish or stir-fried with vegetables, mo!"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Uhm..."
+      "<DBAF43F0>": "Uhm[ML:line len=1 ]"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Wait, you were looking for something like this?"
+      "<DBAF43F0>": "[ML:line len=1 ]Wait, you were looking for something like this?"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Miso..."
+      "<DBAF43F0>": "Miso[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah, I see..."
+      "<DBAF43F0>": "Ah, I see[ML:line len=1 ]"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "He and I..."
+      "<DBAF43F0>": "He and I[ML:line len=1 ]"
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Guahhh!"
+      "<DBAF43F0>": "[ML:undisp ]Guahhh[ML:line len=1 ]!"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hold on, I'll help you now[ML:line len=1]"
+      "<DBAF43F0>": "Hold on, I'll save you[ML:line len=1 ]"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Boss, don't worry about me. But..."
+      "<DBAF43F0>": "Boss, don't worry about me. But[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "this... this alone, with your own hands, Boss..."
+      "<DBAF43F0>": "this[ML:line len=1 ] this alone, with your own hands, Boss[ML:line len=1 ]"
     },
     {
       "$id": 26,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Isn't this the miso you raised so carefully...?"
+      "<DBAF43F0>": "Isn't that the miso you've been tending so carefully[ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sorry, Boss, this is it for me..."
+      "<DBAF43F0>": "Sorry, Boss, this is it for me[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "But that thing is my soul..."
+      "<DBAF43F0>": "But that's my soul[ML:line len=1 ]"
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "with your own hands, Boss..."
+      "<DBAF43F0>": "with your own hands, Boss[ML:line len=1 ]"
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Find it!"
+      "<DBAF43F0>": "Find it for meee!"
     },
     {
       "$id": 33,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Partner!"
+      "<DBAF43F0>": "Partneeeer[ML:line len=1 ]!"
     },
     {
       "$id": 34,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Gaha!?"
+      "<DBAF43F0>": "[ML:undisp ]Gaha[ML:line len=1 ]!?"
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I remember..."
+      "<DBAF43F0>": "I remember now[ML:line len=1 ]"
     },
     {
       "$id": 36,
@@ -418,7 +418,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "He asked me to take care of this, but..."
+      "<DBAF43F0>": "He asked me to take care of this, but[ML:line len=1 ]"
     },
     {
       "$id": 40,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Damn it, why..."
+      "<DBAF43F0>": "Damn it, why[ML:line len=1 ]"
     },
     {
       "$id": 41,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why did I forget something so important?"
+      "<DBAF43F0>": "How could I have forgotten\nsomething so important?"
     },
     {
       "$id": 42,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "............"
+      "<DBAF43F0>": "[ML:undisp ]............"
     },
     {
       "$id": 43,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see. The thing I thought was missing when\nI saw the Nopon girl's cooking back then..."
+      "<DBAF43F0>": "I see. The thing I thought was missing when\nI saw the Nopon girl's cooking back then[ML:line len=1 ]"
     },
     {
       "$id": 44,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...was miso."
+      "<DBAF43F0>": "[ML:line len=1 ]was miso."
     },
     {
       "$id": 45,
@@ -478,7 +478,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "............"
+      "<DBAF43F0>": "[ML:undisp ]............"
     },
     {
       "$id": 46,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Uhm... hmm...?"
+      "<DBAF43F0>": "Uhm[ML:line len=1 ] hmm[ML:line len=1 ]?"
     },
     {
       "$id": 49,
@@ -528,7 +528,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is a miso that they say\nwon't rot for hundreds of years."
+      "<DBAF43F0>": "This is a kind of miso that's said\nto keep for hundreds of years."
     },
     {
       "$id": 51,
@@ -548,7 +548,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That would make Manana very happy, desu mo! I'm\nlooking forward to the legendary miso, desu mo!"
+      "<DBAF43F0>": "That makes me really happy, mo! I can't\nwait to try the legendary miso, mo!"
     },
     {
       "$id": 53,
@@ -568,7 +568,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...What is it?"
+      "<DBAF43F0>": "[ML:line len=1 ]What is it?"
     },
     {
       "$id": 55,
@@ -578,7 +578,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Can I punch this guy after all?"
+      "<DBAF43F0>": "On second thought, can I punch this guy?"
     },
     {
       "$id": 56,
@@ -588,7 +588,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Just once."
+      "<DBAF43F0>": "[ML:line len=1 ]Just once."
     }
   ]
 }

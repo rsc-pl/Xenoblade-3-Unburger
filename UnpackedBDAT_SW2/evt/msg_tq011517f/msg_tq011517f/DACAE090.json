@@ -1,0 +1,504 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<E3BB35DF>",
+      "<ACF3531A>": "vX1",
+      "<9EE99B1E>": 33153,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Queen-sama is back!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<0A6ECB51>",
+      "<ACF3531A>": "uX1",
+      "<9EE99B1E>": 33153,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Welcome back! We're so\nglad you're safe[ML:line len=1 ]!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<7772E2EE>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have surveyed the site of the rockslide.\nThe situation is still unpredictable."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<45CB02FC>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In the coming days, we will begin work to\nclear the remaining stones from the slope.\nThe Castle will provide support, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<CEBD4D6D>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I would appreciate\nyour help as well."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<62E21484>",
+      "<ACF3531A>": "uX1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course! We wouldn't want\nto go through that again."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<FE89BF6F>",
+      "<ACF3531A>": "nX1",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But... going through \"that\" gave me\nthe chance to speak with Melia-sama..."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<017943AE>",
+      "<ACF3531A>": "nX1",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm so happy. To know that\nwe weren't abandoned..."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<554FC4C8>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Abandoned?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<3EBB5453>",
+      "<ACF3531A>": "vX1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The only time we could ever see the Queen\nwas at our Coming-of-Age Ceremony."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<F49D3534>",
+      "<ACF3531A>": "vX1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No matter how much trouble we were in,\nor how badly we were hurt... We never\nreceived help like this before."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<3E9F5084>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33200,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Yes, that's true."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<B0D74723>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I promise to make improvements\nin the future, so that I might\nease your anxieties[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<75039792>",
+      "<ACF3531A>": "mX1",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...! Thank you!"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<A28946D5>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]As a way to resolve those anxieties,\nmay I consult you on one more matter?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<5F8BBA49>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm? Speak your mind."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<BD3507C8>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From now on, I'd like the people of\nthe colony to be free to choose\ntheir own commander."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<CE2F54B5>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "For reasons other than death\nor dismissal... if that is\nwhat everyone wishes for[ML:line len=1 ]"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<CC96157A>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'd be willing to step down\nas Commander right now."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<431F3A20>",
+      "<ACF3531A>": "nX1",
+      "<9EE99B1E>": 33105,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What[ML:line len=1 ]!?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<0670F844>",
+      "<ACF3531A>": "mX1",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wh-why[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<22E2045D>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Are you saying you wish\nto resign as commander?"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<960F5EAE>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I[ML:line len=1 ] was a soldier the Consul found useful."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<5369356B>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The reason I was appointed was\nnothing more than that..."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<B4F5DF54>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, as we now seek a new way of life,\nI believe the qualities required of a\ncommander will naturally change as well."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<664F644A>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Don't say you were just\na convenient soldier."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<70E0962E>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You've worked so hard\nfor all of us[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<40B0CFEB>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've been thinking about it\na great deal. About who is\ntruly suited for the role[ML:line len=1 ]"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<8FE926BA>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]Someone the people want, who can walk\nalongside them, should be commander."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<1D6CBD61>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Zeon..."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<C2E3E5BF>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I do not mean to object, but a\nposition is merely a vessel, Zeon."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<5AC9D048>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It is you who chooses\nwhat fills that vessel."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<2EAC0279>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I... choose?"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<71393982>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A person is shaped by more than\ntheir birth and innate qualities."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<3D7093D6>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As long as you don't forget how you feel\nnow, you'll grow into the role in time."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<C0A89AD9>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Melia-sama... have you had\nsuch an experience as well?"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<DE57D580>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course. Everyone must pass\nthrough a time of immaturity."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<BCA82503>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...You cannot lie to your\nown heart, can you?"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<9B859F10>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Whatever future you envision, be sure\nto make a choice that you can accept."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<2C372DDC>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]I'll give it some more careful thought."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<2754A140>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Indeed. I shall look\nforward to your report."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<911EF90F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33066,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm sure Melia can speak like that because\nshe's struggled with these things herself[ML:line len=1 ]"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<07CB7D42>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33066,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...So, what about when Melia struggles?\nCan we really help her in the same way?"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<9D5D1101>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33066,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But[ML:line len=1 ] does Melia\neven want us to[ML:line len=1 ]?"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<C41F8ACE>",
+      "<ACF3531A>": "G",
+      "<9EE99B1E>": 33056,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]What is it, Noah?"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<C0782181>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...It's nothing."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<848F0FDE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Shall we head to our\nnext destination[ML:line len=1 ]"
+    }
+  ]
+}

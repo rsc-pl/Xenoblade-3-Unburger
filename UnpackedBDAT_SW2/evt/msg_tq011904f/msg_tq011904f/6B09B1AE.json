@@ -1,0 +1,504 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<0F1E3475>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Kopan..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C6FA4147>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, that makes things clear."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<8E621C9C>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There is someone inside Colony 30 embezzling\nmaterials without authorization."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<864F6F2D>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Embezzling...? What are\nyou talking about?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<C03008F3>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Look at the Collectopaedia Card."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<0E40493B>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The new Levnis you are designing\nis based on durability,\nserviceability, and ease of use."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<DCB05401>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "On the other hand, the materials\nKopan was collecting were Waning\nLapis and Venollium[ML:line ]"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<F1F7EDBD>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A brittle stone and a rare metal.\nWhat should we make of that?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<B67074EE>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're right... That's\nnot what I requested."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<76C363B6>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But why do you have our colony's\nCollectopaedia Card, Niina[ML:line ]?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<17DE9F6E>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I told her about it. Thought\nit might come in handy..."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<8F2D8966>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Putting that aside, do you have any\nidea who might be responsible?"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<0FC406CB>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Not at all. Maybe it was\njust some kind of mistake?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<2CD97457>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No. Kopan attacked *us* with\nhostile intent. In other words[ML:line ]"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<688D25B7>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...it was under the control\nof someone other than Rudi."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<86A65661>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But for what purpose...?"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<35096BA4>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Perhaps to create a poison."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<D1CABA40>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A poison!?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<B582BF59>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. Both of those materials\ncontain a certain toxin."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<8F31EB57>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Its key characteristic is its lack of\ntaste or smell. If mixed into food, it\nwould likely go completely unnoticed."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<187D7B07>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...You're awfully well-informed."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<8DD90B76>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It was our Consul-sama's hobby.\nHe drilled all sorts of things into me."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<8F55A6F2>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So... what happens if you drink it?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<983D6251>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It would depend on the\nconcentration, I imagine, but[ML:line ]"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<09A829C4>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Dizziness, numbness, vomiting and\ndiarrhea... In more severe cases[ML:line ]"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<8820460A>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ewww! That's enough, that's enough!"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<734EC78B>",
+      "<ACF3531A>": "db1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Good. I think I can extract\nthe logs after all."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<4944FAEC>",
+      "<ACF3531A>": "db1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Analyzing the logs should tell\nus where it came from, but..."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<83A9D02E>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't worry about me. Right now,\nwe need to find the culprit."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<CD1F5A06>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I'm sorry for using your friend."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<33989FF3>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems it was only\n\"pretending,\" though."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<D966AF35>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But still... thank you for\nthinking of it that way."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<328A8183>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You really do let your guard down[ML:line ]"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<F260648C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Niina... you've looked\nsad this whole time."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<10C50E8D>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh?"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<15B42111>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There's a reason, isn't there?\nIsn't there anything we can do to help?"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<D172FEC7>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33026,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...You already are.\nThat's exactly why I'm in a bind."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<EFB38406>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Niina?"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<7BAE855A>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It is nothing. Do not\nconcern yourself."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<9513BDA0>",
+      "<ACF3531A>": "db1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Analysis complete. Ready\nfor deployment at any time."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<5E8288BD>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Good work. You will wait here."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<180E327B>",
+      "<ACF3531A>": "K",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Commander, may I\nentrust Gaku to you?"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<6008DD04>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh? But I was going with everyone[ML:line ]"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<EA19D556>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There may be other\nunits like Kopan."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<2A06E723>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're the only one who can identify\nthem. Let's split into two groups here."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<B0192362>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Oh, you're right."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<727F0FB3>",
+      "<ACF3531A>": "H",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll stay at the colony this time.\nGive my regards to Kopan's boss."
+    }
+  ]
+}

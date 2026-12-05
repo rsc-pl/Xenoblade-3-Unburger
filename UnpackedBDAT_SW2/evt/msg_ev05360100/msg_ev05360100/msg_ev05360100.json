@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05360100_0010",
+      "style": 124,
+      "name": "Looks like you're the best one to handle the gate."
+    },
+    {
+      "$id": 2,
+      "label": "ev05360100_0020",
+      "style": 124,
+      "name": "Me?"
+    },
+    {
+      "$id": 3,
+      "label": "ev05360100_0030",
+      "style": 124,
+      "name": "That hit you landed in the battle on\nthe first day was pretty damn good."
+    },
+    {
+      "$id": 4,
+      "label": "ev05360100_0040",
+      "style": 124,
+      "name": "Guess being an Ouroboros isn't just for show, huh?"
+    },
+    {
+      "$id": 5,
+      "label": "ev05360100_0045",
+      "style": 124,
+      "name": "[ML:undisp ]Haha!"
+    },
+    {
+      "$id": 6,
+      "label": "ev05360100_0050",
+      "style": 124,
+      "name": "Th-thank you[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05360100_0060",
+      "style": 124,
+      "name": "Well, aren't you fired up."
+    },
+    {
+      "$id": 8,
+      "label": "ev05360100_0070",
+      "style": 124,
+      "name": "Shania[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev05360100_0080",
+      "style": 124,
+      "name": "What, you were here too?"
+    },
+    {
+      "$id": 10,
+      "label": "ev05360100_0090",
+      "style": 124,
+      "name": "It's been a while, Ghondor."
+    },
+    {
+      "$id": 11,
+      "label": "ev05360100_0100",
+      "style": 124,
+      "name": "I was in the cells."
+    },
+    {
+      "$id": 12,
+      "label": "ev05360100_0105",
+      "style": 124,
+      "name": "Didn't you notice?"
+    },
+    {
+      "$id": 13,
+      "label": "ev05360100_0110",
+      "style": 124,
+      "name": "And you wanted me to notice?"
+    },
+    {
+      "$id": 14,
+      "label": "ev05360100_0120",
+      "style": 124,
+      "name": "Hmph. Same as ever."
+    },
+    {
+      "$id": 15,
+      "label": "ev05360100_0130",
+      "style": 124,
+      "name": "You can handle tomorrow, right?"
+    },
+    {
+      "$id": 16,
+      "label": "ev05360100_0140",
+      "style": 124,
+      "name": "\"Who do you think you're talking to?\""
+    },
+    {
+      "$id": 17,
+      "label": "ev05360100_0150",
+      "style": 124,
+      "name": "Fine, then."
+    },
+    {
+      "$id": 18,
+      "label": "ev05360100_0155",
+      "style": 124,
+      "name": "Don't screw this up."
+    },
+    {
+      "$id": 19,
+      "label": "ev05360100_0160",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev05360100_0170",
+      "style": 124,
+      "name": "You and Shania[ML:line len=1] have been friends\nsince childhood, right?"
+    },
+    {
+      "$id": 21,
+      "label": "ev05360100_0180",
+      "style": 124,
+      "name": "Since we were kids."
+    },
+    {
+      "$id": 22,
+      "label": "ev05360100_0190",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev05360100_0200",
+      "style": 124,
+      "name": "She was always chasing after me."
+    },
+    {
+      "$id": 24,
+      "label": "ev05360100_0205",
+      "style": 124,
+      "name": "Man, she was annoying."
+    }
+  ]
+}

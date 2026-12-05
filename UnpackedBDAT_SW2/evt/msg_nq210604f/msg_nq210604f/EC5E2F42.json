@@ -1,0 +1,214 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<5E53519D>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Around here?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<A4A57CC1>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm...... I think this\narea should be fine."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<DC42FBC9>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If they're coming through the waterway, it's\nbetter to have it near the shallows than in a\nplace where the water reaches your waist."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A5D3C573>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then this area makes sense. There are autonomous\nLevnises nearby anyway, so we don't need\nto overthink the placement."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<30711553>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "As expected of Taion."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<21F892DD>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33168,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "N-No, this is something\nanyone could think of......"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<075AE7BC>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright, in that case,\nlet's put it here!"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<A04F1541>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That should be all\nof them installed."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<E5B91BD3>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now we just need it to operate reliably."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<88D70B87>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're right. Lambda takes its defenses seriously,\nso it shouldn't fail that easily[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<BAB582B8>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wait, a transmission is coming in."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<7DC8A44B>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes...... Yes, I understand......\nThe Old Cliffside Way, right?"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<B326A608>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What was that about?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<8EA5B28C>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A minor problem. They want me to come\nto the Old Cliffside Way."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<1E911A4A>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Was there a problem\nwith the sensor?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<4FC4425E>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, I don't know. I think\nI'll go and see for myself."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<30398982>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll go with you. We've come this\nfar, so we'll see it through."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<6FFEBE42>",
+      "<ACF3531A>": "tc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thanks, that helps."
+    }
+  ]
+}

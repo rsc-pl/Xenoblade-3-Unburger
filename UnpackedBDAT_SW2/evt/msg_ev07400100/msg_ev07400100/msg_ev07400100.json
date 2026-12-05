@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07400100_0010",
+      "style": 124,
+      "name": "It has been a long time, Nia-dono, Queen of Agnus."
+    },
+    {
+      "$id": 2,
+      "label": "ev07400100_0020",
+      "style": 124,
+      "name": "I have burdened you for so very long."
+    },
+    {
+      "$id": 3,
+      "label": "ev07400100_0030",
+      "style": 124,
+      "name": "Oh, not at all."
+    },
+    {
+      "$id": 4,
+      "label": "ev07400100_0040",
+      "style": 124,
+      "name": "I simply did what I had to do\nand entrusted the rest to those who would carry it forward."
+    },
+    {
+      "$id": 5,
+      "label": "ev07400100_0050",
+      "style": 124,
+      "name": "Still talking like that?"
+    },
+    {
+      "$id": 6,
+      "label": "ev07400100_0060",
+      "style": 124,
+      "name": "Oh my. Does it not suit me?"
+    },
+    {
+      "$id": 7,
+      "label": "ev07400100_0070",
+      "style": 124,
+      "name": "It's not your style, is it?"
+    },
+    {
+      "$id": 8,
+      "label": "ev07400100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]Heh[ML:line len=1 ]"
+    },
+    {
+      "$id": 9,
+      "label": "ev07400100_0090",
+      "style": 124,
+      "name": "Well then[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "label": "ev07400100_0100",
+      "style": 124,
+      "name": "Shall we go all out, Melia?"
+    },
+    {
+      "$id": 11,
+      "label": "ev07400100_0110",
+      "style": 124,
+      "name": "Yes. Together."
+    }
+  ]
+}

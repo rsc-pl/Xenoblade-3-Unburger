@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "These people wanted to see the\nspring. Nasori, why are you here?"
+      "<DBAF43F0>": "These people wanted to see the spring.\nWhat are you doing here, Nasori?"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I went to Iota and studied about\nwater and geology, so I was wondering\nif I could put that to use."
+      "<DBAF43F0>": "I went to Iota and studied water and geology,\nso I was wondering if I could put that to use."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even if I drink this water, I\ndon't get any stronger as a\nsoldier, so I was curious."
+      "<DBAF43F0>": "Even drinking this water, I haven't\ngotten any stronger as a soldier.\nI thought that was strange."
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What nonsense... Mmm... No, it\nis certainly delicious......"
+      "<DBAF43F0>": "What nonsense[ML:line len=1 ] Mm...\nNo, it really is delicious..."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This water would go well with tea."
+      "<DBAF43F0>": "This water looks like it'd make\na good cup of black tea."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is. I think it's high-quality\nwater, but there are no special\ningredients in it."
+      "<DBAF43F0>": "Right. I think it's high-quality water,\nbut it doesn't contain any special\ncompounds."
     },
     {
       "$id": 10,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You two are already overflowing with\nstrength. It's just your imagination."
+      "<DBAF43F0>": "You two have more than enough strength\nto begin with. You're probably imagining it."
     },
     {
       "$id": 15,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes. This area has many monsters. If\nwe're unlucky, we could be surrounded."
+      "<DBAF43F0>": "Yes. There are lots of monsters around here.\nIf we're unlucky, we could get surrounded."
     },
     {
       "$id": 18,

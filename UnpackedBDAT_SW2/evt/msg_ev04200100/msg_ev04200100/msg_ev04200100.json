@@ -1,0 +1,54 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04200100_0010",
+      "style": 124,
+      "name": "Sorry[ML:line len=1] You saved me."
+    },
+    {
+      "$id": 2,
+      "label": "ev04200100_0020",
+      "style": 124,
+      "name": "What are you doing all the way out here?"
+    },
+    {
+      "$id": 3,
+      "label": "ev04200100_0025",
+      "style": 124,
+      "name": "Didn't you go to the Castle?"
+    },
+    {
+      "$id": 4,
+      "label": "ev04200100_0030",
+      "style": 124,
+      "name": "Oh[ML:line len=1] I went, all right."
+    },
+    {
+      "$id": 5,
+      "label": "ev04200100_0035",
+      "style": 124,
+      "name": "And this is how it turned out[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev04200100_0040",
+      "style": 124,
+      "name": "What... happened[ML:line len=1]?"
+    }
+  ]
+}

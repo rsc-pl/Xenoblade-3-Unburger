@@ -1,0 +1,174 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03130100_0010",
+      "style": 124,
+      "name": "I've never really thought about it before[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03130100_0020",
+      "style": 124,
+      "name": "You'd never seen any Armu on your side?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03130100_0030",
+      "style": 124,
+      "name": "No[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev03130100_0035",
+      "style": 124,
+      "name": "Aging... That's what that is, isn't it?"
+    },
+    {
+      "$id": 5,
+      "label": "ev03130100_9080",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev03130100_9090",
+      "style": 124,
+      "name": "Yes. This is aging[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03130100_0040",
+      "style": 124,
+      "name": "As the years pass, that little Armu\nbecomes the one next to it."
+    },
+    {
+      "$id": 8,
+      "label": "ev03130100_0050",
+      "style": 124,
+      "name": "Come to think of it, every living thing in\nthis world is like that... except for us."
+    },
+    {
+      "$id": 9,
+      "label": "ev03130100_0060",
+      "style": 124,
+      "name": "Ah[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev03130100_0070",
+      "style": 124,
+      "name": "How did we never notice something\nthis important before?"
+    },
+    {
+      "$id": 11,
+      "label": "ev03130100_9010",
+      "style": 124,
+      "name": "Before they know it, it becomes hope,\nand eventually turns to despair."
+    },
+    {
+      "$id": 12,
+      "label": "ev03130100_9020",
+      "style": 124,
+      "name": "The value of standing still sinks in deeper and deeper."
+    },
+    {
+      "$id": 13,
+      "label": "ev03130100_9030",
+      "style": 124,
+      "name": "A fleeting moment. A sublime experience."
+    },
+    {
+      "$id": 14,
+      "label": "ev03130100_9035",
+      "style": 124,
+      "name": "A brilliance that surpasses all else... and yet..."
+    },
+    {
+      "$id": 15,
+      "label": "ev03130100_9040",
+      "style": 124,
+      "name": "[ML:line len=1]that's precisely why it's so troublesome, you know?"
+    },
+    {
+      "$id": 16,
+      "label": "ev03130100_9045",
+      "style": 124,
+      "name": "What a drag..."
+    },
+    {
+      "$id": 17,
+      "label": "ev03130100_9050",
+      "style": 124,
+      "name": "They will learn, in time."
+    },
+    {
+      "$id": 18,
+      "label": "ev03130100_9060",
+      "style": 124,
+      "name": "Just how precious, and how irreplaceable it was."
+    },
+    {
+      "$id": 19,
+      "label": "ev03130100_9070",
+      "style": 124,
+      "name": "The \"Eclipse\" is near[ML:line len=1 ]"
+    },
+    {
+      "$id": 20,
+      "label": "ev03130100_0150",
+      "style": 124,
+      "name": "They look like they get along so\nwell. They must be a good match."
+    },
+    {
+      "$id": 21,
+      "label": "ev03130100_0160",
+      "style": 124,
+      "name": "I don't know why, but... looking\nat those Armu is somehow calming."
+    },
+    {
+      "$id": 22,
+      "label": "ev03130100_0170",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev03130100_0180",
+      "style": 124,
+      "name": "I wonder if this is also because we became Ouroboros."
+    },
+    {
+      "$id": 24,
+      "label": "ev03130100_0190",
+      "style": 124,
+      "name": "Who can say."
+    },
+    {
+      "$id": 25,
+      "label": "ev03130100_0195",
+      "style": 124,
+      "name": "But this feeling... it's not bad."
+    },
+    {
+      "$id": 26,
+      "label": "ev03130100_0200",
+      "style": 124,
+      "name": "Yeah, it's not bad at all[ML:line len=1]"
+    }
+  ]
+}

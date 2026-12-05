@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, you can hear me, can't you? There's\nsomething I'd like to ask of you……"
+      "<DBAF43F0>": "Hey, you can hear me, right?\nThere's something I'd like to ask you[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……Please go home mo. I will not\nuse the hammer anymore mo."
+      "<DBAF43F0>": "...I'd like you to leave, mo. I won't\nbe using a hammer again, mo."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Fixing...have no more meaning..."
+      "<DBAF43F0>": "Even repairing it...\nwas pointless, mo..."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh? What do you mean by that……"
+      "<DBAF43F0>": "Huh? What do you mean[ML:line len=1 ]?"
     },
     {
       "$id": 6,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What are you doing in a place\nlike this? Are you trapped?"
+      "<DBAF43F0>": "What are you doing here?\nDid you get stuck or something?"
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Building and fixing, it was\nall meaningless mo. They break,\nthey damage, they steal……"
+      "<DBAF43F0>": "No matter what I built or repaired,\nit was all meaningless, mo. They break,\nhurt, and take[ML:line len=1 ]"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The beings on Aionios think only\nof fighting mo. That is why……"
+      "<DBAF43F0>": "Everyone in Aionion thinks of nothing\nbut fighting, mo. That is why[ML:line len=1 ]..."
     },
     {
       "$id": 17,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"Make yourself an ally. Never\nmake yourself an enemy\"……"
+      "<DBAF43F0>": "'Make an ally of yourself. Never\nmake an enemy of yourself.'[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……Now it is my turn to support you."
+      "<DBAF43F0>": "[ML:line len=1 ]Now it's my turn to support you."
     },
     {
       "$id": 22,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You seem so deflated,\nMaster, I'm worried……"
+      "<DBAF43F0>": "You seem so deflated,\nMaster, I'm worried[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is there something you want\nTobari to build mo? Let us move\nto the workshop at once mo."
+      "<DBAF43F0>": "Is there something you want\nTobari to make, mo? Let's get to\nthe workshop right away, mo."
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I cannot just stand by and watch\nwhile my apprentice is fighting mo."
+      "<DBAF43F0>": "I can't just stand by and watch\nwhile my apprentice fights, mo."
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If I do…… Tobari will make\nan enemy of himself mo."
+      "<DBAF43F0>": "Otherwise... Tobari would make\nan enemy of himself, mo."
     },
     {
       "$id": 30,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is 1000 years too early for\nRudi to be supporting Tobari mo."
+      "<DBAF43F0>": "It's a thousand years too early\nfor you to support Tobari, mo."
     },
     {
       "$id": 34,

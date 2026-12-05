@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<DDBFF47A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... to think they'd take their own forces with us..."
+      "<DBAF43F0>": "But[ML:line len=1 ]\nto think they'd attack their own forces too[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<05E273F6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah..."
+      "<DBAF43F0>": "Yeah[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<169466CD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch..."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1 ]"
     },
     {
       "$id": 14,

@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<E3A6D1C2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<4AD48A3D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<2148306E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is..."
+      "<DBAF43F0>": "This is[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -66,25 +66,25 @@
       "$id": 9,
       "<8C7DD24D>": "<3DB23B19>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "All of the remains are emaciated."
+      "<DBAF43F0>": "All the bodies are emaciated."
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<8E52382C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You don't think they starved...?"
+      "<DBAF43F0>": "You don't think they starved[ML:line len=1]?"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<8809B6C6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Probably."
+      "<DBAF43F0>": "[ML:line len=1]Probably."
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<AB669F15>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But there are so many creatures around here."
+      "<DBAF43F0>": "Even with all these creatures around?"
     },
     {
       "$id": 13,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<269C86CB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Maybe the enemy starved them out?"
+      "<DBAF43F0>": "Maybe the enemy cut off their food supply?"
     },
     {
       "$id": 17,
@@ -126,13 +126,13 @@
       "$id": 19,
       "<8C7DD24D>": "<EC6E1023>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<E5B0F036>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Whether by chance or intention..."
+      "<DBAF43F0>": "Whether by chance or by design[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<60A028BC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There should have been any number\nof ways to secure food..."
+      "<DBAF43F0>": "There should have been plenty of ways to get food[ML:line ]"
     },
     {
       "$id": 24,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<DD68729C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 26,
@@ -174,19 +174,19 @@
       "$id": 27,
       "<8C7DD24D>": "<1F1F357E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No one teaches them anything..."
+      "<DBAF43F0>": "No one's there to teach them[ML:line len=1]"
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<149A568E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 29,
       "<8C7DD24D>": "<D15D661E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is not as simple as planting\na seed and calling it done."
+      "<DBAF43F0>": "You can't just plant seeds and call it a day, you know."
     },
     {
       "$id": 30,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<E357F230>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     },
     {
       "$id": 34,
@@ -222,7 +222,7 @@
       "$id": 35,
       "<8C7DD24D>": "<3E2AC938>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We did, but..."
+      "<DBAF43F0>": "We did, but[ML:line len=1]"
     },
     {
       "$id": 36,
@@ -240,13 +240,13 @@
       "$id": 38,
       "<8C7DD24D>": "<A52EA57A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "(Then show me.)"
+      "<DBAF43F0>": "Then show me."
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<5622B090>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "(Try and make a world where all of them can live together.)"
+      "<DBAF43F0>": "Try making a world where all of them can live together."
     }
   ]
 }

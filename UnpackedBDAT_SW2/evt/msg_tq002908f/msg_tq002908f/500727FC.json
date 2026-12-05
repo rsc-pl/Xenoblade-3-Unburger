@@ -1,0 +1,264 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<501BAC25>",
+      "<ACF3531A>": "106tk10",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Good, I got through!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<03189A68>",
+      "<ACF3531A>": "104tk10",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Noah, are you and the others in the City right now?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<BF4D7306>",
+      "<ACF3531A>": "10310",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, at the Memorial Hall. What's wrong?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<F5614CD8>",
+      "<ACF3531A>": "104tk10",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "One of our transports is under\nattack by an Agnus unit."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<EC8226D1>",
+      "<ACF3531A>": "104tk10",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And the boss and Ghondor both happen\nto be out. We have no units to send!"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<6A610A0B>",
+      "<ACF3531A>": "40340",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Looks like we'll have to go ourselves. Understood.\nSend us the transport's current location."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<AF85FFCB>",
+      "<ACF3531A>": "108tk10",
+      "<9EE99B1E>": 33027,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thanks! I'll find some way to repay you!"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<BAB844E7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Honestly, what do you mean by \"some way\"?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<51F98FD8>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That can wait until we get back. Let's hurry!"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<7B77F6F7>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Um."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<697B2E61>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I heard the transmission. Could I help too?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<BE1F9D95>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Are you sure? This fight has nothing\nto do with the secret of the world."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<B938F1E5>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yes, I understand."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<1DFF7C23>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Besides, you'll be making\nan enemy of the whole world[ML:line ]\nAre you all right with that?"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<C0E6DAB3>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I may not be."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<F1DB9A7E>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But you've all helped me[ML:line ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<8C82736F>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When someone helps you, help them in return.\nI feel as though someone once taught me that."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<23998328>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All right. Come with us."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<1D4353F3>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "W-wait, Mio-chan!"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<0F98AAEB>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Kaguya's free from the Fire Clock of Life now too."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<E90A8F91>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "She can decide for herself who\nher allies and enemies are."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<3158F11E>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right, it's not for us to interfere."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<A5771436>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's go, everyone!"
+    }
+  ]
+}

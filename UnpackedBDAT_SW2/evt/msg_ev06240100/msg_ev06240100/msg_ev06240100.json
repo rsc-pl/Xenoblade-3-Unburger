@@ -1,0 +1,228 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06240100_0010",
+      "style": 124,
+      "name": "Whaaat?"
+    },
+    {
+      "$id": 2,
+      "label": "ev06240100_0015",
+      "style": 124,
+      "name": "You want me to cut your hair?"
+    },
+    {
+      "$id": 3,
+      "label": "ev06240100_0020",
+      "style": 124,
+      "name": "But it's so beautiful!"
+    },
+    {
+      "$id": 4,
+      "label": "ev06240100_0030",
+      "style": 124,
+      "name": "A woman's hair is her life, mo."
+    },
+    {
+      "$id": 5,
+      "label": "ev06240100_0040",
+      "style": 124,
+      "name": "It's not something you should just snip off, mo."
+    },
+    {
+      "$id": 6,
+      "label": "ev06240100_0050",
+      "style": 124,
+      "name": "That's not it... I'm just torn."
+    },
+    {
+      "$id": 7,
+      "label": "ev06240100_0055",
+      "style": 124,
+      "name": "To cut, or not to cut..."
+    },
+    {
+      "$id": 8,
+      "label": "ev06240100_0060",
+      "style": 124,
+      "name": "Why? Do what you want."
+    },
+    {
+      "$id": 9,
+      "label": "ev06240100_0070",
+      "style": 124,
+      "name": "No, no, it'd be such a waste!"
+    },
+    {
+      "$id": 10,
+      "label": "ev06240100_0080",
+      "style": 124,
+      "name": "This body... my other self entrusted it to me, right?"
+    },
+    {
+      "$id": 11,
+      "label": "ev06240100_0090",
+      "style": 124,
+      "name": "So I was wondering if it's really okay\nfor me to cut her hair without asking."
+    },
+    {
+      "$id": 12,
+      "label": "ev06240100_0100",
+      "style": 124,
+      "name": "That's... a really important thing to consider."
+    },
+    {
+      "$id": 13,
+      "label": "ev06240100_0110",
+      "style": 124,
+      "name": "Yeah... This hair belongs to my other self[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06240100_0115",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev06240100_0120",
+      "style": 124,
+      "name": "But[ML:line len=1]?"
+    },
+    {
+      "$id": 16,
+      "label": "ev06240100_0130",
+      "style": 124,
+      "name": "It's such a pain to wash!"
+    },
+    {
+      "$id": 17,
+      "label": "ev06240100_0140",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 18,
+      "label": "ev06240100_0150",
+      "style": 124,
+      "name": "Eh?"
+    },
+    {
+      "$id": 19,
+      "label": "ev06240100_0160",
+      "style": 124,
+      "name": "Seriously, I don't know how she was fine with it being this long."
+    },
+    {
+      "$id": 20,
+      "label": "ev06240100_0170",
+      "style": 124,
+      "name": "It's a hassle to wash, it gets all messy in the morning,"
+    },
+    {
+      "$id": 21,
+      "label": "ev06240100_0175",
+      "style": 124,
+      "name": "and even going to the toilet is a pain[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev06240100_0180",
+      "style": 124,
+      "name": "Aah, right... I see."
+    },
+    {
+      "$id": 23,
+      "label": "ev06240100_0190",
+      "style": 124,
+      "name": "Mio-chan[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev06240100_0200",
+      "style": 124,
+      "name": "[ML:line len=1]So, what do you think?"
+    },
+    {
+      "$id": 25,
+      "label": "ev06240100_0210",
+      "style": 124,
+      "name": "What do we think[ML:line len=1]?"
+    },
+    {
+      "$id": 26,
+      "label": "ev06240100_0215",
+      "style": 124,
+      "name": "Why not let Noah decide?"
+    },
+    {
+      "$id": 27,
+      "label": "ev06240100_0220",
+      "style": 124,
+      "name": "Noah has nothing to do with this. This is my problem."
+    },
+    {
+      "$id": 28,
+      "label": "ev06240100_0230",
+      "style": 124,
+      "name": "Maybe... you want us to give you a push?"
+    },
+    {
+      "$id": 29,
+      "label": "ev06240100_0240",
+      "style": 124,
+      "name": "Or talk me out of it."
+    },
+    {
+      "$id": 30,
+      "label": "ev06240100_0250",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev06240100_0260",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1 ]"
+    },
+    {
+      "$id": 32,
+      "label": "ev06240100_0263",
+      "style": 124,
+      "name": "Geez, alright, fine."
+    },
+    {
+      "$id": 33,
+      "label": "ev06240100_0266",
+      "style": 124,
+      "name": "We'll decide for you."
+    },
+    {
+      "$id": 34,
+      "label": "ev06240100_0270",
+      "style": 124,
+      "name": "But don't complain about it later, got it?"
+    },
+    {
+      "$id": 35,
+      "label": "ev06240100_0280",
+      "style": 124,
+      "name": "Okay. I won't. I promise."
+    }
+  ]
+}

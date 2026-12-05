@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<334A3CD5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 2,
@@ -30,13 +30,13 @@
       "$id": 3,
       "<8C7DD24D>": "<823CA13E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They could at least *think* about the model they send."
+      "<DBAF43F0>": "They could at least *think* about the model they send[ML:line len=1]"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<20C020E5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Cough, cough)..."
+      "<DBAF43F0>": "[ML:undisp ]Koff! Koff![ML:line len=1]"
     },
     {
       "$id": 5,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<8F6EBB37>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Then, putting the dust issue aside..."
+      "<DBAF43F0>": "Then, putting the dust issue aside[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<FB8BD127>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It obstructs my \"vision,\" so I can't say I'm fond of it..."
+      "<DBAF43F0>": "It obstructs my \"vision,\" so I can't say I'm fond of it[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<6B7CA03C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So then, where is my [System:Ruby rt=room ]office[/System:Ruby]?"
+      "<DBAF43F0>": "[ML:line len=1 ]So then, where is my [System:Ruby rt=room ]office[/System:Ruby]?"
     },
     {
       "$id": 15,

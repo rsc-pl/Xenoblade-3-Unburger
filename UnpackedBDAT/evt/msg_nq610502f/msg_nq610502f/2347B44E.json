@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm really grateful. With this\nmuch, we're one step closer\nto completing the kitchen."
+      "<DBAF43F0>": "I'm really grateful. With this much,\nwe're just one step away from\nfinishing the Cooking Area."
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yep. As promised, my\ngrandpa's secret recipe[ML:line len=1]"
+      "<DBAF43F0>": "Yep. As promised, my\ngrandpa's secret dish[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well... If that's the case,\nthen... is it that dish?"
+      "<DBAF43F0>": "Well... Then I see.\nIt must be that dish."
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'm not just saying this, but it's worth\nprocuring Dance Apples just to eat it."
+      "<DBAF43F0>": "I'm not just saying that. It's worth\ngetting Dance Apples just to eat it."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...is what he said. So if I get you\nthose Dance Apples, you can make it?"
+      "<DBAF43F0>": "[ML:line len=1 ]That's what I heard. If I bring you those\nDance Apples, you can make it, right?"
     },
     {
       "$id": 15,

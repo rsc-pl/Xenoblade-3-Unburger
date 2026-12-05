@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "W-we're saved... Who are you?"
+      "<DBAF43F0>": "Y-You saved us... Who are you?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Just passing by. We met some guys who\nlooked like your comrades earlier."
+      "<DBAF43F0>": "Just passing by. Ran into someone who\nlooked like one of your comrades earlier."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I-I see... So they\nmanaged to escape..."
+      "<DBAF43F0>": "I-I see... So they got away alive..."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "N-no! We were... before we were\nattacked by the ones you defeated,\nwe were fighting a giant Tirkin!"
+      "<DBAF43F0>": "N-no! We[ML:line ] were fighting a giant Tirkin before\nthe creatures you just defeated attacked us!"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The ones just now were\ncertainly large, but..."
+      "<DBAF43F0>": "True, the one just now was big, too, but..."
     },
     {
       "$id": 8,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We'll rejoin our comrades\nnow. Sorry about that..."
+      "<DBAF43F0>": "We'll rejoin the others now.\nSorry about that..."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...What a waste of damn time.\nWhat's this about a giant Tirkin?"
+      "<DBAF43F0>": "[ML:line ]What a waste of damn time.\nWhat's this about a giant Tirkin?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I cannot imagine Tirkins inhabiting\nthis area in the first place..."
+      "<DBAF43F0>": "I wouldn't expect Tirkins to live\nanywhere around here in the first place..."
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To go out of our way for this...\nit's just so unsatisfying..."
+      "<DBAF43F0>": "We came all this way and this is all we get[ML:line ]"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The[ML:line len=1]"
+      "<DBAF43F0>": "The[ML:line ]"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There it is!! That's it!!"
+      "<DBAF43F0>": "There they aaaare!! That's them!!"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!?"
+      "<DBAF43F0>": "[ML:line ]!?"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wha[ML:line len=1]"
+      "<DBAF43F0>": "Wha[ML:line ]"
     },
     {
       "$id": 22,

@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<6E522AA1>",
       "<554EE944>": 171,
-      "<DBAF43F0>": "- Added support for Expansion Pass.\n\n- Fixed several minor issues to improve gameplay."
+      "<DBAF43F0>": "- Added a feature for receiving distributed items.\n  After downloading the Expansion Pass,\n  you can receive distributed items from the\n  \"Expansion Pass\" option on the main menu.\n\n- Fixed several issues to improve gameplay."
     },
     {
       "$id": 5,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<CFA62A77>",
       "<554EE944>": 138,
-      "<DBAF43F0>": "Note: You can receive the contents by\ngoing to the main menu > Expansion Pass."
+      "<DBAF43F0>": "Note: You can receive or purchase content\nfrom the main menu > Expansion Pass."
     },
     {
       "$id": 10,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<C73E1951>",
       "<554EE944>": 171,
-      "<DBAF43F0>": "- Adjusted movement pattern for Perilwing Ryuho,\n a Unique Monster found in the Aetia region.\n\n- Fixed several minor issues to improve gameplay."
+      "<DBAF43F0>": "- Adjusted movement pattern for Ryuuhou of the Calamitous Wings,\n a Unique Monster found in the Aetia Region.\n\n- Fixed several minor issues to improve gameplay."
     },
     {
       "$id": 18,
@@ -264,7 +264,7 @@
       "$id": 42,
       "<8C7DD24D>": "<768B76F4>",
       "<554EE944>": 171,
-      "<DBAF43F0>": "If you have purchased the Expansion Pass, you can access\nthe new story, called \"Future Redeemed\", from the main\ngame's title screen.\n\nA new challenge has also been added to Time Attack mode\nwithin Challenge Battles."
+      "<DBAF43F0>": "If you have purchased the Expansion Pass, you can access\nthe new story, called \"A New Future\", from the main\ngame's title screen.\n\nA new challenge has also been added to Time Attack mode\nwithin Challenge Battles."
     },
     {
       "$id": 43,
@@ -312,7 +312,7 @@
       "$id": 50,
       "<8C7DD24D>": "<0A13672E>",
       "<554EE944>": 171,
-      "<DBAF43F0>": "- Added support for the Homura and Hikari amiibo figures.\n You can scan the amiibo to receive their respective special\n items that can change certain weapons' appearance.\n\n- A special Nopon, Miibomii, has appeared at\n Lake Neus Camp in the Fornis region. Meeting certain\n criteria while playing the game will also allow you to\n obtain the aforementioned items from Miibomii."
+      "<DBAF43F0>": "- Added support for the Homura and Hikari amiibo figures.\n You can scan the amiibo to receive their respective special\n Fashion items.\n\n- A special Nopon, Mibomii, has appeared at\n Lake Neus Camp in the Fornis Region. Meeting certain\n criteria while playing the game will also allow you to\n obtain the same Fashion items from Mibomii."
     },
     {
       "$id": 51,
@@ -336,13 +336,13 @@
       "$id": 54,
       "<8C7DD24D>": "<6265A2B1>",
       "<554EE944>": 171,
-      "<DBAF43F0>": "- Added support for the Noah and Mio amiibo figures.\n You can scan the amiibo to receive their respective special\n Clothing items.\n\n (Meeting certain criteria while playing the game will also\n allow you to obtain the aforementioned Clothing items\n from Miibomii at Lake Neus Camp in the Fornis region.)"
+      "<DBAF43F0>": "- Added support for the Noah and Mio amiibo figures.\n You can scan the amiibo to receive their respective special\n Fashion items.\n\n (Meeting certain criteria while playing the game will also\n allow you to obtain the aforementioned Fashion items\n from Mibomii at Lake Neus Camp in the Fornis Region.)"
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<08C48156>",
       "<554EE944>": 138,
-      "<DBAF43F0>": "Note: You can purchase the contents from Nintendo eShop.\nGo to the main menu > Expansion Pass to learn more."
+      "<DBAF43F0>": "Note: You can purchase content from\nthe main menu > Expansion Pass."
     }
   ]
 }

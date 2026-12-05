@@ -1,0 +1,114 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02150100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]So, in the end, what did you decide on for the name?"
+    },
+    {
+      "$id": 2,
+      "label": "ev02150100_0020",
+      "style": 124,
+      "name": "Huh? A-A name[ML:line len=1]?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02150100_0030",
+      "style": 124,
+      "name": "Hmm[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev02150100_0040",
+      "style": 124,
+      "name": "You don't want to say? Or... is it embarrassing?"
+    },
+    {
+      "$id": 5,
+      "label": "ev02150100_0050",
+      "style": 124,
+      "name": "N-No, it's not embarrassing.\nIt's not embarrassing[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev02150100_0060",
+      "style": 124,
+      "name": "Fufufu... That's actually quite a moving story."
+    },
+    {
+      "$id": 7,
+      "label": "ev02150100_0070",
+      "style": 124,
+      "name": "I don't think \"moving\" is the right word."
+    },
+    {
+      "$id": 8,
+      "label": "ev02150100_0080",
+      "style": 124,
+      "name": "But[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev02150100_0090",
+      "style": 124,
+      "name": "It really takes me back[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev02150100_0100",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev02150100_0110",
+      "style": 124,
+      "name": "Mio, you're only the second person\nto notice this weapon, you know?"
+    },
+    {
+      "$id": 12,
+      "label": "ev02150100_0120",
+      "style": 124,
+      "name": "Really? Is that a big deal?"
+    },
+    {
+      "$id": 13,
+      "label": "ev02150100_0130",
+      "style": 124,
+      "name": "Very."
+    },
+    {
+      "$id": 14,
+      "label": "ev02150100_0140",
+      "style": 124,
+      "name": "Who was the first? What were they like?"
+    },
+    {
+      "$id": 15,
+      "label": "ev02150100_0150",
+      "style": 124,
+      "name": "Someone amazing."
+    },
+    {
+      "$id": 16,
+      "label": "ev02150100_0155",
+      "style": 124,
+      "name": "She was the one who saved our lives[ML:line len=1]"
+    }
+  ]
+}

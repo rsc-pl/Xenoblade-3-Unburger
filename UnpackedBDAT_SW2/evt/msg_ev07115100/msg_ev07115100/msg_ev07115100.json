@@ -1,0 +1,36 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07115100_0010",
+      "style": 124,
+      "name": "Do you seek it so strongly, voices?"
+    },
+    {
+      "$id": 2,
+      "label": "ev07115100_0020",
+      "style": 124,
+      "name": "Then I shall speak all the more strongly."
+    },
+    {
+      "$id": 3,
+      "label": "ev07115100_0030",
+      "style": 124,
+      "name": "The law of this world... for the sake of \"us.\""
+    }
+  ]
+}

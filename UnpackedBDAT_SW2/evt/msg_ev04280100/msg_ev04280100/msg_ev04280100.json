@@ -1,0 +1,312 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04280100_0010",
+      "style": 124,
+      "name": "This sound[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04280100_0020",
+      "style": 124,
+      "name": "Iron Giant Gods!"
+    },
+    {
+      "$id": 3,
+      "label": "ev04280100_0030",
+      "style": 124,
+      "name": "After speaking of a \"once-in-a-lifetime meeting,\"\nI am ashamed to face you again."
+    },
+    {
+      "$id": 4,
+      "label": "ev04280100_0035",
+      "style": 124,
+      "name": "Noah, Mio[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev04280100_0040",
+      "style": 124,
+      "name": "That voice... Ethel!?"
+    },
+    {
+      "$id": 6,
+      "label": "ev04280100_0050",
+      "style": 124,
+      "name": "Ethel... then who is the other one?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04280100_0060",
+      "style": 124,
+      "name": "That one... It's Agnian, right?"
+    },
+    {
+      "$id": 8,
+      "label": "ev04280100_0070",
+      "style": 124,
+      "name": "That crescent-shaped crest[ML:line len=1]\nKamunabi is the one piloting it."
+    },
+    {
+      "$id": 9,
+      "label": "ev04280100_0080",
+      "style": 124,
+      "name": "Kamunabi[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev04280100_0090",
+      "style": 124,
+      "name": "So that's him[ML:line len=1] Ethel's worthy rival."
+    },
+    {
+      "$id": 11,
+      "label": "ev04280100_0100",
+      "style": 124,
+      "name": "But why is Kamunabi of Agnus here too?"
+    },
+    {
+      "$id": 12,
+      "label": "ev04280100_0110",
+      "style": 124,
+      "name": "They came exactly as planned."
+    },
+    {
+      "$id": 13,
+      "label": "ev04280100_0120",
+      "style": 124,
+      "name": "N's foresight is not to be underestimated[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev04280100_0125",
+      "style": 124,
+      "name": "...or so I'd say."
+    },
+    {
+      "$id": 15,
+      "label": "ev04280100_0130",
+      "style": 124,
+      "name": "Tch. Moebius too[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev04280100_0140",
+      "style": 124,
+      "name": "N?"
+    },
+    {
+      "$id": 17,
+      "label": "ev04280100_0150",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev04280100_0153",
+      "style": 124,
+      "name": "So you're not letting us go any farther, huh?"
+    },
+    {
+      "$id": 19,
+      "label": "ev04280100_0156",
+      "style": 124,
+      "name": "A real shame, y'know."
+    },
+    {
+      "$id": 20,
+      "label": "ev04280100_0160",
+      "style": 124,
+      "name": "That Consul... he's the Consul of Colony Zeta."
+    },
+    {
+      "$id": 21,
+      "label": "ev04280100_0165",
+      "style": 124,
+      "name": "I've seen him before, during a joint operation."
+    },
+    {
+      "$id": 22,
+      "label": "ev04280100_0170",
+      "style": 124,
+      "name": "Then maybe this one is from\nour side? Never seen her before, though."
+    },
+    {
+      "$id": 23,
+      "label": "ev04280100_0180",
+      "style": 124,
+      "name": "Probably."
+    },
+    {
+      "$id": 24,
+      "label": "ev04280100_0190",
+      "style": 124,
+      "name": "Keves and Agnus fighting together...\nThis is getting seriously suspicious."
+    },
+    {
+      "$id": 25,
+      "label": "ev04280100_0200",
+      "style": 124,
+      "name": "Agreed."
+    },
+    {
+      "$id": 26,
+      "label": "ev04280100_0210",
+      "style": 124,
+      "name": "I believe I told you I was serious."
+    },
+    {
+      "$id": 27,
+      "label": "ev04280100_0220",
+      "style": 124,
+      "name": "Yeah, we heard you."
+    },
+    {
+      "$id": 28,
+      "label": "ev04280100_0230",
+      "style": 124,
+      "name": "That's why we came."
+    },
+    {
+      "$id": 29,
+      "label": "ev04280100_0240",
+      "style": 124,
+      "name": "Hah[ML:line len=1] I thought as much."
+    },
+    {
+      "$id": 30,
+      "label": "ev04280100_0250",
+      "style": 124,
+      "name": "I thought you would choose this path."
+    },
+    {
+      "$id": 31,
+      "label": "ev04280100_0260",
+      "style": 124,
+      "name": "No point asking you to let us pass, is there?"
+    },
+    {
+      "$id": 32,
+      "label": "ev04280100_0270",
+      "style": 124,
+      "name": "There is no way. Give up."
+    },
+    {
+      "$id": 33,
+      "label": "ev04280100_0280",
+      "style": 124,
+      "name": "Then we'll consider the best option[ML:line len=1 ]"
+    },
+    {
+      "$id": 34,
+      "label": "ev04280100_0290",
+      "style": 124,
+      "name": "...and give it our all."
+    },
+    {
+      "$id": 35,
+      "label": "ev04280100_0300",
+      "style": 124,
+      "name": "Well said."
+    },
+    {
+      "$id": 36,
+      "label": "ev04280100_0305",
+      "style": 124,
+      "name": "That's exactly what I'd expect of you."
+    },
+    {
+      "$id": 37,
+      "label": "ev04280100_0310",
+      "style": 124,
+      "name": "Senders from Keves and Agnus[ML:line len=1]"
+    },
+    {
+      "$id": 38,
+      "label": "ev04280100_0315",
+      "style": 124,
+      "name": "It is en after all[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev04280100_0320",
+      "style": 124,
+      "name": "I bear you no grudge, but this is my path of battle."
+    },
+    {
+      "$id": 40,
+      "label": "ev04280100_0325",
+      "style": 124,
+      "name": "Face my long spear with honor!"
+    },
+    {
+      "$id": 41,
+      "label": "ev04280100_0330",
+      "style": 124,
+      "name": "\"With honor\"[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev04280100_0340",
+      "style": 124,
+      "name": "You bastard, that's an Iron Giant God's spear!\nThat's cheating any way you look at it!"
+    },
+    {
+      "$id": 43,
+      "label": "ev04280100_0350",
+      "style": 124,
+      "name": "Complaining won't help. Prepare yourself, Eunie."
+    },
+    {
+      "$id": 44,
+      "label": "ev04280100_0360",
+      "style": 124,
+      "name": "\"Prepare myself\"[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev04280100_0370",
+      "style": 124,
+      "name": "I was ready from the moment I chose this path!"
+    },
+    {
+      "$id": 46,
+      "label": "ev04280100_0380",
+      "style": 124,
+      "name": "Heh... I knew you'd say that."
+    },
+    {
+      "$id": 47,
+      "label": "ev04280100_0390",
+      "style": 124,
+      "name": "Then don't ask, you idiot!"
+    },
+    {
+      "$id": 48,
+      "label": "ev04280100_0400",
+      "style": 124,
+      "name": "Stop yapping and get ready."
+    },
+    {
+      "$id": 49,
+      "label": "ev04280100_0405",
+      "style": 124,
+      "name": "They're coming!"
+    }
+  ]
+}

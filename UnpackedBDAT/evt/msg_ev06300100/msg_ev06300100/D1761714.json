@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<93DC4111>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It was Joran..."
+      "<DBAF43F0>": "It was Joran[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<AAFF7323>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He... hadn't changed at all."
+      "<DBAF43F0>": "He... hadn't changed at all[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -42,13 +42,13 @@
       "$id": 5,
       "<8C7DD24D>": "<64B161B5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No one should ever have to make such a sad choice."
+      "<DBAF43F0>": "A choice this heartbreaking is just wrong."
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<F316D750>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah..."
+      "<DBAF43F0>": "Yeah[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<91D8CBD3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     }
   ]
 }

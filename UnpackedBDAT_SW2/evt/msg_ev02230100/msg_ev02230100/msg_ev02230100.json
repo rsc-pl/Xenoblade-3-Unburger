@@ -1,0 +1,318 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02230100_0010",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev02230100_0015",
+      "style": 124,
+      "name": "I'm sorry."
+    },
+    {
+      "$id": 3,
+      "label": "ev02230100_0020",
+      "style": 124,
+      "name": "I only remember fighting grotesque monsters[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev02230100_0030",
+      "style": 124,
+      "name": "To think they were you[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev02230100_0040",
+      "style": 124,
+      "name": "So this is a Consul[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev02230100_0045",
+      "style": 124,
+      "name": "To think this was his true form[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev02230100_0050",
+      "style": 124,
+      "name": "He's fading away[ML:line len=1]\njust like at the Coming-of-Age Ceremony[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev02230100_9030",
+      "style": 124,
+      "name": "\"I don't want to d[ML:line len=1]\""
+    },
+    {
+      "$id": 9,
+      "label": "ev02230100_9035",
+      "style": 124,
+      "name": "\"I don't want to diiiiie!\""
+    },
+    {
+      "$id": 10,
+      "label": "ev02230100_0060",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev02230100_0070",
+      "style": 124,
+      "name": "No, no, no. Sending *him* off...\nisn't that just plain wrong?"
+    },
+    {
+      "$id": 12,
+      "label": "ev02230100_0080",
+      "style": 124,
+      "name": "Huh? Is it?"
+    },
+    {
+      "$id": 13,
+      "label": "ev02230100_0090",
+      "style": 124,
+      "name": "\"Is it\"[ML:line len=1]? He wasn't just any enemy!"
+    },
+    {
+      "$id": 14,
+      "label": "ev02230100_0100",
+      "style": 124,
+      "name": "He stole the lives of soldiers and tried to wipe us out!"
+    },
+    {
+      "$id": 15,
+      "label": "ev02230100_0110",
+      "style": 124,
+      "name": "You're both right, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev02230100_0120",
+      "style": 124,
+      "name": "You too, Mio?"
+    },
+    {
+      "$id": 17,
+      "label": "ev02230100_0130",
+      "style": 124,
+      "name": "To be honest[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev02230100_0135",
+      "style": 124,
+      "name": "...I'm not so sure[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev02230100_0140",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev02230100_0150",
+      "style": 124,
+      "name": "[ML:line len=1]You're doing it anyway!?"
+    },
+    {
+      "$id": 21,
+      "label": "ev02230100_0160",
+      "style": 124,
+      "name": "Just now[ML:line len=1 ] some of this person's motes touched me."
+    },
+    {
+      "$id": 22,
+      "label": "ev02230100_0170",
+      "style": 124,
+      "name": "They felt the same as ours[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev02230100_0175",
+      "style": 124,
+      "name": "If that's the case... then I have to do this."
+    },
+    {
+      "$id": 24,
+      "label": "ev02230100_0180",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev02230100_9040",
+      "style": 124,
+      "name": "Mio... have you ever touched the motes of a Kevesi person?"
+    },
+    {
+      "$id": 26,
+      "label": "ev02230100_9050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev02230100_9060",
+      "style": 124,
+      "name": "They were the same as ours."
+    },
+    {
+      "$id": 28,
+      "label": "ev02230100_9070",
+      "style": 124,
+      "name": "Those people... they live\nwith the same feelings we do."
+    },
+    {
+      "$id": 29,
+      "label": "ev02230100_0190",
+      "style": 124,
+      "name": "[ML:line len=1]And so he begins..."
+    },
+    {
+      "$id": 30,
+      "label": "ev02230100_0200",
+      "style": 124,
+      "name": "Is \"soft-hearted\"[ML:line len=1] the word for this?"
+    },
+    {
+      "$id": 31,
+      "label": "ev02230100_0210",
+      "style": 124,
+      "name": "\"Dedicated,\" perhaps?"
+    },
+    {
+      "$id": 32,
+      "label": "ev02230100_0220",
+      "style": 124,
+      "name": "Too damn serious, mo."
+    },
+    {
+      "$id": 33,
+      "label": "ev02230100_0230",
+      "style": 124,
+      "name": "An airhead[ML:line len=1] plain and simple."
+    },
+    {
+      "$id": 34,
+      "label": "ev02230100_0235",
+      "style": 124,
+      "name": "He's probably not thinking about it too deeply."
+    },
+    {
+      "$id": 35,
+      "label": "ev02230100_0240",
+      "style": 124,
+      "name": "He's doing it because he thinks he should?"
+    },
+    {
+      "$id": 36,
+      "label": "ev02230100_0245",
+      "style": 124,
+      "name": "Hmm... I don't understand[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev02230100_0250",
+      "style": 124,
+      "name": "Agreed."
+    },
+    {
+      "$id": 38,
+      "label": "ev02230100_0260",
+      "style": 124,
+      "name": "Mio-chan[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev02230100_0270",
+      "style": 124,
+      "name": "Sorry for dragging you into this."
+    },
+    {
+      "$id": 40,
+      "label": "ev02230100_0280",
+      "style": 124,
+      "name": "Not at all. It's our duty."
+    },
+    {
+      "$id": 41,
+      "label": "ev02230100_0290",
+      "style": 124,
+      "name": "I wonder[ML:line len=1] if I played well enough."
+    },
+    {
+      "$id": 42,
+      "label": "ev02230100_0300",
+      "style": 124,
+      "name": "Why do you ask?"
+    },
+    {
+      "$id": 43,
+      "label": "ev02230100_0305",
+      "style": 124,
+      "name": "It was really good, just like last time."
+    },
+    {
+      "$id": 44,
+      "label": "ev02230100_0310",
+      "style": 124,
+      "name": "I still... can't stop trembling[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev02230100_0320",
+      "style": 124,
+      "name": "Because of the Fire Clock of Life?"
+    },
+    {
+      "$id": 46,
+      "label": "ev02230100_0330",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 47,
+      "label": "ev02230100_0335",
+      "style": 124,
+      "name": "Honestly, I was scared."
+    },
+    {
+      "$id": 48,
+      "label": "ev02230100_0340",
+      "style": 124,
+      "name": "But because of that choice, we're here now."
+    },
+    {
+      "$id": 49,
+      "label": "ev02230100_0345",
+      "style": 124,
+      "name": "You're amazing."
+    },
+    {
+      "$id": 50,
+      "label": "ev02230100_0350",
+      "style": 124,
+      "name": "On my own[ML:line len=1] I couldn't have done it[ML:line len=1]"
+    }
+  ]
+}

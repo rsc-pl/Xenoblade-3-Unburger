@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<BB7A8E45>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Over there..."
+      "<DBAF43F0>": "Over there[ML:line ]"
     },
     {
       "$id": 7,
@@ -96,13 +96,13 @@
       "$id": 14,
       "<8C7DD24D>": "<9A5F9137>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We are falling back. Moebius will notice us."
+      "<DBAF43F0>": "Fall back, or Moebius will notice us."
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<349286D5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Hey!"
+      "<DBAF43F0>": "[ML:line len=1 ]Hey!"
     },
     {
       "$id": 16,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<6A670893>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Moebius will be behind this battle."
+      "<DBAF43F0>": "Moebius is behind this battle."
     },
     {
       "$id": 22,
@@ -162,13 +162,13 @@
       "$id": 25,
       "<8C7DD24D>": "<DD06C6A8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ghh...!"
+      "<DBAF43F0>": "[ML:undisp ]Ghh[ML:line len=1 ]!"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<E5E7F198>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Honestly..."
+      "<DBAF43F0>": "Honestly[ML:line len=1]"
     }
   ]
 }

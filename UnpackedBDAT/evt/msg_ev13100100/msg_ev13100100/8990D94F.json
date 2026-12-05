@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<719AF945>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You have it easy."
+      "<DBAF43F0>": "You've got it easy with your bunch."
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<7A2F861C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yours seems pretty understanding."
+      "<DBAF43F0>": "They seem to listen to you."
     },
     {
       "$id": 3,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<BA73B055>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The paths you've walked are different."
+      "<DBAF43F0>": "You've been through different things."
     },
     {
       "$id": 19,
@@ -132,19 +132,19 @@
       "$id": 20,
       "<8C7DD24D>": "<0235F13A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<20A9C657>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Just stay close to her in your usual way."
+      "<DBAF43F0>": "Just be there for her, like you always are."
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<97F6CE86>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, wait..."
+      "<DBAF43F0>": "No, wait[ML:line len=1]"
     },
     {
       "$id": 23,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<C4D8690E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 26,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<07CADE9A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...You couldn't find a single one of them?"
+      "<DBAF43F0>": "[ML:line len=1]You couldn't find a single one of them?"
     },
     {
       "$id": 31,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<59876BBF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 33,
@@ -228,19 +228,19 @@
       "$id": 36,
       "<8C7DD24D>": "<E93C804D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nagae's unit was supposed to be full of elites."
+      "<DBAF43F0>": "Nagae's unit was supposed to be made up of elite soldiers."
     },
     {
       "$id": 37,
       "<8C7DD24D>": "<AE280C42>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes..."
+      "<DBAF43F0>": "Yes[ML:line len=1]"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<11CE55FE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For now, we brought back what we found at the scene."
+      "<DBAF43F0>": "We brought back what we found at the scene,\njust in case."
     },
     {
       "$id": 39,
@@ -270,7 +270,7 @@
       "$id": 43,
       "<8C7DD24D>": "<0BC6CF6D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 44,
@@ -342,13 +342,13 @@
       "$id": 55,
       "<8C7DD24D>": "<425A0014>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The base of a tree..."
+      "<DBAF43F0>": "The tree[ML:line len=1]"
     },
     {
       "$id": 56,
       "<8C7DD24D>": "<CD1A0E1D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     }
   ]
 }

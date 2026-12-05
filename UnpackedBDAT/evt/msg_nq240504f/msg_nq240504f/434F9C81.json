@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Right, Agyou!"
+      "<DBAF43F0>": "Right, Agyou?"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Agyou-san seems well too."
+      "<DBAF43F0>": "You look well too, Agyou-san."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hm? An unfamiliar face.\nAre you with them?"
+      "<DBAF43F0>": "Hm? That's an unfamiliar face.\nIs he with you?"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, actually..."
+      "<DBAF43F0>": "Yes, actually[ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Very well. With an introduction\nfrom Noah's group, we can't\nrefuse. Right, Agyou?"
+      "<DBAF43F0>": "...Very well. If Noah and his friends introduced\nyou, we can hardly refuse, can we, Agyou?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You bet! While we're at\nit, ask us anything!"
+      "<DBAF43F0>": "You bet! Go ahead,\nask us anything!"
     },
     {
       "$id": 13,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, it was so interesting that no\namount of time would be enough."
+      "<DBAF43F0>": "Yes, it's so fascinating that no\namount of time is ever enough."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Therefore, I'm thinking of\nstaying here for a while."
+      "<DBAF43F0>": "So I intend to ask if I can stay here\nfor a while."
     },
     {
       "$id": 24,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "As an inspector, I have always\nconsidered how the Castle... and\nby extension, Keves, could prosper."
+      "<DBAF43F0>": "As an inspector, I have always\nconsidered how the Castle[ML:line len=1 ] and\nby extension, Keves, could prosper."
     },
     {
       "$id": 28,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ulrich-san..."
+      "<DBAF43F0>": "Toorihi-san..."
     },
     {
       "$id": 33,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So, first, I thought I would\nstart by living with them and\ngetting to \"know\" them."
+      "<DBAF43F0>": "So I thought I'd start by living alongside\nthem and getting to \"know\" them."
     },
     {
       "$id": 37,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For the future of Keves... no,\nfor the future of Aionios."
+      "<DBAF43F0>": "For the future of Keves[ML:line len=1 ] no,\nfor the future of Aionion."
     }
   ]
 }

@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<E101214E>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Craft Gems"
+      "<DBAF43F0>": "Gemcrafting"
     },
     {
       "$id": 5,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<097091CE>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Create gems following formulas."
+      "<DBAF43F0>": "Create gems from recipes."
     },
     {
       "$id": 13,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<4CC25ED4>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Clean all your equipment."
+      "<DBAF43F0>": "Remove dirt from your equipment."
     },
     {
       "$id": 17,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<9A65A4A9>",
       "<554EE944>": 3,
-      "<DBAF43F0>": "Needed"
+      "<DBAF43F0>": "Required Materials"
     },
     {
       "$id": 23,
@@ -198,7 +198,7 @@
       "$id": 31,
       "<8C7DD24D>": "<C172E3E4>",
       "<554EE944>": 7,
-      "<DBAF43F0>": "Pin Items"
+      "<DBAF43F0>": "Recipe Check"
     },
     {
       "$id": 32,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<71869AD7>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "New recipe learned."
+      "<DBAF43F0>": "Manana learned a new dish."
     },
     {
       "$id": 34,
@@ -246,7 +246,7 @@
       "$id": 39,
       "<8C7DD24D>": "<86E49684>",
       "<554EE944>": 45,
-      "<DBAF43F0>": "You already have a\nmore powerful gem."
+      "<DBAF43F0>": "You already have a stronger gem.\nThere's no need to craft this one."
     },
     {
       "$id": 40,
@@ -318,7 +318,7 @@
       "$id": 51,
       "<8C7DD24D>": "<D1B13F15>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "The Hero hasn't joined the party yet\nand cannot join discussions."
+      "<DBAF43F0>": "You cannot have this discussion until\nthe required Hero officially joins."
     },
     {
       "$id": 52,
@@ -396,13 +396,13 @@
       "$id": 64,
       "<8C7DD24D>": "<6D294864>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Craft Accessories"
+      "<DBAF43F0>": "Accessory Crafting"
     },
     {
       "$id": 65,
       "<8C7DD24D>": "<FBD55B78>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Craft special accessories."
+      "<DBAF43F0>": "Craft Accessories"
     },
     {
       "$id": 66,
@@ -414,13 +414,13 @@
       "$id": 67,
       "<8C7DD24D>": "<997CDF27>",
       "<554EE944>": 13,
-      "<DBAF43F0>": "Upgrade X-Reader"
+      "<DBAF43F0>": "X-Device Upgrade"
     },
     {
       "$id": 68,
       "<8C7DD24D>": "<05CE284A>",
       "<554EE944>": 29,
-      "<DBAF43F0>": "Expand the X-Reader's range of capabilities."
+      "<DBAF43F0>": "Upgrade the X-Device."
     },
     {
       "$id": 69,
@@ -432,7 +432,7 @@
       "$id": 70,
       "<8C7DD24D>": "<EEA67D50>",
       "<554EE944>": 156,
-      "<DBAF43F0>": "The X-Reader's sound will grow louder based on the distance and\ndirection of the target. (The volume can be adjusted in the Options menu.)\nYou can press [ML:icon icon=btn_minus ] while in the field to toggle the search function on or off."
+      "<DBAF43F0>": "The X-Device's sound grows louder depending on the distance and direction of the detected target.\n(The volume can be changed in Options.)\nPress [ML:icon icon=btn_minus ] in the field to toggle detection on or off."
     },
     {
       "$id": 71,

@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06090100_0010",
+      "style": 124,
+      "name": "Such a lively cry. I could hear him from outside."
+    },
+    {
+      "$id": 2,
+      "label": "ev06090100_0020",
+      "style": 124,
+      "name": "Think he takes after his father?"
+    },
+    {
+      "$id": 3,
+      "label": "ev06090100_0030",
+      "style": 124,
+      "name": "His mother, surely."
+    },
+    {
+      "$id": 4,
+      "label": "ev06090100_0040",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06090100_0045",
+      "style": 124,
+      "name": "He's the embodiment of our feelings, after all[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06090100_0050",
+      "style": 124,
+      "name": "Connecting to a new world..."
+    },
+    {
+      "$id": 7,
+      "label": "ev06090100_0055",
+      "style": 124,
+      "name": "a new life."
+    },
+    {
+      "$id": 8,
+      "label": "ev06090100_0060",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev06090100_0070",
+      "style": 124,
+      "name": "What should we name him? We still haven't decided, have we?"
+    },
+    {
+      "$id": 10,
+      "label": "ev06090100_0080",
+      "style": 124,
+      "name": "You decide. You're good at that kind of thing, aren't you?"
+    },
+    {
+      "$id": 11,
+      "label": "ev06090100_0090",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 12,
+      "label": "ev06090100_0100",
+      "style": 124,
+      "name": "N-No[ML:line len=1] Me naming him[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06090100_0105",
+      "style": 124,
+      "name": "I don't think that's a good idea[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06090100_0110",
+      "style": 124,
+      "name": "[ML:undisp ]Heheh..."
+    },
+    {
+      "$id": 15,
+      "label": "ev06090100_0115",
+      "style": 124,
+      "name": "I had a feeling you'd say that."
+    },
+    {
+      "$id": 16,
+      "label": "ev06090100_0120",
+      "style": 124,
+      "name": "Then I'll do it."
+    },
+    {
+      "$id": 17,
+      "label": "ev06090100_0125",
+      "style": 124,
+      "name": "All right?"
+    },
+    {
+      "$id": 18,
+      "label": "ev06090100_0130",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 19,
+      "label": "ev06090100_0140",
+      "style": 124,
+      "name": "This child's name will be[ML:line len=1]"
+    }
+  ]
+}

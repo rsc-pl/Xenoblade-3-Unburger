@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You grind this up and\ntoss it into a bonfire."
+      "<DBAF43F0>": "You grind this up and toss\nit into the campfire."
     },
     {
       "$id": 5,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The insects I detest the most are the\nones with many legs. What about you?"
+      "<DBAF43F0>": "The insects I hate most are the ones\nwith lots of legs. What about you?"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "L-let's see... I'm used to them... There\naren't any I particularly... dislike..."
+      "<DBAF43F0>": "Y-yes, well... I'm used to seeing them...\nThere's no particular one I dislike..."
     },
     {
       "$id": 16,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, well... we are used to it..."
+      "<DBAF43F0>": "Well, yes... We're used to it, though..."
     },
     {
       "$id": 19,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Throw in the flowers you just\ngathered. With that, the\npreparations are complete."
+      "<DBAF43F0>": "Toss in the flower you just\nreceived. Then we're all set."
     },
     {
       "$id": 22,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ufufu... I am thinking of having you\nshow me the power of Ouroboros."
+      "<DBAF43F0>": "Ufufu... I'd like to see\nthe power of Ouroboros."
     },
     {
       "$id": 24,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh? What do you mean by[ML:line len=1]"
+      "<DBAF43F0>": "Huh? What do you mean by[ML:line len=1 ]"
     },
     {
       "$id": 26,
@@ -288,7 +288,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...This is bad! They're back again!"
+      "<DBAF43F0>": "[ML:line len=1 ]This is bad! They're back again!"
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 268451969,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!?"
+      "<DBAF43F0>": "[ML:line len=1 ]!?"
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You will have to do your best,\nwill you not? In order to enjoy\na more proper existence."
+      "<DBAF43F0>": "You'll have to do your best, won't you?\nIf you want to live a more decent life."
     }
   ]
 }

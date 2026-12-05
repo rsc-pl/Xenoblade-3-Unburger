@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06180100_0010",
+      "style": 124,
+      "name": "M[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06180100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev06180100_0030",
+      "style": 124,
+      "name": "I'm sorry[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06180100_0035",
+      "style": 124,
+      "name": "My hair has gotten a little longer, but[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06180100_0040",
+      "style": 124,
+      "name": "will you still walk with me?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06180100_0050",
+      "style": 124,
+      "name": "Noah[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev06180100_9010",
+      "style": 124,
+      "name": "M-Mio[ML:line len=1]?"
+    },
+    {
+      "$id": 8,
+      "label": "ev06180100_0060",
+      "style": 124,
+      "name": "Th[ML:line len=1]That's impossible!"
+    },
+    {
+      "$id": 9,
+      "label": "ev06180100_0070",
+      "style": 124,
+      "name": "It can't be[ML:line len=1] You're[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev06180100_0080",
+      "style": 124,
+      "name": "Ouroboros[ML:line len=1]?!"
+    },
+    {
+      "$id": 11,
+      "label": "ev06180100_0085",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 12,
+      "label": "ev06180100_0090",
+      "style": 124,
+      "name": "S-So it was back then[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06180100_0095",
+      "style": 124,
+      "name": "Back then, you two[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06180100_0100",
+      "style": 124,
+      "name": "Then[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev06180100_0105",
+      "style": 124,
+      "name": "the one who turned to dust was[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev06180100_0110",
+      "style": 124,
+      "name": "[ML:undisp ]Ghh[ML:line len=1 ] GWOOOOOOOOOH!!"
+    },
+    {
+      "$id": 17,
+      "label": "ev06180100_0120",
+      "style": 124,
+      "name": "[ML:undisp ]Aah! Aah! Aah!"
+    },
+    {
+      "$id": 18,
+      "label": "ev06180100_0130",
+      "style": 124,
+      "name": "Why?! Why would you do this?!"
+    },
+    {
+      "$id": 19,
+      "label": "ev06180100_0140",
+      "style": 124,
+      "name": "Weren't you going to walk with me?!"
+    },
+    {
+      "$id": 20,
+      "label": "ev06180100_0150",
+      "style": 124,
+      "name": "Mio! I did this for your sake[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev06180100_0160",
+      "style": 124,
+      "name": "You should understand."
+    },
+    {
+      "$id": 22,
+      "label": "ev06180100_0170",
+      "style": 124,
+      "name": "She[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev06180100_0175",
+      "style": 124,
+      "name": "My other self is no longer \"there.\""
+    },
+    {
+      "$id": 24,
+      "label": "ev06180100_0180",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    }
+  ]
+}

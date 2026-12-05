@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Sir!"
+      "<DBAF43F0>": "Yes!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Um..."
+      "<DBAF43F0>": "Um[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah, we heard through the grapevine\nthat you had some business with us."
+      "<DBAF43F0>": "Yeah, someone told us\nyou wanted to see us."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is that so! Your promptness\nis a great help to me."
+      "<DBAF43F0>": "I see, I see! That's a great help.\nWe can get straight to business."
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To be direct, I would like you all\nto participate in that training."
+      "<DBAF43F0>": "To put it plainly, I'd like you all\nto take part in that training."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The Queen in the Castle\nwas an imposter..."
+      "<DBAF43F0>": "The Queen in the Castle\nwas an imposter[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We, the Guard, blindly believed in that\nimposter without a doubt, and betrayed\nthe expectations of the true Queen..."
+      "<DBAF43F0>": "We in the Guard put our blind\nfaith in that impostor and betrayed\nthe true Queen's expectations..."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That is why I wanted you,\nOuroboros, who possess a greater\npower than us, to train us."
+      "<DBAF43F0>": "That is why I wanted you, Ouroboros, whose\npower exceeds ours, to train us."
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even so, the Guard is an elite\nunit that controls the area\naround the Castle, right?"
+      "<DBAF43F0>": "But the Guard is the elite unit in charge\nof the area around the Castle, right?"
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Yes, I understand."
+      "<DBAF43F0>": "[ML:line len=1 ]Yes, I understand."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...An instant decision!\nAre you sure, Noah?"
+      "<DBAF43F0>": "[ML:line len=1 ]Wait, you're deciding just like that?!\nAre you sure, Noah?"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...The Castle right now is facing\nmany different problems at once;\nit must be a difficult situation."
+      "<DBAF43F0>": "...The Castle is dealing with all sorts of\nproblems at once right now. Things must\nbe difficult there."
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Oh! You'll cooperate with us?!"
+      "<DBAF43F0>": "Oh! You'll help us?!"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Thank you... I hope this will\nstrengthen our unity..."
+      "<DBAF43F0>": "Thank you... I hope this brings\nus closer together..."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What is it? Is there some\nkind of internal dispute?"
+      "<DBAF43F0>": "What? Is there some\ninfighting going on?"
     },
     {
       "$id": 23,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The units led by our Guard's\nnumber 1 and number 2..."
+      "<DBAF43F0>": "The units led by the Guard's\nnumber one and number two[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Soltana Squad and Khatorl Squad, have\nfallen out with each other, of all things."
+      "<DBAF43F0>": "Soltana Squad and Khatorl Squad have,\nof all things, fallen out with each other."
     },
     {
       "$id": 26,

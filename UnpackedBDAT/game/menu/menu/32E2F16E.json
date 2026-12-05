@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<CC00E66D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Block Rate"
+      "<DBAF43F0>": "Guard Rate"
     },
     {
       "$id": 25,
@@ -324,7 +324,7 @@
       "$id": 52,
       "<8C7DD24D>": "<DA599425>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Role Action Recharge"
+      "<DBAF43F0>": "Role Act Recharge"
     },
     {
       "$id": 53,
@@ -678,7 +678,7 @@
       "$id": 111,
       "<8C7DD24D>": "<9B86D7C5>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "The quest will deactivate if you\nremove this Hero. Continue?"
+      "<DBAF43F0>": "Removing a required Hero will deactivate\nthis quest. Remove the Hero?"
     },
     {
       "$id": 112,
@@ -738,7 +738,7 @@
       "$id": 121,
       "<8C7DD24D>": "<4D3D2262>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Zephyr"
+      "<DBAF43F0>": "Gale Warrior"
     },
     {
       "$id": 122,
@@ -792,7 +792,7 @@
       "$id": 130,
       "<8C7DD24D>": "<EAAEEF73>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Warrior"
+      "<DBAF43F0>": "Soaring Warrior"
     },
     {
       "$id": 131,
@@ -804,7 +804,7 @@
       "$id": 132,
       "<8C7DD24D>": "<1691D7FF>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Life Shrine Maiden"
+      "<DBAF43F0>": "Life Miko"
     },
     {
       "$id": 133,
@@ -828,7 +828,7 @@
       "$id": 136,
       "<8C7DD24D>": "<E2887E99>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Alchemist"
+      "<DBAF43F0>": "World Refiner"
     },
     {
       "$id": 137,
@@ -852,13 +852,13 @@
       "$id": 140,
       "<8C7DD24D>": "<4850BDC4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Soulhacker"
+      "<DBAF43F0>": "Soul Hacker"
     },
     {
       "$id": 141,
       "<8C7DD24D>": "<0138C2BB>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Aries"
+      "<DBAF43F0>": "Star-Radiance Adept"
     },
     {
       "$id": 142,
@@ -1086,193 +1086,193 @@
       "$id": 179,
       "<8C7DD24D>": "<182B00D7>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Noah - Color #02"
+      "<DBAF43F0>": "Noah - Another Color"
     },
     {
       "$id": 180,
       "<8C7DD24D>": "<175F8402>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Mio - Color #02"
+      "<DBAF43F0>": "Mio - Another Color"
     },
     {
       "$id": 181,
       "<8C7DD24D>": "<CF8CAE46>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eunie - Color #02"
+      "<DBAF43F0>": "Eunie - Another Color"
     },
     {
       "$id": 182,
       "<8C7DD24D>": "<B1196441>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Taion - Color #02"
+      "<DBAF43F0>": "Taion - Another Color"
     },
     {
       "$id": 183,
       "<8C7DD24D>": "<5CF8FF66>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lanz - Color #02"
+      "<DBAF43F0>": "Lanz - Another Color"
     },
     {
       "$id": 184,
       "<8C7DD24D>": "<357A4C98>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Sena - Color #02"
+      "<DBAF43F0>": "Sena - Another Color"
     },
     {
       "$id": 185,
       "<8C7DD24D>": "<4FCAEDA4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Noah - Swimwear A"
+      "<DBAF43F0>": "Noah - Swimsuit A"
     },
     {
       "$id": 186,
       "<8C7DD24D>": "<32A04730>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Mio - Swimwear A"
+      "<DBAF43F0>": "Mio - Swimsuit A"
     },
     {
       "$id": 187,
       "<8C7DD24D>": "<A4DF84FD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eunie - Swimwear A"
+      "<DBAF43F0>": "Eunie - Swimsuit A"
     },
     {
       "$id": 188,
       "<8C7DD24D>": "<3177BE61>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Taion - Swimwear A"
+      "<DBAF43F0>": "Taion - Swimsuit A"
     },
     {
       "$id": 189,
       "<8C7DD24D>": "<844644E2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lanz - Swimwear A"
+      "<DBAF43F0>": "Lanz - Swimsuit A"
     },
     {
       "$id": 190,
       "<8C7DD24D>": "<3808EF74>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Sena - Swimwear A"
+      "<DBAF43F0>": "Sena - Swimsuit A"
     },
     {
       "$id": 191,
       "<8C7DD24D>": "<FA9AFAFE>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Noah - Swimwear B"
+      "<DBAF43F0>": "Noah - Swimsuit B"
     },
     {
       "$id": 192,
       "<8C7DD24D>": "<A21815C8>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Mio - Swimwear B"
+      "<DBAF43F0>": "Mio - Swimsuit B"
     },
     {
       "$id": 193,
       "<8C7DD24D>": "<4863CDFF>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eunie - Swimwear B"
+      "<DBAF43F0>": "Eunie - Swimsuit B"
     },
     {
       "$id": 194,
       "<8C7DD24D>": "<FBF4B7E8>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Taion - Swimwear B"
+      "<DBAF43F0>": "Taion - Swimsuit B"
     },
     {
       "$id": 195,
       "<8C7DD24D>": "<77313A67>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lanz - Swimwear B"
+      "<DBAF43F0>": "Lanz - Swimsuit B"
     },
     {
       "$id": 196,
       "<8C7DD24D>": "<743A1831>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Sena - Swimwear B"
+      "<DBAF43F0>": "Sena - Swimsuit B"
     },
     {
       "$id": 197,
       "<8C7DD24D>": "<5655B705>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Noponic Champion"
+      "<DBAF43F0>": "Noponic Brave"
     },
     {
       "$id": 198,
       "<8C7DD24D>": "<30570253>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Noah - Throwback A"
+      "<DBAF43F0>": "Noah - Nostalgia A"
     },
     {
       "$id": 199,
       "<8C7DD24D>": "<9FE7A65B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Mio - Throwback A"
+      "<DBAF43F0>": "Mio - Nostalgia A"
     },
     {
       "$id": 200,
       "<8C7DD24D>": "<52E6F38D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eunie - Throwback A"
+      "<DBAF43F0>": "Eunie - Nostalgia A"
     },
     {
       "$id": 201,
       "<8C7DD24D>": "<FA2F4194>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Taion - Throwback A"
+      "<DBAF43F0>": "Taion - Nostalgia A"
     },
     {
       "$id": 202,
       "<8C7DD24D>": "<D0F6C61F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lanz - Throwback A"
+      "<DBAF43F0>": "Lanz - Nostalgia A"
     },
     {
       "$id": 203,
       "<8C7DD24D>": "<DEB8F2A2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Sena - Throwback A"
+      "<DBAF43F0>": "Sena - Nostalgia A"
     },
     {
       "$id": 204,
       "<8C7DD24D>": "<4E98DD22>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Noah - Throwback B"
+      "<DBAF43F0>": "Noah - Nostalgia B"
     },
     {
       "$id": 205,
       "<8C7DD24D>": "<CC092905>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Mio - Throwback B"
+      "<DBAF43F0>": "Mio - Nostalgia B"
     },
     {
       "$id": 206,
       "<8C7DD24D>": "<96B24250>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eunie - Throwback B"
+      "<DBAF43F0>": "Eunie - Nostalgia B"
     },
     {
       "$id": 207,
       "<8C7DD24D>": "<9C5192E4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Taion - Throwback B"
+      "<DBAF43F0>": "Taion - Nostalgia B"
     },
     {
       "$id": 208,
       "<8C7DD24D>": "<60538BA4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lanz - Throwback B"
+      "<DBAF43F0>": "Lanz - Nostalgia B"
     },
     {
       "$id": 209,
       "<8C7DD24D>": "<A1341235>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Sena - Throwback B"
+      "<DBAF43F0>": "Sena - Nostalgia B"
     },
     {
       "$id": 210,
       "<8C7DD24D>": "<8CB0018A>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lapidarist"
+      "<DBAF43F0>": "Jewel Meister"
     },
     {
       "$id": 211,
@@ -1428,19 +1428,19 @@
       "$id": 236,
       "<8C7DD24D>": "<8E1F31A2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Noah - Leisure Time"
+      "<DBAF43F0>": "Noah - Rest Style"
     },
     {
       "$id": 237,
       "<8C7DD24D>": "<DC55093C>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eunie - Leisure Time"
+      "<DBAF43F0>": "Eunie - Rest Style"
     },
     {
       "$id": 238,
       "<8C7DD24D>": "<181E6FB0>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lanz - Leisure Time"
+      "<DBAF43F0>": "Lanz - Rest Style"
     },
     {
       "$id": 239,
@@ -1452,19 +1452,19 @@
       "$id": 240,
       "<8C7DD24D>": "<EE174623>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Mio - Leisure Time"
+      "<DBAF43F0>": "Mio - Rest Style"
     },
     {
       "$id": 241,
       "<8C7DD24D>": "<4482AD4F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Taion - Leisure Time"
+      "<DBAF43F0>": "Taion - Rest Style"
     },
     {
       "$id": 242,
       "<8C7DD24D>": "<5C8B2F2F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Sena - Leisure Time"
+      "<DBAF43F0>": "Sena - Rest Style"
     },
     {
       "$id": 243,

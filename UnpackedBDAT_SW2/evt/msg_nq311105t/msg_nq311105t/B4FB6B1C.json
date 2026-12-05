@@ -1,0 +1,164 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<B2CF21B2>",
+      "<ACF3531A>": "@k1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Just so you know, I'm not\ngoing to say anything."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<85060BF2>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Trying to shut us down\nright off the bat, huh...?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<1A0640DA>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're not trying to corner you.\nWe just want to hear what's going on."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<BF9E3F5D>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We just want to make sure\nnothing dangerous is going on."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<CD98CFF2>",
+      "<ACF3531A>": "@k1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...There's no danger.\nBut I can't give you the details."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<E007AD4A>",
+      "<ACF3531A>": "@k1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because... I want to keep\nmy promise to my friends."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<0E78DE3B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "'Friends,' huh... Sounds like\nyou're getting along with them."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<70B13A61>",
+      "<ACF3531A>": "@k1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Back then... thanks..."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<EA0E65EA>",
+      "<ACF3531A>": "@k1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "..."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<A8DC24AB>",
+      "<ACF3531A>": "@k1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Liberi Plaza. If you come,\nI'm sure you'll understand."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<21EE0E69>",
+      "<ACF3531A>": "@k1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's all I can tell you[ML:line len=1 ]\nSee you."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<3E706024>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What the hell is going on...?"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<5A9F0E76>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're not going to get anywhere\nby standing here and wondering.\nLet's ask the others."
+    }
+  ]
+}

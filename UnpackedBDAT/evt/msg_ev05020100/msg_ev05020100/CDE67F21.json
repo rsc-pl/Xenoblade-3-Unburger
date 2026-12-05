@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<19D844A1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Huh? Ah... um..."
+      "<DBAF43F0>": "Huh? Ah[ML:line len=1] um[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -42,19 +42,19 @@
       "$id": 5,
       "<8C7DD24D>": "<6BB59646>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ehehe..."
+      "<DBAF43F0>": "[ML:undisp ]Ehehe[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<8A34FF69>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<47DEF47D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hey, Sena..."
+      "<DBAF43F0>": "Hey, Sena[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -90,19 +90,19 @@
       "$id": 13,
       "<8C7DD24D>": "<3A24CCBE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sena."
+      "<DBAF43F0>": "Sena[ML:line len=1]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<1EAD354F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "S-Sorry..."
+      "<DBAF43F0>": "S-Sorry[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<F4A3BB2A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There you go again... don't apologize so quickly."
+      "<DBAF43F0>": "There you go again[ML:line len=1] Don't be so quick to apologize."
     },
     {
       "$id": 16,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<9D177F71>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "R-Right..."
+      "<DBAF43F0>": "R-Right[ML:line len=1]"
     },
     {
       "$id": 18,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<851185A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }

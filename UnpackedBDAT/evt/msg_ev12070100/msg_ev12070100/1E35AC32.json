@@ -18,25 +18,25 @@
       "$id": 1,
       "<8C7DD24D>": "<56DCC84D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Whew..."
+      "<DBAF43F0>": "[ML:undisp ]Whew[ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<EE065EB2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<37ABCD11>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-What?"
+      "<DBAF43F0>": "Wh[ML:line len=1] what?"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<3C456835>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Just now...?"
+      "<DBAF43F0>": "What was that just now[ML:line len=1]?"
     },
     {
       "$id": 5,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<4536A941>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's... true..."
+      "<DBAF43F0>": "It's[ML:line len=1] true[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -78,13 +78,13 @@
       "$id": 11,
       "<8C7DD24D>": "<CCF448CE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A Levnis..."
+      "<DBAF43F0>": "A Levnis's[ML:line len=1]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<E6E80108>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "drive sound?"
+      "<DBAF43F0>": "motor noise?"
     }
   ]
 }

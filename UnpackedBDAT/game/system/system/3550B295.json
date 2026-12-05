@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<006F4A7E>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Metal that fell from Origin. Forms\na core part of a ship's engine."
+      "<DBAF43F0>": "A special metal scattered from Origin.\nForms a core part of the ship's engine."
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<6C7771D3>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A fillet carved off an Anlood.\nBursting with sweet juices."
+      "<DBAF43F0>": "Hind fillet that releases sweet\nmeat juices when bitten."
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<4D6582A9>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Used as fuel for the Boundary.\nSamon is waiting for these."
+      "<DBAF43F0>": "Ether Cylinders used as fuel for the Boundary.\nDeliver them to Samon."
     },
     {
       "$id": 7,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<E5F8B153>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Roon's tool of the trade, stolen\nby a Gogol. Crucial for accounting."
+      "<DBAF43F0>": "Roon's trading tool, stolen by a Gogol.\nIt's needed for the deal."
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<4C96E43B>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Musical instrument from Colony 0's\nold location, broken and unusable."
+      "<DBAF43F0>": "An instrument found where Colony 0 once stood.\nIt's broken and unusable."
     },
     {
       "$id": 13,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<106D4CBB>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "No. 9's instrument all polished\nup, ready to make music again."
+      "<DBAF43F0>": "No. 9's beautifully restored instrument.\nIt should produce a lovely sound."
     },
     {
       "$id": 15,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<7F27D651>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A crucial ingredient for making\nsolvent used in painting restoration."
+      "<DBAF43F0>": "Mix this resin with other chemicals to make\na solvent for cleaning paintings."
     },
     {
       "$id": 17,
@@ -132,13 +132,13 @@
       "$id": 20,
       "<8C7DD24D>": "<F0E3C786>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "The soiled image is indistinct. May\ndepict a \"threat to world order\"."
+      "<DBAF43F0>": "A painting so soiled its subject is unclear.\nIt depicts a being that threatens the world's order."
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<402A8305>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rich Serprond Collar-Cut"
+      "<DBAF43F0>": "Rich Rodon Collar-Cut"
     },
     {
       "$id": 22,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<1EBD9AA3>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Collect stickers to make lieutenant.\nProperly, a \"Progress Point Card\"."
+      "<DBAF43F0>": "Apparently, collecting stickers can make you a lieutenant.\nOfficially called a \"Point Step-Up Card\"."
     },
     {
       "$id": 25,
@@ -168,13 +168,13 @@
       "$id": 26,
       "<8C7DD24D>": "<A244BC36>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Sticker for sticking on a Point Card.\nReward for good deeds around Mu."
+      "<DBAF43F0>": "A sticker for a Point Card.\nEarned by contributing to Colony Mu."
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<27454F67>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Armu Psychology"
+      "<DBAF43F0>": "Armu's Feelings"
     },
     {
       "$id": 28,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<6F5688E6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ardun Psychology"
+      "<DBAF43F0>": "Ardun's Feelings"
     },
     {
       "$id": 30,
@@ -198,13 +198,13 @@
       "$id": 31,
       "<8C7DD24D>": "<13D6B71E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Clammoth"
+      "<DBAF43F0>": "Giant Clam"
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<C82BFA58>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Booty that Triden was after. A real\nwhopper at over 100 cetri across."
+      "<DBAF43F0>": "The treasure Triden was looking for.\nAstonishingly huge, over 100 ceteri across."
     },
     {
       "$id": 33,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<CB448279>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A battered shoe that washed up on\nthe shore. Very small and lonely."
+      "<DBAF43F0>": "A battered shoe washed ashore.\nVery small, with its mate missing."
     },
     {
       "$id": 37,
@@ -252,7 +252,7 @@
       "$id": 40,
       "<8C7DD24D>": "<AAD96087>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Medicinal soup made by Branden.\nNutritious and easily digestible."
+      "<DBAF43F0>": "Medicinal soup made by Blood Dan.\nNutritious and easily digestible."
     },
     {
       "$id": 41,
@@ -264,7 +264,7 @@
       "$id": 42,
       "<8C7DD24D>": "<DAF8AE23>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Goods stolen by Gulkins. There are\ntraces of tooth and talon marks."
+      "<DBAF43F0>": "Goods stolen by Harkins. There are\ntraces of tooth and talon marks."
     },
     {
       "$id": 43,
@@ -294,13 +294,13 @@
       "$id": 47,
       "<8C7DD24D>": "<B913DBAB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Samon's Thing"
+      "<DBAF43F0>": "Samon's Entrusted Item"
     },
     {
       "$id": 48,
       "<8C7DD24D>": "<59B56D9F>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Samon gave you...whatever\nthis is...to bring to Tanzoo."
+      "<DBAF43F0>": "An item entrusted to you by Samon.\nBring it to Tanzoo."
     },
     {
       "$id": 49,
@@ -312,7 +312,7 @@
       "$id": 50,
       "<8C7DD24D>": "<75FD7200>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A plant with a peculiar shape. The\nlarge end seems to be the root."
+      "<DBAF43F0>": "A plant with a peculiar shape.\nMost of it looks like roots."
     },
     {
       "$id": 51,
@@ -324,7 +324,7 @@
       "$id": 52,
       "<8C7DD24D>": "<B0095785>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Part of a Levnis's structural frame.\nWeather-worn but still sturdy."
+      "<DBAF43F0>": "A sturdy structural component of a Levnis.\nCan be reused even after exposure to the elements."
     },
     {
       "$id": 53,
@@ -336,7 +336,7 @@
       "$id": 54,
       "<8C7DD24D>": "<08C7D98A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A Levnis energy generator that\nallows for semi-indefinite operation."
+      "<DBAF43F0>": "It recharges through the Levnis's own movements,\nallowing it to operate almost indefinitely as\nlong as its limits aren't exceeded."
     },
     {
       "$id": 55,
@@ -348,7 +348,7 @@
       "$id": 56,
       "<8C7DD24D>": "<CF2B0E0F>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A digital brain capable of high-level\ncomputation and decision-making."
+      "<DBAF43F0>": "Levnis CPU for advanced maneuver calculations.\nMakes optimal decisions from input commands."
     },
     {
       "$id": 57,
@@ -372,7 +372,7 @@
       "$id": 60,
       "<8C7DD24D>": "<B2388FBA>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Yuu's old eyepatch. It's seen a lot\nof death in the course of his life."
+      "<DBAF43F0>": "The eyepatch Yuu used to wear.\nTheir eyepatches have witnessed many deaths."
     },
     {
       "$id": 61,
@@ -390,7 +390,7 @@
       "$id": 63,
       "<8C7DD24D>": "<8C7A2C85>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Snow-White Mythrice"
+      "<DBAF43F0>": "Pure-White Komehikari"
     },
     {
       "$id": 64,
@@ -408,7 +408,7 @@
       "$id": 66,
       "<8C7DD24D>": "<A6341E11>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Rice balls hand-made by Sena.\nCut with salt, and seriously tasty."
+      "<DBAF43F0>": "Onigiri made by Sena.\nWell salted and delicious."
     },
     {
       "$id": 67,
@@ -420,7 +420,7 @@
       "$id": 68,
       "<8C7DD24D>": "<D02F2426>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A giant coconut whose very sight is\nenough to start a person drooling."
+      "<DBAF43F0>": "Just looking at this enormous coconut\ncould make your cheeks fall off."
     },
     {
       "$id": 69,
@@ -432,7 +432,7 @@
       "$id": 70,
       "<8C7DD24D>": "<55459A95>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "The fossil of a great Taos,\nformerly extant in this region."
+      "<DBAF43F0>": "The fossil of a large Taos thought to have\ninhabited this area long ago."
     },
     {
       "$id": 71,
@@ -444,7 +444,7 @@
       "$id": 72,
       "<8C7DD24D>": "<B4B9206A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Washed ashore on Daedal Isle. Sap\nfrom a millennial tree, crystallized."
+      "<DBAF43F0>": "Millennial-tree resin, crystallized over ages, that\nhappened to wash ashore on Didaara Island."
     },
     {
       "$id": 73,
@@ -456,7 +456,7 @@
       "$id": 74,
       "<8C7DD24D>": "<4E245AC2>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "You collected this at Consul U's\nbehest. Smells a little odd."
+      "<DBAF43F0>": "Consul U had this collected to prepare\nfor a new way of life. It gives off\na strange scent."
     },
     {
       "$id": 75,
@@ -468,7 +468,7 @@
       "$id": 76,
       "<8C7DD24D>": "<0ABD8E3D>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Part of a Levnis drivetrain.\nWorks in other machines as well."
+      "<DBAF43F0>": "Part of a Levnis drivetrain. Can be repurposed\nfor the power systems of various machines."
     },
     {
       "$id": 77,
@@ -492,7 +492,7 @@
       "$id": 80,
       "<8C7DD24D>": "<626C6091>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Arachno silk, creepily translucent."
+      "<DBAF43F0>": "Spide silk, creepily translucent."
     },
     {
       "$id": 81,
@@ -516,7 +516,7 @@
       "$id": 84,
       "<8C7DD24D>": "<CFCAE552>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Taken from an Agnian Levnis, said\nto be vital for power transmission."
+      "<DBAF43F0>": "A part taken from an Agnus Levnis.\nIt seems to play a vital role in its power unit."
     },
     {
       "$id": 85,
@@ -534,13 +534,13 @@
       "$id": 87,
       "<8C7DD24D>": "<B8429E53>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fermenting Bug Juices"
+      "<DBAF43F0>": "Fermented Bug Honey"
     },
     {
       "$id": 88,
       "<8C7DD24D>": "<C38F481F>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A viscous fluid secreted inside the\nbody of a Plambus. Smells sweet."
+      "<DBAF43F0>": "A viscous fluid secreted inside the\nbody of a Mosuun. Smells sweet."
     },
     {
       "$id": 89,
@@ -552,7 +552,7 @@
       "$id": 90,
       "<8C7DD24D>": "<57862CA2>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A special lure Manana formulated\nto attract giant monsters."
+      "<DBAF43F0>": "Special bait Manana cooked to lure\nthe giant monster."
     },
     {
       "$id": 91,
@@ -576,67 +576,67 @@
       "$id": 94,
       "<8C7DD24D>": "<EEAE77A1>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Medical supplies from an Agnian\ndrop, urgently needed by Colony 4."
+      "<DBAF43F0>": "Medical supplies retrieved from an Agnian drop.\nBring them back to Colony 4."
     },
     {
       "$id": 95,
       "<8C7DD24D>": "<70A7B56F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Emetater from Kite"
+      "<DBAF43F0>": "Kaitz's Puke-Potato"
     },
     {
       "$id": 96,
       "<8C7DD24D>": "<38732A40>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Emetater that Kite shared with you.\nDon't eat it, not even by mistake."
+      "<DBAF43F0>": "A Puke-Potato Kaitz shared with you.\nApparently, you should never eat it."
     },
     {
       "$id": 97,
       "<8C7DD24D>": "<285931DD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Url's Special Fertilizer"
+      "<DBAF43F0>": "Uru's Special Fertilizer"
     },
     {
       "$id": 98,
       "<8C7DD24D>": "<04F6AD57>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Supports plant growth. Might give\nyour Spongy Spuds a leg up."
+      "<DBAF43F0>": "Promotes plant growth. This might\nhelp the Chewy Potatoes grow."
     },
     {
       "$id": 99,
       "<8C7DD24D>": "<4F70A102>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hakobe's Soyprimo Sauce"
+      "<DBAF43F0>": "Hako's Handmade Incredible Sauce"
     },
     {
       "$id": 100,
       "<8C7DD24D>": "<DC104D71>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An umami-ful flavoring made by\nHakobe. Enhances taste and aftertaste."
+      "<DBAF43F0>": "Hako-san's handmade umami seasoning.\nIdeal as the main seasoning or a secret ingredient."
     },
     {
       "$id": 101,
       "<8C7DD24D>": "<AE5159FA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Levnis Lamellar Armor"
+      "<DBAF43F0>": "Levnis Lightweight Composite Armor"
     },
     {
       "$id": 102,
       "<8C7DD24D>": "<B67FA753>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Plating from a Levnis, layered using\ndifferent materials for protection."
+      "<DBAF43F0>": "Armor fitted to a Levnis. Differing physical\nproperties prevent enemy rounds from penetrating."
     },
     {
       "$id": 103,
       "<8C7DD24D>": "<3E64EFC6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Kevesi Infantry Exosuit"
+      "<DBAF43F0>": "Keves Mechanized Infantry Equipment"
     },
     {
       "$id": 104,
       "<8C7DD24D>": "<77D4D30F>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Equipment for troops accompanying\na Levnis. Mobile and capable."
+      "<DBAF43F0>": "Infantry equipment for accompanying\nLevnises. Enables high mobility\nand sustained combat."
     },
     {
       "$id": 105,
@@ -648,7 +648,7 @@
       "$id": 106,
       "<8C7DD24D>": "<3DFFC672>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Food that will keep in any environs.\nContents differ with colony rank."
+      "<DBAF43F0>": "Rations designed to keep in harsh environments.\nContents differ according to colony rank."
     },
     {
       "$id": 107,
@@ -666,7 +666,7 @@
       "$id": 109,
       "<8C7DD24D>": "<399A5C71>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Consolation Prize"
+      "<DBAF43F0>": "Small Amount of Donated Supplies"
     },
     {
       "$id": 110,
@@ -708,7 +708,7 @@
       "$id": 116,
       "<8C7DD24D>": "<F9F156C2>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A hive built by powerful bees.\nThe honey is key to their power."
+      "<DBAF43F0>": "A hive built by powerful bees. The secret\nto their strength is their nutrient-rich honey."
     },
     {
       "$id": 117,
@@ -720,7 +720,7 @@
       "$id": 118,
       "<8C7DD24D>": "<FF7AD518>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Can be processed to make soap.\nGood hygiene makes good soldiers."
+      "<DBAF43F0>": "Special processing makes it a material for soap.\nKeeping clean is a basic duty for soldiers."
     },
     {
       "$id": 119,
@@ -732,7 +732,7 @@
       "$id": 120,
       "<8C7DD24D>": "<E4C84800>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Supplies dropped in from the\nCastle, much needed in Iota."
+      "<DBAF43F0>": "Supplies dropped in from the Castle.\nThey need to be delivered to Iota."
     },
     {
       "$id": 121,
@@ -756,19 +756,19 @@
       "$id": 124,
       "<8C7DD24D>": "<620B51E2>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A small box, found by solving the\nriddle. Stamped with a cross."
+      "<DBAF43F0>": "A small box found at the location\nthat answers the riddle. It bears\na cross mark."
     },
     {
       "$id": 125,
       "<8C7DD24D>": "<857A9122>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Torpedo Wrap"
+      "<DBAF43F0>": "Bastiil"
     },
     {
       "$id": 126,
       "<8C7DD24D>": "<4DF16C77>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Runaeda Torpedo Wraps' famed\nbest-selling product."
+      "<DBAF43F0>": "Runaeda Bastiil's famed\nbest-selling product."
     },
     {
       "$id": 127,
@@ -780,7 +780,7 @@
       "$id": 128,
       "<8C7DD24D>": "<9D3C06A6>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Full of Dark Grapes, and a little\nsand - wash before eating!"
+      "<DBAF43F0>": "Full of Dark Grapes. They're a little sandy,\nbut seem edible if washed."
     },
     {
       "$id": 129,
@@ -792,31 +792,31 @@
       "$id": 130,
       "<8C7DD24D>": "<07FF0E6A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A rare pebble, found in Erythia Sea,\ninvolved in a certain City tradition."
+      "<DBAF43F0>": "A stone that shines in the moonlight.\nIt is said it can only be found at night."
     },
     {
       "$id": 131,
       "<8C7DD24D>": "<A16C9A8D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Leathery Wing Fossil"
+      "<DBAF43F0>": "Membranous Wing Fossil"
     },
     {
       "$id": 132,
       "<8C7DD24D>": "<CC4A99FD>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A fossil reminiscent of a wing, from\nCadensia region's Eternal Sky Plate."
+      "<DBAF43F0>": "A fossil reminiscent of a wing, from\nCadensia Region's Eternal Sky Plate."
     },
     {
       "$id": 133,
       "<8C7DD24D>": "<82A7C889>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rusted Pressure Helm"
+      "<DBAF43F0>": "Rusted Pressure-Resistant Helmet"
     },
     {
       "$id": 134,
       "<8C7DD24D>": "<2619CC58>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A helmet-like object, found in\nFornis region's Dannagh Desert."
+      "<DBAF43F0>": "A helmet-like object, found in\nFornis Region's Dana Desert."
     },
     {
       "$id": 135,
@@ -828,19 +828,19 @@
       "$id": 136,
       "<8C7DD24D>": "<0FDB8AA1>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A face-like metal plate, found in\nFornis region's Horizon's Toe."
+      "<DBAF43F0>": "A face-like metal plate, found in\nFornis Region's Horizon's Toe."
     },
     {
       "$id": 137,
       "<8C7DD24D>": "<4A3CA0AC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Shiny Hexagonal Chip"
+      "<DBAF43F0>": "Shining Cube Fragment"
     },
     {
       "$id": 138,
       "<8C7DD24D>": "<C6A4864E>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A mysterious bit of metal, found in\nPentelas region's Ruins of Seebu."
+      "<DBAF43F0>": "A mysterious bit of metal, found in\nPentelas Region's Sève Ruins."
     },
     {
       "$id": 139,
@@ -864,7 +864,7 @@
       "$id": 142,
       "<8C7DD24D>": "<E5B1DE86>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A novelized chronicle of the City's\nFounders, the first Ouroboros."
+      "<DBAF43F0>": "A full-length novel about the City's\nFounders, the first Ouroboros."
     },
     {
       "$id": 143,
@@ -882,43 +882,43 @@
       "$id": 145,
       "<8C7DD24D>": "<3105B86D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Odd Round Shard"
+      "<DBAF43F0>": "Mysterious Round Shard"
     },
     {
       "$id": 146,
       "<8C7DD24D>": "<6F6FA1F5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Odd Ringlike Shard"
+      "<DBAF43F0>": "Mysterious Ring Shard"
     },
     {
       "$id": 147,
       "<8C7DD24D>": "<09CCAF80>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Odd Triangular Shard"
+      "<DBAF43F0>": "Mysterious Triangle Shard"
     },
     {
       "$id": 148,
       "<8C7DD24D>": "<79249D5D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Odd Six-Angled Shard"
+      "<DBAF43F0>": "Mysterious Hexagon Shard"
     },
     {
       "$id": 149,
       "<8C7DD24D>": "<A026FB2C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Odd Square Shard"
+      "<DBAF43F0>": "Mysterious Square Shard"
     },
     {
       "$id": 150,
       "<8C7DD24D>": "<20D2B4AB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Odd Oblong Shard"
+      "<DBAF43F0>": "Mysterious Rectangle Shard"
     },
     {
       "$id": 151,
       "<8C7DD24D>": "<E7D853B5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Odd Pointy Shard"
+      "<DBAF43F0>": "Mysterious Rhombus Shard"
     },
     {
       "$id": 152,
@@ -930,19 +930,19 @@
       "$id": 153,
       "<8C7DD24D>": "<E593F7ED>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Toroidal Origin Shard"
+      "<DBAF43F0>": "Ring Origin Shard"
     },
     {
       "$id": 154,
       "<8C7DD24D>": "<7721CF03>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Trigonal Origin Shard"
+      "<DBAF43F0>": "Tri Origin Shard"
     },
     {
       "$id": 155,
       "<8C7DD24D>": "<7B3A40AA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hexagonal Orig. Shard"
+      "<DBAF43F0>": "Hexa Origin Shard"
     },
     {
       "$id": 156,
@@ -954,13 +954,13 @@
       "$id": 157,
       "<8C7DD24D>": "<1EDA2C03>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rectangular Ori. Shard"
+      "<DBAF43F0>": "Recta Origin Shard"
     },
     {
       "$id": 158,
       "<8C7DD24D>": "<A668CDF5>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rhomboid Orig. Shard"
+      "<DBAF43F0>": "Rhombus Origin Shard"
     },
     {
       "$id": 159,
@@ -1008,157 +1008,157 @@
       "$id": 166,
       "<8C7DD24D>": "<D0B34573>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Seven exist in Aionios. Only seven\nchosen Nopon can wield them."
+      "<DBAF43F0>": "Only seven of these hammers exist in Aionion.\nOnly the seven chosen Nopon can wield them."
     },
     {
       "$id": 167,
       "<8C7DD24D>": "<55461933>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Red Nopon Pebble"
+      "<DBAF43F0>": "Red Nopon Stone"
     },
     {
       "$id": 168,
       "<8C7DD24D>": "<725B3BF5>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A pebble given by a Nopon of the\ncaravan. Apparently not that rare."
+      "<DBAF43F0>": "A red stone given by a Nopon of the\ncaravan. Apparently not that rare."
     },
     {
       "$id": 169,
       "<8C7DD24D>": "<FCB483AA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Yellow Nopon Pebble"
+      "<DBAF43F0>": "Yellow Nopon Stone"
     },
     {
       "$id": 170,
       "<8C7DD24D>": "<F71E88CB>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A pebble given by a Nopon of the\ncaravan. Apparently not that rare."
+      "<DBAF43F0>": "A yellow stone given by a Nopon of the\ncaravan. Apparently not that rare."
     },
     {
       "$id": 171,
       "<8C7DD24D>": "<AA4F3A54>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Blue Nopon Pebble"
+      "<DBAF43F0>": "Blue Nopon Stone"
     },
     {
       "$id": 172,
       "<8C7DD24D>": "<5F5E2BBF>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A pebble given by a Nopon of the\ncaravan. Apparently not that rare."
+      "<DBAF43F0>": "A blue stone given by a Nopon of the\ncaravan. Apparently not that rare."
     },
     {
       "$id": 173,
       "<8C7DD24D>": "<90F4B840>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Gemcrafting 101"
+      "<DBAF43F0>": "Introduction to Gemcrafting"
     },
     {
       "$id": 174,
       "<8C7DD24D>": "<545A11B4>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A basic how-to guide for people\njust starting out with gemcraft."
+      "<DBAF43F0>": "A basic how-to guide for people\njust starting out with Gemcrafting."
     },
     {
       "$id": 175,
       "<8C7DD24D>": "<34CE9B54>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fine Attack Gems"
+      "<DBAF43F0>": "Intermediate Gemcrafting: Attack"
     },
     {
       "$id": 176,
       "<8C7DD24D>": "<BF5D9780>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for enthusiasts.\nThese are designed for Attackers."
+      "<DBAF43F0>": "Set of Gem Recipes for enthusiasts.\nThese are designed for Attackers."
     },
     {
       "$id": 177,
       "<8C7DD24D>": "<81803EEA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fine Defense Gems"
+      "<DBAF43F0>": "Intermediate Gemcrafting: Defense"
     },
     {
       "$id": 178,
       "<8C7DD24D>": "<21AF0FCC>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for enthusiasts.\nThese are designed for Defenders."
+      "<DBAF43F0>": "Set of Gem Recipes for enthusiasts.\nThese are designed for Defenders."
     },
     {
       "$id": 179,
       "<8C7DD24D>": "<F9FBB262>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fine Healing Gems"
+      "<DBAF43F0>": "Intermediate Gemcrafting: Healing"
     },
     {
       "$id": 180,
       "<8C7DD24D>": "<E33D98F6>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for enthusiasts.\nThese are designed for Healers."
+      "<DBAF43F0>": "Set of Gem Recipes for enthusiasts.\nThese are designed for Healers."
     },
     {
       "$id": 181,
       "<8C7DD24D>": "<245F4F50>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fine Assorted Gems"
+      "<DBAF43F0>": "Intermediate Gemcrafting: General"
     },
     {
       "$id": 182,
       "<8C7DD24D>": "<4FC333B8>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for enthusiasts.\nThese can be used by anyone."
+      "<DBAF43F0>": "Set of Gem Recipes for enthusiasts.\nThese can be used by anyone."
     },
     {
       "$id": 183,
       "<8C7DD24D>": "<0BCB851A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Adept Attack Gems"
+      "<DBAF43F0>": "Advanced Gemcrafting: Attack"
     },
     {
       "$id": 184,
       "<8C7DD24D>": "<D17FF616>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for experts.\nThese are designed for Attackers."
+      "<DBAF43F0>": "Set of Gem Recipes for experts.\nThese are designed for Attackers."
     },
     {
       "$id": 185,
       "<8C7DD24D>": "<9B5F74F1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Adept Defense Gems"
+      "<DBAF43F0>": "Advanced Gemcrafting: Defense"
     },
     {
       "$id": 186,
       "<8C7DD24D>": "<3190BF9B>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for experts.\nThese are designed for Defenders."
+      "<DBAF43F0>": "Set of Gem Recipes for experts.\nThese are designed for Defenders."
     },
     {
       "$id": 187,
       "<8C7DD24D>": "<61460D0A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Adept Healing Gems"
+      "<DBAF43F0>": "Advanced Gemcrafting: Healing"
     },
     {
       "$id": 188,
       "<8C7DD24D>": "<B1A4BE9B>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for experts.\nThese are designed for Healers."
+      "<DBAF43F0>": "Set of Gem Recipes for experts.\nThese are designed for Healers."
     },
     {
       "$id": 189,
       "<8C7DD24D>": "<7F69209F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Adept Assorted Gems"
+      "<DBAF43F0>": "Advanced Gemcrafting: General"
     },
     {
       "$id": 190,
       "<8C7DD24D>": "<A3025755>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Set of gem formulae for experts.\nThese can be used by anyone."
+      "<DBAF43F0>": "Set of Gem Recipes for experts.\nThese can be used by anyone."
     },
     {
       "$id": 191,
       "<8C7DD24D>": "<259A6646>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Master Attack Gems"
+      "<DBAF43F0>": "Secret Gemcrafting: Attack"
     },
     {
       "$id": 192,
@@ -1170,7 +1170,7 @@
       "$id": 193,
       "<8C7DD24D>": "<FECE42DC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Master Defense Gems"
+      "<DBAF43F0>": "Secret Gemcrafting: Defense"
     },
     {
       "$id": 194,
@@ -1182,7 +1182,7 @@
       "$id": 195,
       "<8C7DD24D>": "<1FD43BB3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Master Healing Gems"
+      "<DBAF43F0>": "Secret Gemcrafting: Healing"
     },
     {
       "$id": 196,
@@ -1194,7 +1194,7 @@
       "$id": 197,
       "<8C7DD24D>": "<9AB81C44>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Master Assorted Gems"
+      "<DBAF43F0>": "Secret Gemcrafting: General"
     },
     {
       "$id": 198,
@@ -1206,49 +1206,49 @@
       "$id": 199,
       "<8C7DD24D>": "<D2C22EE1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elder Attack Gems"
+      "<DBAF43F0>": "Ancient Gemcrafting: Attack"
     },
     {
       "$id": 200,
       "<8C7DD24D>": "<E7DACF95>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Gem formulae thought lost to time.\nMakes amazing gems for Attackers."
+      "<DBAF43F0>": "A recipe in difficult ancient script.\nEnables crafting superb gems for Attackers."
     },
     {
       "$id": 201,
       "<8C7DD24D>": "<456E092F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elder Defense Gems"
+      "<DBAF43F0>": "Ancient Gemcrafting: Defense"
     },
     {
       "$id": 202,
       "<8C7DD24D>": "<01DCD681>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Gem formulae thought lost to time.\nMakes amazing gems for Defenders."
+      "<DBAF43F0>": "A recipe in difficult ancient script.\nEnables crafting superb gems for Defenders."
     },
     {
       "$id": 203,
       "<8C7DD24D>": "<8D93269B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elder Healing Gems"
+      "<DBAF43F0>": "Ancient Gemcrafting: Healing"
     },
     {
       "$id": 204,
       "<8C7DD24D>": "<D25E7448>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Gem formulae thought lost to time.\nMakes amazing gems for Healers."
+      "<DBAF43F0>": "A recipe in difficult ancient script.\nEnables crafting superb gems for Healers."
     },
     {
       "$id": 205,
       "<8C7DD24D>": "<56B0BCA7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Elder Assorted Gems"
+      "<DBAF43F0>": "Ancient Gemcrafting: General"
     },
     {
       "$id": 206,
       "<8C7DD24D>": "<6F2A58C5>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Gem formulae thought lost to time.\nMakes amazing gems for anyone."
+      "<DBAF43F0>": "A recipe in difficult ancient script.\nEnables crafting superb all-purpose gems."
     },
     {
       "$id": 207,
@@ -1260,7 +1260,7 @@
       "$id": 208,
       "<8C7DD24D>": "<25A8B2BC>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Leaf from a Daedal Isle tree, used\nin wreaths for Homecomers."
+      "<DBAF43F0>": "Leaf from a Didaara Island tree, used\nin wreaths for new adults."
     },
     {
       "$id": 209,
@@ -1272,7 +1272,7 @@
       "$id": 210,
       "<8C7DD24D>": "<9B0F9AA3>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Root of a plant from Ravia Dune Island.\nNobody alive has seen its leaves."
+      "<DBAF43F0>": "Root of a plant from Ravia Dune Island.\nOnly the roots are found; no one has seen its leaves."
     },
     {
       "$id": 211,
@@ -1284,31 +1284,31 @@
       "$id": 212,
       "<8C7DD24D>": "<E76B2EF9>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A card filled with notes of gratitude\nfrom all the Homecomers."
+      "<DBAF43F0>": "A card full of personal messages from all\nthe new adults, packed with gratitude."
     },
     {
       "$id": 213,
       "<8C7DD24D>": "<306F58C6>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Homecomers' Key"
+      "<DBAF43F0>": "New Adults' Key"
     },
     {
       "$id": 214,
       "<8C7DD24D>": "<4C2EA5CE>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "The key to a room in the barracks\nthat the Homecomers kept for you."
+      "<DBAF43F0>": "The key to the barracks room prepared\nfor Noah and the others by the new adults."
     },
     {
       "$id": 215,
       "<8C7DD24D>": "<ECCEB4C9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "The Art of Flow"
+      "<DBAF43F0>": "Essence of Consecutive Strikes"
     },
     {
       "$id": 216,
       "<8C7DD24D>": "<2FCB4365>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Teachings that let you cancel Arts\ninto Quick Moves and other Arts."
+      "<DBAF43F0>": "You can cancel Arts into other Arts\nor Quick Moves."
     },
     {
       "$id": 217,
@@ -1320,7 +1320,7 @@
       "$id": 218,
       "<8C7DD24D>": "<B799F2B7>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Collected at the Trick Grotto. The\nLost Numbers are seeking these."
+      "<DBAF43F0>": "Collected on Karakuri Cave Island. The\nLost Numbers are seeking these."
     },
     {
       "$id": 219,
@@ -1398,13 +1398,13 @@
       "$id": 231,
       "<8C7DD24D>": "<8C0F891D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Levnite for Export"
+      "<DBAF43F0>": "Reustrite for Export"
     },
     {
       "$id": 232,
       "<8C7DD24D>": "<7758B865>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Levnite to be sent to Colony 30,\nto be used for Levnis maintenance."
+      "<DBAF43F0>": "Reustrite to be sent to Colony 30,\nto be used for Levnis maintenance."
     },
     {
       "$id": 233,
@@ -1416,7 +1416,7 @@
       "$id": 234,
       "<8C7DD24D>": "<EE089C16>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A key that opens the South Gate\nof the Erythia Relay Base."
+      "<DBAF43F0>": "A key that opens the South Gate\nof the Eltia Relay Base."
     },
     {
       "$id": 235,
@@ -1428,7 +1428,7 @@
       "$id": 236,
       "<8C7DD24D>": "<CBA15C81>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A key that opens the North Gate\nof the Erythia Relay Base."
+      "<DBAF43F0>": "A key that opens the North Gate\nof the Eltia Relay Base."
     },
     {
       "$id": 237,
@@ -1440,7 +1440,7 @@
       "$id": 238,
       "<8C7DD24D>": "<D3F298EA>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A key that opens the Front Gate\nof the Erythia Relay Base."
+      "<DBAF43F0>": "A key that opens the Front Gate\nof the Eltia Relay Base."
     },
     {
       "$id": 239,
@@ -1452,7 +1452,7 @@
       "$id": 240,
       "<8C7DD24D>": "<01D58BB0>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A key that opens doors inside\nthe Erythia Relay Base."
+      "<DBAF43F0>": "A key that opens doors inside\nthe Eltia Relay Base."
     },
     {
       "$id": 241,
@@ -1464,7 +1464,7 @@
       "$id": 242,
       "<8C7DD24D>": "<96B3D9C6>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A fruit so delicious, one's tastebuds\nare sure to explode with happiness."
+      "<DBAF43F0>": "A fruit so delicious your cheeks\nwould go smashing into the ground."
     },
     {
       "$id": 243,
@@ -1512,13 +1512,13 @@
       "$id": 250,
       "<8C7DD24D>": "<85674486>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Used to raise the limit on\nBonding-related character growth."
+      "<DBAF43F0>": "Removes a Bonding Growth\nrestriction."
     },
     {
       "$id": 251,
       "<8C7DD24D>": "<71B812DF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Enigmatter"
+      "<DBAF43F0>": "Unknown Matter"
     },
     {
       "$id": 252,
@@ -1536,19 +1536,19 @@
       "$id": 254,
       "<8C7DD24D>": "<CE695CF9>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Argencium"
+      "<DBAF43F0>": "Argencium Ore"
     },
     {
       "$id": 255,
       "<8C7DD24D>": "<FA97D8EC>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A novel mineral, found only in the\naftermath of an annihilation event."
+      "<DBAF43F0>": "A new mineral found only at the sites\nof Annihilation Events."
     },
     {
       "$id": 256,
       "<8C7DD24D>": "<88982FB6>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A pair of silver-colored bracelets,\nset with a carmine jewel."
+      "<DBAF43F0>": "An accessory with a ruby set\nin a silver-colored bracelet."
     },
     {
       "$id": 257,
@@ -1560,7 +1560,7 @@
       "$id": 258,
       "<8C7DD24D>": "<B59D2D06>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A unique silverish mineral that grows\non backs of a rare species of Ropl."
+      "<DBAF43F0>": "A silvery-white mineral that grows on\nthe backs of a rare species of Libra."
     },
     {
       "$id": 259,
@@ -1572,19 +1572,19 @@
       "$id": 260,
       "<8C7DD24D>": "<4FC5CF70>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A special gold alloy used by Nopon\ncraftypon to enhance accessories."
+      "<DBAF43F0>": "A special alloy used by Nopon\nMeisters to enhance accessories."
     },
     {
       "$id": 261,
       "<8C7DD24D>": "<DAB3C429>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lucky Seven License"
+      "<DBAF43F0>": "Demonic Sword Use Permit"
     },
     {
       "$id": 262,
       "<8C7DD24D>": "<ED359CD0>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Unlocks Lucky Seven in the\nArchsage's Gauntlet's Hard mode."
+      "<DBAF43F0>": "Unlocks Lucky Seven in the\nGreat Sage's Gauntlet's Hard mode."
     },
     {
       "$id": 263,
@@ -1596,7 +1596,7 @@
       "$id": 264,
       "<8C7DD24D>": "<F28100B3>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An array of stuff Terunii gave you for\nupgrading the DX Ether Cylinder."
+      "<DBAF43F0>": "A set of materials from Terunii as thanks.\nCan be used to modify the DX Ether Cylinder."
     },
     {
       "$id": 265,
@@ -1608,13 +1608,13 @@
       "$id": 266,
       "<8C7DD24D>": "<94457AD9>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A part scavenged from an Iron Giant God.\nCould be used to fix an elevator."
+      "<DBAF43F0>": "Part of a component removed from an Iron Giant God.\nCan be used to repair an elevator."
     },
     {
       "$id": 267,
       "<8C7DD24D>": "<90F3FD34>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Ravamantine"
+      "<DBAF43F0>": "Ravam Ore"
     },
     {
       "$id": 268,
@@ -1644,7 +1644,7 @@
       "$id": 272,
       "<8C7DD24D>": "<E14911F6>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Hammer that Riku's been looking for.\nNeeded to upgrade weapons."
+      "<DBAF43F0>": "Hammer that Riku's been looking for.\nApparently needed for Weapon Enhancement."
     },
     {
       "$id": 273,
@@ -1656,7 +1656,7 @@
       "$id": 274,
       "<8C7DD24D>": "<72AAAD91>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A fragment of a peculiar mineral,\nused to upgrade weapons."
+      "<DBAF43F0>": "A fragment of a special ore found in certain\nregions, used for Weapon Enhancement."
     },
     {
       "$id": 275,
@@ -1668,19 +1668,19 @@
       "$id": 276,
       "<8C7DD24D>": "<005FF973>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A chunk of a peculiar mineral, used\nto upgrade weapons."
+      "<DBAF43F0>": "A special ore found in certain regions,\nused for Weapon Enhancement."
     },
     {
       "$id": 277,
       "<8C7DD24D>": "<29B85832>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Exquisite Bladestone"
+      "<DBAF43F0>": "High-Purity Bladestone"
     },
     {
       "$id": 278,
       "<8C7DD24D>": "<F9C67416>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A rare and precious mineral, used\nto upgrade weapons."
+      "<DBAF43F0>": "A rare and precious mineral, used\nfor Weapon Enhancement."
     },
     {
       "$id": 279,
@@ -1722,97 +1722,97 @@
       "$id": 285,
       "<8C7DD24D>": "<DF238A9F>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A City soldier's keepsake. The blood\nstains it crimson and black."
+      "<DBAF43F0>": "A City soldier's keepsake.\nIt's stained reddish-black with blood."
     },
     {
       "$id": 286,
       "<8C7DD24D>": "<B24445A3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 1"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 1"
     },
     {
       "$id": 287,
       "<8C7DD24D>": "<CBD9704B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 2"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 2"
     },
     {
       "$id": 288,
       "<8C7DD24D>": "<3D559CCD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 3"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 3"
     },
     {
       "$id": 289,
       "<8C7DD24D>": "<47FE01DD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 4"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 4"
     },
     {
       "$id": 290,
       "<8C7DD24D>": "<C86CD92C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 5"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 5"
     },
     {
       "$id": 291,
       "<8C7DD24D>": "<9D4D7A2F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 6"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 6"
     },
     {
       "$id": 292,
       "<8C7DD24D>": "<2058E1D2>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 7"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 7"
     },
     {
       "$id": 293,
       "<8C7DD24D>": "<3E99A02E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 8"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 8"
     },
     {
       "$id": 294,
       "<8C7DD24D>": "<27F44164>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 9"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 9"
     },
     {
       "$id": 295,
       "<8C7DD24D>": "<AF045283>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 10"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 10"
     },
     {
       "$id": 296,
       "<8C7DD24D>": "<C89F79A0>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 11"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 11"
     },
     {
       "$id": 297,
       "<8C7DD24D>": "<59E224B3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 12"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 12"
     },
     {
       "$id": 298,
       "<8C7DD24D>": "<76EA494E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 13"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 13"
     },
     {
       "$id": 299,
       "<8C7DD24D>": "<C79A4315>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 14"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 14"
     },
     {
       "$id": 300,
       "<8C7DD24D>": "<1B1FB4C7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Lessons in Union, vol. 15"
+      "<DBAF43F0>": "Union Secret Manual, Vol. 15"
     },
     {
       "$id": 301,
@@ -1932,13 +1932,13 @@
       "$id": 320,
       "<8C7DD24D>": "<54B45AB3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Rare Anlood Guts"
+      "<DBAF43F0>": "Rare Hind Guts"
     },
     {
       "$id": 321,
       "<8C7DD24D>": "<3D9EDCF8>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "The large intestine extracted from\nan Anlood. Still slightly warm."
+      "<DBAF43F0>": "A large intestine taken from a Hind's abdomen.\nStill slightly warm."
     },
     {
       "$id": 322,
@@ -1962,13 +1962,13 @@
       "$id": 325,
       "<8C7DD24D>": "<63447FA1>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A ball from the Third Sanctum.\nKey to the mechanism in a relief."
+      "<DBAF43F0>": "A sphere resembling the one found in the Third Sacred Implements Room.\nApparently a key to activating the relief mechanism."
     },
     {
       "$id": 326,
       "<8C7DD24D>": "<3D8E4172>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fresh Piranhax Meat"
+      "<DBAF43F0>": "Fresh Samon Meat"
     },
     {
       "$id": 327,
@@ -1980,49 +1980,49 @@
       "$id": 328,
       "<8C7DD24D>": "<AA54476F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Graffiti Hint A"
+      "<DBAF43F0>": "Mural Clue A"
     },
     {
       "$id": 329,
       "<8C7DD24D>": "<C8D6501A>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Graffiti Hint B"
+      "<DBAF43F0>": "Mural Clue B"
     },
     {
       "$id": 330,
       "<8C7DD24D>": "<4A2A8810>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Graffiti Hint C"
+      "<DBAF43F0>": "Mural Clue C"
     },
     {
       "$id": 331,
       "<8C7DD24D>": "<AD2094AC>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Graffiti Hint D"
+      "<DBAF43F0>": "Mural Clue D"
     },
     {
       "$id": 332,
       "<8C7DD24D>": "<5B9AB68F>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\"(...) high plain dusking, a (...) keep /\n (...) beyond, the gates of hell sleep.\""
+      "<DBAF43F0>": "The remnants of a castle, twilight on the highlands.\nAn inch ahead, the abyss awaits."
     },
     {
       "$id": 333,
       "<8C7DD24D>": "<9A87733A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\"Vertiginous air, (...) royal throne /\n (...) black rock face, standing alone.\""
+      "<DBAF43F0>": "The lofty throne of old sleeps in solitude,\nembraced by a black rock face."
     },
     {
       "$id": 334,
       "<8C7DD24D>": "<67333EE1>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\"(...) ascension, four fearless flings /\n light rays' (...) to whence all springs.\""
+      "<DBAF43F0>": "One ascension, four flights. The guiding ray of light\nleads to the land of beginnings."
     },
     {
       "$id": 335,
       "<8C7DD24D>": "<11D987DF>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "\"(...) high at gate, (...) kingdom's fall /\n eyes at ground, king's last recall.\""
+      "<DBAF43F0>": "From the gate, look up to see the end of the homeland.\nLook at your feet for the memory of the lost king."
     },
     {
       "$id": 336,
@@ -2034,13 +2034,13 @@
       "$id": 337,
       "<8C7DD24D>": "<01876486>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A shard of ether crystal, transformed\nunder influence of the black fog."
+      "<DBAF43F0>": "An ether crystal altered by\nthe effects of the Black Fog."
     },
     {
       "$id": 338,
       "<8C7DD24D>": "<BF4C6B79>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Photonium"
+      "<DBAF43F0>": "Photonic Metal"
     },
     {
       "$id": 339,
@@ -2058,7 +2058,7 @@
       "$id": 341,
       "<8C7DD24D>": "<AEDCFA27>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A purer ether crystal, transformed\nunder influence of the black fog."
+      "<DBAF43F0>": "A higher-purity ether crystal altered\nby the effects of the Black Fog."
     },
     {
       "$id": 342,
@@ -2070,7 +2070,7 @@
       "$id": 343,
       "<8C7DD24D>": "<2992C578>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A cryptic compass which lets you\nset the weather when skip-traveling."
+      "<DBAF43F0>": "A mysterious compass that controls the weather.\nLets you select the weather during Skip Travel."
     },
     {
       "$id": 344,
@@ -2082,7 +2082,7 @@
       "$id": 345,
       "<8C7DD24D>": "<0AB9D027>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Key to the Luminaria Garrison gates.\nLets you unlock them, as a key does."
+      "<DBAF43F0>": "Key to Luminaria Garrison.\nOpens its gate."
     },
     {
       "$id": 346,
@@ -2094,43 +2094,43 @@
       "$id": 347,
       "<8C7DD24D>": "<44AD8E8C>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Key to Moonbright Regiment Outpost.\nAllows one to open the front gate."
+      "<DBAF43F0>": "Key to Moon-White Division Outpost.\nAllows one to open the front gate."
     },
     {
       "$id": 348,
       "<8C7DD24D>": "<59FDF460>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Joggyjoggy's Amulet - Silver"
+      "<DBAF43F0>": "Haya-Haya Amulet - Silver"
     },
     {
       "$id": 349,
       "<8C7DD24D>": "<C0B7377A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nLightly raises effect of Speed Jogger."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nSlightly raises the effect of Speed Runner."
     },
     {
       "$id": 350,
       "<8C7DD24D>": "<2C07720D>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hoovehoove's Amulet - Silver"
+      "<DBAF43F0>": "Shuu-Shuu Amulet - Silver"
     },
     {
       "$id": 351,
       "<8C7DD24D>": "<07172DA9>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nLightly raises effect of Item Retriever."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nSlightly raises the effect of Item Collection Master."
     },
     {
       "$id": 352,
       "<8C7DD24D>": "<2BCB41C4>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chewchew's Amulet - Silver"
+      "<DBAF43F0>": "Paku-Paku Amulet - Silver"
     },
     {
       "$id": 353,
       "<8C7DD24D>": "<3F0F0DD5>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nLightly lifts effect of Slow Digestion."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nSlightly raises the effect of Food Fighter."
     },
     {
       "$id": 354,
@@ -2148,25 +2148,25 @@
       "$id": 356,
       "<8C7DD24D>": "<F482F189>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Swimswam's Amulet - Silver"
+      "<DBAF43F0>": "Sui-Sui Amulet - Silver"
     },
     {
       "$id": 357,
       "<8C7DD24D>": "<B15968FD>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nLightly lifts effect of Swift Swimmer."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nSlightly raises the effect of Speed Swimmer."
     },
     {
       "$id": 358,
       "<8C7DD24D>": "<9824490B>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chewchew's Amulet - Gold"
+      "<DBAF43F0>": "Paku-Paku Amulet - Gold"
     },
     {
       "$id": 359,
       "<8C7DD24D>": "<BE09ACBB>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises effect of Slow Digestion."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises the effect of Food Fighter."
     },
     {
       "$id": 360,
@@ -2184,37 +2184,37 @@
       "$id": 362,
       "<8C7DD24D>": "<26EF726E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Hoovehoove's Amulet - Gold"
+      "<DBAF43F0>": "Shuu-Shuu Amulet - Gold"
     },
     {
       "$id": 363,
       "<8C7DD24D>": "<0301D363>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises effect of Item Retriever."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises the effect of Item Collection Master."
     },
     {
       "$id": 364,
       "<8C7DD24D>": "<343BF394>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Joggyjoggy's Amulet - Gold"
+      "<DBAF43F0>": "Haya-Haya Amulet - Gold"
     },
     {
       "$id": 365,
       "<8C7DD24D>": "<7A80824B>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises effect of Speed Jogger."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises the effect of Speed Runner."
     },
     {
       "$id": 366,
       "<8C7DD24D>": "<B5A95BF1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Swimswam's Amulet - Gold"
+      "<DBAF43F0>": "Sui-Sui Amulet - Gold"
     },
     {
       "$id": 367,
       "<8C7DD24D>": "<EB9765C6>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises effect of Swift Swimmer."
+      "<DBAF43F0>": "An odd amulet with a Nopon design.\nRaises the effect of Speed Swimmer."
     },
     {
       "$id": 368,
@@ -2244,49 +2244,49 @@
       "$id": 372,
       "<8C7DD24D>": "<7932A501>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Veggie Soup Recipe"
+      "<DBAF43F0>": "Pokka Soup Recipe"
     },
     {
       "$id": 373,
       "<8C7DD24D>": "<B035065C>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for a hearty vegetable soup.\nCan be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Chunky-Vegetable Pokka Soup.\nCan be cooked at rest spots."
     },
     {
       "$id": 374,
       "<8C7DD24D>": "<170A80A3>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Skewers Recipe"
+      "<DBAF43F0>": "Meat Skewer Recipe"
     },
     {
       "$id": 375,
       "<8C7DD24D>": "<BC69B5DF>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for wild game skewers.\nCan be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Wild Meat Skewers.\nCan be cooked at rest spots."
     },
     {
       "$id": 376,
       "<8C7DD24D>": "<49E41F90>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Funbowl Recipe"
+      "<DBAF43F0>": "Sumushi Grill Recipe"
     },
     {
       "$id": 377,
       "<8C7DD24D>": "<A2DBA53E>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for a fish and mushroom\nbowl. Can be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Exquisite Fish-Fillet and Mushroom\nSumushi Grill. Can be cooked at rest spots."
     },
     {
       "$id": 378,
       "<8C7DD24D>": "<1C7BDB19>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Gooseberry Stew Recipe"
+      "<DBAF43F0>": "Kuraberi Sauce Stew Recipe"
     },
     {
       "$id": 379,
       "<8C7DD24D>": "<38EE3E38>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for a meaty gooseberry\nstew. Can be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Block Meat Stewed in Kuraberi Sauce.\nCan be cooked at rest spots."
     },
     {
       "$id": 380,
@@ -2310,61 +2310,61 @@
       "$id": 383,
       "<8C7DD24D>": "<C110BB61>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for a Colony-style Acqua\nPazza. Can be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Live-Fish Colony Pazza.\nCan be cooked at rest spots."
     },
     {
       "$id": 384,
       "<8C7DD24D>": "<7DDD9F5E>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Boiled Lobster Recipe"
+      "<DBAF43F0>": "Springy Boiled Mock Shrimp Recipe"
     },
     {
       "$id": 385,
       "<8C7DD24D>": "<3691AB00>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for tender boiled lobster.\nCan be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Springy Boiled Mock Shrimp.\nCan be cooked at rest spots."
     },
     {
       "$id": 386,
       "<8C7DD24D>": "<EAE6FF81>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Torpedo Wrap Recipe"
+      "<DBAF43F0>": "Bastiil Recipe"
     },
     {
       "$id": 387,
       "<8C7DD24D>": "<9CE1F7B1>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for a Ftheri Torpedo Wrap.\nCan be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for a Berarita Bastiil.\nCan be cooked at rest spots."
     },
     {
       "$id": 388,
       "<8C7DD24D>": "<BB76DBED>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Fried Octomayo Recipe"
+      "<DBAF43F0>": "Mayo-Grilled Octopus Recipe"
     },
     {
       "$id": 389,
       "<8C7DD24D>": "<C939300A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for fried Octomayo.\nCan be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Mayo-Grilled Octopus.\nCan be cooked at rest spots."
     },
     {
       "$id": 390,
       "<8C7DD24D>": "<4219B8DA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Doodlenoodles Recipe"
+      "<DBAF43F0>": "Chanopon Recipe"
     },
     {
       "$id": 391,
       "<8C7DD24D>": "<99D1361C>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "A recipe for famed Doodlenoodles.\nCan be cooked at rest spots."
+      "<DBAF43F0>": "A recipe for Secret Chanopon.\nCan be cooked at rest spots."
     },
     {
       "$id": 392,
       "<8C7DD24D>": "<FDE42038>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Happy Camper Gear"
+      "<DBAF43F0>": "Exciting Camping Set"
     },
     {
       "$id": 393,
@@ -2376,7 +2376,7 @@
       "$id": 394,
       "<8C7DD24D>": "<A9176298>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Camping gear received from Jilljill.\nBrave the wilds with a smile!"
+      "<DBAF43F0>": "Camping gear received from Shirushiru.\nBrave the wilds with a smile!"
     },
     {
       "$id": 395,
@@ -2394,7 +2394,7 @@
       "$id": 397,
       "<8C7DD24D>": "<6AEEF3C7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Tale of the Bringer of Chaos"
+      "<DBAF43F0>": "The Ultimate Thunder Legend"
     },
     {
       "$id": 398,
@@ -2412,7 +2412,7 @@
       "$id": 400,
       "<8C7DD24D>": "<9C728148>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Allows you to reset Bonding Growth,\nrefunding spent Bonding Points."
+      "<DBAF43F0>": "Resets Bonding Growth and lets\nyou reallocate Bonding Points."
     }
   ]
 }

@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<6BD6C529>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<26E6E857>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is..."
+      "<DBAF43F0>": "This is[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -36,25 +36,25 @@
       "$id": 4,
       "<8C7DD24D>": "<72F5BE08>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "All of the remains are emaciated."
+      "<DBAF43F0>": "All the bodies are emaciated."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<5B5A0E97>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You don't think they starved...?"
+      "<DBAF43F0>": "You don't think they starved[ML:line len=1]?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<6C65BA2E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Probably."
+      "<DBAF43F0>": "[ML:line len=1]Probably."
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<A8EA27D9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But there are so many creatures around here."
+      "<DBAF43F0>": "Even with all these creatures around?"
     },
     {
       "$id": 8,
@@ -96,13 +96,13 @@
       "$id": 14,
       "<8C7DD24D>": "<2EE05952>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<72EE3E3A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Whether by chance or intention..."
+      "<DBAF43F0>": "Whether by chance or by design[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<A577D29C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There should have been any number\nof ways to secure food..."
+      "<DBAF43F0>": "There should have been plenty of ways to get food[ML:line ]"
     },
     {
       "$id": 19,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<CD64FEEF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 21,
@@ -144,13 +144,13 @@
       "$id": 22,
       "<8C7DD24D>": "<4AC75077>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No one teaches them anything..."
+      "<DBAF43F0>": "No one's there to teach them[ML:line len=1]"
     },
     {
       "$id": 23,
       "<8C7DD24D>": "<8BAC563E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     }
   ]
 }

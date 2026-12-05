@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<CCFB9B8A>",
+      "<ACF3531A>": "_c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm sorry, everyone. You had to see\nsuch a pathetic side of me..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<93B13929>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't worry about it.\nWe look out for each other."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<2EDA66C8>",
+      "<ACF3531A>": "_c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It helps to hear you say that."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<54E48007>",
+      "<ACF3531A>": "_c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Consul is gone, but the\nsituation in Tau remains severe."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<E9F42871>",
+      "<ACF3531A>": "_c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll do my best to return to duty quickly\nand contribute to the colony again."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<18BD1764>",
+      "<ACF3531A>": "db1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If Ouroboros hadn't appeared, we were\nscheduled to fight Colony 4 next."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C7388A26>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Colony 4...? Not one of the\nother higher-ranking colonies?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<7DC8A616>",
+      "<ACF3531A>": "db1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. Their rank may be Dirt now, but their\nIron Giant God is from their Silver days,\nright? They're still a formidable opponent."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<C7E464CC>",
+      "<ACF3531A>": "db1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The plan was to hold that troublesome Iron Giant\nGod in place and starve them out. I wonder what\nwould've happened if we'd gone through with it."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<74D82657>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I'm glad it didn't come to pass.\nOur presence unexpectedly\nproved useful."
+    }
+  ]
+}

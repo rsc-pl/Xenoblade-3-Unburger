@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is this... a bulletin board?"
+      "<DBAF43F0>": "Is this[ML:line ]\na bulletin board?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes. It's called a\nrequest board here."
+      "<DBAF43F0>": "Yes. It's called the\nRequest Board here."
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see. Let's take a look..."
+      "<DBAF43F0>": "I see.\nLet's take a look[ML:line ]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"I lost my wedding ring in Colony\n9. If my wife finds out I lost\nit... Please, someone find it.\""
+      "<DBAF43F0>": "\"I dropped my wedding ring in Colony 9.\nIf my wife finds out I lost it...\nPlease, someone find it for me!\""
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A request to search for something."
+      "<DBAF43F0>": "A search request, huh."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There also seem to be\nrequests for extermination."
+      "<DBAF43F0>": "And there are[ML:line ]\nextermination requests too."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"A school of Krodlax has been spotted near\nthe Tower Square of Colony 9! Please\nexterminate them and secure the food supply!\""
+      "<DBAF43F0>": "\"A school of Kuradi has been spotted near\nColony 9's Tower Square! Please take them down\nto secure some ingredients!\""
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "\"It seems a rare Shoox has taken up residence\nin the lake cave! I'd love to study its\necology. Someone, please exterminate it!\""
+      "<DBAF43F0>": "\"A rare Rudofi seems to have settled\nin Lakeside Grotto! I'd love to study its\necology. Someone, please take it down!\""
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So this is how they solve problems\nthat are too difficult for one\nperson, by requesting cooperation."
+      "<DBAF43F0>": "So when there's a problem they can't handle,\nthey ask others for help and solve it together."
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah... I'll give it a try.\nWe have to cooperate."
+      "<DBAF43F0>": "Yeah[ML:line ]\nI'll give it a try. We should help each other."
     }
   ]
 }

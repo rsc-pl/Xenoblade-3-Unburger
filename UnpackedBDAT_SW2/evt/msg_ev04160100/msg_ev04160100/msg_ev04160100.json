@@ -1,0 +1,108 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04160100_0010",
+      "style": 124,
+      "name": "So, someone escaped, y'know."
+    },
+    {
+      "$id": 2,
+      "label": "ev04160100_0015",
+      "style": 124,
+      "name": "From the Castle, y'know."
+    },
+    {
+      "$id": 3,
+      "label": "ev04160100_0020",
+      "style": 124,
+      "name": "Is that wise?"
+    },
+    {
+      "$id": 4,
+      "label": "ev04160100_0025",
+      "style": 124,
+      "name": "They may come into contact with Ouroboros."
+    },
+    {
+      "$id": 5,
+      "label": "ev04160100_0030",
+      "style": 124,
+      "name": "Won't all our \"arrangements\" so far go to waste?"
+    },
+    {
+      "$id": 6,
+      "label": "ev04160100_0040",
+      "style": 124,
+      "name": "Do not worry[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev04160100_0043",
+      "style": 124,
+      "name": "On the contrary, if they make contact..."
+    },
+    {
+      "$id": 8,
+      "label": "ev04160100_0046",
+      "style": 124,
+      "name": "they will surely come."
+    },
+    {
+      "$id": 9,
+      "label": "ev04160100_0050",
+      "style": 124,
+      "name": "On what grounds?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04160100_0060",
+      "style": 124,
+      "name": "That is what Ouroboros is."
+    },
+    {
+      "$id": 11,
+      "label": "ev04160100_0070",
+      "style": 124,
+      "name": "Hmmm..."
+    },
+    {
+      "$id": 12,
+      "label": "ev04160100_0075",
+      "style": 124,
+      "name": "Well, if \"you\" say so,\nmaybe I can believe it."
+    },
+    {
+      "$id": 13,
+      "label": "ev04160100_0080",
+      "style": 124,
+      "name": "Right, O?"
+    },
+    {
+      "$id": 14,
+      "label": "ev04160100_0090",
+      "style": 124,
+      "name": "Hmph. I suppose so."
+    },
+    {
+      "$id": 15,
+      "label": "ev04160100_0095",
+      "style": 124,
+      "name": "Just as P says. Maybe we can believe it, y'know."
+    }
+  ]
+}

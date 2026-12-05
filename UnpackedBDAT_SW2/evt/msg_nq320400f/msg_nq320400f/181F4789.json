@@ -1,0 +1,624 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<C0F948AA>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, let's take a short rest."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<80913521>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<19395042>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Excuse us."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<E05DBE95>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What, you again? You're so\nbig, you're just in the way!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<2605ABB3>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't be like that, old timer."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<38C4536B>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When a crowd like you lot comes\nswarming in, the racket's unbearable!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<B1F6CCCB>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You know him?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<364E7E6D>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah. A friend of mine, you\ncould say. Right, old timer?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<077934EF>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're both outcasts from the City, so I\nkeep him company! Call me old timer."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<CED0B446>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hahaha! Me and the old timer\nhit it off right around here!"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<ACD7ECDE>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We drink through the night\nlike this sometimes!"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<68ACC65C>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You have some strange\nacquaintances too."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<990CADBA>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But what brings you here?\nAren't you a little young to be drinking?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<08A4458C>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Come on, old timer. We came to see\nif you've got any interesting stories."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<F7089C67>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33185,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've got no stories to go with our drinks!"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<876D03BF>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Nopon I adopted just plays around\nall day, and nothing good ever happens."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<3E25BE4F>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When you get old, just\nbeing alive is a good day."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<99ABD991>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33153,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Exactly! For a big guy,\nyou make a good point!"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<842813B3>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Come to think of it, the miso you brought\nwas delicious. That was a good day."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<559E4E46>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What, Triden? Did you\ntreat him to that miso?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<5A4F10AD>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, it was a perfect\nsnack with drinks."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<B5B7A7B5>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "My grandpa loved making miso.\nIt reminded me of his."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<5845ECCF>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Your grandpa had pretty good taste."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<ACAD0CB9>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That same grandpa said he was going to\nlook for ingredients that go with miso,\nleft the City, and never came back."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<FB6510B0>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have no idea where\nhe kicked the bucket."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<DBCCF6A6>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Do you not go outside, old timer?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<145C1C8B>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hah. Believe it or not, I was\npretty strong in my younger days."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<97CBF190>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A sick old woman once fell for me. In the\nend, though, she got together with the\nold man who was looking for hot springs!"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<51DC9E49>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That old woman and the hot spring old man\nwere on the verge of getting married, but..."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<122B3C6B>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wait a minute. What\nare we talking about?"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<104E90C1>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In the end, their marriage plans\nfell through[ML:line len=1 ] ...What was I talking about again?"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<7134C6A8>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Are you going senile? We were talking\nabout what to have with our drinks, weren't we?"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<2C4C4217>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's not it."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<E702437B>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Something to go with the drinks……\nThat miso reminded me of something."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<152766A2>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "My grandpa brought back some\ndelicious fruit from somewhere."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<A4E1D3D9>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh? That sounds interesting."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<D970CD7E>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The taste, the rarity[ML:line len=1 ]\nIt was truly a \"legendary\" fruit……"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<40DB978D>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was just a kid then, too, but it was so\nincredibly good I squirmed with delight."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<1A350C87>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I want to eat it one\nmore time before I die."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<1B475197>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, enough reminiscing.\nTime for a drink today, like always."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<E72BD33E>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wait, old timer."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<6E9C6BB4>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm?"
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<810EB6CD>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll go get it for you."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<DB611A22>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh!?"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<93C1CD3D>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33065,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hearing of a legend, we can't just\nsit back and do nothing! Right!?"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<F5CF72CB>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, I can."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<5C0D5B0B>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wait here, old timer. Dunno if it'll go with\nyour drink, but we'll show you that legend."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<C95AD2DD>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33153,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's interesting! Let's see whether a brat\nlike you can get your hands on a legend!"
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<EA67ED60>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're suckers for that sort of thing. Just\nyou wait, old timer. We'll bring you that legend!"
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<BBD49829>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, oh, I'll wait as long as it\ntakes. If I can eat that again,\nI'll keep waiting even if I die."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<050BEA61>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright, let's go, you lot."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<1105FD0E>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You say we should go, but... Will we find\nit just by wandering around aimlessly?"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<93A47F35>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana, do you know anything?"
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<78847234>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Do you remember the Bright Fig we\nfound in Morukuna Great Forest mo?"
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<6B84A8D3>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, that one……"
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<5525CA59>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But, we don't know if it's\nready to eat, do we?"
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<1688C902>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm... I guess all we can do for now\nis go and see."
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<5332B2BB>",
+      "<ACF3531A>": "N",
+      "<9EE99B1E>": 33153,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then it's settled! Let's get\nour hands on this ‘legend’!"
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<F4DA28A5>",
+      "<ACF3531A>": "ql1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What is it? You lot aren't getting any booze!"
+    }
+  ]
+}

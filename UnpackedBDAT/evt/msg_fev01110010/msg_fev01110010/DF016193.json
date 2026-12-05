@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Noah, want to head to the commissary\nand check out some gear?"
+      "<DBAF43F0>": "Noah, want to check out some gear\nat the Quartermaster Corps?"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We've gotta get you into\nsome sturdier equipment."
+      "<DBAF43F0>": "We gotta get you into tougher gear,\nNoah, even if it's just a little better."
     },
     {
       "$id": 12,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Shall we go to the commissary, mo?"
+      "<DBAF43F0>": "Shall we go to the\nQuartermaster Corps, mo?"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "At this hour... Camilla should\nbe the one on supply duty."
+      "<DBAF43F0>": "At this hour[ML:line len=1 ] Camilla should\nbe the one on supply duty."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Alright. First, let's get\nour preparations in order."
+      "<DBAF43F0>": "All right. Let's get ready first."
     }
   ]
 }

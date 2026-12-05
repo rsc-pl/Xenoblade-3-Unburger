@@ -30,13 +30,13 @@
       "$id": 3,
       "<8C7DD24D>": "<69DC8C5B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You smell nice."
+      "<DBAF43F0>": "Smells good."
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<12E05C9C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Guess I have to go without for a while..."
+      "<DBAF43F0>": "Guess I have to go without for a while[ML:line len=1]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<6C65C880>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Uh..."
+      "<DBAF43F0>": "Uh[ML:line len=1]"
     },
     {
       "$id": 12,

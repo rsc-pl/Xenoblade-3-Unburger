@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<E9248F6C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuu...!"
+      "<DBAF43F0>": "[ML:undisp ]Kuu...![ML:line len=1]"
     },
     {
       "$id": 2,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<46500A7C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...absolute defense are...!"
+      "<DBAF43F0>": "...absolute defense are[ML:line len=1]"
     },
     {
       "$id": 5,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<1CF846BD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Uooooooooh!"
+      "<DBAF43F0>": "[ML:undisp ]Uooooooooh![ML:line len=1]"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<817AD2C4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...It's not working!?"
+      "<DBAF43F0>": "[ML:line len=1]They aren't working!?"
     },
     {
       "$id": 8,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<B66936CB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I won't let anyone call this \"time up\"!"
+      "<DBAF43F0>": "I won't let anyone say \"time's up\"!"
     },
     {
       "$id": 13,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<1C30F848>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Not yet..."
+      "<DBAF43F0>": "Not yet[ML:line len=1]"
     },
     {
       "$id": 17,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<39EA8851>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If you think you can withstand this blow, then try!"
+      "<DBAF43F0>": "If you think you can withstand this blow, then try[ML:line len=1]"
     },
     {
       "$id": 22,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<67CC53C0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guh... kuh..."
+      "<DBAF43F0>": "[ML:undisp ]Guh... kuh[ML:line len=1]"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<F30D67A7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To think... mere Ouroboros..."
+      "<DBAF43F0>": "M-Mere[ML:line len=1 ] Ouroboros..."
     },
     {
       "$id": 26,
@@ -174,7 +174,7 @@
       "$id": 27,
       "<8C7DD24D>": "<6E815182>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 28,
@@ -210,19 +210,19 @@
       "$id": 33,
       "<8C7DD24D>": "<B0ACAB06>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Absolutely n..."
+      "<DBAF43F0>": "I'll never for[ML:line len=1]"
     },
     {
       "$id": 34,
       "<8C7DD24D>": "<4D0D60C2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "n... n... n...?"
+      "<DBAF43F0>": "For-for-for[ML:line len=1]?"
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<9BE51191>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "M-My body...!?"
+      "<DBAF43F0>": "M-My body[ML:line len=1]!?"
     },
     {
       "$id": 36,
@@ -234,7 +234,7 @@
       "$id": 37,
       "<8C7DD24D>": "<BF4D6549>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Wh-Why won't I m...!?"
+      "<DBAF43F0>": "Wh-Why won't I m[ML:line len=1]!?"
     },
     {
       "$id": 38,
@@ -282,7 +282,7 @@
       "$id": 45,
       "<8C7DD24D>": "<584273C6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh[ML:line len=1]!"
     },
     {
       "$id": 46,
@@ -306,19 +306,19 @@
       "$id": 49,
       "<8C7DD24D>": "<77C42F8E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There is..."
+      "<DBAF43F0>": "This is the only"
     },
     {
       "$id": 50,
       "<8C7DD24D>": "<989546A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...no other..."
+      "<DBAF43F0>": "way[ML:line len=1]"
     },
     {
       "$id": 51,
       "<8C7DD24D>": "<BDA04E4C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...way."
+      "<DBAF43F0>": "there is."
     },
     {
       "$id": 52,
@@ -348,43 +348,43 @@
       "$id": 56,
       "<8C7DD24D>": "<5E10A07F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 57,
       "<8C7DD24D>": "<56EFEA39>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 58,
       "<8C7DD24D>": "<56C637F1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 59,
       "<8C7DD24D>": "<98241540>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 60,
       "<8C7DD24D>": "<059EEAD2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 61,
       "<8C7DD24D>": "<34F6CF0C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 62,
       "<8C7DD24D>": "<1159BC21>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Were we... saved?"
+      "<DBAF43F0>": "Were we[ML:line len=1] saved?"
     },
     {
       "$id": 63,
@@ -402,7 +402,7 @@
       "$id": 65,
       "<8C7DD24D>": "<A94BAE8F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "*cough, cough* What a horrible ordeal..."
+      "<DBAF43F0>": "Koff, koff... That was rough[ML:line len=1]"
     },
     {
       "$id": 66,
@@ -432,13 +432,13 @@
       "$id": 70,
       "<8C7DD24D>": "<94B4110E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I know at least what you're thinking."
+      "<DBAF43F0>": "I know what you're thinking, at least."
     },
     {
       "$id": 71,
       "<8C7DD24D>": "<EC4645FC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }

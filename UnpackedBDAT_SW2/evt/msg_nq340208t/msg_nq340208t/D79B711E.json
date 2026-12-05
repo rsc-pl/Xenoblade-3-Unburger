@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<E31C88AD>",
+      "<ACF3531A>": "jW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Shiki's hard to read. I don't\nknow if he's a good guy or not..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<695DAB90>",
+      "<ACF3531A>": "jW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You need food? I've gathered\nsome, so please take it!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<24EBEE5B>",
+      "<ACF3531A>": "jW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We were able to transport food\nto the City. That Shiki fellow\ndoes some nice things."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<BE86EB0D>",
+      "<ACF3531A>": "jW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The food I gave you was gathered\nin the Outer Forest District."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<B93FFBCD>",
+      "<ACF3531A>": "jW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I wonder if Koly and\nBrenda are doing well."
+    }
+  ]
+}

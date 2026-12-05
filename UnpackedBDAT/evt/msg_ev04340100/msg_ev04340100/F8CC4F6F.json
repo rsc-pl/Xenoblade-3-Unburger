@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<340C6B10>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They will."
+      "<DBAF43F0>": "They will[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<C5D97277>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If you're planning to embrace them, spare me."
+      "<DBAF43F0>": "If you mean hugging each other, spare me."
     },
     {
       "$id": 6,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<522DF7B8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To begin with, \"that thing\" is..."
+      "<DBAF43F0>": "For one thing, that guy[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<27B15681>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want her to see hope being crushed."
+      "<DBAF43F0>": "He wants to show us hope being crushed."
     },
     {
       "$id": 10,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<747B6FF8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }

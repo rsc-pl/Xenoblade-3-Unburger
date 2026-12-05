@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<1DFACA95>",
+      "<ACF3531A>": "uV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've decided to hold onto\nIchika-chan's key for a while."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<8EBF954A>",
+      "<ACF3531A>": "uV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When everyone has had time to sort out their\nfeelings, I plan to ask again whether we\nshould bury it in the flower field[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<ADBAFC49>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What if everyone... says no...?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A7B0A6ED>",
+      "<ACF3531A>": "uV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In that case, I intend to keep it."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<559F3753>",
+      "<ACF3531A>": "uV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because I think what's most important right\nnow is for everyone to see both sides of\nIchika-chan, the good and the bad[ML:line ]"
+    }
+  ]
+}

@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<5B55DC35>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](coughing fit)"
+      "<DBAF43F0>": "[ML:undisp ]Hack! Hack!"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<3201AD97>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](coughing fit)"
+      "<DBAF43F0>": "[ML:undisp ]Hack! Hack!"
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<F5CE82A7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku told you, mo.\nToo much Noise Bite!"
+      "<DBAF43F0>": "That's why I told you, mo.\nThere's too much Noise Bite!"
     },
     {
       "$id": 5,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<CC12FEA5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku said no such thing, mo."
+      "<DBAF43F0>": "I didn't say that, mo."
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<A1755299>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](more coughing)"
+      "<DBAF43F0>": "[ML:undisp ]Hack, hack!"
     },
     {
       "$id": 11,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<F6692157>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we can get the accumulated data to ride properly\non the activation photon wave..."
+      "<DBAF43F0>": "If we can get the data we accumulated last time\nonto the activation photon wave[ML:line ]"
     },
     {
       "$id": 16,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<2FCB67E5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](chuckles)"
+      "<DBAF43F0>": "[ML:undisp ]Hehe[ML:line len=1 ]"
     }
   ]
 }

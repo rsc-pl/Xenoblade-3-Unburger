@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "OK, so there's nobody\nhere. Promising."
+      "<DBAF43F0>": "[ML:line len=1 ]? Nobody's here..."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Now!"
+      "<DBAF43F0>": "...Ready, set!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We want to..."
+      "<DBAF43F0>": "Nii-chan!"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...thank you..."
+      "<DBAF43F0>": "Onee-chan!"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...for everything!"
+      "<DBAF43F0>": "Thanks for everything~!!"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is from us!"
+      "<DBAF43F0>": "...This is from us."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Neat! But...what's the occasion?"
+      "<DBAF43F0>": "What's this for[ML:line len=1 ]?"
     },
     {
       "$id": 9,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I found one of my grandad's old\naccessories while I was sweeping."
+      "<DBAF43F0>": "I found one of my grandad's old accessories\nwhile I was cleaning[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It was like a charm he wore\nwhen he was a soldier."
+      "<DBAF43F0>": "Apparently, he carried it as a good-luck\ncharm back when he was a soldier."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And then I thought hey, we\ncould make one of those!"
+      "<DBAF43F0>": "When I heard that, I thought,\n'Couldn't we make one ourselves?'"
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But Azalea's the one who\nlooked up how to make it!"
+      "<DBAF43F0>": "You say that, but Azalea's the one\nwho looked up how to make it!"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah, well... You guys said you\nwanted to thank everyone, so..."
+      "<DBAF43F0>": "That's because everyone[ML:line len=1 ] said\nthey wanted to thank you[ML:line len=1 ]"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's Azalea all over! And\nshe had tons of fun doing it!"
+      "<DBAF43F0>": "You did too, Azalea, right?\nYou looked like you were having so much fun."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "She was singing Todoroki-san's\nsong constantly!"
+      "<DBAF43F0>": "You kept singing Todoroki-san's song\nthe whole time~."
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So what? I like it!"
+      "<DBAF43F0>": "S-so what? I like it...!"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Anyway, take the ring into\nbattle with you, yeah?"
+      "<DBAF43F0>": "So, take this ring\ninto battle with you."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We can't go out and fight\nourselves, 'cause we're kids..."
+      "<DBAF43F0>": "We can't go out and fight yet,\n'cause we're kids, but..."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But we really wanted to help you out\nsomehow! You're Ouroboros, after all!"
+      "<DBAF43F0>": "We put lots of feeling into it,\nhoping it would help Ouroboros!"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We wanted to know you'd come\nhome, even if it was a really,\nreally, *really* hard battle!"
+      "<DBAF43F0>": "We wished that you'd always come back,\nno matter how hard the battle[ML:line len=1 ]"
     },
     {
       "$id": 25,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So you'd always be around..."
+      "<DBAF43F0>": "Please... don't disappear on us."
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now you can always remember there\nare people waiting for you."
+      "<DBAF43F0>": "Don't forget that there\nare people waiting for you."
     },
     {
       "$id": 29,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It wasn't meant to be fun!"
+      "<DBAF43F0>": "I told you, it wasn't a chase!"
     },
     {
       "$id": 34,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yay! Let's have fuuun!"
+      "<DBAF43F0>": "We'll be looking forward to it~!!"
     }
   ]
 }

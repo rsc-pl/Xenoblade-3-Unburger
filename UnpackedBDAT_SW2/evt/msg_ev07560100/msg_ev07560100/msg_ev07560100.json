@@ -1,0 +1,360 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07560100_0001",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed breathing"
+    },
+    {
+      "$id": 2,
+      "label": "ev07560100_0002",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed breathing"
+    },
+    {
+      "$id": 3,
+      "label": "ev07560100_0003",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed breathing"
+    },
+    {
+      "$id": 4,
+      "label": "ev07560100_0004",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 5,
+      "label": "ev07560100_0005",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 6,
+      "label": "ev07560100_0006",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 7,
+      "label": "ev07560100_0007",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 8,
+      "label": "ev07560100_0008",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 9,
+      "label": "ev07560100_0009",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 10,
+      "label": "ev07560100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 11,
+      "label": "ev07560100_0011",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 12,
+      "label": "ev07560100_0014",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 13,
+      "label": "ev07560100_0015",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 14,
+      "label": "ev07560100_0016",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 15,
+      "label": "ev07560100_0017",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 16,
+      "label": "ev07560100_0018",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 17,
+      "label": "ev07560100_0019",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 18,
+      "label": "ev07560100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 19,
+      "label": "ev07560100_0021",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 20,
+      "label": "ev07560100_0022",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 21,
+      "label": "ev07560100_0023",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 22,
+      "label": "ev07560100_0024",
+      "style": 124,
+      "name": "[ML:undisp ]ad-libbed running"
+    },
+    {
+      "$id": 23,
+      "label": "ev07560100_0028",
+      "style": 124,
+      "name": "Thank you, everyone[ML:line len=1 ]"
+    },
+    {
+      "$id": 24,
+      "label": "ev07560100_0030",
+      "style": 124,
+      "name": "I'm going home now."
+    },
+    {
+      "$id": 25,
+      "label": "ev07560100_0033",
+      "style": 124,
+      "name": "Someday[ML:line len=1 ]"
+    },
+    {
+      "$id": 26,
+      "label": "ev07560100_0035",
+      "style": 124,
+      "name": "I'll come to see you."
+    },
+    {
+      "$id": 27,
+      "label": "ev07560100_0038",
+      "style": 124,
+      "name": "I promise."
+    },
+    {
+      "$id": 28,
+      "label": "ev07560100_0040",
+      "style": 124,
+      "name": "Me too."
+    },
+    {
+      "$id": 29,
+      "label": "ev07560100_0050",
+      "style": 124,
+      "name": "Someday[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev07560100_0060",
+      "style": 124,
+      "name": "I promise."
+    },
+    {
+      "$id": 31,
+      "label": "ev07560100_0070",
+      "style": 124,
+      "name": "This is our world—all of it."
+    },
+    {
+      "$id": 32,
+      "label": "ev07560100_0080",
+      "style": 124,
+      "name": "Memories melt into the morning\nsun, and then a new day begins."
+    },
+    {
+      "$id": 33,
+      "label": "ev07560100_0090",
+      "style": 124,
+      "name": "There is a road before us."
+    },
+    {
+      "$id": 34,
+      "label": "ev07560100_0091",
+      "style": 124,
+      "name": "So many roads."
+    },
+    {
+      "$id": 35,
+      "label": "ev07560100_0100",
+      "style": 124,
+      "name": "Which one to choose is up to you."
+    },
+    {
+      "$id": 36,
+      "label": "ev07560100_0110",
+      "style": 124,
+      "name": "There will be times when you lose your way."
+    },
+    {
+      "$id": 37,
+      "label": "ev07560100_0120",
+      "style": 124,
+      "name": "There will be times when you stop and cry."
+    },
+    {
+      "$id": 38,
+      "label": "ev07560100_0130",
+      "style": 124,
+      "name": "But that's all right."
+    },
+    {
+      "$id": 39,
+      "label": "ev07560100_0140",
+      "style": 124,
+      "name": "Because the road continues on, into the distance."
+    },
+    {
+      "$id": 40,
+      "label": "ev07560100_0150",
+      "style": 124,
+      "name": "Now, look ahead[ML:line len=1 ]\ntoward the horizon you've been striving for[ML:line len=1 ]"
+    },
+    {
+      "$id": 41,
+      "label": "ev07560100_0160",
+      "style": 124,
+      "name": "Even so[ML:line len=1 ]"
+    },
+    {
+      "$id": 42,
+      "label": "ev07560100_0170",
+      "style": 124,
+      "name": "move forward."
+    },
+    {
+      "$id": 43,
+      "label": "endtheme_lyrics0240",
+      "style": 124,
+      "name": "Let us return once more to that day."
+    },
+    {
+      "$id": 44,
+      "label": "endtheme_lyrics0250",
+      "style": 124,
+      "name": "To embrace the miracle of having met you."
+    },
+    {
+      "$id": 45,
+      "label": "endtheme_lyrics0260",
+      "style": 124,
+      "name": "There you are, sleeping peacefully."
+    },
+    {
+      "$id": 46,
+      "label": "endtheme_lyrics0270",
+      "style": 124,
+      "name": "There you are, peaceful as ever."
+    },
+    {
+      "$id": 47,
+      "label": "endtheme_lyrics0280",
+      "style": 124,
+      "name": "To make this warmth I feel last for eternity,"
+    },
+    {
+      "$id": 48,
+      "label": "endtheme_lyrics0290",
+      "style": 124,
+      "name": "let us return once more to that day."
+    },
+    {
+      "$id": 49,
+      "label": "endtheme_lyrics0300",
+      "style": 124,
+      "name": "Your smiling face is there."
+    },
+    {
+      "$id": 50,
+      "label": "endtheme_lyrics0310",
+      "style": 124,
+      "name": "There you are, speaking to me so cheerfully."
+    },
+    {
+      "$id": 51,
+      "label": "endtheme_lyrics0320",
+      "style": 124,
+      "name": "To protect this moment, this eternal now,"
+    },
+    {
+      "$id": 52,
+      "label": "endtheme_lyrics0330",
+      "style": 124,
+      "name": "let us return once more to that day."
+    },
+    {
+      "$id": 53,
+      "label": "endtheme_lyrics0340",
+      "style": 124,
+      "name": "I don't think of this as a parting."
+    },
+    {
+      "$id": 54,
+      "label": "endtheme_lyrics0350",
+      "style": 124,
+      "name": "Even if we are apart for a time,"
+    },
+    {
+      "$id": 55,
+      "label": "endtheme_lyrics0360",
+      "style": 124,
+      "name": "my feelings will always be right here."
+    },
+    {
+      "$id": 56,
+      "label": "endtheme_lyrics0370",
+      "style": 124,
+      "name": "So I'll come to see you."
+    },
+    {
+      "$id": 57,
+      "label": "endtheme_lyrics0380",
+      "style": 124,
+      "name": "Embracing this one-in-a-thousand miracle."
+    }
+  ]
+}

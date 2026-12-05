@@ -1,0 +1,438 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06290100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Gwaah!"
+    },
+    {
+      "$id": 2,
+      "label": "ev06290100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Guh[ML:line len=1 ] Heh!"
+    },
+    {
+      "$id": 3,
+      "label": "ev06290100_0030",
+      "style": 124,
+      "name": "M-Me[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06290100_0040",
+      "style": 124,
+      "name": "Impossible..."
+    },
+    {
+      "$id": 5,
+      "label": "ev06290100_0045",
+      "style": 124,
+      "name": "No way."
+    },
+    {
+      "$id": 6,
+      "label": "ev06290100_0050",
+      "style": 124,
+      "name": "I'm D of Moebius!"
+    },
+    {
+      "$id": 7,
+      "label": "ev06290100_0055",
+      "style": 124,
+      "name": "I am Dirk-sama of the Blackflame!"
+    },
+    {
+      "$id": 8,
+      "label": "ev06290100_0060",
+      "style": 124,
+      "name": "I lost to these half-baked nobodies?!"
+    },
+    {
+      "$id": 9,
+      "label": "ev06290100_0070",
+      "style": 124,
+      "name": "Dirk of the Blackflame[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev06290100_0080",
+      "style": 124,
+      "name": "You know of him?"
+    },
+    {
+      "$id": 11,
+      "label": "ev06290100_0090",
+      "style": 124,
+      "name": "I read about him in a textbook."
+    },
+    {
+      "$id": 12,
+      "label": "ev06290100_0095",
+      "style": 124,
+      "name": "A crazed soldier said to have lived\nin Agnus long ago."
+    },
+    {
+      "$id": 13,
+      "label": "ev06290100_0100",
+      "style": 124,
+      "name": "He wouldn't take lives with his Blade[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev06290100_0110",
+      "style": 124,
+      "name": "Instead, he beheaded enemies with a claw-like physical sword,"
+    },
+    {
+      "$id": 15,
+      "label": "ev06290100_0115",
+      "style": 124,
+      "name": "and supposedly took them home as his collection."
+    },
+    {
+      "$id": 16,
+      "label": "ev06290100_0120",
+      "style": 124,
+      "name": "So that's who he really is[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev06290100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1 ]"
+    },
+    {
+      "$id": 18,
+      "label": "ev06290100_0133",
+      "style": 124,
+      "name": "Is this your fault?"
+    },
+    {
+      "$id": 19,
+      "label": "ev06290100_0136",
+      "style": 124,
+      "name": "J?"
+    },
+    {
+      "$id": 20,
+      "label": "ev06290100_0140",
+      "style": 124,
+      "name": "What the hell are you doing?"
+    },
+    {
+      "$id": 21,
+      "label": "ev06290100_0145",
+      "style": 124,
+      "name": "I can't win if you don't send me power!"
+    },
+    {
+      "$id": 22,
+      "label": "ev06290100_0150",
+      "style": 124,
+      "name": "You dead weight! Hurry up and give it to me!"
+    },
+    {
+      "$id": 23,
+      "label": "ev06290100_0160",
+      "style": 124,
+      "name": "Dead weight[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev06290100_0170",
+      "style": 124,
+      "name": "Yeah, that's right."
+    },
+    {
+      "$id": 25,
+      "label": "ev06290100_0175",
+      "style": 124,
+      "name": "Then just hand it over to me."
+    },
+    {
+      "$id": 26,
+      "label": "ev06290100_9010",
+      "style": 124,
+      "name": "You became one, Joran."
+    },
+    {
+      "$id": 27,
+      "label": "ev06290100_9015",
+      "style": 124,
+      "name": "You became a \"true bird.\""
+    },
+    {
+      "$id": 28,
+      "label": "ev06290100_9020",
+      "style": 124,
+      "name": "That's why I can say it."
+    },
+    {
+      "$id": 29,
+      "label": "ev06290100_9025",
+      "style": 124,
+      "name": "Joran, you are[ML:line len=1]"
+    },
+    {
+      "$id": 30,
+      "label": "ev06290100_9030",
+      "style": 124,
+      "name": "not just one thing."
+    },
+    {
+      "$id": 31,
+      "label": "ev06290100_0180",
+      "style": 124,
+      "name": "Another... me[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev06290100_0190",
+      "style": 124,
+      "name": "Wh-What is this?!"
+    },
+    {
+      "$id": 33,
+      "label": "ev06290100_0200",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 34,
+      "label": "ev06290100_0210",
+      "style": 124,
+      "name": "Yes! This is it!"
+    },
+    {
+      "$id": 35,
+      "label": "ev06290100_0220",
+      "style": 124,
+      "name": "With this much power, those chumps are[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev06290100_0230",
+      "style": 124,
+      "name": "H[ML:line len=1 ]Hey! That's enough now!"
+    },
+    {
+      "$id": 37,
+      "label": "ev06290100_0235",
+      "style": 124,
+      "name": "With this much, I can take them[ML:line len=1]"
+    },
+    {
+      "$id": 38,
+      "label": "ev06290100_0240",
+      "style": 124,
+      "name": "Hey! Are you listening?! J!"
+    },
+    {
+      "$id": 39,
+      "label": "ev06290100_0250",
+      "style": 124,
+      "name": "The Black Fog..."
+    },
+    {
+      "$id": 40,
+      "label": "ev06290100_0260",
+      "style": 124,
+      "name": "Just as I feared."
+    },
+    {
+      "$id": 41,
+      "label": "ev06290100_0270",
+      "style": 124,
+      "name": "Don't tell me... Joran?"
+    },
+    {
+      "$id": 42,
+      "label": "ev06290100_0280",
+      "style": 124,
+      "name": "Stop it, Joran!"
+    },
+    {
+      "$id": 43,
+      "label": "ev06290100_0285",
+      "style": 124,
+      "name": "If you go any further, you'll..."
+    },
+    {
+      "$id": 44,
+      "label": "ev06290100_0290",
+      "style": 124,
+      "name": "Ngh[ML:line len=1] I can't move freely..."
+    },
+    {
+      "$id": 45,
+      "label": "ev06290100_0300",
+      "style": 124,
+      "name": "St-Stop it, J!"
+    },
+    {
+      "$id": 46,
+      "label": "ev06290100_0310",
+      "style": 124,
+      "name": "C-Cancel the Interlink!"
+    },
+    {
+      "$id": 47,
+      "label": "ev06290100_0315",
+      "style": 124,
+      "name": "Cancel it already!"
+    },
+    {
+      "$id": 48,
+      "label": "ev06290100_0320",
+      "style": 124,
+      "name": "[ML:line len=1]No."
+    },
+    {
+      "$id": 49,
+      "label": "ev06290100_0325",
+      "style": 124,
+      "name": "I've decided."
+    },
+    {
+      "$id": 50,
+      "label": "ev06290100_0330",
+      "style": 124,
+      "name": "I will choose."
+    },
+    {
+      "$id": 51,
+      "label": "ev06290100_0335",
+      "style": 124,
+      "name": "My other self."
+    },
+    {
+      "$id": 52,
+      "label": "ev06290100_0340",
+      "style": 124,
+      "name": "Joran!"
+    },
+    {
+      "$id": 53,
+      "label": "ev06290100_0350",
+      "style": 124,
+      "name": "This is me."
+    },
+    {
+      "$id": 54,
+      "label": "ev06290100_0360",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 55,
+      "label": "ev06290100_0363",
+      "style": 124,
+      "name": "Noah... Eunie[ML:line len=1]"
+    },
+    {
+      "$id": 56,
+      "label": "ev06290100_0366",
+      "style": 124,
+      "name": "Lanz."
+    },
+    {
+      "$id": 57,
+      "label": "ev06290100_0370",
+      "style": 124,
+      "name": "J, sto[ML:line len=1]"
+    },
+    {
+      "$id": 58,
+      "label": "ev06290100_0380",
+      "style": 124,
+      "name": "[ML:undisp ]AAAAAAAAAAAAAAAAAAAH!!"
+    },
+    {
+      "$id": 59,
+      "label": "ev06290100_0390",
+      "style": 124,
+      "name": "If I vanish here, I..."
+    },
+    {
+      "$id": 60,
+      "label": "ev06290100_0395",
+      "style": 124,
+      "name": "I...!!"
+    },
+    {
+      "$id": 61,
+      "label": "ev06290100_9040",
+      "style": 124,
+      "name": "You idiot[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev06290100_9050",
+      "style": 124,
+      "name": "You always worried too much about everyone else."
+    },
+    {
+      "$id": 63,
+      "label": "ev06290100_9060",
+      "style": 124,
+      "name": "You should've been freer. Done what you wanted."
+    },
+    {
+      "$id": 64,
+      "label": "ev06290100_9070",
+      "style": 124,
+      "name": "Like he ever had room for that, with you always coming at him like that."
+    },
+    {
+      "$id": 65,
+      "label": "ev06290100_9080",
+      "style": 124,
+      "name": "...Fair enough."
+    },
+    {
+      "$id": 66,
+      "label": "ev06290100_9090",
+      "style": 124,
+      "name": "[ML:line len=1]Sorry, Joran."
+    },
+    {
+      "$id": 67,
+      "label": "ev06290100_9100",
+      "style": 124,
+      "name": "If[ML:line len=1] we ever meet again[ML:line len=1]"
+    },
+    {
+      "$id": 68,
+      "label": "ev06290100_9110",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 69,
+      "label": "ev06290100_9120",
+      "style": 124,
+      "name": "Next time..."
+    },
+    {
+      "$id": 70,
+      "label": "ev06290100_9130",
+      "style": 124,
+      "name": "let's win[ML:line len=1]"
+    }
+  ]
+}

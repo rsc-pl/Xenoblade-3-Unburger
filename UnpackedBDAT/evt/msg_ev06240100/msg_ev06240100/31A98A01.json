@@ -36,13 +36,13 @@
       "$id": 4,
       "<8C7DD24D>": "<B0F3CA78>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A woman's hair is her life, desu mo."
+      "<DBAF43F0>": "A woman's hair is her life, mo."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<0D4211E1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's not something you should just snip off, desu mo."
+      "<DBAF43F0>": "It's not something you should just snip off, mo."
     },
     {
       "$id": 6,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<A2ED6D90>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So I was wondering if I should really cut her hair just because I feel like it."
+      "<DBAF43F0>": "So I was wondering if it's really okay\nfor me to cut her hair without asking."
     },
     {
       "$id": 12,
@@ -90,19 +90,19 @@
       "$id": 13,
       "<8C7DD24D>": "<E6C22697>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... This hair belongs to my other self..."
+      "<DBAF43F0>": "Yeah... This hair belongs to my other self[ML:line len=1 ]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<1E75B380>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<05BF248E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But...?"
+      "<DBAF43F0>": "But[ML:line len=1]?"
     },
     {
       "$id": 16,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<73EA537B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "and even going to the toilet is a pain!"
+      "<DBAF43F0>": "and even going to the toilet is a pain[ML:line len=1]"
     },
     {
       "$id": 22,
@@ -150,19 +150,19 @@
       "$id": 23,
       "<8C7DD24D>": "<F7F92753>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mio-chan..."
+      "<DBAF43F0>": "Mio-chan[ML:line len=1]"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<A42023C4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...So, what do you think?"
+      "<DBAF43F0>": "[ML:line len=1]So, what do you think?"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<2B9A8CB7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What do we think...?"
+      "<DBAF43F0>": "What do we think[ML:line len=1]?"
     },
     {
       "$id": 26,
@@ -192,13 +192,13 @@
       "$id": 30,
       "<8C7DD24D>": "<CF849D6B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<342B8AFC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1 ]"
     },
     {
       "$id": 32,

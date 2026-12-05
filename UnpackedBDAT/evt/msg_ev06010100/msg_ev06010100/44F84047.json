@@ -42,13 +42,13 @@
       "$id": 5,
       "<8C7DD24D>": "<7B3FCF83>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Where...?"
+      "<DBAF43F0>": "Where[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<59378FA3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You have repeated \"yourself\" an\nunfathomable number of times."
+      "<DBAF43F0>": "You've lived through countless versions of yourself."
     },
     {
       "$id": 7,
@@ -60,13 +60,13 @@
       "$id": 8,
       "<8C7DD24D>": "<1FD23393>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<AE57F887>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And once again, this time, you lost something precious."
+      "<DBAF43F0>": "Once again, you've lost something precious."
     },
     {
       "$id": 10,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<6FE14742>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Or..."
+      "<DBAF43F0>": "Or[ML:line len=1]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<0F8074E2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "do you want to remain in the \"endless now\"?"
+      "<DBAF43F0>": "do you want to remain in the \"eternal now\"?"
     }
   ]
 }

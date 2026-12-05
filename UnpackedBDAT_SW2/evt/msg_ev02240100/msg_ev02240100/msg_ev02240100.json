@@ -1,0 +1,114 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02240100_0010",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev02240100_0015",
+      "style": 124,
+      "name": "The Fire Clock of Life is indeed gone."
+    },
+    {
+      "$id": 3,
+      "label": "ev02240100_0020",
+      "style": 124,
+      "name": "However[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev02240100_0025",
+      "style": 124,
+      "name": "...I do not see the mark you spoke of."
+    },
+    {
+      "$id": 5,
+      "label": "ev02240100_0030",
+      "style": 124,
+      "name": "It seems we are different from you."
+    },
+    {
+      "$id": 6,
+      "label": "ev02240100_0040",
+      "style": 124,
+      "name": "Is that so[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev02240100_0045",
+      "style": 124,
+      "name": "I'm sorry. We may have dragged you into all this."
+    },
+    {
+      "$id": 8,
+      "label": "ev02240100_0050",
+      "style": 124,
+      "name": "No need to apologize."
+    },
+    {
+      "$id": 9,
+      "label": "ev02240100_0060",
+      "style": 124,
+      "name": "This is certainly an unusual situation, but..."
+    },
+    {
+      "$id": 10,
+      "label": "ev02240100_0065",
+      "style": 124,
+      "name": "...to be freed from having to keep fighting\nis good news indeed."
+    },
+    {
+      "$id": 11,
+      "label": "ev02240100_0070",
+      "style": 124,
+      "name": "Hearing you say that is a relief."
+    },
+    {
+      "$id": 12,
+      "label": "ev02240100_0080",
+      "style": 124,
+      "name": "Is it... really all right for us to be here?"
+    },
+    {
+      "$id": 13,
+      "label": "ev02240100_0090",
+      "style": 124,
+      "name": "I have given my soldiers strict orders."
+    },
+    {
+      "$id": 14,
+      "label": "ev02240100_0100",
+      "style": 124,
+      "name": "While you three are from Agnus..."
+    },
+    {
+      "$id": 15,
+      "label": "ev02240100_0105",
+      "style": 124,
+      "name": "...you are also the ones who saved our lives."
+    },
+    {
+      "$id": 16,
+      "label": "ev02240100_0110",
+      "style": 124,
+      "name": "That is what I meant by \"good news.\""
+    }
+  ]
+}

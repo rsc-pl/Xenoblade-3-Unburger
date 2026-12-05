@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So, what do we do now?"
+      "<DBAF43F0>": "[ML:line ]So, what do we do now?"
     },
     {
       "$id": 2,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You mean about Colony 4? But there is\nno need for you to feel responsible..."
+      "<DBAF43F0>": "You mean about Colony 4? But there is\nno need for you to feel responsible[ML:line ]"
     },
     {
       "$id": 8,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Regardless of responsibility,\nI think feeling that way is\njust... natural, isn't it?"
+      "<DBAF43F0>": "Isn't it only natural to feel that way,\nwhether it's our responsibility or not?"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That is... my honest\nfeeling right now."
+      "<DBAF43F0>": "That's how I[ML:line len=1 ] honestly feel\nright now."
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah! Besides, Ethel\nhelped us out ages ago."
+      "<DBAF43F0>": "Yeah. Ethel helped us out\nbefore, too."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Guess it's our turn now... or\nsomething. Sounds good to me."
+      "<DBAF43F0>": "Guess it's our turn now[ML:line len=1 ]\nSounds good to me."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I-I agree with Mio-chan!"
+      "<DBAF43F0>": "I-I agree with Mio-chan, too!"
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So... what are we\nactually going to do?"
+      "<DBAF43F0>": "[ML:line len=1 ]So... what are we\nactually going to do?"
     },
     {
       "$id": 21,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "N-No, it's not that!\nIt's just that we're..."
+      "<DBAF43F0>": "N-No, it's not that!\nIt's just that we're[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Mostly Lanz, though."
+      "<DBAF43F0>": "[ML:line len=1 ]...Mostly Lanz, though."
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Please, don't... That would\nonly make things unmanageable."
+      "<DBAF43F0>": "Please, don't... Things would\njust get out of hand."
     },
     {
       "$id": 33,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Alright. Once we leave here, we'll\ngather information around the Colony.\nIs everyone okay with that?"
+      "<DBAF43F0>": "Alright. Once we leave here, we'll\ngather information around the Colony[ML:line len=1 ]\nIs everyone okay with that?"
     }
   ]
 }

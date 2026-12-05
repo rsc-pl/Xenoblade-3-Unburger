@@ -1,0 +1,396 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03350100_0010",
+      "style": 124,
+      "name": "Hot!"
+    },
+    {
+      "$id": 2,
+      "label": "ev03350100_0020",
+      "style": 124,
+      "name": "Why are you going out of your way to cook here?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03350100_0025",
+      "style": 124,
+      "name": "You could just use the Colony's kitchen."
+    },
+    {
+      "$id": 4,
+      "label": "ev03350100_0030",
+      "style": 124,
+      "name": "The cafeteria's out of commission."
+    },
+    {
+      "$id": 5,
+      "label": "ev03350100_0035",
+      "style": 124,
+      "name": "Because *some people* went and\nflipped everything upside down."
+    },
+    {
+      "$id": 6,
+      "label": "ev03350100_0040",
+      "style": 124,
+      "name": "M-Mio-chan?"
+    },
+    {
+      "$id": 7,
+      "label": "ev03350100_0050",
+      "style": 124,
+      "name": "Sorry about that[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev03350100_0060",
+      "style": 124,
+      "name": "B-But if we hadn't done that, we all might've been killed!"
+    },
+    {
+      "$id": 9,
+      "label": "ev03350100_0070",
+      "style": 124,
+      "name": "Th-That is why we[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev03350100_0080",
+      "style": 124,
+      "name": "Yes, yes. We know very well how hard you all fought."
+    },
+    {
+      "$id": 11,
+      "label": "ev03350100_0090",
+      "style": 124,
+      "name": "R-Really? Do you really think so?"
+    },
+    {
+      "$id": 12,
+      "label": "ev03350100_0100",
+      "style": 124,
+      "name": "Mm-hm."
+    },
+    {
+      "$id": 13,
+      "label": "ev03350100_0110",
+      "style": 124,
+      "name": "Momomooo!"
+    },
+    {
+      "$id": 14,
+      "label": "ev03350100_0113",
+      "style": 124,
+      "name": "This is the true joy of traveling!"
+    },
+    {
+      "$id": 15,
+      "label": "ev03350100_0116",
+      "style": 124,
+      "name": "I'm getting pumped uuuup, mo!"
+    },
+    {
+      "$id": 16,
+      "label": "ev03350100_0120",
+      "style": 124,
+      "name": "Hah[ML:line len=1]\nNopon sure have it easy."
+    },
+    {
+      "$id": 17,
+      "label": "ev03350100_0130",
+      "style": 124,
+      "name": "There's no point taking it out on everyone."
+    },
+    {
+      "$id": 18,
+      "label": "ev03350100_0140",
+      "style": 124,
+      "name": "What about you?\nHow can you act like nothing happened?"
+    },
+    {
+      "$id": 19,
+      "label": "ev03350100_0150",
+      "style": 124,
+      "name": "It was Joran, wasn't it?"
+    },
+    {
+      "$id": 20,
+      "label": "ev03350100_0155",
+      "style": 124,
+      "name": "He was there, looking just like he did back then[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev03350100_0160",
+      "style": 124,
+      "name": "Don't tell me..."
+    },
+    {
+      "$id": 22,
+      "label": "ev03350100_0165",
+      "style": 124,
+      "name": "you're not thinking this is your fault, are you?"
+    },
+    {
+      "$id": 23,
+      "label": "ev03350100_0170",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 24,
+      "label": "ev03350100_0180",
+      "style": 124,
+      "name": "If you are, throw that idea\naway right now."
+    },
+    {
+      "$id": 25,
+      "label": "ev03350100_0190",
+      "style": 124,
+      "name": "Joran appearing isn't the problem in itself."
+    },
+    {
+      "$id": 26,
+      "label": "ev03350100_0200",
+      "style": 124,
+      "name": "Of course it's the problem!"
+    },
+    {
+      "$id": 27,
+      "label": "ev03350100_0210",
+      "style": 124,
+      "name": "Finding out why he appeared\nis far more important."
+    },
+    {
+      "$id": 28,
+      "label": "ev03350100_0220",
+      "style": 124,
+      "name": "What \"reason\"?"
+    },
+    {
+      "$id": 29,
+      "label": "ev03350100_0230",
+      "style": 124,
+      "name": "The reason we became Ouroboros... the\nreason this world is like this..."
+    },
+    {
+      "$id": 30,
+      "label": "ev03350100_0240",
+      "style": 124,
+      "name": "I think they're all connected."
+    },
+    {
+      "$id": 31,
+      "label": "ev03350100_0250",
+      "style": 124,
+      "name": "That's just your own theory, isn't it?"
+    },
+    {
+      "$id": 32,
+      "label": "ev03350100_0260",
+      "style": 124,
+      "name": "Better than staying trapped in the past."
+    },
+    {
+      "$id": 33,
+      "label": "ev03350100_0270",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 34,
+      "label": "ev03350100_0280",
+      "style": 124,
+      "name": "I[ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev03350100_0285",
+      "style": 124,
+      "name": "For me[ML:line ]"
+    },
+    {
+      "$id": 36,
+      "label": "ev03350100_0286",
+      "style": 124,
+      "name": "There's no way I can just forget!"
+    },
+    {
+      "$id": 37,
+      "label": "ev03350100_0290",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 38,
+      "label": "ev03350100_0300",
+      "style": 124,
+      "name": "There shouldn't have been any life,\nand yet... the motes still rose[ML:line len=1 ]"
+    },
+    {
+      "$id": 39,
+      "label": "ev03350100_0310",
+      "style": 124,
+      "name": "If that is the case, then it has to mean[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev03350100_9010",
+      "style": 124,
+      "name": "[ML:line len=1]The dead feel nothing."
+    },
+    {
+      "$id": 41,
+      "label": "ev03350100_9015",
+      "style": 124,
+      "name": "They say nothing[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev03350100_9020",
+      "style": 124,
+      "name": "But the ones who survive are different."
+    },
+    {
+      "$id": 43,
+      "label": "ev03350100_9025",
+      "style": 124,
+      "name": "They think about the dead, and speak of them."
+    },
+    {
+      "$id": 44,
+      "label": "ev03350100_9030",
+      "style": 124,
+      "name": "That is why I[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev03350100_0320",
+      "style": 124,
+      "name": "Lanz... we're still alive[ML:line len=1]"
+    },
+    {
+      "$id": 46,
+      "label": "ev03350100_0330",
+      "style": 124,
+      "name": "It's not like you to be so down."
+    },
+    {
+      "$id": 47,
+      "label": "ev03350100_0340",
+      "style": 124,
+      "name": "Shut up."
+    },
+    {
+      "$id": 48,
+      "label": "ev03350100_0350",
+      "style": 124,
+      "name": "Did Noah give you an earful?"
+    },
+    {
+      "$id": 49,
+      "label": "ev03350100_0360",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 50,
+      "label": "ev03350100_0370",
+      "style": 124,
+      "name": "Heh... close, but not quite[ML:line len=1]"
+    },
+    {
+      "$id": 51,
+      "label": "ev03350100_0380",
+      "style": 124,
+      "name": "Tch[ML:line len=1 ] Learn to give people\nsome space, will you?"
+    },
+    {
+      "$id": 52,
+      "label": "ev03350100_0390",
+      "style": 124,
+      "name": "No way[ML:line len=1] I was there too, you know."
+    },
+    {
+      "$id": 53,
+      "label": "ev03350100_0400",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!?"
+    },
+    {
+      "$id": 54,
+      "label": "ev03350100_0410",
+      "style": 124,
+      "name": "Noah's not telling you to forget.\nHe's telling you to move forward."
+    },
+    {
+      "$id": 55,
+      "label": "ev03350100_0420",
+      "style": 124,
+      "name": "[ML:line len=1]We're always looking at his back, aren't we?"
+    },
+    {
+      "$id": 56,
+      "label": "ev03350100_0430",
+      "style": 124,
+      "name": "Because he's a Sender.\nHe's closer than we are."
+    },
+    {
+      "$id": 57,
+      "label": "ev03350100_0440",
+      "style": 124,
+      "name": "To the ones who've disappeared."
+    },
+    {
+      "$id": 58,
+      "label": "ev03350100_0450",
+      "style": 124,
+      "name": "Being left behind[ML:line len=1] is rough."
+    },
+    {
+      "$id": 59,
+      "label": "ev03350100_0460",
+      "style": 124,
+      "name": "Yeah, I know. But[ML:line len=1]"
+    },
+    {
+      "$id": 60,
+      "label": "ev03350100_0470",
+      "style": 124,
+      "name": "I don't want to disappear."
+    },
+    {
+      "$id": 61,
+      "label": "ev03350100_0480",
+      "style": 124,
+      "name": "Right[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev03350100_0490",
+      "style": 124,
+      "name": "Yeah, you're right."
+    },
+    {
+      "$id": 63,
+      "label": "ev03350100_0495",
+      "style": 124,
+      "name": "We can't afford to disappear yet."
+    }
+  ]
+}

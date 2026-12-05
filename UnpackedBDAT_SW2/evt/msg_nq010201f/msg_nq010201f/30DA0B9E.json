@@ -1,0 +1,404 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<FACD466C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Camilla."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<F6C0FB86>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Good work, everyone.\nIs there anything you need?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<A3EE4637>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]That said, what I can provide\nright now is quite limited."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<CCE83E0E>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Camilla, I'd like\nyou to take care of this."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7CE8CBA8>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This[ML:line len=1 ] This is all food\nand resources, isn't it?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<B4B31F81>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "How did you get so much..."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<D8A4DA8A>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll make sure it all goes to good use\nfor everyone in the colony."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<DDD8B729>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you very much."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<3F9F3DB0>",
+      "<ACF3531A>": "jn1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<73C44721>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]!"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<820D57A9>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Where in the world did\nyou get all that?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<6524A431>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<86522563>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's a pretty far-fetched lie,\nsaying you had all those supplies stockpiled."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<9D76FF23>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "After forbidding us from doing the same..."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<41FE1524>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You realized you couldn't keep going like this\nand ended up stealing it from somewhere, right?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<41C8FA41>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No, we gathered it at\nIncurable Plains."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<CADD6964>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What!?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<46DF14E2>",
+      "<ACF3531A>": "bX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Are you telling us to survive on\nthings looted from the dead?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<8D0F8BF0>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then what are you suggesting we do?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<6BC7B988>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Live by taking lives, even though\nwe don't need to fight anymore?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<956EB5A3>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...!"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<566A0399>",
+      "<ACF3531A>": "bX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Camilla, don't you touch this."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<BEA5EE68>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "..."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<9B2708AE>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now that the colony has been liberated,\nI'm sure it's impossible for everything\nto be the same as before."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<95299BFE>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If it's to keep everyone in the colony alive,\nI agree with Noah-san and the others."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<8AD0C20B>",
+      "<ACF3531A>": "bX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Camilla[ML:line len=1 ]"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<7F85BFCB>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Zeon... You'd go this far[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<1A01DA39>",
+      "<ACF3531A>": "jn1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo-mo-mo-mo-mo! Ca-mil-la!!!!"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<0450927F>",
+      "<ACF3531A>": "fX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Camilla!! I saw the\ndelivery list, mo!!"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<437F96C9>",
+      "<ACF3531A>": "fX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Harala has been waiting and\nwaiting for this, mo!! Now I can\nrepair all the Levnises, mo!!"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<1F924FE5>",
+      "<ACF3531A>": "gX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Um, please calm down, Harala."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<F7CD3067>",
+      "<ACF3531A>": "cX1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Zeon, we're not the only ones\nwho don't like your methods."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<58726E28>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "..."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<EF7C5460>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We've solved the supply\nshortage, if only for now."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<1FEFF517>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't worry about it too much."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<4703967C>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But I can understand Kaitz's point too."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<5BC3A46D>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Once the field is ready,\nit'll all work out."
+    }
+  ]
+}

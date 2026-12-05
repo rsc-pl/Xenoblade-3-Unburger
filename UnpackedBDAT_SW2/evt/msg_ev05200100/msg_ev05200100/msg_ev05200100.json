@@ -1,0 +1,294 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05200100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Huuh... huuh..."
+    },
+    {
+      "$id": 2,
+      "label": "ev05200100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Hot!"
+    },
+    {
+      "$id": 3,
+      "label": "ev05200100_0030",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05200100_0031",
+      "style": 124,
+      "name": "Still not good with hot things, I see."
+    },
+    {
+      "$id": 5,
+      "label": "ev05200100_0040",
+      "style": 124,
+      "name": "[ML:undisp ]Ahaha[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05200100_0045",
+      "style": 124,
+      "name": "You saw that, huh?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05200100_0050",
+      "style": 124,
+      "name": "Well, Mio, the soup you made me\nwas delicious, though."
+    },
+    {
+      "$id": 8,
+      "label": "ev05200100_0060",
+      "style": 124,
+      "name": "Really?!"
+    },
+    {
+      "$id": 9,
+      "label": "ev05200100_0065",
+      "style": 124,
+      "name": "I'm happy to hear that, even if you're just being polite."
+    },
+    {
+      "$id": 10,
+      "label": "ev05200100_0070",
+      "style": 124,
+      "name": "I'm not just being polite."
+    },
+    {
+      "$id": 11,
+      "label": "ev05200100_0080",
+      "style": 124,
+      "name": "Want some? You can taste-test it."
+    },
+    {
+      "$id": 12,
+      "label": "ev05200100_0090",
+      "style": 124,
+      "name": "Seriously? Guess it pays to get up early."
+    },
+    {
+      "$id": 13,
+      "label": "ev05200100_0100",
+      "style": 124,
+      "name": "There was a dining hall, wasn't there?"
+    },
+    {
+      "$id": 14,
+      "label": "ev05200100_0110",
+      "style": 124,
+      "name": "It became a habit."
+    },
+    {
+      "$id": 15,
+      "label": "ev05200100_0120",
+      "style": 124,
+      "name": "If I don't do this, it doesn't\nfeel like the day has begun."
+    },
+    {
+      "$id": 16,
+      "label": "ev05200100_0130",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05200100_0135",
+      "style": 124,
+      "name": "It's already been two months since that battle[ML:line len=1 ]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05200100_0140",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev05200100_0150",
+      "style": 124,
+      "name": "You're strong, Mio."
+    },
+    {
+      "$id": 20,
+      "label": "ev05200100_0160",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 21,
+      "label": "ev05200100_0170",
+      "style": 124,
+      "name": "I heard from Eunie."
+    },
+    {
+      "$id": 22,
+      "label": "ev05200100_0175",
+      "style": 124,
+      "name": "That you're the same as us."
+    },
+    {
+      "$id": 23,
+      "label": "ev05200100_0180",
+      "style": 124,
+      "name": "Oh... that."
+    },
+    {
+      "$id": 24,
+      "label": "ev05200100_0190",
+      "style": 124,
+      "name": "I'd sorted out how I felt and decided to move forward..."
+    },
+    {
+      "$id": 25,
+      "label": "ev05200100_0195",
+      "style": 124,
+      "name": "But when I met [System:Ruby rt=him ]Joran[/System:Ruby] for the second time, I thought..."
+    },
+    {
+      "$id": 26,
+      "label": "ev05200100_0200",
+      "style": 124,
+      "name": "\"Maybe I can't do this after all[ML:line len=1]\""
+    },
+    {
+      "$id": 27,
+      "label": "ev05200100_0210",
+      "style": 124,
+      "name": "I'm scared, too."
+    },
+    {
+      "$id": 28,
+      "label": "ev05200100_0220",
+      "style": 124,
+      "name": "After hearing the truth from\nMonica-san and the others, I think[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev05200100_0230",
+      "style": 124,
+      "name": "No[ML:line ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev05200100_0231",
+      "style": 124,
+      "name": "I'm certain that I'll be reunited with Miyabi."
+    },
+    {
+      "$id": 31,
+      "label": "ev05200100_0235",
+      "style": 124,
+      "name": "Because I was certain of it."
+    },
+    {
+      "$id": 32,
+      "label": "ev05200100_0240",
+      "style": 124,
+      "name": "It's scary to ask."
+    },
+    {
+      "$id": 33,
+      "label": "ev05200100_0250",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev05200100_0255",
+      "style": 124,
+      "name": "But[ML:line len=1 ]"
+    },
+    {
+      "$id": 35,
+      "label": "ev05200100_0256",
+      "style": 124,
+      "name": "I can't move forward without asking."
+    },
+    {
+      "$id": 36,
+      "label": "ev05200100_0260",
+      "style": 124,
+      "name": "Just like you, Noah[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev05200100_0265",
+      "style": 124,
+      "name": "You really are strong."
+    },
+    {
+      "$id": 38,
+      "label": "ev05200100_0270",
+      "style": 124,
+      "name": "\"If you don't ask, it's as though\nit doesn't exist...\"[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev05200100_0275",
+      "style": 124,
+      "name": "Everyone wants to think that, but reality is different."
+    },
+    {
+      "$id": 40,
+      "label": "ev05200100_0280",
+      "style": 124,
+      "name": "Things don't disappear just because you close your eyes."
+    },
+    {
+      "$id": 41,
+      "label": "ev05200100_0290",
+      "style": 124,
+      "name": "And so... you move forward[ML:line len=1]?"
+    },
+    {
+      "$id": 42,
+      "label": "ev05200100_0300",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 43,
+      "label": "ev05200100_0303",
+      "style": 124,
+      "name": "As far as I can go, for as long as\nthis life of mine lasts[ML:line len=1]"
+    },
+    {
+      "$id": 44,
+      "label": "ev05200100_0306",
+      "style": 124,
+      "name": "I want to move forward[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev05200100_0310",
+      "style": 124,
+      "name": "Together with everyone."
+    },
+    {
+      "$id": 46,
+      "label": "ev05200100_0320",
+      "style": 124,
+      "name": "[ML:line len=1]Me too."
+    }
+  ]
+}

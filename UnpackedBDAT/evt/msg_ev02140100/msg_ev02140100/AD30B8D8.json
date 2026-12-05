@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<4103C61E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is this...?"
+      "<DBAF43F0>": "What is this[ML:line len=1]?"
     },
     {
       "$id": 2,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<B86F6969>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A demonic sword...?"
+      "<DBAF43F0>": "A demonic sword[ML:line len=1]"
     },
     {
       "$id": 8,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<740D8C0B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're not gonna come back later..."
+      "<DBAF43F0>": "You're not gonna come back later[ML:line len=1]"
     },
     {
       "$id": 12,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<069565E3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Fine?"
+      "<DBAF43F0>": "You don't need it?"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<0B504A63>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Does that mean you don't want it, mo?"
+      "<DBAF43F0>": "Does that mean you don't need it, mo?"
     },
     {
       "$id": 26,
@@ -174,13 +174,13 @@
       "$id": 27,
       "<8C7DD24D>": "<B76B0E5F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Hmmm..."
+      "<DBAF43F0>": "Hmmm[ML:line len=1]"
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<E1C5A924>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is it okay for Lanz and the others to die, mo?"
+      "<DBAF43F0>": "Noah, are you really okay with Lanz and the others dying, mo?"
     },
     {
       "$id": 29,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<543B8A81>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But that's what you're saying, mo."
+      "<DBAF43F0>": "But you're telling us to die, mo."
     },
     {
       "$id": 31,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<388542AB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To refuse to fight is to say \"it is okay to die,\" mo."
+      "<DBAF43F0>": "Not fighting means telling them to die, mo."
     },
     {
       "$id": 33,
@@ -234,25 +234,25 @@
       "$id": 37,
       "<8C7DD24D>": "<9928223F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 38,
       "<8C7DD24D>": "<C32A7191>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Noah can draw his [System:Ruby rt=Blade ]weapon[/System:Ruby], mo."
+      "<DBAF43F0>": "Noah, you can summon your\n[System:Ruby rt=Blade ]weapon[/System:Ruby], mo."
     },
     {
       "$id": 39,
       "<8C7DD24D>": "<90F2AAE1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You can, but you do not draw it because you do not wish to, mo."
+      "<DBAF43F0>": "You just don't draw it because\nyou don't want to, mo."
     },
     {
       "$id": 40,
       "<8C7DD24D>": "<A2B49303>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku..."
+      "<DBAF43F0>": "Riku[ML:line len=1]"
     },
     {
       "$id": 41,
@@ -276,13 +276,13 @@
       "$id": 44,
       "<8C7DD24D>": "<2DBDF4DB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You..."
+      "<DBAF43F0>": "You[ML:line len=1]"
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<EFA6F3C8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "All this time..."
+      "<DBAF43F0>": "All this time[ML:line len=1]"
     },
     {
       "$id": 46,
@@ -312,19 +312,19 @@
       "$id": 50,
       "<8C7DD24D>": "<828BC90C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "To think only of yourself... that\nis the path of a coward, mo."
+      "<DBAF43F0>": "Making an exception for yourself[ML:line len=1 ]\nlike that is cowardly, mo."
     },
     {
       "$id": 51,
       "<8C7DD24D>": "<E102F239>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku understands how you feel, though, mo."
+      "<DBAF43F0>": "Well, I understand how you feel, though, mo."
     },
     {
       "$id": 52,
       "<8C7DD24D>": "<BF545AC7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm scared..."
+      "<DBAF43F0>": "I'm scared[ML:line len=1]"
     },
     {
       "$id": 53,
@@ -342,7 +342,7 @@
       "$id": 55,
       "<8C7DD24D>": "<C716DB9B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm scared of who we have to be to live in it."
+      "<DBAF43F0>": "And of us, having to live in it[ML:line len=1]"
     },
     {
       "$id": 56,
@@ -354,7 +354,7 @@
       "$id": 57,
       "<8C7DD24D>": "<D9BD5D37>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Noah..."
+      "<DBAF43F0>": "Noah[ML:line len=1]"
     },
     {
       "$id": 58,
@@ -378,7 +378,7 @@
       "$id": 61,
       "<8C7DD24D>": "<5020DCE7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If someone wished, they could take\ncountless lives with it, mo."
+      "<DBAF43F0>": "If you wanted to, you could take many lives with it, mo."
     },
     {
       "$id": 62,
@@ -390,7 +390,7 @@
       "$id": 63,
       "<8C7DD24D>": "<5D9D6724>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Or so Riku's master said, mo."
+      "<DBAF43F0>": "[ML:line len=1]Or so Riku's master said, mo."
     },
     {
       "$id": 64,
@@ -414,7 +414,7 @@
       "$id": 67,
       "<8C7DD24D>": "<5FB5C04D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A sheath...?"
+      "<DBAF43F0>": "A sheath[ML:line len=1]?"
     },
     {
       "$id": 68,
@@ -444,7 +444,7 @@
       "$id": 72,
       "<8C7DD24D>": "<41060E2C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A time... when I truly need it..."
+      "<DBAF43F0>": "When I really[ML:line len=1] need it?"
     },
     {
       "$id": 73,
@@ -456,7 +456,7 @@
       "$id": 74,
       "<8C7DD24D>": "<F6BE4FE5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "As long as Noah does not forget how he\nfeels now, Riku believes that time will come, mo."
+      "<DBAF43F0>": "As long as Noah does not forget how he feels now,\nI think that time will surely come, mo."
     },
     {
       "$id": 75,
@@ -474,19 +474,19 @@
       "$id": 77,
       "<8C7DD24D>": "<D408B4A8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku will just find someone else, mo."
+      "<DBAF43F0>": "I'll just find someone else, mo."
     },
     {
       "$id": 78,
       "<8C7DD24D>": "<E9B9FDC2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... right."
+      "<DBAF43F0>": "Ah... right[ML:line len=1]"
     },
     {
       "$id": 79,
       "<8C7DD24D>": "<245D7F09>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku would be happy if you just accepted\nit without overthinking it, mo."
+      "<DBAF43F0>": "Just accept it without overthinking it, mo."
     },
     {
       "$id": 80,
@@ -534,13 +534,13 @@
       "$id": 87,
       "<8C7DD24D>": "<9ABAB536>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Demonic Sword Lucky Seven\" is a bit..."
+      "<DBAF43F0>": "\"Demonic Sword Lucky Seven\" is a bit[ML:line len=1]"
     },
     {
       "$id": 88,
       "<8C7DD24D>": "<57391DD5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Eeeh..."
+      "<DBAF43F0>": "Eeeh[ML:line len=1]"
     }
   ]
 }

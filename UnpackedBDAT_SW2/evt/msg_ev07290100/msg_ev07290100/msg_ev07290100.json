@@ -1,0 +1,582 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07290100_9010",
+      "style": 124,
+      "name": "N has[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07290100_9020",
+      "style": 124,
+      "name": "...vanished[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev07290100_9030",
+      "style": 124,
+      "name": "What in the world is going on[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev07290100_9040",
+      "style": 124,
+      "name": "Noah?"
+    },
+    {
+      "$id": 5,
+      "label": "ev07290100_9050",
+      "style": 124,
+      "name": "Did N die?"
+    },
+    {
+      "$id": 6,
+      "label": "ev07290100_9060",
+      "style": 124,
+      "name": "No[ML:line len=1 ] he's alright[ML:line len=1 ]"
+    },
+    {
+      "$id": 7,
+      "label": "ev07290100_9070",
+      "style": 124,
+      "name": "What do you mean, \"alright\"[ML:line len=1 ]?"
+    },
+    {
+      "$id": 8,
+      "label": "ev07290100_9080",
+      "style": 124,
+      "name": "For now, let's do what needs to be done."
+    },
+    {
+      "$id": 9,
+      "label": "ev07290100_0010",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "label": "ev07290100_0011",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev07290100_0012",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 12,
+      "label": "ev07290100_0013",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev07290100_0014",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev07290100_0015",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 15,
+      "label": "ev07290100_0020",
+      "style": 124,
+      "name": "I was[ML:line len=1 ]"
+    },
+    {
+      "$id": 16,
+      "label": "ev07290100_0025",
+      "style": 124,
+      "name": "dreaming[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "label": "ev07290100_0030",
+      "style": 124,
+      "name": "A long, long dream[ML:line len=1 ]"
+    },
+    {
+      "$id": 18,
+      "label": "ev07290100_0040",
+      "style": 124,
+      "name": "A dream of young people fighting[ML:line len=1 ]"
+    },
+    {
+      "$id": 19,
+      "label": "ev07290100_0050",
+      "style": 124,
+      "name": "Though they fell again and again,"
+    },
+    {
+      "$id": 20,
+      "label": "ev07290100_0053",
+      "style": 124,
+      "name": "they rose to their feet time after time,"
+    },
+    {
+      "$id": 21,
+      "label": "ev07290100_0056",
+      "style": 124,
+      "name": "a dream of young people trying to live on[ML:line len=1 ]"
+    },
+    {
+      "$id": 22,
+      "label": "ev07290100_0060",
+      "style": 124,
+      "name": "Queen[ML:line len=1 ]"
+    },
+    {
+      "$id": 23,
+      "label": "ev07290100_0070",
+      "style": 124,
+      "name": "Noah[ML:line len=1 ], isn't it?"
+    },
+    {
+      "$id": 24,
+      "label": "ev07290100_0080",
+      "style": 124,
+      "name": "I was watching you all along."
+    },
+    {
+      "$id": 25,
+      "label": "ev07290100_0085",
+      "style": 124,
+      "name": "Through the eyes of my false self."
+    },
+    {
+      "$id": 26,
+      "label": "ev07290100_0090",
+      "style": 124,
+      "name": "You have done well to come this far[ML:line len=1 ]"
+    },
+    {
+      "$id": 27,
+      "label": "ev07290100_0100",
+      "style": 124,
+      "name": "We've freed the Queen of Agnus."
+    },
+    {
+      "$id": 28,
+      "label": "ev07290100_0110",
+      "style": 124,
+      "name": "And you, too."
+    },
+    {
+      "$id": 29,
+      "label": "ev07290100_0120",
+      "style": 124,
+      "name": "All that's left[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev07290100_0125",
+      "style": 124,
+      "name": "is him."
+    },
+    {
+      "$id": 31,
+      "label": "ev07290100_0130",
+      "style": 124,
+      "name": "Z[ML:line len=1 ], is it?"
+    },
+    {
+      "$id": 32,
+      "label": "ev07290100_0140",
+      "style": 124,
+      "name": "Yes[ML:line len=1 ]"
+    },
+    {
+      "$id": 33,
+      "label": "ev07290100_0150",
+      "style": 124,
+      "name": "Z is[ML:line len=1 ]"
+    },
+    {
+      "$id": 34,
+      "label": "ev07290100_0155",
+      "style": 124,
+      "name": "not a person."
+    },
+    {
+      "$id": 35,
+      "label": "ev07290100_0160",
+      "style": 124,
+      "name": "He is those very feelings."
+    },
+    {
+      "$id": 36,
+      "label": "ev07290100_0170",
+      "style": 124,
+      "name": "Feelings?"
+    },
+    {
+      "$id": 37,
+      "label": "ev07290100_0180",
+      "style": 124,
+      "name": "The anxiety and fear everyone harbors[ML:line len=1 ]"
+    },
+    {
+      "$id": 38,
+      "label": "ev07290100_0190",
+      "style": 124,
+      "name": "those feelings gathered together,"
+    },
+    {
+      "$id": 39,
+      "label": "ev07290100_0195",
+      "style": 124,
+      "name": "and Z is their embodiment in human form."
+    },
+    {
+      "$id": 40,
+      "label": "ev07290100_0200",
+      "style": 124,
+      "name": "He is different from the humans who became Moebius."
+    },
+    {
+      "$id": 41,
+      "label": "ev07290100_0210",
+      "style": 124,
+      "name": "He is a \"true Moebius.\""
+    },
+    {
+      "$id": 42,
+      "label": "ev07290100_0220",
+      "style": 124,
+      "name": "A true Moebius[ML:line len=1 ]"
+    },
+    {
+      "$id": 43,
+      "label": "ev07290100_0230",
+      "style": 124,
+      "name": "Does that mean he is not an individual?"
+    },
+    {
+      "$id": 44,
+      "label": "ev07290100_0240",
+      "style": 124,
+      "name": "He is an individual, and yet he is not."
+    },
+    {
+      "$id": 45,
+      "label": "ev07290100_0245",
+      "style": 124,
+      "name": "Moebius exists within you all as well."
+    },
+    {
+      "$id": 46,
+      "label": "ev07290100_0250",
+      "style": 124,
+      "name": "Have you not realized it by now?"
+    },
+    {
+      "$id": 47,
+      "label": "ev07290100_0260",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 48,
+      "label": "ev07290100_0270",
+      "style": 124,
+      "name": "[System:Ruby rt=This world ]Aionion[/System:Ruby] exists in frozen time,"
+    },
+    {
+      "$id": 49,
+      "label": "ev07290100_0275",
+      "style": 124,
+      "name": "created by the [System:Ruby rt=feelings ]Moebius[/System:Ruby] that chose the eternal now."
+    },
+    {
+      "$id": 50,
+      "label": "ev07290100_0280",
+      "style": 124,
+      "name": "Then, does that mean that we, and the world..."
+    },
+    {
+      "$id": 51,
+      "label": "ev07290100_0285",
+      "style": 124,
+      "name": "that everything that exists now is false?"
+    },
+    {
+      "$id": 52,
+      "label": "ev07290100_0290",
+      "style": 124,
+      "name": "Everything that exists is reality."
+    },
+    {
+      "$id": 53,
+      "label": "ev07290100_0300",
+      "style": 124,
+      "name": "The [System:Ruby rt=life ]reality[/System:Ruby] of now[ML:line len=1 ]"
+    },
+    {
+      "$id": 54,
+      "label": "ev07290100_0310",
+      "style": 124,
+      "name": "and the [System:Ruby rt=life ]reality[/System:Ruby] of the future[ML:line len=1 ]"
+    },
+    {
+      "$id": 55,
+      "label": "ev07290100_0330",
+      "style": 124,
+      "name": "And the feelings of all those who aren't Moebius..."
+    },
+    {
+      "$id": 56,
+      "label": "ev07290100_0335",
+      "style": 124,
+      "name": "live on [System:Ruby rt=in here ]within Origin[/System:Ruby]."
+    },
+    {
+      "$id": 57,
+      "label": "ev07290100_0340",
+      "style": 124,
+      "name": "The Sword of the End that you hold, and\nOuroboros, are also those feelings given form."
+    },
+    {
+      "$id": 58,
+      "label": "ev07290100_0350",
+      "style": 124,
+      "name": "Whether they protect the present or cut a path to the\nfuture depends on who wields them."
+    },
+    {
+      "$id": 59,
+      "label": "ev07290100_0360",
+      "style": 124,
+      "name": "The future certainly exists."
+    },
+    {
+      "$id": 60,
+      "label": "ev07290100_0365",
+      "style": 124,
+      "name": "Weave the future you desire."
+    },
+    {
+      "$id": 61,
+      "label": "ev07290100_0370",
+      "style": 124,
+      "name": "You are all capable of it."
+    },
+    {
+      "$id": 62,
+      "label": "ev07290100_0380",
+      "style": 124,
+      "name": "Then, there is but one thing I should say to you."
+    },
+    {
+      "$id": 63,
+      "label": "ev07290100_0391",
+      "style": 124,
+      "name": "Noah."
+    },
+    {
+      "$id": 64,
+      "label": "ev07290100_0392",
+      "style": 124,
+      "name": "Mio."
+    },
+    {
+      "$id": 65,
+      "label": "ev07290100_0393",
+      "style": 124,
+      "name": "Lanz."
+    },
+    {
+      "$id": 66,
+      "label": "ev07290100_0394",
+      "style": 124,
+      "name": "Sena."
+    },
+    {
+      "$id": 67,
+      "label": "ev07290100_0395",
+      "style": 124,
+      "name": "Taion."
+    },
+    {
+      "$id": 68,
+      "label": "ev07290100_0396",
+      "style": 124,
+      "name": "Eunie."
+    },
+    {
+      "$id": 69,
+      "label": "ev07290100_0400",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 70,
+      "label": "ev07290100_0401",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 71,
+      "label": "ev07290100_0402",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 72,
+      "label": "ev07290100_0403",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 73,
+      "label": "ev07290100_0404",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 74,
+      "label": "ev07290100_0405",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ][ML:line len=1 ]"
+    },
+    {
+      "$id": 75,
+      "label": "ev07290100_0410",
+      "style": 124,
+      "name": "I leave this world in your hands."
+    },
+    {
+      "$id": 76,
+      "label": "ev07290100_0420",
+      "style": 124,
+      "name": "The core of Origin lies even further below this point."
+    },
+    {
+      "$id": 77,
+      "label": "ev07290100_0430",
+      "style": 124,
+      "name": "Z is there."
+    },
+    {
+      "$id": 78,
+      "label": "ev07290100_0440",
+      "style": 124,
+      "name": "I will return to the Castle and free the soldiers\nfrom the curse of the Fire Clock of Life."
+    },
+    {
+      "$id": 79,
+      "label": "ev07290100_0450",
+      "style": 124,
+      "name": "Because their lives would only become Z's power."
+    },
+    {
+      "$id": 80,
+      "label": "ev07290100_0460",
+      "style": 124,
+      "name": "That's the Queen for you!"
+    },
+    {
+      "$id": 81,
+      "label": "ev07290100_0465",
+      "style": 124,
+      "name": "That's reassuring."
+    },
+    {
+      "$id": 82,
+      "label": "ev07290100_0470",
+      "style": 124,
+      "name": "Um... do you need an escort out[ML:line len=1 ]"
+    },
+    {
+      "$id": 83,
+      "label": "ev07290100_0480",
+      "style": 124,
+      "name": "That will not be necessary."
+    },
+    {
+      "$id": 84,
+      "label": "ev07290100_0485",
+      "style": 124,
+      "name": "Who do you think I am?"
+    },
+    {
+      "$id": 85,
+      "label": "ev07290100_0490",
+      "style": 124,
+      "name": "Incredible..."
+    },
+    {
+      "$id": 86,
+      "label": "ev07290100_0500",
+      "style": 124,
+      "name": "Everyone, this is the final battle."
+    },
+    {
+      "$id": 87,
+      "label": "ev07290100_0510",
+      "style": 124,
+      "name": "Let's all make it through alive, every last one of us!"
+    },
+    {
+      "$id": 88,
+      "label": "ev07290100_0520",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 89,
+      "label": "ev07290100_0525",
+      "style": 124,
+      "name": "I want to enjoy the world after it's changed, after all."
+    },
+    {
+      "$id": 90,
+      "label": "ev07290100_0530",
+      "style": 124,
+      "name": "There's no way we can lose."
+    },
+    {
+      "$id": 91,
+      "label": "ev07290100_0540",
+      "style": 124,
+      "name": "We won't lose. Not us, who've come this far."
+    },
+    {
+      "$id": 92,
+      "label": "ev07290100_0550",
+      "style": 124,
+      "name": "We will seize the future."
+    },
+    {
+      "$id": 93,
+      "label": "ev07290100_0560",
+      "style": 124,
+      "name": "Yeah!"
+    },
+    {
+      "$id": 94,
+      "label": "ev07290100_0565",
+      "style": 124,
+      "name": "Let's seize it, all of us together!"
+    }
+  ]
+}

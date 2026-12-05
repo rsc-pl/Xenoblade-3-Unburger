@@ -18,19 +18,19 @@
       "$id": 1,
       "<8C7DD24D>": "<90A51224>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is... the City."
+      "<DBAF43F0>": "This is... the City[ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<0C1668DC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We finally made it..."
+      "<DBAF43F0>": "We finally made it[ML:line len=1]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<186E7482>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm not sure we can say that just yet."
+      "<DBAF43F0>": "I'm not sure we can say that just yet[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<85E855E7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Only because you're all too optimistic."
+      "<DBAF43F0>": "You're just too optimistic."
     },
     {
       "$id": 9,
@@ -72,13 +72,13 @@
       "$id": 10,
       "<8C7DD24D>": "<BE119109>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Her eyes..."
+      "<DBAF43F0>": "Her eyes[ML:line len=1]"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<10E1BE9E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They were the same as his."
+      "<DBAF43F0>": "They were the same as his[ML:line len=1]"
     },
     {
       "$id": 12,
@@ -108,13 +108,13 @@
       "$id": 16,
       "<8C7DD24D>": "<750D5F46>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Honestly... you all..."
+      "<DBAF43F0>": "Honestly[ML:line len=1 ] you all..."
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<E40A0EF6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That side of you is very reliable, Taion."
+      "<DBAF43F0>": "That's what makes you so\ndependable, Taion."
     },
     {
       "$id": 18,

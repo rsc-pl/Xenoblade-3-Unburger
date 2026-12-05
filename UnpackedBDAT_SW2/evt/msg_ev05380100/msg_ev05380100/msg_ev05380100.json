@@ -1,0 +1,72 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05380100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]I'm me."
+    },
+    {
+      "$id": 2,
+      "label": "ev05380100_0013",
+      "style": 124,
+      "name": "And she's her."
+    },
+    {
+      "$id": 3,
+      "label": "ev05380100_0016",
+      "style": 124,
+      "name": "Why the hell can't she understand that?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05380100_0020",
+      "style": 124,
+      "name": "Seriously, it pisses me off[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05380100_0030",
+      "style": 124,
+      "name": "Ghondor[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05380100_0040",
+      "style": 124,
+      "name": "Is it alright... to leave things like this?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05380100_0050",
+      "style": 124,
+      "name": "Don't worry."
+    },
+    {
+      "$id": 8,
+      "label": "ev05380100_0055",
+      "style": 124,
+      "name": "It's going according to plan."
+    },
+    {
+      "$id": 9,
+      "label": "ev05380100_0060",
+      "style": 124,
+      "name": "Everything[ML:line len=1 ]"
+    }
+  ]
+}

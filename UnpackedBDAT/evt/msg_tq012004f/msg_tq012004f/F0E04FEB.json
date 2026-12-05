@@ -38,7 +38,7 @@
       "<2B51649C>": 805322881,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Guh... We kill one after another,\nbut there's no end to them!"
+      "<DBAF43F0>": "Guh[ML:line len=1 ] We kill one after another,\nbut there's no end to them!"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You have something to do\nbefore you move your mouth!"
+      "<DBAF43F0>": "You've got something to do before\nyou start running your mouth!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I know! But it still makes\nme wanna complain..."
+      "<DBAF43F0>": "I know! But can you blame\nme for wanting to complain...?"
     },
     {
       "$id": 4,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The faces they make\nat that moment..."
+      "<DBAF43F0>": "I really, really love the faces\nthey make at that moment."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I love them so very, very much."
+      "<DBAF43F0>": "Consul, what are you...?"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Consul, what are you..."
+      "<DBAF43F0>": "At the moment of death, everything\na person has built up collapses.\nIt's unbearable humiliation."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The moment before death is an\nunbearable humiliation, when everything\na person has built up collapses."
+      "<DBAF43F0>": "But... in the moments before death, a person\nshines most beautifully."
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But... the moment before death\nis also the moment a person\nshines most beautifully."
+      "<DBAF43F0>": "Thoughts of not wanting to die rush\nthrough them, and they struggle,\ndesperate to keep living."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The thought of not wanting to die\nwashes over them, and they struggle,\nstill wanting to live."
+      "<DBAF43F0>": "Newborns won't do. Their suffering\ndoesn't show on their faces."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Newborns simply will not do. Their\nsuffering does not show on their faces."
+      "<DBAF43F0>": "[ML:line len=1 ]It's precisely because they've lived\nso long that their wails, resentment,\nand anguished faces shine."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is precisely because they have accumulated\ntime that their wails, their resentment,\ntheir faces of anguish can shine."
+      "<DBAF43F0>": "They're only good once they've\nproperly ripened[ML:line len=1 ], aren't they?"
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 268451969,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They are best when they have\nbeen properly aged... no?"
+      "<DBAF43F0>": "[ML:line len=1 ]!!"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!!"
+      "<DBAF43F0>": "They're coming this way too!"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They're coming this way, too!"
+      "<DBAF43F0>": "One after another...!"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "One after another...!"
+      "<DBAF43F0>": "Come on, Yuzuriha-chan.\nDo your best to fight back."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Come now, Yuzuriha-chan, struggle\nand do your best for me."
+      "<DBAF43F0>": "Guh..."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Guh..."
+      "<DBAF43F0>": "If you don't ripen, you won't\nmake a satisfying meal."
     }
   ]
 }

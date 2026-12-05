@@ -1,0 +1,234 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<1ED6145A>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The letters on the pieces\nof wood we've collected are[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<4F1BD508>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"hon\", \"ni\", and \"no ki\"..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<F16605DD>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And then there's the \"help\nme\" one that Renge found."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A94A71DC>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And the rest is just a\njumble of numbers……"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<75AFB74C>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we rearrange the characters...\n\"ni no ki hon\"?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<0AF9E171>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I feel like I get it,\nbut I also don't……"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<6C309C47>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah!"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<312680A7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"ni hon no ki\" [ML:line len=1 ]\nCould that be \"two trees\"?!"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<08AEF6FC>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ooh, that sounds like\nsome kind of landmark!"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<5AD17271>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ordinary trees wouldn't make much of a landmark,\nso... they must look distinctive somehow."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<C52452B5>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then what about the\nremaining numbers?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<9BE1A94D>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]I've found an island that fits.\nI'll share it with everyone."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<15F183C2>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Seriously!?"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<5027B4B9>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That was quick?!\nHow'd you work it out?!"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<D06FCAE2>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33176,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I just entered the numbers as coordinates\nin the Iris. It's nothing\nto make a fuss about."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<C2805CB9>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "He's looking a little pleased with himself here[ML:line len=1 ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<D4A04393>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I know, right? He's not\nvery honest with himself."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<48A469AD>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33168,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "……Stop staring at my face……!"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<7AD445B0>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But seriously, great work! Now\nwe can go help whoever sent the plank."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<3B66CCFE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's head to the coordinates he identified.\nThe \"two trees\" should be there."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<C132085C>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 14696577,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Taion, you're still reading that\nAgnus manual, aren't you?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<0C691E51>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 14696577,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Isn't it kinda pointless to\nread it now? We're already[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<2462AE81>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 12599425,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Before we became Ouroboros, I believed\nwithout a doubt that everything written\nin the textbook was correct."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<7F76B937>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That if I put its teachings into\npractice, it would be for the good of\nthe Colony and Her Majesty the Queen..."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7F1CA322>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But, as you all know, it was all\nnothing more than Moebius's deception."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<E4F4817A>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 14696577,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then why[ML:line ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<520DF02C>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, if one looks at it another way,\none could say the textbook contains\ninformation that is favorable to Moebius."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<B05E1D2F>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If I use that 'favorable information'\nagainst them to work out their true\nintentions and aims[ML:line ]"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<4248B55E>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 14696577,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...! So you're reading it to get a better\nunderstanding of the enemy!"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<794359CF>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 12599425,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The amount of information one possesses\ncan sway the course of a battle. ...It\nis a fundamental of tactics."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<1CBF7CD1>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That said, there's also the matter of the\nfields at Colony 9. Not everything written\nin the textbook is necessarily incorrect."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<384C1E19>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 14696577,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So you can't just believe it blindly.\nYou have to sort through the information\nyourself and decide what's what."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<F93D9F4C>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 12599425,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Your quick understanding\nis a great help."
+    }
+  ]
+}

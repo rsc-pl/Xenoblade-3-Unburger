@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I heard you had a\ndisagreement with Eastman."
+      "<DBAF43F0>": "I heard you had a\ndisagreement with Ist."
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Did you come to see me out of\nconcern? No, it was nothing serious."
+      "<DBAF43F0>": "Did you come to see me because you\nwere worried? Oh, it's nothing serious."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In fact, I had a personal\nfavor to ask of Eilis."
+      "<DBAF43F0>": "In fact, I asked Iris-kun\na personal favor."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Eastman happened to pass by and\nquestioned me, and when I brushed\nhim off, he resorted to violence."
+      "<DBAF43F0>": "Ist-kun happened to pass by and pressed me\nabout it. When I brushed him off,\nhe resorted to violence."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A favor for Eilis...?"
+      "<DBAF43F0>": "You asked Iris for a favor...?"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, something that might concern\nthe future of Colony 9..."
+      "<DBAF43F0>": "Yes, something that might concern\nthe future of Colony 9[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I was mourning my fallen team members,\nand then it suddenly occurred to me..."
+      "<DBAF43F0>": "I was mourning my fallen teammates,\nand then one day, out of the blue[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I remembered Marlon telling me that he\nhad found a piece of equipment that\nseemed to be neither Kevesi nor Agnian."
+      "<DBAF43F0>": "I remembered Maron-kun telling me that he\nhad found a piece of equipment that seemed\nto be neither Kevesi nor Agnian."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Unidentified equipment... It might\nhold technology that could be useful\nfor Colony 9, don't you think?"
+      "<DBAF43F0>": "Equipment of unknown origin[ML:line len=1 ] It might\nhold technology that could help\nColony 9, don't you think?"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So, I thought Eilis might be able\nto go and search for it in a Levnis,\nand I requested her help."
+      "<DBAF43F0>": "So I thought Iris-kun could search for it\nin a Levnis, and I asked her to look."
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Unidentified equipment..."
+      "<DBAF43F0>": "Equipment of unknown origin[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you're curious, you\nshould follow Eilis."
+      "<DBAF43F0>": "If you're curious, you could go\nafter Iris-kun too."
     },
     {
       "$id": 20,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The owner of the unidentified\nequipment... I wonder who they could be."
+      "<DBAF43F0>": "The owner of that unidentified\nequipment... Who could they be?"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I hope there's some information that\ncan give us hope for our future..."
+      "<DBAF43F0>": "If only we could find some information\nthat gave us hope for our future..."
     }
   ]
 }

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Heh..."
+      "<DBAF43F0>": "[ML:undisp ]Heh[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What was it all for...?"
+      "<DBAF43F0>": "What was it all for...?[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Our battle..."
+      "<DBAF43F0>": "Our battle[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "the fighting never ends..."
+      "<DBAF43F0>": "the fighting never ends[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Heh..."
+      "<DBAF43F0>": "[ML:undisp ]Heh[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Yeah."
+      "<DBAF43F0>": "[ML:line len=1 ]Yeah."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "The substance is what's important."
+      "<DBAF43F0>": "What's inside matters far more."
     },
     {
       "$id": 18,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Thanks to you, and Ethel..."
+      "<DBAF43F0>": "You, Ethel[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "and all sorts of other people."
+      "<DBAF43F0>": "and all kinds of other people helped me get there."
     },
     {
       "$id": 21,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "On the path we desire..."
+      "<DBAF43F0>": "Along the path we want to take[ML:line len=1 ]"
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "No matter how far it takes us..."
+      "<DBAF43F0>": "No matter how far it takes us[ML:line len=1 ]"
     }
   ]
 }

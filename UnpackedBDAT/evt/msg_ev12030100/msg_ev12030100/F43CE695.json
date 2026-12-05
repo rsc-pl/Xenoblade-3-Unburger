@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<8066E9B8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We may already be marked for subjugation."
+      "<DBAF43F0>": "We could already be on their list of targets."
     },
     {
       "$id": 10,
@@ -96,19 +96,19 @@
       "$id": 14,
       "<8C7DD24D>": "<6ADDC1C1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<62B880E0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Sigh..."
+      "<DBAF43F0>": "[ML:undisp ]Haaah[ML:line len=1 ]"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<7EFB0216>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hm?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]Hm?"
     },
     {
       "$id": 17,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<EF57064F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, it's nothing..."
+      "<DBAF43F0>": "No, it's nothing[ML:line len=1]"
     },
     {
       "$id": 19,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<BE180992>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 22,
@@ -156,19 +156,19 @@
       "$id": 24,
       "<8C7DD24D>": "<A49F62B1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I believe I am prepared to hear it."
+      "<DBAF43F0>": "I think I'm ready."
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<80859072>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<1BFA348F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]?"
     },
     {
       "$id": 27,
@@ -186,19 +186,19 @@
       "$id": 29,
       "<8C7DD24D>": "<82FDDFC2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, that's not it..."
+      "<DBAF43F0>": "No, that's not it[ML:line len=1]"
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<2844B907>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Art... from just now."
+      "<DBAF43F0>": "That Art[ML:line len=1] from earlier."
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<61FBA918>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Art...?"
+      "<DBAF43F0>": "That Art[ML:line len=1]"
     },
     {
       "$id": 32,
@@ -216,7 +216,7 @@
       "$id": 34,
       "<8C7DD24D>": "<5680B98F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ouro...boros?"
+      "<DBAF43F0>": "Ouro[ML:line len=1]boros?"
     },
     {
       "$id": 35,
@@ -234,7 +234,7 @@
       "$id": 37,
       "<8C7DD24D>": "<F113EA1B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...It was incredible."
+      "<DBAF43F0>": "[ML:line len=1]I just thought it was incredible."
     },
     {
       "$id": 38,
@@ -252,13 +252,13 @@
       "$id": 40,
       "<8C7DD24D>": "<6CFD5782>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I... do not have one..."
+      "<DBAF43F0>": "Because I don't have one[ML:line len=1 ]"
     },
     {
       "$id": 41,
       "<8C7DD24D>": "<4E549C65>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Don't have one?"
+      "<DBAF43F0>": "Don't have one[ML:line len=1]"
     },
     {
       "$id": 42,
@@ -276,13 +276,13 @@
       "$id": 44,
       "<8C7DD24D>": "<DDF09B9C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I hear there are some soldiers like that."
+      "<DBAF43F0>": "I hear soldiers like that turn up sometimes."
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<89623F91>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 46,
@@ -306,7 +306,7 @@
       "$id": 49,
       "<8C7DD24D>": "<B9535143>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 50,
@@ -330,25 +330,25 @@
       "$id": 53,
       "<8C7DD24D>": "<ED9FD960>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Like that?"
+      "<DBAF43F0>": "Like that[ML:line len=1]"
     },
     {
       "$id": 54,
       "<8C7DD24D>": "<2F35BEC2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "He means when we defeated the Moebius."
+      "<DBAF43F0>": "He means the time Moebius was defeated."
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<E5328E4D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Nods)"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ](Nods)"
     },
     {
       "$id": 56,
       "<8C7DD24D>": "<F1C7D531>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah... I see."
+      "<DBAF43F0>": "Ah[ML:line len=1] I see."
     },
     {
       "$id": 57,
@@ -378,7 +378,7 @@
       "$id": 61,
       "<8C7DD24D>": "<DDA2A06B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]?"
     },
     {
       "$id": 62,
@@ -402,7 +402,7 @@
       "$id": 65,
       "<8C7DD24D>": "<BB6C8B5E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "becomes host to the Ouroboros power."
+      "<DBAF43F0>": "gains the Ouroboros power."
     },
     {
       "$id": 66,
@@ -420,13 +420,13 @@
       "$id": 68,
       "<8C7DD24D>": "<803E47AB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Nods)"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ](Nods)"
     },
     {
       "$id": 69,
       "<8C7DD24D>": "<9EF5791A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If I could draw just a little\nmore power from this thing..."
+      "<DBAF43F0>": "If I could draw just a little\nmore power from this thing[ML:line len=1]"
     },
     {
       "$id": 70,
@@ -450,7 +450,7 @@
       "$id": 73,
       "<8C7DD24D>": "<07209D9C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 74,
@@ -468,7 +468,7 @@
       "$id": 76,
       "<8C7DD24D>": "<5B2C0785>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Moebius's core?"
+      "<DBAF43F0>": "A Moebius core?"
     },
     {
       "$id": 77,
@@ -498,7 +498,7 @@
       "$id": 81,
       "<8C7DD24D>": "<032D9F3C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We of the City have inherited\nthat power for generations."
+      "<DBAF43F0>": "We've passed that power down through generations in the City."
     },
     {
       "$id": 82,
@@ -510,7 +510,7 @@
       "$id": 83,
       "<8C7DD24D>": "<1BACA4E5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Father...?"
+      "<DBAF43F0>": "Father[ML:line len=1]?"
     },
     {
       "$id": 84,
@@ -522,7 +522,7 @@
       "$id": 85,
       "<8C7DD24D>": "<3F08B93F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Uh, basically..."
+      "<DBAF43F0>": "Well, you see[ML:line len=1]"
     },
     {
       "$id": 86,
@@ -534,7 +534,7 @@
       "$id": 87,
       "<8C7DD24D>": "<EFFB7BC2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see..."
+      "<DBAF43F0>": "I see[ML:line len=1]"
     },
     {
       "$id": 88,
@@ -546,7 +546,7 @@
       "$id": 89,
       "<8C7DD24D>": "<C93FE038>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 90,
@@ -558,7 +558,7 @@
       "$id": 91,
       "<8C7DD24D>": "<07D728BF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Nods)"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ](Nods)"
     },
     {
       "$id": 92,
@@ -582,7 +582,7 @@
       "$id": 95,
       "<8C7DD24D>": "<9E7629A1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     }
   ]
 }

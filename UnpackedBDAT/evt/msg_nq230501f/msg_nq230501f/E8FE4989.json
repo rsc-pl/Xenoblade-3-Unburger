@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...There are traces of multiple\nsoldiers passing through here.\nNot much time has passed either."
+      "<DBAF43F0>": "[ML:line ]There are signs several soldiers\npassed through here.\nNot too long ago, either."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, of course you don't. I'm\na specialist in this field."
+      "<DBAF43F0>": "Of course. I'm a specialist\nin this field, after all."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They must be serious about escaping.\nThey've carefully erased their tracks."
+      "<DBAF43F0>": "They must be serious about escaping.\nThey've gone to the trouble of\ncovering their tracks."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That being said, from my perspective,\ntheir escape is rather sloppy. The\ntracks are glaringly obvious..."
+      "<DBAF43F0>": "That said, from my perspective,\ntheir escape is pretty sloppy. Their tracks\nare glaringly obvious[ML:line ]"
     },
     {
       "$id": 8,

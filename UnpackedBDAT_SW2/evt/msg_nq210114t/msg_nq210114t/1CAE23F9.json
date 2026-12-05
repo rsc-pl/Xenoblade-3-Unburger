@@ -1,0 +1,154 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<506112DA>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright! Let's get started\non construction right away!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<F4361806>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you, all of you. We need a\nlot of approvals here, so sometimes\nwork just grinds to a halt."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<696BD6A3>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you think that, you\nshould just fix it."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<219BD0C1>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think so too."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<76D83B52>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It might be fine for a small group like you,\nbut in a large colony, we cannot have everyone\ndoing whatever they please, can we?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<F7B26CD5>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we maintain discipline, we\ncan avoid needless trouble."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<490E3AAE>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And by getting approval to act,\nour goals are clear and we can\nget to work without hesitation."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<3246D57C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see. If the units keep each other informed,\nthey're less likely to run into trouble."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<6A9B4F6F>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And here in Colony Lambda, this discipline\nand coordination have consistently yielded\nsolid results[ML:line len=1 ]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<44A5DD99>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Requests and approvals are important work,\ntoo. Colony Lambda wouldn't be what it is\nwithout them."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<7A118B15>",
+      "<ACF3531A>": "nc1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Anyway, I'll get some people\ntogether and rebuild the canteen.\nCome by when we're finished."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<C28B734D>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Okay, we'll be there for sure."
+    }
+  ]
+}

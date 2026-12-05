@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<4682AEBB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kuh... One after another, there's no end to them!"
+      "<DBAF43F0>": "Kuh[ML:line len=1]\nThey just keep coming, one after another!"
     },
     {
       "$id": 2,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<40809C7C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Too dangerous, mo!"
+      "<DBAF43F0>": "That was close, mo[ML:line len=1]"
     },
     {
       "$id": 5,
@@ -48,13 +48,13 @@
       "$id": 6,
       "<8C7DD24D>": "<CCF2359D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How do they know where Manana and the others are, desu mo?"
+      "<DBAF43F0>": "How do they know where Manana and the others are, mo?"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<EB62104F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...The Iris."
+      "<DBAF43F0>": "[ML:line len=1]The Iris."
     },
     {
       "$id": 8,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<E0E879FE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're serious..."
+      "<DBAF43F0>": "Seriously[ML:line len=1]"
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<C144FBE3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Dammit!"
+      "<DBAF43F0>": "Dammit[ML:line len=1]"
     },
     {
       "$id": 13,
@@ -96,13 +96,13 @@
       "$id": 14,
       "<8C7DD24D>": "<DB70930C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The soldiers...!"
+      "<DBAF43F0>": "The soldiers[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<09318403>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They hit the soldiers along with us... How cruel."
+      "<DBAF43F0>": "They hit the soldiers along with us... How cruel[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -162,7 +162,7 @@
       "$id": 25,
       "<8C7DD24D>": "<0878D3CF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Black fog...?"
+      "<DBAF43F0>": "Black Fog[ML:line len=1]?"
     },
     {
       "$id": 26,

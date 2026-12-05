@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<EF9A18F7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 3,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<6ACEF3B3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ugh... ughh..."
+      "<DBAF43F0>": "[ML:undisp ]Ugh[ML:line len=1 ] ughh[ML:line len=1 ]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<227AA65A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Heheh..."
+      "<DBAF43F0>": "[ML:undisp ]Heheh[ML:line len=1 ]"
     },
     {
       "$id": 14,
@@ -108,19 +108,19 @@
       "$id": 16,
       "<8C7DD24D>": "<32D54A50>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ghh...!"
+      "<DBAF43F0>": "[ML:undisp ]Ghh[ML:line len=1 ]!"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<7AE223D5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Now then..."
+      "<DBAF43F0>": "Now then[ML:line len=1]"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<E9612899>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For the second shot..."
+      "<DBAF43F0>": "For the second shot[ML:line len=1]"
     },
     {
       "$id": 19,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<E6119FF9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 23,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<FEFD29BB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ah..."
+      "<DBAF43F0>": "[ML:undisp ]Ah[ML:line len=1 ]"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<B9704A77>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's some fine spirit you've got, kid."
+      "<DBAF43F0>": "[ML:line len=1]I like that spirit, kid."
     },
     {
       "$id": 26,
@@ -174,13 +174,13 @@
       "$id": 27,
       "<8C7DD24D>": "<75F5F21D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That spirit..."
+      "<DBAF43F0>": "That spirit[ML:line len=1]"
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<F480B262>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I, Rex, will carry it on."
+      "<DBAF43F0>": "is what I, Rex, have inherited."
     }
   ]
 }

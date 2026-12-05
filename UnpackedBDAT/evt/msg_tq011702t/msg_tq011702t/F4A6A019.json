@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Going to Colony Tau? There's someone\nthere who knows a lot about vegetables?"
+      "<DBAF43F0>": "[ML:line len=1 ]Going to Colony Tau? There's someone\nthere who knows a lot about vegetables?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, we were thinking we might\nconsult them about the fields..."
+      "<DBAF43F0>": "Yes, we were thinking we might\nconsult them about the fields[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, I did say I'd cooperate..."
+      "<DBAF43F0>": "Well, I did say I'd cooperate[ML:line len=1 ]"
     },
     {
       "$id": 7,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Also, I'd like to take one of\nthese potatoes, if I may..."
+      "<DBAF43F0>": "Also, I'd like to take one of\nthese potatoes, if I may[ML:line len=1 ]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Take as many as you like. Just don't\ngo eating it by mistake, okay?"
+      "<DBAF43F0>": "Take as many as you like. Just don't\ngo eating any by mistake, okay?"
     },
     {
       "$id": 11,

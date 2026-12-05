@@ -1,0 +1,234 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04090100_0010",
+      "style": 124,
+      "name": "Careful, the moss is slippery."
+    },
+    {
+      "$id": 2,
+      "label": "ev04090100_0015",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]Whoa! Whoa!"
+    },
+    {
+      "$id": 3,
+      "label": "ev04090100_0020",
+      "style": 124,
+      "name": "Heh. Warnin' everyone else and then\nslippin' yourself... that's rich."
+    },
+    {
+      "$id": 4,
+      "label": "ev04090100_0030",
+      "style": 124,
+      "name": "What's so funny? This isn't something to laugh at."
+    },
+    {
+      "$id": 5,
+      "label": "ev04090100_0031",
+      "style": 124,
+      "name": "Hey!"
+    },
+    {
+      "$id": 6,
+      "label": "ev04090100_0040",
+      "style": 124,
+      "name": "Huh? Did you say something?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04090100_0050",
+      "style": 124,
+      "name": "Hey, you[ML:line len=1 ] Don't come crying to me if you slip."
+    },
+    {
+      "$id": 8,
+      "label": "ev04090100_0060",
+      "style": 124,
+      "name": "Your mind's somewhere else, isn't it?"
+    },
+    {
+      "$id": 9,
+      "label": "ev04090100_0065",
+      "style": 124,
+      "name": "Something on your mind?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04090100_0070",
+      "style": 124,
+      "name": "Yeah... something like that[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev04090100_0080",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 12,
+      "label": "ev04090100_0090",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]Ah!"
+    },
+    {
+      "$id": 13,
+      "label": "ev04090100_0100",
+      "style": 124,
+      "name": "Mio!"
+    },
+    {
+      "$id": 14,
+      "label": "ev04090100_0110",
+      "style": 124,
+      "name": "Ah... thanks."
+    },
+    {
+      "$id": 15,
+      "label": "ev04090100_0120",
+      "style": 124,
+      "name": "Are you alright!?"
+    },
+    {
+      "$id": 16,
+      "label": "ev04090100_0130",
+      "style": 124,
+      "name": "My foot just slipped a little, that's all. I'm fine[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev04090100_0140",
+      "style": 124,
+      "name": "I'm... still fine[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev04090100_0150",
+      "style": 124,
+      "name": "\"Still\"[ML:line len=1]?"
+    },
+    {
+      "$id": 19,
+      "label": "ev04090100_0160",
+      "style": 124,
+      "name": "Are you... not feeling well?"
+    },
+    {
+      "$id": 20,
+      "label": "ev04090100_0170",
+      "style": 124,
+      "name": "Huh? N-No, it's nothing like that."
+    },
+    {
+      "$id": 21,
+      "label": "ev04090100_0180",
+      "style": 124,
+      "name": "I'm completely fine, really. My foot just slipped."
+    },
+    {
+      "$id": 22,
+      "label": "ev04090100_0190",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev04090100_0200",
+      "style": 124,
+      "name": "If you start feeling worse, tell me, okay?"
+    },
+    {
+      "$id": 24,
+      "label": "ev04090100_0205",
+      "style": 124,
+      "name": "No hiding it."
+    },
+    {
+      "$id": 25,
+      "label": "ev04090100_0210",
+      "style": 124,
+      "name": "...Okay[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev04090100_0215",
+      "style": 124,
+      "name": "You're kind."
+    },
+    {
+      "$id": 27,
+      "label": "ev04090100_0220",
+      "style": 124,
+      "name": "N-Not really[ML:line len=1] It's nothing unusual."
+    },
+    {
+      "$id": 28,
+      "label": "ev04090100_0230",
+      "style": 124,
+      "name": "[ML:undisp ]Whoa!"
+    },
+    {
+      "$id": 29,
+      "label": "ev04090100_5000",
+      "style": 124,
+      "name": "[ML:undisp ](Surprise ad-lib)"
+    },
+    {
+      "$id": 30,
+      "label": "ev04090100_5010",
+      "style": 124,
+      "name": "[ML:undisp ](Surprise ad-lib)"
+    },
+    {
+      "$id": 31,
+      "label": "ev04090100_5020",
+      "style": 124,
+      "name": "[ML:undisp ](Collision ad-lib)"
+    },
+    {
+      "$id": 32,
+      "label": "ev04090100_5030",
+      "style": 124,
+      "name": "[ML:undisp ](Collision ad-lib)"
+    },
+    {
+      "$id": 33,
+      "label": "ev04090100_5040",
+      "style": 124,
+      "name": "[ML:undisp ](Collision ad-lib)"
+    },
+    {
+      "$id": 34,
+      "label": "ev04090100_5050",
+      "style": 124,
+      "name": "[ML:undisp ](Collision ad-lib)"
+    },
+    {
+      "$id": 35,
+      "label": "ev04090100_5060",
+      "style": 124,
+      "name": "[ML:undisp ](Collision ad-lib)"
+    },
+    {
+      "$id": 36,
+      "label": "ev04090100_5070",
+      "style": 124,
+      "name": "[ML:undisp ](Giggle ad-lib)"
+    }
+  ]
+}

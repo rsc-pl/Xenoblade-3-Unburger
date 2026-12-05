@@ -1,0 +1,150 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04310100_0010",
+      "style": 124,
+      "name": "Noah, can I ask you something weird?"
+    },
+    {
+      "$id": 2,
+      "label": "ev04310100_0020",
+      "style": 124,
+      "name": "Go ahead."
+    },
+    {
+      "$id": 3,
+      "label": "ev04310100_0030",
+      "style": 124,
+      "name": "In that ceremony... did you send \"them\" off too?"
+    },
+    {
+      "$id": 4,
+      "label": "ev04310100_0040",
+      "style": 124,
+      "name": "Even for me, that'd be too much today."
+    },
+    {
+      "$id": 5,
+      "label": "ev04310100_0045",
+      "style": 124,
+      "name": "I'm only human too, after all."
+    },
+    {
+      "$id": 6,
+      "label": "ev04310100_0050",
+      "style": 124,
+      "name": "[ML:line len=1 ]Yeah. For some reason[ML:line len=1 ] I'm relieved to hear that."
+    },
+    {
+      "$id": 7,
+      "label": "ev04310100_0060",
+      "style": 124,
+      "name": "[ML:line len=1 ]Still, using life like that... it's just wrong."
+    },
+    {
+      "$id": 8,
+      "label": "ev04310100_0070",
+      "style": 124,
+      "name": "Was there no other way for them to use their lives[ML:line len=1 ]"
+    },
+    {
+      "$id": 9,
+      "label": "ev04310100_0080",
+      "style": 124,
+      "name": "Something more important than life itself[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev04310100_0085",
+      "style": 124,
+      "name": "The two of them fought to gain it[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev04310100_0090",
+      "style": 124,
+      "name": "Honor? Pride?"
+    },
+    {
+      "$id": 12,
+      "label": "ev04310100_0100",
+      "style": 124,
+      "name": "Or perhaps a sense of fulfillment[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev04310100_0105",
+      "style": 124,
+      "name": "No, that's not it."
+    },
+    {
+      "$id": 14,
+      "label": "ev04310100_0110",
+      "style": 124,
+      "name": "It's something that can't be put into words."
+    },
+    {
+      "$id": 15,
+      "label": "ev04310100_0120",
+      "style": 124,
+      "name": "What is that, then? Is it really that important?"
+    },
+    {
+      "$id": 16,
+      "label": "ev04310100_0130",
+      "style": 124,
+      "name": "I don't know[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev04310100_0140",
+      "style": 124,
+      "name": "Do you think they found that \"something\"?"
+    },
+    {
+      "$id": 18,
+      "label": "ev04310100_0150",
+      "style": 124,
+      "name": "[ML:line len=1]I hope they did."
+    },
+    {
+      "$id": 19,
+      "label": "ev04310100_0160",
+      "style": 124,
+      "name": "Really?"
+    },
+    {
+      "$id": 20,
+      "label": "ev04310100_0170",
+      "style": 124,
+      "name": "To me[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev04310100_0175",
+      "style": 124,
+      "name": "...that just makes me sad."
+    },
+    {
+      "$id": 22,
+      "label": "ev04310100_0180",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

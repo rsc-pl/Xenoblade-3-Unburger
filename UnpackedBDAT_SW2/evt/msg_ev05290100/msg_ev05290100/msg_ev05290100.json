@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05290100_0010",
+      "style": 124,
+      "name": "It's huge[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05290100_0015",
+      "style": 124,
+      "name": "So that's Agnus Castle."
+    },
+    {
+      "$id": 3,
+      "label": "ev05290100_0020",
+      "style": 124,
+      "name": "It's floating."
+    },
+    {
+      "$id": 4,
+      "label": "ev05290100_0030",
+      "style": 124,
+      "name": "Have you been here before, Mio?"
+    },
+    {
+      "$id": 5,
+      "label": "ev05290100_0040",
+      "style": 124,
+      "name": "No. Unlike you, this is my first time too."
+    },
+    {
+      "$id": 6,
+      "label": "ev05290100_0045",
+      "style": 124,
+      "name": "We never had training like that."
+    },
+    {
+      "$id": 7,
+      "label": "ev05290100_0050",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05290100_0060",
+      "style": 124,
+      "name": "If our information is correct..."
+    },
+    {
+      "$id": 9,
+      "label": "ev05290100_0065",
+      "style": 124,
+      "name": "...there should be a cave ahead if we\ncircle around the island with it on our right."
+    },
+    {
+      "$id": 10,
+      "label": "ev05290100_0070",
+      "style": 124,
+      "name": "The one that leads to the prison's ventilation shaft?"
+    },
+    {
+      "$id": 11,
+      "label": "ev05290100_0080",
+      "style": 124,
+      "name": "Yes, that's the one."
+    },
+    {
+      "$id": 12,
+      "label": "ev05290100_0090",
+      "style": 124,
+      "name": "Let's hurry. We need to get inside before daylight."
+    }
+  ]
+}

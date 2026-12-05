@@ -1,0 +1,314 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<DB0C3221>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 25182337,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana, about the Chewy Potato recipe\nwe're proposing to Colony Mu[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<3F0B03CC>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33176,
+      "<2B51649C>": 8421505,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo mo! I've got the research\nall sorted, mo."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<963157A4>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems the people of Colony\nMu like cute things, mo."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A6ABA482>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 25182337,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Cuteness in food...?\nThat doesn't seem very rational..."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7E713635>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 14696577,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's not true, mo! Having something you like\nmakes the food taste better, mo."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<ABB56F6D>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "First, we have to win their hearts\nwith how it looks, mo."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<544888D0>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see... That's a\nbrilliant strategy."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<9BA94323>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You mentioned texture too, right? It\nseems crispy things are popular."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<52EEA52E>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A cute potato dish with\na good texture...?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<5E7F6C6C>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I can't imagine it at all..."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<5F7128FC>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33176,
+      "<2B51649C>": 32897,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Leave that to Manana, mo!"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<D6C6E3F6>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll make it cute and delicious enough that\nthey'll want to eat it again and again, mo."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<6978E463>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 25182338,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What specifically should we do? Is\nthere anything I can do to help[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<242CF4DD>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 44056705,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Nothing in particular, mo."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<8DC61937>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33120,
+      "<2B51649C>": 536887425,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I see..."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<B54E04AD>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33056,
+      "<2B51649C>": 44056705,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, don't get so down..."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<EDF41684>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But I already have an idea, mo."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<07B8DD98>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I can show it to everyone in Colony Mu\nright now, mo. I'm really confident, mo!"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<1D75E377>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 25182341,
+      "<C1A03E98>": 1073,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...! I see...!!"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<0546321F>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33152,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All right, time for the unveiling!"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<614F4BFF>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana, besides the Chewy Potatoes, are\nthere any other ingredients you need?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<E16D0765>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Six Chewy Potatoes, three Full-Bodied Ardun\nMeats, two Empress Lettuces[ML:line len=1 ]"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<3FA22997>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And then, I want one Juicy Tomato\nand two Thousand Carrots, mo!"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<E6E65DC2>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 25182337,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Understood. We'll prepare\nthem right away."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<D4DA75AF>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33056,
+      "<2B51649C>": 44056706,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're actually pretty excited\nabout this, aren't you?"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<05816E8F>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33072,
+      "<2B51649C>": 16793729,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Be quiet, Lanz."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<7386C75D>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Once the ingredients are ready,\nshall we head to Colony Mu?"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<0623C7A5>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "After checking on the field, let's\ntalk to Nico about the dishes."
+    }
+  ]
+}

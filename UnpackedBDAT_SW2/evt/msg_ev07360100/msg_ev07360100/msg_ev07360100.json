@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07360100_0010",
+      "style": 124,
+      "name": "This... counterfeit..."
+    },
+    {
+      "$id": 2,
+      "label": "ev07360100_0020",
+      "style": 124,
+      "name": "Is this[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev07360100_0025",
+      "style": 124,
+      "name": "Z's true form[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev07360100_0030",
+      "style": 124,
+      "name": "No... is it Origin!?"
+    },
+    {
+      "$id": 5,
+      "label": "ev07360100_0040",
+      "style": 124,
+      "name": "Why[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev07360100_0050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1 ]?"
+    },
+    {
+      "$id": 7,
+      "label": "ev07360100_0060",
+      "style": 124,
+      "name": "If we activate Origin,\nfrozen time will begin to flow."
+    },
+    {
+      "$id": 8,
+      "label": "ev07360100_0070",
+      "style": 124,
+      "name": "The opposing worlds will overlap, and\nwhat awaits beyond that is annihilation."
+    },
+    {
+      "$id": 9,
+      "label": "ev07360100_0080",
+      "style": 124,
+      "name": "You should have understood that."
+    },
+    {
+      "$id": 10,
+      "label": "ev07360100_0085",
+      "style": 124,
+      "name": "Even knowing that, you still try to move toward the future."
+    },
+    {
+      "$id": 11,
+      "label": "ev07360100_0090",
+      "style": 124,
+      "name": "Why!?"
+    },
+    {
+      "$id": 12,
+      "label": "ev07360100_0100",
+      "style": 124,
+      "name": "Why[ML:line len=1 ], you ask?"
+    },
+    {
+      "$id": 13,
+      "label": "ev07360100_0110",
+      "style": 124,
+      "name": "Then let me ask you this in return."
+    },
+    {
+      "$id": 14,
+      "label": "ev07360100_0120",
+      "style": 124,
+      "name": "Why are you so sure of that?"
+    },
+    {
+      "$id": 15,
+      "label": "ev07360100_0125",
+      "style": 124,
+      "name": "There must be a future where that doesn't happen."
+    },
+    {
+      "$id": 16,
+      "label": "ev07360100_0130",
+      "style": 124,
+      "name": "No such future exists."
+    },
+    {
+      "$id": 17,
+      "label": "ev07360100_0135",
+      "style": 124,
+      "name": "The now is everything."
+    },
+    {
+      "$id": 18,
+      "label": "ev07360100_0140",
+      "style": 124,
+      "name": "As long as we have this now[ML:line len=1 ]"
+    },
+    {
+      "$id": 19,
+      "label": "ev07360100_0145",
+      "style": 124,
+      "name": "That is our wish."
+    }
+  ]
+}

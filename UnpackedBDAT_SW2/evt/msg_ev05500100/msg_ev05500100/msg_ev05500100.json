@@ -1,0 +1,288 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05500100_0010",
+      "style": 124,
+      "name": "Shania[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05500100_0020",
+      "style": 124,
+      "name": "What do you want?"
+    },
+    {
+      "$id": 3,
+      "label": "ev05500100_0030",
+      "style": 124,
+      "name": "Just here to report something."
+    },
+    {
+      "$id": 4,
+      "label": "ev05500100_0040",
+      "style": 124,
+      "name": "A report?"
+    },
+    {
+      "$id": 5,
+      "label": "ev05500100_0050",
+      "style": 124,
+      "name": "The day your friend disappears[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05500100_0055",
+      "style": 124,
+      "name": "What was it called? The Coming-of-Age Ceremony?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05500100_0060",
+      "style": 124,
+      "name": "I decided to have them kill me that day, too."
+    },
+    {
+      "$id": 8,
+      "label": "ev05500100_0070",
+      "style": 124,
+      "name": "Shania[ML:line len=1] your Iris?!"
+    },
+    {
+      "$id": 9,
+      "label": "ev05500100_0080",
+      "style": 124,
+      "name": "Yep. It means I've joined the soldiers here."
+    },
+    {
+      "$id": 10,
+      "label": "ev05500100_0090",
+      "style": 124,
+      "name": "That girl will disappear from this world forever."
+    },
+    {
+      "$id": 11,
+      "label": "ev05500100_0100",
+      "style": 124,
+      "name": "But I will be regenerated."
+    },
+    {
+      "$id": 12,
+      "label": "ev05500100_0105",
+      "style": 124,
+      "name": "Someone like me..."
+    },
+    {
+      "$id": 13,
+      "label": "ev05500100_0110",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh!"
+    },
+    {
+      "$id": 14,
+      "label": "ev05500100_0120",
+      "style": 124,
+      "name": "[ML:undisp ]Haha!"
+    },
+    {
+      "$id": 15,
+      "label": "ev05500100_0125",
+      "style": 124,
+      "name": "So you can make that kind of face."
+    },
+    {
+      "$id": 16,
+      "label": "ev05500100_0130",
+      "style": 124,
+      "name": "I like that look on your face."
+    },
+    {
+      "$id": 17,
+      "label": "ev05500100_0140",
+      "style": 124,
+      "name": "Next time... maybe I'll be able"
+    },
+    {
+      "$id": 18,
+      "label": "ev05500100_0145",
+      "style": 124,
+      "name": "to make that kind of face too."
+    },
+    {
+      "$id": 19,
+      "label": "ev05500100_0150",
+      "style": 124,
+      "name": "Get lost. You're an eyesore."
+    },
+    {
+      "$id": 20,
+      "label": "ev05500100_0160",
+      "style": 124,
+      "name": "Oh, I'll disappear. You don't have to tell me."
+    },
+    {
+      "$id": 21,
+      "label": "ev05500100_0170",
+      "style": 124,
+      "name": "Along with your friends."
+    },
+    {
+      "$id": 22,
+      "label": "ev05500100_0175",
+      "style": 124,
+      "name": "[ML:undisp ]Hahaha!"
+    },
+    {
+      "$id": 23,
+      "label": "ev05500100_0180",
+      "style": 124,
+      "name": "Deep down, I knew."
+    },
+    {
+      "$id": 24,
+      "label": "ev05500100_0190",
+      "style": 124,
+      "name": "Something was wrong with Shania."
+    },
+    {
+      "$id": 25,
+      "label": "ev05500100_0200",
+      "style": 124,
+      "name": "I knew it, and yet[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev05500100_0210",
+      "style": 124,
+      "name": "I didn't want to think[ML:line len=1] that she was the same as me[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05500100_0220",
+      "style": 124,
+      "name": "You're not the same[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev05500100_0230",
+      "style": 124,
+      "name": "Mio-chan[ML:line len=1]?"
+    },
+    {
+      "$id": 29,
+      "label": "ev05500100_0240",
+      "style": 124,
+      "name": "I was watching you."
+    },
+    {
+      "$id": 30,
+      "label": "ev05500100_0241",
+      "style": 124,
+      "name": "Watching you try so hard."
+    },
+    {
+      "$id": 31,
+      "label": "ev05500100_0250",
+      "style": 124,
+      "name": "You saved me and supported me so many times[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev05500100_0255",
+      "style": 124,
+      "name": "That's why I was able to get this far."
+    },
+    {
+      "$id": 33,
+      "label": "ev05500100_0260",
+      "style": 124,
+      "name": "You're very hard on yourself, aren't you, Sena?"
+    },
+    {
+      "$id": 34,
+      "label": "ev05500100_0270",
+      "style": 124,
+      "name": "That's why you can't be satisfied with who you are now,\nwhy you keep feeling you're not enough."
+    },
+    {
+      "$id": 35,
+      "label": "ev05500100_0280",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev05500100_0290",
+      "style": 124,
+      "name": "But for me... you were enough."
+    },
+    {
+      "$id": 37,
+      "label": "ev05500100_0295",
+      "style": 124,
+      "name": "And probably for everyone else, too."
+    },
+    {
+      "$id": 38,
+      "label": "ev05500100_0300",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] yeah..."
+    },
+    {
+      "$id": 39,
+      "label": "ev05500100_0310",
+      "style": 124,
+      "name": "Now... I understand[ML:line len=1 ]"
+    },
+    {
+      "$id": 40,
+      "label": "ev05500100_0315",
+      "style": 124,
+      "name": "I'm sorry[ML:line len=1]"
+    },
+    {
+      "$id": 41,
+      "label": "ev05500100_0320",
+      "style": 124,
+      "name": "Didn't I tell you not to be so quick to apologize?"
+    },
+    {
+      "$id": 42,
+      "label": "ev05500100_0330",
+      "style": 124,
+      "name": "Yeah... sorry[ML:line len=1]"
+    },
+    {
+      "$id": 43,
+      "label": "ev05500100_0340",
+      "style": 124,
+      "name": "It's okay. Don't give up."
+    },
+    {
+      "$id": 44,
+      "label": "ev05500100_0350",
+      "style": 124,
+      "name": "Time[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev05500100_0355",
+      "style": 124,
+      "name": "is on our side[ML:line len=1]"
+    }
+  ]
+}

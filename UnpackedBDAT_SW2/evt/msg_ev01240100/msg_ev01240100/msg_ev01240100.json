@@ -1,0 +1,126 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01240100_7010",
+      "style": 124,
+      "name": "[ML:undisp ](A Sender!?)"
+    },
+    {
+      "$id": 2,
+      "label": "ev01240100_7020",
+      "style": 124,
+      "name": "[ML:undisp ](Miyabi[ML:line ])"
+    },
+    {
+      "$id": 3,
+      "label": "ev01240100_7030",
+      "style": 124,
+      "name": "[ML:undisp ](This is... useless[ML:line ])"
+    },
+    {
+      "$id": 4,
+      "label": "ev01240100_7040",
+      "style": 124,
+      "name": "[ML:undisp ](Mio, are you here because you want someone to see you?)"
+    },
+    {
+      "$id": 5,
+      "label": "ev01240100_7050",
+      "style": 124,
+      "name": "[ML:undisp ](Right now, I'm looking for a partner for a mock battle.)"
+    },
+    {
+      "$id": 6,
+      "label": "ev01240100_7060",
+      "style": 124,
+      "name": "[ML:undisp ](It's not your fault, Sena. Not at all.)"
+    },
+    {
+      "$id": 7,
+      "label": "ev01240100_7070",
+      "style": 124,
+      "name": "[ML:undisp ](Mio, take this[ML:line ])"
+    },
+    {
+      "$id": 8,
+      "label": "ev01240100_7080",
+      "style": 124,
+      "name": "[ML:undisp ](I'm giving you my everything.)"
+    },
+    {
+      "$id": 9,
+      "label": "ev01240100_7090",
+      "style": 124,
+      "name": "[ML:undisp ](So please[ML:line ])"
+    },
+    {
+      "$id": 10,
+      "label": "ev01240100_7100",
+      "style": 124,
+      "name": "[ML:undisp ](...live on for me, too[ML:line ])"
+    },
+    {
+      "$id": 11,
+      "label": "ev01240100_7110",
+      "style": 124,
+      "name": "[ML:undisp ](Miyabiii!)"
+    },
+    {
+      "$id": 12,
+      "label": "ev01240100_7120",
+      "style": 124,
+      "name": "[ML:undisp ](For now, just run!)"
+    },
+    {
+      "$id": 13,
+      "label": "ev01240100_7130",
+      "style": 124,
+      "name": "[ML:undisp ](Keep running, even when you can't breathe!)"
+    },
+    {
+      "$id": 14,
+      "label": "ev01240100_7140",
+      "style": 124,
+      "name": "[ML:undisp ](Don't worry about us!)"
+    },
+    {
+      "$id": 15,
+      "label": "ev01240100_7150",
+      "style": 124,
+      "name": "[ML:undisp ](Don't cry, Lanz!)"
+    },
+    {
+      "$id": 16,
+      "label": "ev01240100_7160",
+      "style": 124,
+      "name": "[ML:undisp ]Crying won't change anything."
+    },
+    {
+      "$id": 17,
+      "label": "ev01240100_7170",
+      "style": 124,
+      "name": "[ML:undisp ](Joran!)"
+    },
+    {
+      "$id": 18,
+      "label": "ev01240100_7180",
+      "style": 124,
+      "name": "[ML:undisp ](Joraan!)"
+    }
+  ]
+}

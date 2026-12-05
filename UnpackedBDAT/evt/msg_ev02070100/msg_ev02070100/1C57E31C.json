@@ -54,25 +54,25 @@
       "$id": 7,
       "<8C7DD24D>": "<69C8A9EA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, that was not my intention at all..."
+      "<DBAF43F0>": "No, that was not my intention at all[ML:line len=1]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<42F4212D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Only joking."
+      "<DBAF43F0>": "I'm joking, I'm joking."
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<0B2BE0A2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "By the way, let us get right down to business..."
+      "<DBAF43F0>": "Anyway, let's get straight to business[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<C06A7FC4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "There is a certain group I wish for you to eliminate."
+      "<DBAF43F0>": "There are some people I want you to eliminate."
     },
     {
       "$id": 11,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<08CF51A0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No Agnian Iron Giant Gods have been confirmed in this area."
+      "<DBAF43F0>": "No Agnus Iron Giant Gods have been\nsighted in this area, though."
     },
     {
       "$id": 13,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<312E0C7C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A joint force of Keves and Agnus..."
+      "<DBAF43F0>": "A joint force of Keves and Agnus[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -114,31 +114,31 @@
       "$id": 17,
       "<8C7DD24D>": "<7B4E1318>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A \"joint force\"...?"
+      "<DBAF43F0>": "A \"joint force\"[ML:line len=1]?"
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<60D70B00>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Well, seeing is faster than hearing about it, is it not?"
+      "<DBAF43F0>": "Well, seeing it for yourself is quicker\nthan having me explain it."
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<1EB3B182>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<7F8CB133>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is an earnest wish of Her Majesty the Queen."
+      "<DBAF43F0>": "Her Majesty specifically asked for this."
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<D4185C9B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'll leave it in your hands... all right?"
+      "<DBAF43F0>": "I'll leave it in your hands[ML:line len=1] all right?"
     }
   ]
 }

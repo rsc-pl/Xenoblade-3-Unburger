@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...They're growing well."
+      "<DBAF43F0>": "[ML:line len=1 ]They're growing well."
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You let them wither? After\nraising them so carefully."
+      "<DBAF43F0>": "You're going to let them wither?\nAfter all the trouble of growing them?"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Amazing."
+      "<DBAF43F0>": "[ML:line len=1 ]Amazing."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is not withering... it\nis passing on its life."
+      "<DBAF43F0>": "So it's not withering[ML:line len=1 ] it's passing on its life?"
     },
     {
       "$id": 8,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Even without our Fire Clock\nof Lifes, I still think so."
+      "<DBAF43F0>": "Even after losing our Fire Clock of Life,\nI still think so."
     },
     {
       "$id": 13,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...? What would that be?"
+      "<DBAF43F0>": "[ML:line len=1 ]? What would that be?"
     }
   ]
 }

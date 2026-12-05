@@ -84,37 +84,37 @@
       "$id": 12,
       "<8C7DD24D>": "<467B98B7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<830BF653>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<D218179F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?!"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<E2C9A51F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This glow..."
+      "<DBAF43F0>": "This glow[ML:line len=1]"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<7E503D8B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<568C3A4F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kuh!"
+      "<DBAF43F0>": "[ML:undisp ]Kuh![ML:line len=1]"
     },
     {
       "$id": 18,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<95026561>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... she's the real deal."
+      "<DBAF43F0>": "Yeah[ML:line len=1 ] she's the real deal."
     },
     {
       "$id": 21,
@@ -150,13 +150,13 @@
       "$id": 23,
       "<8C7DD24D>": "<688FC368>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]?!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]?!"
     },
     {
       "$id": 24,
       "<8C7DD24D>": "<8A9C5054>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Daughter\"...? That means..."
+      "<DBAF43F0>": "\"Daughter\"[ML:line len=1] That means..."
     },
     {
       "$id": 25,
@@ -186,25 +186,25 @@
       "$id": 29,
       "<8C7DD24D>": "<66D5D60F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmph."
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line ]"
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<FC1CC61F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is that so..."
+      "<DBAF43F0>": "My word[ML:line len=1 ]"
     },
     {
       "$id": 31,
       "<8C7DD24D>": "<6C1F68AA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No wonder..."
+      "<DBAF43F0>": "No wonder[ML:line len=1]"
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<8593FA60>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Rather, now I am convinced."
+      "<DBAF43F0>": "Actually, now it makes sense."
     },
     {
       "$id": 33,
@@ -252,7 +252,7 @@
       "$id": 40,
       "<8C7DD24D>": "<B2A87381>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because you morons don't get it."
+      "<DBAF43F0>": "Because you lot just don't get it!"
     },
     {
       "$id": 41,
@@ -276,31 +276,31 @@
       "$id": 44,
       "<8C7DD24D>": "<88277118>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]Tch."
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<1FC45766>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "You said \"its proper state,\" didn't you?"
+      "<DBAF43F0>": "You said \"its proper state,\" didn't you[ML:line len=1]"
     },
     {
       "$id": 46,
       "<8C7DD24D>": "<B6B26589>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... I did."
+      "<DBAF43F0>": "Yeah[ML:line len=1] I did."
     },
     {
       "$id": 47,
       "<8C7DD24D>": "<D99A5A10>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I don't know anything about your\n\"just cause\" or whatever, but..."
+      "<DBAF43F0>": "I don't know anything about your\n\"just cause\" or whatever, but[ML:line len=1 ]"
     },
     {
       "$id": 48,
       "<8C7DD24D>": "<44CEAC8C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...in the name of those words..."
+      "<DBAF43F0>": "...in the name of that cause..."
     },
     {
       "$id": 49,
@@ -312,13 +312,13 @@
       "$id": 50,
       "<8C7DD24D>": "<CFE27D2B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Do you bastards realize that when you say it?!"
+      "<DBAF43F0>": "Do you bastards even know what you're saying?!"
     },
     {
       "$id": 51,
       "<8C7DD24D>": "<C5D515E7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 52,
@@ -360,7 +360,7 @@
       "$id": 58,
       "<8C7DD24D>": "<0831214A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line ]"
     }
   ]
 }

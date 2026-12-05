@@ -1,0 +1,554 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<D4C37901>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now we're all here."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<0AFD3236>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're all here."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<0C2FAC44>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So you're the one who managed to\nescape from the detention facility[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<B03ADE5E>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm Kisame."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<5444EE7D>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's get right to it. Please tell us\nwhat it's like inside the facility."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<6C913581>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course[ML:line ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<85489162>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In the facility, each and\nevery prisoner is managed\nwith an identification device."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<479B5D21>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You need that identification device to\nmove around within the prison, but[ML:line ]"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<14430767>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you enter a restricted area, the\nalarm system activates and the guards\nwill sniff you out immediately."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<1F8028CD>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So you can't go anywhere without\nit, but it becomes a hindrance\nwhen you try to escape."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<DE71AC15>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then how did you\nmanage to escape?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<D3C95662>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To be honest... it\nwas just good luck."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<5129F412>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was working near the west gate\nwhen the guards' watch just happened\nto slacken for a moment[ML:line ]"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<99EBF1FC>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "My comrades helped me, and somehow I was\nthe only one who managed to escape."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<B6CAE378>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In other words, it would be difficult\nfor us to infiltrate using the same\nmethod you used to escape."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<F9E45F2D>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Unfortunately, that's right."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<48CFBF2D>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, instead of trying\nto sneak in, why don't we\njust get caught on purpose?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<894DFE02>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's not a bad idea."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<6CDACABD>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However[ML:line ] if the guards see through\nyou and realize you're Ouroboros, you\ncould be executed on the spot."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<F4A33DFC>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At least until we get information\nfrom Ghondor inside the facility,"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<0E87EF5C>",
+      "<ACF3531A>": "D",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "it would be best to avoid letting the\nAgnians know that you are Ouroboros."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<B888D7DB>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The moment the guards see through you and\nrealize you're Ouroboros, the mission fails.\nYou'll all be executed on the spot."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<A83BD6D6>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At least until we get information\nfrom Ghondor inside the facility,"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<1BA5F7D6>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "we can't let the Agnians know\nthat Ouroboros are present."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<4530E41A>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "......"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<316BF4A5>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, to get everyone, including Ghondor,\nout alive, we have to sneak in."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<D4D72AAF>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "About that Ghondor[ML:line ]"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<09779EB9>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Everyone's gathered in the Central Cell\nfor morning assembly, so I think\nyou'll be able to see her as soon as you get inside."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<6824FC9A>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<9F7DBDB1>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In order to plan our infiltration, we need\nmore information about the facility."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<16634A5A>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I figured you'd say that, so I've been\nlooking into the movements of the\nAgnian forces operating in this area."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<47612024>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I figured you'd be better off getting\ninformation from them than from me,\nsince I only know part of the facility."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<2A6DE4FD>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "See that island to the northwest?\nIt's called Corne Island[ML:line ]"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<EC8A2669>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I saw the Agnian transport vessel, the\n\"Balaena\", heading towards that island."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<033E73D2>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's likely a Levnis from the Castle, so\nif you can access its terminal, I think\nyou'll be able to extract some information."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<4C382D76>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And then, there's Saabein Island\nto the northeast."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<26DCC48D>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Eltia Relay Base is there, with soldiers\nstationed permanently, so information\nshould be easier to come by."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<9B4210F4>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Some risk will be unavoidable,\nbut we have no choice."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<F430C963>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're after the information, right? We just need\nto slip in and out quickly without being seen."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<335D1121>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If only it were that simple..."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<0C166E83>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Gathering information on the facility\nis important, but what should we do\nabout the identification devices?"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<90A2896F>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In that case, use this."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<94AD021A>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's the identification\ndevice I was wearing."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<AA73B087>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And also[ML:line ]"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<793118A6>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "These are the identification devices worn\nby my comrades who died in the prison camp."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<0A9648E6>",
+      "<ACF3531A>": "ti1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...There's more than enough\nfor all of you to use."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<912B3C1C>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...That helps."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<7444333D>",
+      "<ACF3531A>": "ll1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Jansen."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<B39E9BB4>",
+      "<ACF3531A>": "ll1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "About the identification devices,\nif you give me some time, I think\nI can disable the alarm system."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<79CF282E>",
+      "<ACF3531A>": "ll1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There are a lot of them,\nso can I borrow Nishiki?"
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<B7AFB40E>",
+      "<ACF3531A>": "vl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Understood. We'll leave the devices\nto Kryto and the others[ML:line len=1 ]"
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<09886655>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll go to Corne Island\nand Saabein Island."
+    }
+  ]
+}

@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is the first time I have ever\nseen an unreadable comment..."
+      "<DBAF43F0>": "I've never even seen a comment\nI couldn't read before[ML:line ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...And is it not also weird\nthat they are posting the\nsame request over and over?"
+      "<DBAF43F0>": "[ML:line ]And isn't it weird that they keep\nposting the same request over and over?"
     },
     {
       "$id": 4,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Or maybe... there is a bug\nwith the Collepedia Card...?"
+      "<DBAF43F0>": "Or maybe... some kind of problem with\nthe Collepedia Card[ML:line ]?"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Do you not think Niina might know something?\nShe is the creator, after all..."
+      "<DBAF43F0>": "Maybe Niina knows something.\nShe did design them, after all[ML:line ]..."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That is true.\nShall we go ask her?"
+      "<DBAF43F0>": "[ML:line ]That is true.\nLet's ask her."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "How about we try asking my Sekiei?"
+      "<DBAF43F0>": "How about asking Sekiei?"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If it really is a bug, she\nshould be verifying it with an\naura of complete displeasure."
+      "<DBAF43F0>": "If it really is a bug, she'll be investigating it,\nlooking as grumpy as can be."
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That is true.\nShall we go ask her?"
+      "<DBAF43F0>": "[ML:line ]That is true.\nLet's ask her."
     }
   ]
 }

@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Olesha, about that poison..."
+      "<DBAF43F0>": "Olesha, about that poison[ML:line ]"
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The neurotoxin you were given...\nwas taken from the medical\nteam's medicine storage."
+      "<DBAF43F0>": "The neurotoxin used to poison you... It was taken\nfrom the medical team's drug storeroom."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Although it's a neurotoxin, it's\noriginally a painkiller. But an\noverdose can be fatal..."
+      "<DBAF43F0>": "It's called a neurotoxin, but it's normally\nused as a painkiller. An overdose\ncan be fatal..."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...First of all, it goes without\nsaying that everyone in the medical\nteam, including myself..."
+      "<DBAF43F0>": "...First of all, it goes without\nsaying that everyone in the medical\nteam, including myself[ML:line ]"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "They are constantly getting\ninjured on missions, so they\nfrequently try to take painkillers."
+      "<DBAF43F0>": "They're constantly getting injured\non missions, so they often try to\ntake painkillers from our supplies."
     },
     {
       "$id": 12,

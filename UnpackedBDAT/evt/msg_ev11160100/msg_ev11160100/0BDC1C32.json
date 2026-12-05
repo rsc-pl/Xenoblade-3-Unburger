@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<5D888E9C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Alright then..."
+      "<DBAF43F0>": "Alright then[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<725BDF65>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Eek...!"
+      "<DBAF43F0>": "[ML:undisp ]Eek[ML:line len=1 ]!"
     },
     {
       "$id": 5,
@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<2E4F6DAF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Nods)"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ](Nods)"
     },
     {
       "$id": 11,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<292473E2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<3ED90C7D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ah..."
+      "<DBAF43F0>": "[ML:undisp ]Ah[ML:line len=1 ]"
     },
     {
       "$id": 14,
@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<173778A5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Kukuku..."
+      "<DBAF43F0>": "[ML:undisp ]Kukuku[ML:line len=1 ]"
     },
     {
       "$id": 24,
@@ -186,13 +186,13 @@
       "$id": 29,
       "<8C7DD24D>": "<09C87E2F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "F-From behind...?"
+      "<DBAF43F0>": "F-From behind[ML:line len=1]"
     },
     {
       "$id": 30,
       "<8C7DD24D>": "<A02D04AA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What a cowardly..."
+      "<DBAF43F0>": "How underhanded[ML:line len=1]"
     },
     {
       "$id": 31,
@@ -204,7 +204,7 @@
       "$id": 32,
       "<8C7DD24D>": "<CFA79860>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-That sword is..."
+      "<DBAF43F0>": "Th-That sword is[ML:line len=1]"
     },
     {
       "$id": 33,
@@ -222,13 +222,13 @@
       "$id": 35,
       "<8C7DD24D>": "<1D2F37E9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Consul-sama...!"
+      "<DBAF43F0>": "Consul-sama[ML:line len=1]"
     },
     {
       "$id": 36,
       "<8C7DD24D>": "<C9569C99>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 37,
@@ -270,19 +270,19 @@
       "$id": 43,
       "<8C7DD24D>": "<F089F5E6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Aah[ML:line len=1]"
+      "<DBAF43F0>": "[ML:undisp ]Aah..."
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<F2DBC079>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Aah[ML:line len=1]"
+      "<DBAF43F0>": "[ML:undisp ]Aah..."
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<00AA1B7B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Whew..."
+      "<DBAF43F0>": "[ML:undisp ]Whew[ML:line len=1 ]"
     },
     {
       "$id": 46,
@@ -294,7 +294,7 @@
       "$id": 47,
       "<8C7DD24D>": "<6722F8B9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I am sure you are satisfied..."
+      "<DBAF43F0>": "I am sure you are satisfied[ML:line len=1]"
     },
     {
       "$id": 48,
@@ -318,7 +318,7 @@
       "$id": 51,
       "<8C7DD24D>": "<25188DD1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](resigned smile)"
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line len=1 ]"
     }
   ]
 }

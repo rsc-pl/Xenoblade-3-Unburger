@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01200100_0010",
+      "style": 124,
+      "name": "Dammit[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev01200100_0015",
+      "style": 124,
+      "name": "To think we'd be up against both Keves and Agnus[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev01200100_0020",
+      "style": 124,
+      "name": "Figures[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev01200100_0030",
+      "style": 124,
+      "name": "This is the precious Ouroboros Stone, after all."
+    },
+    {
+      "$id": 5,
+      "label": "ev01200100_0040",
+      "style": 124,
+      "name": "No wonder even \"[System:Ruby rt=those guys ]that bunch[/System:Ruby]\" is desperate for it."
+    },
+    {
+      "$id": 6,
+      "label": "ev01200100_0050",
+      "style": 124,
+      "name": "Guernica! The last automaton's been destroyed!"
+    },
+    {
+      "$id": 7,
+      "label": "ev01200100_0060",
+      "style": 124,
+      "name": "We can't hold this position!"
+    },
+    {
+      "$id": 8,
+      "label": "ev01200100_0070",
+      "style": 124,
+      "name": "The Battle Unit is still active!"
+    },
+    {
+      "$id": 9,
+      "label": "ev01200100_0080",
+      "style": 124,
+      "name": "Use it, even if it's just you..."
+    },
+    {
+      "$id": 10,
+      "label": "ev01200100_0090",
+      "style": 124,
+      "name": "Get the Ouroboros Stone to the \"City\"!"
+    },
+    {
+      "$id": 11,
+      "label": "ev01200100_0103",
+      "style": 124,
+      "name": "[ML:undisp ]Guwah!"
+    },
+    {
+      "$id": 12,
+      "label": "ev01200100_0106",
+      "style": 124,
+      "name": "Zuo!"
+    },
+    {
+      "$id": 13,
+      "label": "ev01200100_0109",
+      "style": 124,
+      "name": "[ML:undisp ]Uwaaah!"
+    },
+    {
+      "$id": 14,
+      "label": "ev01200100_0110",
+      "style": 124,
+      "name": "Guernica[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev01200100_0115",
+      "style": 124,
+      "name": "S-Sorry..."
+    },
+    {
+      "$id": 16,
+      "label": "ev01200100_0120",
+      "style": 124,
+      "name": "If I had[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev01200100_0123",
+      "style": 124,
+      "name": "...just been more careful..."
+    },
+    {
+      "$id": 18,
+      "label": "ev01200100_0126",
+      "style": 124,
+      "name": "...when I was scouting[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev01200100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Guh[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev01200100_0140",
+      "style": 124,
+      "name": "Yuu..."
+    },
+    {
+      "$id": 21,
+      "label": "ev01200100_0145",
+      "style": 124,
+      "name": "Yuu[ML:line len=1]"
+    }
+  ]
+}

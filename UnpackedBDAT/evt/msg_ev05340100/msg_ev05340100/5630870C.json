@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<F7F9EAD4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'm envious."
+      "<DBAF43F0>": "[ML:line len=1]I'm envious."
     },
     {
       "$id": 2,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<36E7CDCB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I don't have any confidence."
+      "<DBAF43F0>": "I've got no confidence."
     },
     {
       "$id": 6,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<5A278523>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "the real me..."
+      "<DBAF43F0>": "the real me[ML:line len=1]"
     },
     {
       "$id": 9,
@@ -84,13 +84,13 @@
       "$id": 12,
       "<8C7DD24D>": "<12381918>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A way to push my weaker self forward."
+      "<DBAF43F0>": "A way to give my weaker self a push."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<A2D574FE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your... weak self..."
+      "<DBAF43F0>": "Your... weaker self[ML:line len=1]"
     },
     {
       "$id": 14,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<E26EF078>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Just like you..."
+      "<DBAF43F0>": "Just like you[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<D5E1376E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 18,
@@ -138,7 +138,7 @@
       "$id": 21,
       "<8C7DD24D>": "<7C239282>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 22,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<3E626B3A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah..."
+      "<DBAF43F0>": "Yeah[ML:line len=1]"
     },
     {
       "$id": 25,
@@ -168,13 +168,13 @@
       "$id": 26,
       "<8C7DD24D>": "<64FEEDC4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah..."
+      "<DBAF43F0>": "Ah[ML:line len=1]"
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<EF37763B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Joran we met again... had become a Moebius."
+      "<DBAF43F0>": "When we met Joran again,\nhe'd become a Moebius."
     },
     {
       "$id": 28,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<EDB05469>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I refuse to accept that way of using a life."
+      "<DBAF43F0>": "I won't accept anyone using their life like that."
     },
     {
       "$id": 30,
@@ -198,13 +198,13 @@
       "$id": 31,
       "<8C7DD24D>": "<7052C12C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want to find my own way to use my life."
+      "<DBAF43F0>": "I want to decide for myself what to do with my life."
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<BDFA493A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want to become strong."
+      "<DBAF43F0>": "I want to get stronger."
     },
     {
       "$id": 33,
@@ -222,7 +222,7 @@
       "$id": 35,
       "<8C7DD24D>": "<D4CBDF7F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Lanz..."
+      "<DBAF43F0>": "Lanz[ML:line len=1]"
     },
     {
       "$id": 36,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<00E69CDF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's for my own sake."
+      "<DBAF43F0>": "It's for my own sake[ML:line len=1]"
     },
     {
       "$id": 39,
@@ -258,7 +258,7 @@
       "$id": 41,
       "<8C7DD24D>": "<A4502F1F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It means the \"us\" we are right now is fine."
+      "<DBAF43F0>": "It means we're fine just as we are now."
     },
     {
       "$id": 42,
@@ -270,13 +270,13 @@
       "$id": 43,
       "<8C7DD24D>": "<8166F065>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Lanz... of right now?"
+      "<DBAF43F0>": "The Lanz you are now?"
     },
     {
       "$id": 44,
       "<8C7DD24D>": "<E87D7401>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Sena of right now."
+      "<DBAF43F0>": "The Sena you are now."
     },
     {
       "$id": 45,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<4FCAD50E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How to use your life... huh."
+      "<DBAF43F0>": "How to use your life[ML:line len=1] huh."
     },
     {
       "$id": 47,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<A9F96312>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What's there to ask? That's our bond, isn't it?"
+      "<DBAF43F0>": "You don't even have to ask.\nWe're friends, aren't we?"
     },
     {
       "$id": 49,

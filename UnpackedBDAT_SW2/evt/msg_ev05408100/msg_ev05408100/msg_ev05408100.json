@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05408100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]!"
+    },
+    {
+      "$id": 2,
+      "label": "ev05408100_0011",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]!"
+    },
+    {
+      "$id": 3,
+      "label": "ev05408100_0012",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]!"
+    },
+    {
+      "$id": 4,
+      "label": "ev05408100_0013",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]!"
+    },
+    {
+      "$id": 5,
+      "label": "ev05408100_0014",
+      "style": 124,
+      "name": "[ML:undisp ](Surprised ad-lib)"
+    },
+    {
+      "$id": 6,
+      "label": "ev05408100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05408100_0030",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05408100_0040",
+      "style": 124,
+      "name": "I have a question[ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev05408100_0050",
+      "style": 124,
+      "name": "What is it?"
+    },
+    {
+      "$id": 10,
+      "label": "ev05408100_0060",
+      "style": 124,
+      "name": "Why do you look the same as us?"
+    },
+    {
+      "$id": 11,
+      "label": "ev05408100_0070",
+      "style": 124,
+      "name": "Who are you?!"
+    },
+    {
+      "$id": 12,
+      "label": "ev05408100_0080",
+      "style": 124,
+      "name": "I[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05408100_0081",
+      "style": 124,
+      "name": "No."
+    },
+    {
+      "$id": 14,
+      "label": "ev05408100_0083",
+      "style": 124,
+      "name": "\"If you can defeat us\"[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev05408100_0086",
+      "style": 124,
+      "name": "you will find out for yourselves."
+    },
+    {
+      "$id": 16,
+      "label": "ev05408100_0090",
+      "style": 124,
+      "name": "The truth."
+    },
+    {
+      "$id": 17,
+      "label": "ev05408100_0095",
+      "style": 124,
+      "name": "That envelops this world."
+    },
+    {
+      "$id": 18,
+      "label": "ev05408100_0096",
+      "style": 124,
+      "name": "The meaning of this war."
+    },
+    {
+      "$id": 19,
+      "label": "ev05408100_0100",
+      "style": 124,
+      "name": "Honestly, fighting her is hard."
+    },
+    {
+      "$id": 20,
+      "label": "ev05408100_0110",
+      "style": 124,
+      "name": "But she's Moebius."
+    },
+    {
+      "$id": 21,
+      "label": "ev05408100_0120",
+      "style": 124,
+      "name": "I know. She isn't Mio."
+    },
+    {
+      "$id": 22,
+      "label": "ev05408100_0121",
+      "style": 124,
+      "name": "She's the enemy."
+    },
+    {
+      "$id": 23,
+      "label": "ev05408100_0130",
+      "style": 124,
+      "name": "If that's the case[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev05408100_0140",
+      "style": 124,
+      "name": "then we do it, right?"
+    }
+  ]
+}

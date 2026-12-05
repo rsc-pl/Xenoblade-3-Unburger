@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<CD6E33D7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And this eve... will it show itself?"
+      "<DBAF43F0>": "Will it show itself tonight[ML:line len=1]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<45C03818>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So long as Origin is within Alpha's grasp,"
+      "<DBAF43F0>": "Origin is in Alpha's hands."
     },
     {
       "$id": 4,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<D153F844>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The Sword of the End..."
+      "<DBAF43F0>": "The Sword of the End[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -60,19 +60,19 @@
       "$id": 8,
       "<8C7DD24D>": "<A61792EC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "How did it fall into that man's hands...?"
+      "<DBAF43F0>": "Why did it end up in that man's hands[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<6D1781E0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmph..."
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line len=1 ]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<E86E28AE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It seems this place... Origin... is filled\nwith the will of those who are as gods."
+      "<DBAF43F0>": "[System:Ruby rt=here ]Origin[/System:Ruby] seems to be filled\nwith the will of those who are as gods."
     }
   ]
 }

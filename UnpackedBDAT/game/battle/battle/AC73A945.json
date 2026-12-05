@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<0B4F70AB>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Infinity Blade"
+      "<DBAF43F0>": "Infinite Blade"
     },
     {
       "$id": 8,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<11790BFE>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Power Ring"
+      "<DBAF43F0>": "Power Circle"
     },
     {
       "$id": 19,
@@ -138,13 +138,13 @@
       "$id": 21,
       "<8C7DD24D>": "<F3C9EFB9>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Healing Ring"
+      "<DBAF43F0>": "Healing Circle"
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<177496B5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Reverse Wave"
+      "<DBAF43F0>": "Overfall"
     },
     {
       "$id": 23,
@@ -162,13 +162,13 @@
       "$id": 25,
       "<8C7DD24D>": "<8BAE8EC8>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Dark Banner"
+      "<DBAF43F0>": "Dark Shroud"
     },
     {
       "$id": 26,
       "<8C7DD24D>": "<831CBFD8>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Avenging Eagle"
+      "<DBAF43F0>": "Fierce Eagle"
     },
     {
       "$id": 27,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<8D2D941B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Solid Stance"
+      "<DBAF43F0>": "Guard Stance"
     },
     {
       "$id": 29,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<BEA41ADC>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Maximum Voltage"
+      "<DBAF43F0>": "Voltage Max"
     },
     {
       "$id": 39,
@@ -348,13 +348,13 @@
       "$id": 56,
       "<8C7DD24D>": "<165246A9>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Extended Slash"
+      "<DBAF43F0>": "Extend Slash"
     },
     {
       "$id": 57,
       "<8C7DD24D>": "<A31E9EAB>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Recharge"
+      "<DBAF43F0>": "Charge Up"
     },
     {
       "$id": 58,
@@ -366,7 +366,7 @@
       "$id": 59,
       "<8C7DD24D>": "<A5708A16>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Sword of Valor"
+      "<DBAF43F0>": "Brave Sword"
     },
     {
       "$id": 60,
@@ -378,13 +378,13 @@
       "$id": 61,
       "<8C7DD24D>": "<93F22475>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "No Love Lost"
+      "<DBAF43F0>": "Formless Blade"
     },
     {
       "$id": 62,
       "<8C7DD24D>": "<A612016A>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Mirror Trap"
+      "<DBAF43F0>": "Mirror Return"
     },
     {
       "$id": 63,
@@ -426,7 +426,7 @@
       "$id": 69,
       "<8C7DD24D>": "<173B905D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Soulfire"
+      "<DBAF43F0>": "Phantom Fire"
     },
     {
       "$id": 70,
@@ -468,7 +468,7 @@
       "$id": 76,
       "<8C7DD24D>": "<DB3B5D16>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Ring o' Roses"
+      "<DBAF43F0>": "Great Blossom"
     },
     {
       "$id": 77,
@@ -510,7 +510,7 @@
       "$id": 83,
       "<8C7DD24D>": "<3835E1F0>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Heavenly Spear"
+      "<DBAF43F0>": "Ama-no-Sakahoko"
     },
     {
       "$id": 84,
@@ -528,13 +528,13 @@
       "$id": 86,
       "<8C7DD24D>": "<5EC77B9E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Flamelord"
+      "<DBAF43F0>": "Peerless Flame Blade"
     },
     {
       "$id": 87,
       "<8C7DD24D>": "<B460120A>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Empyrean Salvo"
+      "<DBAF43F0>": "Beacon Fires Across the Sky"
     },
     {
       "$id": 88,
@@ -552,13 +552,13 @@
       "$id": 90,
       "<8C7DD24D>": "<1AB6F942>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Geo Breaker"
+      "<DBAF43F0>": "Geo Break"
     },
     {
       "$id": 91,
       "<8C7DD24D>": "<C954F717>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Bolt Flinger"
+      "<DBAF43F0>": "Bolt Thrower"
     },
     {
       "$id": 92,
@@ -618,7 +618,7 @@
       "$id": 101,
       "<8C7DD24D>": "<AE433268>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Redeeming Bloom"
+      "<DBAF43F0>": "Redeem Flower"
     },
     {
       "$id": 102,
@@ -636,7 +636,7 @@
       "$id": 104,
       "<8C7DD24D>": "<372CCD41>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Waterlily"
+      "<DBAF43F0>": "Water Flower"
     },
     {
       "$id": 105,
@@ -654,7 +654,7 @@
       "$id": 107,
       "<8C7DD24D>": "<601043A2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Elemental Discharge"
+      "<DBAF43F0>": "Element Shoot"
     },
     {
       "$id": 108,
@@ -684,7 +684,7 @@
       "$id": 112,
       "<8C7DD24D>": "<23C3CE52>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Star Fall"
+      "<DBAF43F0>": "Starfall"
     },
     {
       "$id": 113,
@@ -720,7 +720,7 @@
       "$id": 118,
       "<8C7DD24D>": "<FDB8FD47>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Trickshot"
+      "<DBAF43F0>": "Tricky Shot"
     },
     {
       "$id": 119,
@@ -768,7 +768,7 @@
       "$id": 126,
       "<8C7DD24D>": "<244C7F3D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Gloroious Edge"
+      "<DBAF43F0>": "Glorious Edge"
     },
     {
       "$id": 127,
@@ -780,7 +780,7 @@
       "$id": 128,
       "<8C7DD24D>": "<B1E5A294>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Celestial Strike"
+      "<DBAF43F0>": "Heavenly Strike"
     },
     {
       "$id": 129,
@@ -798,7 +798,7 @@
       "$id": 131,
       "<8C7DD24D>": "<3C6F74B4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Deflector Field"
+      "<DBAF43F0>": "Aegis Field"
     },
     {
       "$id": 132,
@@ -810,7 +810,7 @@
       "$id": 133,
       "<8C7DD24D>": "<3DF14956>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Rank Splitter"
+      "<DBAF43F0>": "Army Breaker"
     },
     {
       "$id": 134,
@@ -828,13 +828,13 @@
       "$id": 136,
       "<8C7DD24D>": "<EFEC43B7>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Profound Strength"
+      "<DBAF43F0>": "Heavenly Force"
     },
     {
       "$id": 137,
       "<8C7DD24D>": "<92446075>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "All-Slayer"
+      "<DBAF43F0>": "Eradication"
     },
     {
       "$id": 138,
@@ -852,7 +852,7 @@
       "$id": 140,
       "<8C7DD24D>": "<A47D3A4D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Demise Thrust"
+      "<DBAF43F0>": "Crushing Thrust"
     },
     {
       "$id": 141,
@@ -876,7 +876,7 @@
       "$id": 144,
       "<8C7DD24D>": "<CD56C464>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Etched Deep"
+      "<DBAF43F0>": "Engrave End"
     },
     {
       "$id": 145,
@@ -924,7 +924,7 @@
       "$id": 152,
       "<8C7DD24D>": "<5957F1E6>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Driving Arrow"
+      "<DBAF43F0>": "Drive Arrow"
     },
     {
       "$id": 153,
@@ -936,7 +936,7 @@
       "$id": 154,
       "<8C7DD24D>": "<202EA258>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Force of Nature"
+      "<DBAF43F0>": "Nature Force"
     },
     {
       "$id": 155,
@@ -948,7 +948,7 @@
       "$id": 156,
       "<8C7DD24D>": "<4E3DB8AC>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Rapid Shot"
+      "<DBAF43F0>": "Rapid Shoot"
     },
     {
       "$id": 157,
@@ -960,31 +960,31 @@
       "$id": 158,
       "<8C7DD24D>": "<EE394784>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Refreshing Rain"
+      "<DBAF43F0>": "Blessing Rain"
     },
     {
       "$id": 159,
       "<8C7DD24D>": "<87E4FE36>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Demon Slayer"
+      "<DBAF43F0>": "Demon-Cutting Blade"
     },
     {
       "$id": 160,
       "<8C7DD24D>": "<FE8453F3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eye of the Storm"
+      "<DBAF43F0>": "Whirlwind"
     },
     {
       "$id": 161,
       "<8C7DD24D>": "<B086A89D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Soaring Tempest"
+      "<DBAF43F0>": "Thousand Blades Soar"
     },
     {
       "$id": 162,
       "<8C7DD24D>": "<45C681E7>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Wind Sickle"
+      "<DBAF43F0>": "Kamaitachi"
     },
     {
       "$id": 163,
@@ -996,13 +996,13 @@
       "$id": 164,
       "<8C7DD24D>": "<D89038F1>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Ascension Blade"
+      "<DBAF43F0>": "Asura Flash Blade"
     },
     {
       "$id": 165,
       "<8C7DD24D>": "<7D5598CE>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Jaws of Death"
+      "<DBAF43F0>": "Nine Deaths, One Kill"
     },
     {
       "$id": 166,
@@ -1014,13 +1014,13 @@
       "$id": 167,
       "<8C7DD24D>": "<108E0E31>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Blossom Dance"
+      "<DBAF43F0>": "Wild Cherry Blossom Dance"
     },
     {
       "$id": 168,
       "<8C7DD24D>": "<5ACE2DB0>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Resonant Flag"
+      "<DBAF43F0>": "Resonance Flag"
     },
     {
       "$id": 169,
@@ -1092,7 +1092,7 @@
       "$id": 180,
       "<8C7DD24D>": "<4178C294>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Fury Reaper"
+      "<DBAF43F0>": "Furious Reaper"
     },
     {
       "$id": 181,
@@ -1104,13 +1104,13 @@
       "$id": 182,
       "<8C7DD24D>": "<698D596E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Hundred Shells"
+      "<DBAF43F0>": "Hundred Mortal"
     },
     {
       "$id": 183,
       "<8C7DD24D>": "<9411692C>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Havoc Slayer"
+      "<DBAF43F0>": "Havoc Ray"
     },
     {
       "$id": 184,
@@ -1122,19 +1122,19 @@
       "$id": 185,
       "<8C7DD24D>": "<C438B409>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Viral Vector"
+      "<DBAF43F0>": "Infect Throw"
     },
     {
       "$id": 186,
       "<8C7DD24D>": "<E92D6A0D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Focus"
+      "<DBAF43F0>": "Concentration"
     },
     {
       "$id": 187,
       "<8C7DD24D>": "<4FB3A9FD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Detonating Hit"
+      "<DBAF43F0>": "Detonation Hit"
     },
     {
       "$id": 188,
@@ -1158,13 +1158,13 @@
       "$id": 191,
       "<8C7DD24D>": "<E3A9353A>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Rampaging Fists"
+      "<DBAF43F0>": "Rampage Knuckle"
     },
     {
       "$id": 192,
       "<8C7DD24D>": "<753A9CAC>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Destructive Charge"
+      "<DBAF43F0>": "Destroy Charge"
     },
     {
       "$id": 193,
@@ -1194,7 +1194,7 @@
       "$id": 197,
       "<8C7DD24D>": "<D4615F94>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Superstorm"
+      "<DBAF43F0>": "Tempest"
     },
     {
       "$id": 198,
@@ -1206,7 +1206,7 @@
       "$id": 199,
       "<8C7DD24D>": "<5A42D20B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Executioner"
+      "<DBAF43F0>": "Execution"
     },
     {
       "$id": 200,
@@ -1230,7 +1230,7 @@
       "$id": 203,
       "<8C7DD24D>": "<29DEDDD2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Violent Streak"
+      "<DBAF43F0>": "Violence Guns"
     },
     {
       "$id": 204,
@@ -1266,7 +1266,7 @@
       "$id": 209,
       "<8C7DD24D>": "<34BD7F20>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Harmonic Wave"
+      "<DBAF43F0>": "Harmonics Wave"
     },
     {
       "$id": 210,
@@ -1284,7 +1284,7 @@
       "$id": 212,
       "<8C7DD24D>": "<4A287D6B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Driving Bullet"
+      "<DBAF43F0>": "Drive Bullet"
     },
     {
       "$id": 213,
@@ -1296,13 +1296,13 @@
       "$id": 214,
       "<8C7DD24D>": "<7DABBAED>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Tri-Shot"
+      "<DBAF43F0>": "Tri Shoot"
     },
     {
       "$id": 215,
       "<8C7DD24D>": "<923FD9CC>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Hair Trigger"
+      "<DBAF43F0>": "Powered Trigger"
     },
     {
       "$id": 216,
@@ -1332,13 +1332,13 @@
       "$id": 220,
       "<8C7DD24D>": "<5C095412>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Bounding End"
+      "<DBAF43F0>": "Circular End"
     },
     {
       "$id": 221,
       "<8C7DD24D>": "<64BCCE7A>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Glorious Wing"
+      "<DBAF43F0>": "Glory Wing"
     },
     {
       "$id": 222,
@@ -1398,7 +1398,7 @@
       "$id": 231,
       "<8C7DD24D>": "<97DB3F22>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Resonant Edge"
+      "<DBAF43F0>": "Resonance Edge"
     },
     {
       "$id": 232,
@@ -1452,19 +1452,19 @@
       "$id": 240,
       "<8C7DD24D>": "<5B8969D2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Lurking Spider"
+      "<DBAF43F0>": "Tsuchigumo"
     },
     {
       "$id": 241,
       "<8C7DD24D>": "<63DE2F23>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Grand Priest"
+      "<DBAF43F0>": "Daidaboushi"
     },
     {
       "$id": 242,
       "<8C7DD24D>": "<D6254EC5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Fleeting Form"
+      "<DBAF43F0>": "Mirror Flower, Water Moon"
     },
     {
       "$id": 243,
@@ -1476,13 +1476,13 @@
       "$id": 244,
       "<8C7DD24D>": "<71F26942>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Atomize"
+      "<DBAF43F0>": "Mijinkakure"
     },
     {
       "$id": 245,
       "<8C7DD24D>": "<B337B5D4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Eightfold Divide"
+      "<DBAF43F0>": "Hassou Happa"
     },
     {
       "$id": 246,
@@ -1500,7 +1500,7 @@
       "$id": 248,
       "<8C7DD24D>": "<A22434C4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Titan Fists"
+      "<DBAF43F0>": "Gigantic Knuckle"
     },
     {
       "$id": 249,
@@ -1548,7 +1548,7 @@
       "$id": 256,
       "<8C7DD24D>": "<C2150EF3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Hell Bound"
+      "<DBAF43F0>": "Hellbound"
     },
     {
       "$id": 257,
@@ -1578,13 +1578,13 @@
       "$id": 261,
       "<8C7DD24D>": "<C31C5087>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Magnificent Fist"
+      "<DBAF43F0>": "Great Knuckle"
     },
     {
       "$id": 262,
       "<8C7DD24D>": "<2B7917CF>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Peril Punch"
+      "<DBAF43F0>": "Dangerous Punch"
     },
     {
       "$id": 263,
@@ -1626,7 +1626,7 @@
       "$id": 269,
       "<8C7DD24D>": "<878A44B7>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Healing Rest"
+      "<DBAF43F0>": "Healing Power"
     },
     {
       "$id": 270,
@@ -1644,13 +1644,13 @@
       "$id": 272,
       "<8C7DD24D>": "<B21713D3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Bubble Cloud"
+      "<DBAF43F0>": "Bubble Mist"
     },
     {
       "$id": 273,
       "<8C7DD24D>": "<2F762328>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Burrowing Rocket"
+      "<DBAF43F0>": "Mole Rocket"
     },
     {
       "$id": 274,
@@ -1668,13 +1668,13 @@
       "$id": 276,
       "<8C7DD24D>": "<998C8A7E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Trick Dart"
+      "<DBAF43F0>": "Trick Darts"
     },
     {
       "$id": 277,
       "<8C7DD24D>": "<05F4C629>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Butterfly Dust"
+      "<DBAF43F0>": "Butterfly Powder"
     },
     {
       "$id": 278,
@@ -1686,13 +1686,13 @@
       "$id": 279,
       "<8C7DD24D>": "<EB1B1BAC>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Poison Spray"
+      "<DBAF43F0>": "Poison Soda"
     },
     {
       "$id": 280,
       "<8C7DD24D>": "<543FD0FA>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Hawk Shot"
+      "<DBAF43F0>": "Hawk Missile"
     },
     {
       "$id": 281,
@@ -1704,7 +1704,7 @@
       "$id": 282,
       "<8C7DD24D>": "<5A0937AD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Cursed Cuisine"
+      "<DBAF43F0>": "Guilty Kitchen"
     },
     {
       "$id": 283,
@@ -1716,7 +1716,7 @@
       "$id": 284,
       "<8C7DD24D>": "<ACDBDAF3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Hypnosis Lantern"
+      "<DBAF43F0>": "Hypnotic Lantern"
     },
     {
       "$id": 285,
@@ -1728,7 +1728,7 @@
       "$id": 286,
       "<8C7DD24D>": "<34AE370F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Hypnotism"
+      "<DBAF43F0>": "Hypnosis"
     },
     {
       "$id": 287,
@@ -1740,7 +1740,7 @@
       "$id": 288,
       "<8C7DD24D>": "<D8613B02>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Wild Wave"
+      "<DBAF43F0>": "Last Wild"
     },
     {
       "$id": 289,
@@ -1764,7 +1764,7 @@
       "$id": 292,
       "<8C7DD24D>": "<BD45D64E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Pointy Stick"
+      "<DBAF43F0>": "Finishing Spear"
     },
     {
       "$id": 293,
@@ -1776,7 +1776,7 @@
       "$id": 294,
       "<8C7DD24D>": "<5331949D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Draining Vacuum"
+      "<DBAF43F0>": "Vacuum Drain"
     },
     {
       "$id": 295,
@@ -1788,7 +1788,7 @@
       "$id": 296,
       "<8C7DD24D>": "<17099632>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Piercing Laser"
+      "<DBAF43F0>": "Nail Laser"
     },
     {
       "$id": 297,
@@ -1806,7 +1806,7 @@
       "$id": 299,
       "<8C7DD24D>": "<61DE2CCD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Aquaball"
+      "<DBAF43F0>": "Aqua Ball"
     },
     {
       "$id": 300,
@@ -1818,13 +1818,13 @@
       "$id": 301,
       "<8C7DD24D>": "<C6B70C24>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Cavalry"
+      "<DBAF43F0>": "Assault Club"
     },
     {
       "$id": 302,
       "<8C7DD24D>": "<BAB4169E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Trout Upstream Jump"
+      "<DBAF43F0>": "Trout Salchow"
     },
     {
       "$id": 303,
@@ -1836,7 +1836,7 @@
       "$id": 304,
       "<8C7DD24D>": "<2DD4B4CD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Assault Attack"
+      "<DBAF43F0>": "All-Out Attack"
     },
     {
       "$id": 305,
@@ -1866,13 +1866,13 @@
       "$id": 309,
       "<8C7DD24D>": "<A9699D76>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Psychowave"
+      "<DBAF43F0>": "Psycho Wave"
     },
     {
       "$id": 310,
       "<8C7DD24D>": "<36C69410>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Vampire Bat"
+      "<DBAF43F0>": "Drain Bat"
     },
     {
       "$id": 311,
@@ -1890,13 +1890,13 @@
       "$id": 313,
       "<8C7DD24D>": "<EC7F6442>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Transient Bond"
+      "<DBAF43F0>": "Ephemeral Wedge"
     },
     {
       "$id": 314,
       "<8C7DD24D>": "<EAA32F5F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Gatling Peck"
+      "<DBAF43F0>": "Gatling Beak"
     },
     {
       "$id": 315,
@@ -1932,19 +1932,19 @@
       "$id": 320,
       "<8C7DD24D>": "<0C01DFE3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Double Strike"
+      "<DBAF43F0>": "Double Bat"
     },
     {
       "$id": 321,
       "<8C7DD24D>": "<969824C5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Dig"
+      "<DBAF43F0>": "Hole Dig"
     },
     {
       "$id": 322,
       "<8C7DD24D>": "<AEF44BA3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Ministorm"
+      "<DBAF43F0>": "Mini Storm"
     },
     {
       "$id": 323,
@@ -1956,7 +1956,7 @@
       "$id": 324,
       "<8C7DD24D>": "<75ADE684>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Spider Web"
+      "<DBAF43F0>": "Spider Net"
     },
     {
       "$id": 325,
@@ -1968,7 +1968,7 @@
       "$id": 326,
       "<8C7DD24D>": "<8621E370>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Toxic Gas"
+      "<DBAF43F0>": "Balloon Gas"
     },
     {
       "$id": 327,
@@ -1980,7 +1980,7 @@
       "$id": 328,
       "<8C7DD24D>": "<229266E5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Elimination Beam"
+      "<DBAF43F0>": "Eliminate Beam"
     },
     {
       "$id": 329,
@@ -1992,7 +1992,7 @@
       "$id": 330,
       "<8C7DD24D>": "<2111AEA7>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Evasive Posture"
+      "<DBAF43F0>": "Ironclad"
     },
     {
       "$id": 331,
@@ -2076,7 +2076,7 @@
       "$id": 344,
       "<8C7DD24D>": "<C30300F9>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Platinum Shards"
+      "<DBAF43F0>": "Platinum Shred"
     },
     {
       "$id": 345,
@@ -2106,7 +2106,7 @@
       "$id": 349,
       "<8C7DD24D>": "<D8C1BF85>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Backspin Punch"
+      "<DBAF43F0>": "Backspin Knuckle"
     },
     {
       "$id": 350,
@@ -2118,13 +2118,13 @@
       "$id": 351,
       "<8C7DD24D>": "<CFF13EA8>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Revolt Uppercut"
+      "<DBAF43F0>": "Revolt Upper"
     },
     {
       "$id": 352,
       "<8C7DD24D>": "<9578CB7D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Detonating Hit"
+      "<DBAF43F0>": "Detonation Hit"
     },
     {
       "$id": 353,
@@ -2178,7 +2178,7 @@
       "$id": 361,
       "<8C7DD24D>": "<B7925B46>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Skyfoil"
+      "<DBAF43F0>": "Sky Fall"
     },
     {
       "$id": 362,
@@ -2196,7 +2196,7 @@
       "$id": 364,
       "<8C7DD24D>": "<9FD3F218>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Motor Lifter"
+      "<DBAF43F0>": "Motor Raiser"
     },
     {
       "$id": 365,
@@ -2208,7 +2208,7 @@
       "$id": 366,
       "<8C7DD24D>": "<6AA0A057>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Steady Assault"
+      "<DBAF43F0>": "Strong Assault"
     },
     {
       "$id": 367,
@@ -2238,7 +2238,7 @@
       "$id": 371,
       "<8C7DD24D>": "<CFC734ED>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Spider Lily"
+      "<DBAF43F0>": "Cluster Amaryllis"
     },
     {
       "$id": 372,
@@ -2250,19 +2250,19 @@
       "$id": 373,
       "<8C7DD24D>": "<E19FE5C7>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Flare Aria"
+      "<DBAF43F0>": "Blazing Flame Aria"
     },
     {
       "$id": 374,
       "<8C7DD24D>": "<9A31539E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Daybreak Hymn"
+      "<DBAF43F0>": "Daybreak Aria"
     },
     {
       "$id": 375,
       "<8C7DD24D>": "<D47882B5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Burning Ballad"
+      "<DBAF43F0>": "Fiery Heaven Aria"
     },
     {
       "$id": 376,
@@ -2274,7 +2274,7 @@
       "$id": 377,
       "<8C7DD24D>": "<8A39C6AE>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Elysian Anthem"
+      "<DBAF43F0>": "Heaven-Roaring Flame Aria"
     },
     {
       "$id": 378,
@@ -2310,7 +2310,7 @@
       "$id": 383,
       "<8C7DD24D>": "<AA8B1B94>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Monado Purge"
+      "<DBAF43F0>": "Monado Breaker"
     },
     {
       "$id": 384,
@@ -2328,7 +2328,7 @@
       "$id": 386,
       "<8C7DD24D>": "<6517BA18>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Double Spinning Edge"
+      "<DBAF43F0>": "Double Spin Edge"
     },
     {
       "$id": 387,
@@ -2358,13 +2358,13 @@
       "$id": 391,
       "<8C7DD24D>": "<70203A7D>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Infinity Blade"
+      "<DBAF43F0>": "Infinite Blade"
     },
     {
       "$id": 392,
       "<8C7DD24D>": "<FCBC13AD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Detonating Wave"
+      "<DBAF43F0>": "Detonation Wave"
     },
     {
       "$id": 393,
@@ -2376,7 +2376,7 @@
       "$id": 394,
       "<8C7DD24D>": "<BA8C86D1>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Demolition Bullet"
+      "<DBAF43F0>": "Demolish Bullet"
     },
     {
       "$id": 395,
@@ -2388,13 +2388,13 @@
       "$id": 396,
       "<8C7DD24D>": "<5C1C22D3>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Bounding Ray"
+      "<DBAF43F0>": "Circular Ray"
     },
     {
       "$id": 397,
       "<8C7DD24D>": "<B12EA313>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Compound Force"
+      "<DBAF43F0>": "Multiple Force"
     },
     {
       "$id": 398,
@@ -2406,7 +2406,7 @@
       "$id": 399,
       "<8C7DD24D>": "<EF5F4218>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Detonating Punch"
+      "<DBAF43F0>": "Detonation Knuckle"
     },
     {
       "$id": 400,
@@ -2418,13 +2418,13 @@
       "$id": 401,
       "<8C7DD24D>": "<CDF9BCAE>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Detonating Revolt"
+      "<DBAF43F0>": "Detonation Revolt"
     },
     {
       "$id": 402,
       "<8C7DD24D>": "<8D7A5D46>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Raging Punch"
+      "<DBAF43F0>": "Raging Knuckle"
     },
     {
       "$id": 403,
@@ -2442,7 +2442,7 @@
       "$id": 405,
       "<8C7DD24D>": "<0B7A8221>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Energy Punch"
+      "<DBAF43F0>": "Energy Knuckle"
     },
     {
       "$id": 406,
@@ -2496,7 +2496,7 @@
       "$id": 414,
       "<8C7DD24D>": "<575710FD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Shaker Foil"
+      "<DBAF43F0>": "Shaker Fall"
     },
     {
       "$id": 415,
@@ -2550,7 +2550,7 @@
       "$id": 423,
       "<8C7DD24D>": "<633F06C1>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Machine Lifter"
+      "<DBAF43F0>": "Machine Raiser"
     },
     {
       "$id": 424,
@@ -2562,55 +2562,55 @@
       "$id": 425,
       "<8C7DD24D>": "<0C63F978>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Steady Machine"
+      "<DBAF43F0>": "Strong Machine"
     },
     {
       "$id": 426,
       "<8C7DD24D>": "<F82F1F64>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Bloom Hymn"
+      "<DBAF43F0>": "Cluster Amaryllis Aria"
     },
     {
       "$id": 427,
       "<8C7DD24D>": "<FE5A56F5>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Garland Hymn"
+      "<DBAF43F0>": "Great Garland Aria"
     },
     {
       "$id": 428,
       "<8C7DD24D>": "<08C617D4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Flare Hymn"
+      "<DBAF43F0>": "Flame Duet"
     },
     {
       "$id": 429,
       "<8C7DD24D>": "<3EA4BFFD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Burning Bloom"
+      "<DBAF43F0>": "Fiery Heaven Flower"
     },
     {
       "$id": 430,
       "<8C7DD24D>": "<C8487B55>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Burning Garland"
+      "<DBAF43F0>": "Heavenly Fire Ring"
     },
     {
       "$id": 431,
       "<8C7DD24D>": "<D7CD81E8>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Flare Ballad"
+      "<DBAF43F0>": "Heavenly Flame Aria"
     },
     {
       "$id": 432,
       "<8C7DD24D>": "<564C1D67>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Meteor Bloom"
+      "<DBAF43F0>": "Meteor Flower"
     },
     {
       "$id": 433,
       "<8C7DD24D>": "<EAF1911C>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Great Flame"
+      "<DBAF43F0>": "Great Fireworks"
     },
     {
       "$id": 434,
@@ -2658,19 +2658,19 @@
       "$id": 441,
       "<8C7DD24D>": "<AC4B4681>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Purge Stream"
+      "<DBAF43F0>": "Breaker Stream"
     },
     {
       "$id": 442,
       "<8C7DD24D>": "<8649FF03>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Heavy Purge"
+      "<DBAF43F0>": "Heavy Breaker"
     },
     {
       "$id": 443,
       "<8C7DD24D>": "<CDB89DEE>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Purge Edge"
+      "<DBAF43F0>": "Breaker Edge"
     },
     {
       "$id": 444,
@@ -2682,7 +2682,7 @@
       "$id": 445,
       "<8C7DD24D>": "<B76E6F5A>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Double Spinning Blaze"
+      "<DBAF43F0>": "Double Spin Blaze"
     },
     {
       "$id": 446,
@@ -2700,7 +2700,7 @@
       "$id": 448,
       "<8C7DD24D>": "<BE7E6561>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Double Spinning Smash"
+      "<DBAF43F0>": "Double Spin Smash"
     },
     {
       "$id": 449,
@@ -2718,7 +2718,7 @@
       "$id": 451,
       "<8C7DD24D>": "<050897B8>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Double Spinning Bash"
+      "<DBAF43F0>": "Double Spin Bash"
     },
     {
       "$id": 452,
@@ -2730,7 +2730,7 @@
       "$id": 453,
       "<8C7DD24D>": "<A74C7489>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Detonating Impulse"
+      "<DBAF43F0>": "Detonation Impulse"
     },
     {
       "$id": 454,
@@ -2742,13 +2742,13 @@
       "$id": 455,
       "<8C7DD24D>": "<A25A68B4>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Demolition Impulse"
+      "<DBAF43F0>": "Demolish Impulse"
     },
     {
       "$id": 456,
       "<8C7DD24D>": "<1D40294E>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Bounding Wave"
+      "<DBAF43F0>": "Circular Wave"
     },
     {
       "$id": 457,
@@ -2760,25 +2760,25 @@
       "$id": 458,
       "<8C7DD24D>": "<5014FCCB>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Bounding Bullet"
+      "<DBAF43F0>": "Circular Bullet"
     },
     {
       "$id": 459,
       "<8C7DD24D>": "<F7591CA2>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Detonating Force"
+      "<DBAF43F0>": "Detonation Force"
     },
     {
       "$id": 460,
       "<8C7DD24D>": "<579B7E3B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Compound Lightning"
+      "<DBAF43F0>": "Multiple Lightning"
     },
     {
       "$id": 461,
       "<8C7DD24D>": "<B8DAD6FF>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Compound Bullet"
+      "<DBAF43F0>": "Multiple Bullet"
     },
     {
       "$id": 462,
@@ -2868,7 +2868,7 @@
       "$id": 476,
       "<8C7DD24D>": "<66DB9C1F>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Tri-Calamity"
+      "<DBAF43F0>": "Tri Disaster"
     }
   ]
 }

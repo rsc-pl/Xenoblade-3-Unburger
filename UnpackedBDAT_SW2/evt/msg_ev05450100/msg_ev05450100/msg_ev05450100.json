@@ -1,0 +1,270 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05450100_0010",
+      "style": 124,
+      "name": "Another Moebius[ML:line len=1]?"
+    },
+    {
+      "$id": 2,
+      "label": "ev05450100_0015",
+      "style": 124,
+      "name": "That Moebius[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05450100_0020",
+      "style": 124,
+      "name": "X, huh[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev05450100_0025",
+      "style": 124,
+      "name": "X."
+    },
+    {
+      "$id": 5,
+      "label": "ev05450100_0030",
+      "style": 124,
+      "name": "The Interlink[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05450100_0035",
+      "style": 124,
+      "name": "Was she the one who did it?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05450100_0040",
+      "style": 124,
+      "name": "Lanz!"
+    },
+    {
+      "$id": 8,
+      "label": "ev05450100_0050",
+      "style": 124,
+      "name": "Sena!"
+    },
+    {
+      "$id": 9,
+      "label": "ev05450100_0060",
+      "style": 124,
+      "name": "Are you alright?!"
+    },
+    {
+      "$id": 10,
+      "label": "ev05450100_0070",
+      "style": 124,
+      "name": "Bastard[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05450100_0080",
+      "style": 124,
+      "name": "Sena[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev05450100_0090",
+      "style": 124,
+      "name": "I'm sorry, Mio-chan..."
+    },
+    {
+      "$id": 13,
+      "label": "ev05450100_0095",
+      "style": 124,
+      "name": "I couldn't... make it work."
+    },
+    {
+      "$id": 14,
+      "label": "ev05450100_0100",
+      "style": 124,
+      "name": "It's okay[ML:line len=1] Don't worry about that[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev05450100_0110",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?!"
+    },
+    {
+      "$id": 16,
+      "label": "ev05450100_0120",
+      "style": 124,
+      "name": "Now then[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05450100_0125",
+      "style": 124,
+      "name": "Sorry that interruption spoiled the fun."
+    },
+    {
+      "$id": 18,
+      "label": "ev05450100_0130",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev05450100_0140",
+      "style": 124,
+      "name": "I have sealed away your \"power.\"[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev05450100_0150",
+      "style": 124,
+      "name": "Now you have no means of defeating me[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "label": "ev05450100_0160",
+      "style": 124,
+      "name": "[ML:undisp ]Ngh[ML:line len=1]!"
+    },
+    {
+      "$id": 22,
+      "label": "ev05450100_0170",
+      "style": 124,
+      "name": "M-My Blade?!"
+    },
+    {
+      "$id": 23,
+      "label": "ev05450100_0175",
+      "style": 124,
+      "name": "It won't come out?!"
+    },
+    {
+      "$id": 24,
+      "label": "ev05450100_0180",
+      "style": 124,
+      "name": "Wh-Why?!"
+    },
+    {
+      "$id": 25,
+      "label": "ev05450100_0190",
+      "style": 124,
+      "name": "This has never happened before. Not once[ML:line len=1 ]"
+    },
+    {
+      "$id": 26,
+      "label": "ev05450100_0200",
+      "style": 124,
+      "name": "[ML:undisp ]Guaah!"
+    },
+    {
+      "$id": 27,
+      "label": "ev05450100_0210",
+      "style": 124,
+      "name": "[ML:undisp ]Wha-!"
+    },
+    {
+      "$id": 28,
+      "label": "ev05450100_0220",
+      "style": 124,
+      "name": "Anton!"
+    },
+    {
+      "$id": 29,
+      "label": "ev05450100_0230",
+      "style": 124,
+      "name": "You bastard!"
+    },
+    {
+      "$id": 30,
+      "label": "ev05450100_0240",
+      "style": 124,
+      "name": "[ML:undisp ]Kukuku[ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev05450100_0250",
+      "style": 124,
+      "name": "It seems you were trying to let them escape,[ML:line ]"
+    },
+    {
+      "$id": 32,
+      "label": "ev05450100_0251",
+      "style": 124,
+      "name": "but unexpectedly, things don't go\naccording to plan, do they?"
+    },
+    {
+      "$id": 33,
+      "label": "ev05450100_0260",
+      "style": 124,
+      "name": "After you cut him down yourself[ML:line len=1]"
+    },
+    {
+      "$id": 34,
+      "label": "ev05450100_0270",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 35,
+      "label": "ev05450100_0280",
+      "style": 124,
+      "name": "Sorry, Noah... I really did end up being dead weight[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev05450100_0290",
+      "style": 124,
+      "name": "I told you there was no way to win, didn't I?"
+    },
+    {
+      "$id": 37,
+      "label": "ev05450100_0300",
+      "style": 124,
+      "name": "Here's what I mean."
+    },
+    {
+      "$id": 38,
+      "label": "ev05450100_0310",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev05450100_0320",
+      "style": 124,
+      "name": "[ML:line len=1]Entertainment."
+    },
+    {
+      "$id": 40,
+      "label": "ev05450100_0330",
+      "style": 124,
+      "name": "What?"
+    },
+    {
+      "$id": 41,
+      "label": "ev05450100_0340",
+      "style": 124,
+      "name": "I have just thought of some truly wonderful entertainment."
+    },
+    {
+      "$id": 42,
+      "label": "ev05450100_0350",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<19AEE874>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Thank you. That will be all."
+      "<DBAF43F0>": "Sorry. Thanks for your hard work[ML:line len=1 ]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<AEFF9D53>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Monica..."
+      "<DBAF43F0>": "Monica[ML:line len=1]"
     },
     {
       "$id": 3,
@@ -42,13 +42,13 @@
       "$id": 5,
       "<8C7DD24D>": "<9CB10E7F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Love...?"
+      "<DBAF43F0>": "Love[ML:line len=1]?"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<B471ED4E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The feeling of caring for and\nlonging for someone precious..."
+      "<DBAF43F0>": "The feeling of caring for and\nlonging for someone precious[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<F2DD3FD8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Or rather..."
+      "<DBAF43F0>": "Or rather[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<2AF2C470>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }

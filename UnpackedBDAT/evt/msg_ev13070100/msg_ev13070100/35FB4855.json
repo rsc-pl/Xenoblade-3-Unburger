@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<C35A348B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Nice weather. Nice morning."
+      "<DBAF43F0>": "Nice weather again today. Nice morning."
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<12F2F912>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -42,13 +42,13 @@
       "$id": 5,
       "<8C7DD24D>": "<F2F2FEEF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Good... morning."
+      "<DBAF43F0>": "Good[ML:line len=1] morning."
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<B0E4021C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Good morning."
+      "<DBAF43F0>": "Morning[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<8A048A30>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch..."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<C6DBBC40>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Tch..."
+      "<DBAF43F0>": "[ML:undisp ]Tch[ML:line len=1 ]"
     }
   ]
 }

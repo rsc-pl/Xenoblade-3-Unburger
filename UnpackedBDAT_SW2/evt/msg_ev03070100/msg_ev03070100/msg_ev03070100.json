@@ -1,0 +1,234 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03070100_0010",
+      "style": 124,
+      "name": "I don't like people telling other people's stories without permission."
+    },
+    {
+      "$id": 2,
+      "label": "ev03070100_0020",
+      "style": 124,
+      "name": "Bolearis."
+    },
+    {
+      "$id": 3,
+      "label": "ev03070100_0030",
+      "style": 124,
+      "name": "C-Commander!?"
+    },
+    {
+      "$id": 4,
+      "label": "ev03070100_0040",
+      "style": 124,
+      "name": "M-My apologies... I got carried away[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03070100_0050",
+      "style": 124,
+      "name": "Heh. I'm joking."
+    },
+    {
+      "$id": 6,
+      "label": "ev03070100_0060",
+      "style": 124,
+      "name": "Ethel[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03070100_0070",
+      "style": 124,
+      "name": "It was what you would call a scandal."
+    },
+    {
+      "$id": 8,
+      "label": "ev03070100_0080",
+      "style": 124,
+      "name": "I was stripped of my Silver rank by the [System:Ruby rt=Castle ]homeland[/System:Ruby],"
+    },
+    {
+      "$id": 9,
+      "label": "ev03070100_0085",
+      "style": 124,
+      "name": "and we became Dirt-rank."
+    },
+    {
+      "$id": 10,
+      "label": "ev03070100_0090",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev03070100_0100",
+      "style": 124,
+      "name": "Look[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev03070100_0110",
+      "style": 124,
+      "name": "Even after we became the lowest of the\nlow, they all still chose to follow me."
+    },
+    {
+      "$id": 13,
+      "label": "ev03070100_0120",
+      "style": 124,
+      "name": "Even though they may not live to see tomorrow."
+    },
+    {
+      "$id": 14,
+      "label": "ev03070100_0130",
+      "style": 124,
+      "name": "That is why I must win."
+    },
+    {
+      "$id": 15,
+      "label": "ev03070100_0140",
+      "style": 124,
+      "name": "Against Kamunabi."
+    },
+    {
+      "$id": 16,
+      "label": "ev03070100_0150",
+      "style": 124,
+      "name": "Huh? But you don't have to anymore[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev03070100_0160",
+      "style": 124,
+      "name": "It's true that we are no longer\nbound by the Fire Clock of Life."
+    },
+    {
+      "$id": 18,
+      "label": "ev03070100_0170",
+      "style": 124,
+      "name": "But that has nothing to do with this."
+    },
+    {
+      "$id": 19,
+      "label": "ev03070100_0180",
+      "style": 124,
+      "name": "How is it different?"
+    },
+    {
+      "$id": 20,
+      "label": "ev03070100_0190",
+      "style": 124,
+      "name": "Will... pride... wishes... joy[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev03070100_0200",
+      "style": 124,
+      "name": "It's difficult to put into words,"
+    },
+    {
+      "$id": 22,
+      "label": "ev03070100_0205",
+      "style": 124,
+      "name": "but that's the gist of it."
+    },
+    {
+      "$id": 23,
+      "label": "ev03070100_0210",
+      "style": 124,
+      "name": "My remaining time is limited."
+    },
+    {
+      "$id": 24,
+      "label": "ev03070100_0215",
+      "style": 124,
+      "name": "My soldiers understand that."
+    },
+    {
+      "$id": 25,
+      "label": "ev03070100_0220",
+      "style": 124,
+      "name": "For me[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev03070100_0230",
+      "style": 124,
+      "name": "no, for all of us..."
+    },
+    {
+      "$id": 27,
+      "label": "ev03070100_0235",
+      "style": 124,
+      "name": "a rematch with Kamunabi is everything."
+    },
+    {
+      "$id": 28,
+      "label": "ev03070100_0240",
+      "style": 124,
+      "name": "That is how we will spend the little life we have left."
+    },
+    {
+      "$id": 29,
+      "label": "ev03070100_0250",
+      "style": 124,
+      "name": "How to use... one's life[ML:line len=1 ]"
+    },
+    {
+      "$id": 30,
+      "label": "ev03070100_0260",
+      "style": 124,
+      "name": "I see[ML:line len=1] On an emotional level,\nI suppose I can see where they're coming from."
+    },
+    {
+      "$id": 31,
+      "label": "ev03070100_0270",
+      "style": 124,
+      "name": "You do?"
+    },
+    {
+      "$id": 32,
+      "label": "ev03070100_0280",
+      "style": 124,
+      "name": "I didn't say I understood. I only said\nI could see where they're coming from."
+    },
+    {
+      "$id": 33,
+      "label": "ev03070100_0290",
+      "style": 124,
+      "name": "Well then[ML:line len=1] let us end the idle chat here."
+    },
+    {
+      "$id": 34,
+      "label": "ev03070100_0300",
+      "style": 124,
+      "name": "Based on our talk last night, your\ndestination is the land of the Great Sword, correct?"
+    },
+    {
+      "$id": 35,
+      "label": "ev03070100_0310",
+      "style": 124,
+      "name": "That's right."
+    },
+    {
+      "$id": 36,
+      "label": "ev03070100_0320",
+      "style": 124,
+      "name": "Follow me."
+    }
+  ]
+}

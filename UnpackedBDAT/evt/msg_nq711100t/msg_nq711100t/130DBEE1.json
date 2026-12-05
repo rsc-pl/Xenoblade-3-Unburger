@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Rex... You have that look on your face\nthat says you want to cook something."
+      "<DBAF43F0>": "Rex[ML:line len=1 ] You look like you want\nto cook something for us."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I do not have that kind of face."
+      "<DBAF43F0>": "I don't look like that."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But I am thinking about it..."
+      "<DBAF43F0>": "But I have been thinking about it[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ftheri Torpedo Wrap. You\nlike it, don't you?"
+      "<DBAF43F0>": "Berarita Bastiil. You\nlike it, don't you?"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see... I thought it was a\nfavorite of all young people."
+      "<DBAF43F0>": "I see[ML:line len=1 ]\nI thought all young people loved it."
     },
     {
       "$id": 7,

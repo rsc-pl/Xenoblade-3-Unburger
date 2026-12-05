@@ -1,0 +1,124 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<3E20D2FE>",
+      "<ACF3531A>": "zp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Who are you?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<00EC30E4>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Don't be so wary. I'm\nfrom the City too."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<B81F88B2>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There's a Liberator base up\nahead. It's safe there."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<15DC52E4>",
+      "<ACF3531A>": "zp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...The Liberators? Who are\nthey? I've never heard of them."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<9BA025D2>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Anyway, all the survivors are gathered\nthere. You'll understand once you go."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<9D547015>",
+      "<ACF3531A>": "zp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Very well. At this rate, I'll just\nend up dying on the road anyway."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<940BB4FE>",
+      "<ACF3531A>": "zp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's just a matter of\ndying now or dying later."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<DD50B6F5>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33026,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're a pretty pessimistic old man.\n...Can't say I blame you."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<CF018593>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 79,
+      "<DBAF43F0>": "Kalman is now under the\nprotection of Colony 9."
+    }
+  ]
+}

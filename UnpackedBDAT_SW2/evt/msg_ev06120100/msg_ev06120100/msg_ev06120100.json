@@ -1,0 +1,126 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06120100_0010",
+      "style": 124,
+      "name": "There are always two paths before every person[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06120100_0015",
+      "style": 124,
+      "name": "Right, or left[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev06120100_0020",
+      "style": 124,
+      "name": "What lies at the end of the path you choose?"
+    },
+    {
+      "$id": 4,
+      "label": "ev06120100_0025",
+      "style": 124,
+      "name": "Hope? Or despair[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06120100_0030",
+      "style": 124,
+      "name": "Again and again, an unfathomable\nnumber of choices."
+    },
+    {
+      "$id": 6,
+      "label": "ev06120100_0035",
+      "style": 124,
+      "name": "You—and everyone—have made them."
+    },
+    {
+      "$id": 7,
+      "label": "ev06120100_0040",
+      "style": 124,
+      "name": "If you are satisfied with the outcome, then all is well."
+    },
+    {
+      "$id": 8,
+      "label": "ev06120100_0045",
+      "style": 124,
+      "name": "But what do you do when you are not satisfied?"
+    },
+    {
+      "$id": 9,
+      "label": "ev06120100_9010",
+      "style": 124,
+      "name": "Do you break down in grief[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev06120100_9020",
+      "style": 124,
+      "name": "Or do you let your anger boil over[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev06120100_9030",
+      "style": 124,
+      "name": "Have you never wished for time to stop[ML:line len=1 ]"
+    },
+    {
+      "$id": 12,
+      "label": "ev06120100_9040",
+      "style": 124,
+      "name": "for the \"now\" to continue forever[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06120100_0050",
+      "style": 124,
+      "name": "Even beyond adulthood and the laws of this world...\nthere still appear—"
+    },
+    {
+      "$id": 14,
+      "label": "ev06120100_0055",
+      "style": 124,
+      "name": "the lives of you two."
+    },
+    {
+      "$id": 15,
+      "label": "ev06120100_0060",
+      "style": 124,
+      "name": "I was utterly captivated by them."
+    },
+    {
+      "$id": 16,
+      "label": "ev06120100_0070",
+      "style": 124,
+      "name": "My name is Z."
+    },
+    {
+      "$id": 17,
+      "label": "ev06120100_0075",
+      "style": 124,
+      "name": "The one who rules this [System:Ruby rt=Moebius ]world[/System:Ruby][ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev06120100_0080",
+      "style": 124,
+      "name": "I shall grant[ML:line len=1] that wish."
+    }
+  ]
+}

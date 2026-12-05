@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<95D71157>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What the[ML:line len=1]!? A smokescreen!?"
+      "<DBAF43F0>": "What the—!? A smokescreen!?"
     },
     {
       "$id": 3,
@@ -84,7 +84,7 @@
       "$id": 12,
       "<8C7DD24D>": "<B7826E9A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This smoke... it's a paralyzing agent!"
+      "<DBAF43F0>": "This smoke... is it from paralyzing shots?"
     },
     {
       "$id": 13,
@@ -96,13 +96,13 @@
       "$id": 14,
       "<8C7DD24D>": "<D55D3FBA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They are Agnian soldiers, desu mo!"
+      "<DBAF43F0>": "They are Agnian soldiers, mo!"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<74156B66>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Th-This fighting style..."
+      "<DBAF43F0>": "Th-This fighting style[ML:line len=1]"
     },
     {
       "$id": 16,
@@ -114,7 +114,7 @@
       "$id": 17,
       "<8C7DD24D>": "<BA02DCCB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The special tactics of Colony 13..."
+      "<DBAF43F0>": "The special tactics of Colony 13[ML:line len=1]"
     },
     {
       "$id": 18,
@@ -132,13 +132,13 @@
       "$id": 20,
       "<8C7DD24D>": "<04E8A6F3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I don't understand... Why are they using these tactics...?"
+      "<DBAF43F0>": "I don't understand[ML:line len=1 ]\nWhy are they using these tactics[ML:line len=1 ]"
     },
     {
       "$id": 21,
       "<8C7DD24D>": "<CBB95BC5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is it really... the Commander?"
+      "<DBAF43F0>": "Is it really the Commander[ML:line len=1]?"
     },
     {
       "$id": 22,
@@ -156,13 +156,13 @@
       "$id": 24,
       "<8C7DD24D>": "<F0D0D0D4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]"
     },
     {
       "$id": 25,
       "<8C7DD24D>": "<05565497>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The water..."
+      "<DBAF43F0>": "The water[ML:line len=1]"
     },
     {
       "$id": 26,
@@ -192,7 +192,7 @@
       "$id": 30,
       "<8C7DD24D>": "<E0EE9FB8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 31,
@@ -216,7 +216,7 @@
       "$id": 34,
       "<8C7DD24D>": "<1CF5601A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yes... we have to retreat. For now, I\njudge that to be our best option."
+      "<DBAF43F0>": "[ML:line len=1]Yes... we have to retreat. For now, I\njudge that to be our best option."
     },
     {
       "$id": 35,

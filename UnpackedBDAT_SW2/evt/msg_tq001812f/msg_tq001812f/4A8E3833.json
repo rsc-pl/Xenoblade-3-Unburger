@@ -1,0 +1,354 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<41E071B3>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Haa... Haa...\nHeyyy... are we there yet...?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<2CA94D67>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We are about halfway there.\nJust a little more."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<8036D57B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's not a little at all..."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<86122335>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You've all got a long way to go!\nMore strength training! More strength training!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<6EA913E9>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sena, with only muscle training,\nyou may gain strength, but you\nwill not build endurance."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<010762F0>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eh... is that so?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<19232DB5>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The secret to training is not to focus on\none part alone, but to train your whole\nbody evenly and keep it in balance."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<F90876A8>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You may be fine for now, but if you\ncontinue like this, you'll soon tire out."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<0149EF94>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see...!"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<972B698A>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's strange... I'm certain\nI've taught you this before."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<C6DF051A>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ugh! I-I'm sorry..."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<E50C266B>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And you look like you've still\ngot plenty of energy..."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<B5474897>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, because I train evenly."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<04074631>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is tougher than I thought..."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<A1A4398A>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I told you you'd regret it..."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<372C09AA>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Commander Shidou is also\nthe colony's instructor[ML:line ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<37C197E0>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At first glance, he has a gentle\ndemeanor, but his instruction\nis known even in Agnus[ML:line ]"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<C70807BA>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...to be so harsh that it's said \"it's\nbetter to be on the battlefield,\" and\nhe's feared by the new recruits..."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<425AF085>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I see... [ML:line ]More to the point, are you all right, Taion?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<86D0B50E>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just because you have experienced real\ncombat doesn't mean you can neglect\nyour daily training."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<E89BCA6E>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What separates life and death on the\nbattlefield is how well you have faced\nyourself[ML:line ] It all comes down to that."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<8BE23B7C>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Oh, excuse me. I seem to\nhave lectured you..."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<5ED01204>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You haven't changed, Commander."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<038E613C>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well now, I'm quite embarrassed."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<B51E35B1>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You really are like an instructor."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<F4E28C99>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hahaha. I shall take\nthat as a compliment."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<F631CEDE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Still, it's rare for a commander\nto also serve as an instructor."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<43B32D15>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That may be so. In my case...\nwell, it's complicated."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<295BAD20>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Complicated...?"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<0F9AF6A4>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, complicated."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<9D2094D7>",
+      "<ACF3531A>": "J",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, now that we've had our\nbreak, let's get moving again."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<9A4CE8ED>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's not overrr..."
+    }
+  ]
+}

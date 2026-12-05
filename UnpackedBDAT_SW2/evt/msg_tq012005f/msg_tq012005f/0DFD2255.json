@@ -1,0 +1,474 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<55EABFBF>",
+      "<ACF3531A>": "Wd1",
+      "<9EE99B1E>": 33209,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Damn it! Rouei's down!\nSomeone check on him!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<5D2B5689>",
+      "<ACF3531A>": "_c1",
+      "<9EE99B1E>": 33209,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Dammit... What is this!? Are we\ngonna die in a place like this!?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<D7774502>",
+      "<ACF3531A>": "L",
+      "<9EE99B1E>": 33065,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Calm down! We have not\nlost our chance to win!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<148DFB05>",
+      "<ACF3531A>": "L",
+      "<9EE99B1E>": 33065,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The number of monsters\nis decreasing!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<B7988711>",
+      "<ACF3531A>": "L",
+      "<9EE99B1E>": 33065,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We can beat them...\nLet's keep pushing them back!"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<65FCE86E>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33065,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<BA6AB67A>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The strength of Ouroboros was a bit\nunexpected, but since I was able to\nwitness such fear and despair..."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<3798A5CC>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I suppose I should be grateful."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<06D3A770>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "How does it feel to have the relief of being\nfreed from the Fire Clock of Life shattered?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<AECCDEE6>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you do not do your best, the\nmonsters will just keep coming."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<2DACEFC7>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33065,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's that smoke[ML:line len=1 ]! Put out\nthe fire and stop the smoke!"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<CD8618B0>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, your reaction is a bit slow."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<AE0E6D38>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was suspicious, but to think you\nwould do something so blatant."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<0A553B34>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When you grind up that flower and burn it,\nit gives off a scent that makes\na certain type of monster more active."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<38B070E6>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So you lied about getting\nrid of the monsters?!"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<156483EF>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I said I would dispose of the nuisances.\nI never said a word about monsters."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<E4162295>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]I thought I'd replace everyone\nbut you, Yuzuriha-chan."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<323ED1F7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33072,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Spouting a bunch of\nincomprehensible nonsense."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<49F8E9B1>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was planning to watch you all\nget eaten by the monsters, but..."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<86E2F562>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "it looks like your efforts\nare going to ruin my fun again."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<BD052CC9>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33072,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"Again\"... you say?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<C395DAFC>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Did I not mention it?"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<C918B612>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You Ouroboros got in my\nway before, remember?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<D3077894>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was planning to cull the ones who were\nabout to come of age."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<C098FB33>",
+      "<ACF3531A>": "L",
+      "<9EE99B1E>": 33105,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Ah, the monsters\nfrom that time..."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<7B3A3781>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was the one who brought them."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<79F21D67>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I thought if I had them chew you to\ndeath and left you in the colony,\nYuzuriha-chan would be so very surprised."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<7B6FC621>",
+      "<ACF3531A>": "L",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Why[ML:line len=1 ] Why would you do\nsomething like that!?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<74F7199F>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You are earnest and beautiful, but\nyou are also an incredible fool."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<E19A0433>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33096,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's what I came up with when I thought\nabout what to do with Colony Tau,\nwhich had willingly accepted death."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<A3B46D56>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I thought it would shock them to see\nsomeone torn apart right before their\neyes, so I set the monsters on them, but..."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<2E6CBB95>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33184,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Unbelievable."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<0E6A9E90>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The very moment you were freed\nfrom the Fire Clock of Life\nand knew you could live..."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<D87EE185>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "you began to fear death and\nsuffer, just as you are now."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<51D1F21C>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You Ouroboros-chan\nare doing a fine job, too."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<BD1CC234>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, seeing that face brings me\na joy nothing else can match."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<5E8CE2E7>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I waited and waited, and waited some\nmore. At last I got to see that face[ML:line len=1 ]"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<93ADF187>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's the perfect moment. A face you only get\nwhen they're ripe... I won't let you die easily."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<478C9355>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33185,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You people do nothing\nbut awful things..."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<A2106CD1>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33185,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What's so damn fun about\ntoying with people's lives!?"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<5C51242F>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The more I like someone, the more I want to be\ncruel to them. You know how that is, don't you?"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<62AD8B67>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well then, that is enough chatting."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<1BA76CB3>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If you hate me, defeat these little\nones before you come after me."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<317F66C9>",
+      "<ACF3531A>": "uW1",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, yes! That's it, that's it!\nThat is the monster that appeared\non the day you all met."
+    }
+  ]
+}

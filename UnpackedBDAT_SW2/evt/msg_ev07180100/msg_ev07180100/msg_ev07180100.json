@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07180100_0010",
+      "style": 124,
+      "name": "This is awful[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07180100_0020",
+      "style": 124,
+      "name": "Those Moebius bastards... what are they thinking?!"
+    },
+    {
+      "$id": 3,
+      "label": "ev07180100_0030",
+      "style": 124,
+      "name": "That includes Colonies we haven't even liberated[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev07180100_0040",
+      "style": 124,
+      "name": "Are they firing at everything in sight[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev07180100_0050",
+      "style": 124,
+      "name": "They're still their allies, aren't they?"
+    },
+    {
+      "$id": 6,
+      "label": "ev07180100_0055",
+      "style": 124,
+      "name": "This makes no sense!"
+    },
+    {
+      "$id": 7,
+      "label": "ev07180100_0060",
+      "style": 124,
+      "name": "Are you alright?"
+    },
+    {
+      "$id": 8,
+      "label": "ev07180100_0070",
+      "style": 124,
+      "name": "Monica-san!"
+    },
+    {
+      "$id": 9,
+      "label": "ev07180100_0080",
+      "style": 124,
+      "name": "Somehow."
+    },
+    {
+      "$id": 10,
+      "label": "ev07180100_0090",
+      "style": 124,
+      "name": "They took down one of our ships, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev07180100_0095",
+      "style": 124,
+      "name": "What about you?"
+    }
+  ]
+}

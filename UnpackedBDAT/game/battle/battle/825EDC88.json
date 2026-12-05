@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<118EE335>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Obtain the set amount of gold (only\ncounts some ways, e.g. auto-selling)."
+      "<DBAF43F0>": "Obtain the set amount of gold in total\n(only certain methods count, e.g. auto-selling)."
     },
     {
       "$id": 6,
@@ -84,37 +84,37 @@
       "$id": 12,
       "<8C7DD24D>": "<EDC2B5B8>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Defeat the indicated monster(s)."
+      "<DBAF43F0>": "Defeat the specified number\nof indicated monsters."
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<BCF3B292>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Heal the specified amount of HP\nwith this skill set (not Interlinked)."
+      "<DBAF43F0>": "With this Skill equipped, heal the\nspecified amount of HP.\n(Excludes Interlinking, etc.)"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<9C28921A>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Deal the specified amount of damage\nwith this skill set (not Interlinked)."
+      "<DBAF43F0>": "With this Skill equipped, deal the\nspecified amount of damage.\n(Excludes Interlinking, etc.)"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<668F5F3C>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Defeat the specified number of\nmonsters with this skill set."
+      "<DBAF43F0>": "With this Skill equipped, defeat the\nspecified number of monsters."
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<A16587AE>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Block the specified no. of attacks\nwith this skill set (not Interlinked)."
+      "<DBAF43F0>": "With this Skill equipped, guard against\nthe specified no. of attacks.\n(Excludes Interlinking, etc.)"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<5CE92D21>",
       "<554EE944>": 49,
-      "<DBAF43F0>": "Evade the specified no. of attacks\nwith this skill set (not Interlinked)."
+      "<DBAF43F0>": "With this Skill equipped, evade the\nspecified no. of attacks.\n(Excludes Interlinking, etc.)"
     }
   ]
 }

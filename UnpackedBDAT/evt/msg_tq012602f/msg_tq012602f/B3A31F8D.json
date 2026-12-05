@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Indeed... It doesn't seem\nto be around here either."
+      "<DBAF43F0>": "Indeed[ML:line ] It doesn't seem\nto be around here either."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If we've searched this much and\nfound nothing, wouldn't it be\nbetter to give up and go back?"
+      "<DBAF43F0>": "If we haven't found it after searching this much,\nshouldn't we give up and head back?"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, Gray, listen[ML:line len=1]"
+      "<DBAF43F0>": "Hey, Gray, listen[ML:line ]"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Wait."
+      "<DBAF43F0>": "[ML:line ]Wait."
     },
     {
       "$id": 9,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You all are..."
+      "<DBAF43F0>": "And you lot..."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems that information\nwas correct."
+      "<DBAF43F0>": "Looks like that information\nwas correct."
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...We'll have you keep us\ncompany for a while, Gray!!"
+      "<DBAF43F0>": "[ML:line ]You're going to keep us company for a while, Gray!!"
     }
   ]
 }

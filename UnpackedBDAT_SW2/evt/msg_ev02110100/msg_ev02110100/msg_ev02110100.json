@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02110100_0010",
+      "style": 124,
+      "name": "Hey, can I ask you something?"
+    },
+    {
+      "$id": 2,
+      "label": "ev02110100_0020",
+      "style": 124,
+      "name": "Hm?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02110100_0030",
+      "style": 124,
+      "name": "Your [System:Ruby rt=Blade ]weapon[/System:Ruby]... it's unusual, isn't it?"
+    },
+    {
+      "$id": 4,
+      "label": "ev02110100_0040",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 5,
+      "label": "ev02110100_0050",
+      "style": 124,
+      "name": "That thing that sparkles sometimes... what is it?"
+    },
+    {
+      "$id": 6,
+      "label": "ev02110100_0060",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 7,
+      "label": "ev02110100_0070",
+      "style": 124,
+      "name": "Wow... you noticed?"
+    },
+    {
+      "$id": 8,
+      "label": "ev02110100_0080",
+      "style": 124,
+      "name": "It stands out."
+    },
+    {
+      "$id": 9,
+      "label": "ev02110100_0090",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev02110100_0100",
+      "style": 124,
+      "name": "Is it something you can't talk about?"
+    },
+    {
+      "$id": 11,
+      "label": "ev02110100_0110",
+      "style": 124,
+      "name": "No, it's nothing like that."
+    }
+  ]
+}

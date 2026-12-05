@@ -1,0 +1,102 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03320100_0010",
+      "style": 124,
+      "name": "You don't get it?"
+    },
+    {
+      "$id": 2,
+      "label": "ev03320100_0015",
+      "style": 124,
+      "name": "You really don't get it at all?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03320100_0020",
+      "style": 124,
+      "name": "In that moment, I surpassed all of you."
+    },
+    {
+      "$id": 4,
+      "label": "ev03320100_0025",
+      "style": 124,
+      "name": "By saving those insignificant little lives of yours."
+    },
+    {
+      "$id": 5,
+      "label": "ev03320100_0030",
+      "style": 124,
+      "name": "It was the most incredible feeling, Lanz!"
+    },
+    {
+      "$id": 6,
+      "label": "ev03320100_0040",
+      "style": 124,
+      "name": "Joran[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03320100_0050",
+      "style": 124,
+      "name": "Ahh, that was fun."
+    },
+    {
+      "$id": 8,
+      "label": "ev03320100_0055",
+      "style": 124,
+      "name": "I think that's enough for today."
+    },
+    {
+      "$id": 9,
+      "label": "ev03320100_0060",
+      "style": 124,
+      "name": "Wouldn't be right to keep all the fun to myself."
+    },
+    {
+      "$id": 10,
+      "label": "ev03320100_0065",
+      "style": 124,
+      "name": "I have to leave some for the next person."
+    },
+    {
+      "$id": 11,
+      "label": "ev03320100_0070",
+      "style": 124,
+      "name": "What did you say[ML:line len=1 ]?"
+    },
+    {
+      "$id": 12,
+      "label": "ev03320100_0080",
+      "style": 124,
+      "name": "Thank you, Lanz."
+    },
+    {
+      "$id": 13,
+      "label": "ev03320100_0090",
+      "style": 124,
+      "name": "It's thanks to you that I can be here like this now."
+    },
+    {
+      "$id": 14,
+      "label": "ev03320100_0100",
+      "style": 124,
+      "name": "See you around[ML:line len=1]"
+    }
+  ]
+}

@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<2F626D88>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No. You just used your hands."
+      "<DBAF43F0>": "No, you just took a swing at me."
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<197FD7F1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If words won't work..."
+      "<DBAF43F0>": "If you don't get it[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<E3CCBD11>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Good grief..."
+      "<DBAF43F0>": "Good grief[ML:line len=1]"
     }
   ]
 }

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……Is that true!? Then we\nhave to get ready too……"
+      "<DBAF43F0>": "[ML:line len=1 ]Is that true!? Then we'd better get ready too[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "First, we need to decide on the menu for the\nreturn feast…… No, it's better to think based\non the ingredients we have on hand……"
+      "<DBAF43F0>": "First, we need to decide what to serve as\nour thanks…… No, maybe we should start\nwith the ingredients we already have……"
     },
     {
       "$id": 3,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So what we are lacking is……\nPerfume Herb, Thinskin, and\nWhisper Tomatoes, I believe."
+      "<DBAF43F0>": "Then we're short on[ML:line ] Perfume Herb, Thinskin\nGreens, and Triplet Tomatoes, I think."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If we can just gather those,\nwe can manage the rest, but……"
+      "<DBAF43F0>": "If we can get those, we can manage the rest, but[ML:line ]"
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's a great help, thank\nyou…… I'll proceed with the\nother preparations on my end."
+      "<DBAF43F0>": "That'd be a huge help, thanks[ML:line len=1 ]\nI'll work on the rest of the prep here."
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With Perfume Herb and Thinskin……"
+      "<DBAF43F0>": "Perfume Herb and Thinskin Greens[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And Whisper Tomatoes, we\nshould be able to manage."
+      "<DBAF43F0>": "And with Triplet Tomatoes, we\nshould be able to make it work."
     }
   ]
 }

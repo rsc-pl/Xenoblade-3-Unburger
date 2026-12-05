@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The one we chose is[ML:line len=1]"
+      "<DBAF43F0>": "The one we chose is[ML:line ]"
     },
     {
       "$id": 2,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, we were faster! Get behind us!"
+      "<DBAF43F0>": "Hey, we got here first!\nYou can watch from the back!"
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Bring it on! This is our[ML:line len=1]"
+      "<DBAF43F0>": "Bring it on! This is our[ML:line ]"
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wha[ML:line len=1]"
+      "<DBAF43F0>": "Wha[ML:line ]"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Of course, desu mo."
+      "<DBAF43F0>": "Of course, mo."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This Yum-Yum Coconut is a\ntreasure so delicious your\ncheeks will fall off, desu mo!"
+      "<DBAF43F0>": "This Yum-Yum Coconut is a\ntreasure so delicious your\ncheeks will fall off, mo!"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You know your stuff, girlie. This\nthing is delicious and big."
+      "<DBAF43F0>": "You know your stuff, girlie.\nThis one's delicious and huge."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, what happens if it's a tie?"
+      "<DBAF43F0>": "Hey, what happens if we pick the same thing?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is a draw. I cannot judge\nbetween two of the same thing."
+      "<DBAF43F0>": "That's a draw. If you pick the same thing,\nthere's no way to tell which is better."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Lhukavu, look closely!"
+      "<DBAF43F0>": "Ryukabuu, look closely!"
     },
     {
       "$id": 18,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The same is the same. I will\nnot play favorites just because\nyou are the Captain."
+      "<DBAF43F0>": "The same size is the same size.\nI won't give you special treatment\njust because you're the Captain."
     },
     {
       "$id": 20,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What can I say... He's a\nrather deflating opponent..."
+      "<DBAF43F0>": "How should I put it...? He really\ntakes the wind out of your sails..."
     },
     {
       "$id": 23,

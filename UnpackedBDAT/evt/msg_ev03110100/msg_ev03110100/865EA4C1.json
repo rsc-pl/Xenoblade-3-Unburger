@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<1E2CBC6A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "For now... I guess I can only say\nit just feels right."
+      "<DBAF43F0>": "For now... \"it just feels right\"[ML:line len=1 ]\nis all I can really say."
     },
     {
       "$id": 6,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<F2749081>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "We were enemies. But our desire to live\nin the here and now[ML:line len=1]was the same for all of us."
+      "<DBAF43F0>": "We were enemies. But our desire to live\nin the here and now was the same for all of us."
     },
     {
       "$id": 10,
@@ -84,19 +84,19 @@
       "$id": 12,
       "<8C7DD24D>": "<CB4CFFE4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see..."
+      "<DBAF43F0>": "I see[ML:line len=1]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<64AB69EA>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No one fights because they want to."
+      "<DBAF43F0>": "Not everyone fights because they want to."
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<7205F9EF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Lanz said you have no choice."
+      "<DBAF43F0>": "Lanz said it couldn't be helped."
     },
     {
       "$id": 15,
@@ -114,19 +114,19 @@
       "$id": 17,
       "<8C7DD24D>": "<7D518FE4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your journey began out of necessity..."
+      "<DBAF43F0>": "[ML:line len=1 ]Your journey began out of necessity..."
     },
     {
       "$id": 18,
       "<8C7DD24D>": "<417B8CD3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "but if you are now bound together by a shared desire..."
+      "<DBAF43F0>": "but if you are now bound together by a shared desire[ML:line len=1]"
     },
     {
       "$id": 19,
       "<8C7DD24D>": "<9AD5DA08>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "then that..."
+      "<DBAF43F0>": "then that[ML:line len=1]"
     },
     {
       "$id": 20,
@@ -138,13 +138,13 @@
       "$id": 21,
       "<8C7DD24D>": "<0ED01887>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 22,
       "<8C7DD24D>": "<0AF973CB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The world's... shape..."
+      "<DBAF43F0>": "The world's[ML:line len=1] shape[ML:line len=1]"
     },
     {
       "$id": 23,
@@ -180,7 +180,7 @@
       "$id": 28,
       "<8C7DD24D>": "<E6AA3E2E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ethel... that is..."
+      "<DBAF43F0>": "Ethel[ML:line len=1] that's[ML:line len=1]"
     },
     {
       "$id": 29,
@@ -216,19 +216,19 @@
       "$id": 34,
       "<8C7DD24D>": "<A0A22894>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Because that is the duty of one who governs a Colony."
+      "<DBAF43F0>": "Because it's my duty as commander of this Colony."
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<D0815504>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "As for the Consul, I will simply\nreport that he died in an accident."
+      "<DBAF43F0>": "I'll report that the Consul died in an accident."
     },
     {
       "$id": 36,
       "<8C7DD24D>": "<7DE05DB3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 37,
@@ -252,7 +252,7 @@
       "$id": 40,
       "<8C7DD24D>": "<6025D189>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What if they just install a new Fire\nClock of Life after you're resupplied?"
+      "<DBAF43F0>": "What if they build a new Fire\nClock of Life after you're resupplied?"
     },
     {
       "$id": 41,
@@ -288,7 +288,7 @@
       "$id": 46,
       "<8C7DD24D>": "<6AC21EB9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ethel..."
+      "<DBAF43F0>": "Ethel[ML:line len=1]"
     },
     {
       "$id": 47,
@@ -312,7 +312,7 @@
       "$id": 50,
       "<8C7DD24D>": "<4985839A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Which means from here on, fighting\nother Colonies will be unavoidable."
+      "<DBAF43F0>": "Then fighting other colonies will probably\nbe unavoidable from here on."
     },
     {
       "$id": 51,
@@ -330,13 +330,13 @@
       "$id": 53,
       "<8C7DD24D>": "<09A5AF3A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... if we could break their Fire Clocks\nof Life, like we did for Colony 4..."
+      "<DBAF43F0>": "But[ML:line len=1] if the Fire Clock of Life no longer\nbound them, like in Colony 4..."
     },
     {
       "$id": 54,
       "<8C7DD24D>": "<9D08F33A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "wouldn't everyone... be liberated?"
+      "<DBAF43F0>": "wouldn't everyone[ML:line len=1 ] be liberated?"
     },
     {
       "$id": 55,
@@ -360,13 +360,13 @@
       "$id": 58,
       "<8C7DD24D>": "<2BFBD7ED>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ah..."
+      "<DBAF43F0>": "Ah[ML:line len=1]"
     },
     {
       "$id": 59,
       "<8C7DD24D>": "<17FDDE7D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Even more troublesome is that..."
+      "<DBAF43F0>": "Even more troublesome is that[ML:line len=1]"
     },
     {
       "$id": 60,
@@ -390,7 +390,7 @@
       "$id": 63,
       "<8C7DD24D>": "<A57BA6B7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 64,
@@ -414,13 +414,13 @@
       "$id": 67,
       "<8C7DD24D>": "<91F01FA2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The weight... of fate..."
+      "<DBAF43F0>": "The weight... of fate[ML:line len=1]"
     },
     {
       "$id": 68,
       "<8C7DD24D>": "<F7E3F21E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That said, you must still brush off\nany sparks that fall on you."
+      "<DBAF43F0>": "Even so, you still have to fend off\nany trouble that comes your way."
     },
     {
       "$id": 69,
@@ -444,13 +444,13 @@
       "$id": 72,
       "<8C7DD24D>": "<21662302>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Ouroboros, huh..."
+      "<DBAF43F0>": "Ouroboros, huh[ML:line len=1]"
     },
     {
       "$id": 73,
       "<8C7DD24D>": "<4CC58101>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If only we could have been there, too..."
+      "<DBAF43F0>": "If only we could have been there, too[ML:line len=1]"
     }
   ]
 }

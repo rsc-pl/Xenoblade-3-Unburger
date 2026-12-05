@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's right. There is nowhere left to\ngo. You all are at a \"checkmate\" here."
+      "<DBAF43F0>": "That's right. There's no way out\nnow. This is \"checkmate\" for you."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, well... Madam Consul.\nHave you been well?"
+      "<DBAF43F0>": "Well, well... Consul-dono.\nHave you been well?"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, we are a little busy. If you\ncould make your business brief..."
+      "<DBAF43F0>": "Yes, we're a little busy at the moment.\nI'd appreciate it if you'd keep it brief..."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Shall I test what will happen if\nmy army were to pour in now?"
+      "<DBAF43F0>": "If my army pours in now, what\nwill happen[ML:line len=1 ]? Shall I put it to the test?"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That is precisely the main topic.\nListen well, you sinful traitors."
+      "<DBAF43F0>": "That is precisely the matter at hand.\nListen well, you sinful traitors."
     },
     {
       "$id": 12,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I challenge you... to a \"duel\"!"
+      "<DBAF43F0>": "I challenge you[ML:line len=1 ] to a \"duel\"!"
     },
     {
       "$id": 19,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A \"duel\" is a custom of war, so to\nspeak, that existed in the old world."
+      "<DBAF43F0>": "A \"duel\" is a formal way of waging war,\nso to speak, from the old world."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I and you all will fight under a strict\nset of rules and settle the matter..."
+      "<DBAF43F0>": "You and I will fight under strict\nrules and settle the matter[ML:line len=1 ]"
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With that victory or defeat, the\noutcome of the war will be decided."
+      "<DBAF43F0>": "The outcome of the duel will\ndetermine the course of the war."
     },
     {
       "$id": 25,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A duel is a battle for honor, not life...\nGain and loss are but trivial matters."
+      "<DBAF43F0>": "In a duel, honor is at stake, not lives[ML:line len=1 ]\nGain and loss are but trivial matters."
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ashera! With this duel, I will wash\naway the humiliation I received\nfrom you and reclaim my honor!"
+      "<DBAF43F0>": "Ashera! With this duel, I will wash\naway the humiliation you inflicted\non me and reclaim my honor!"
     },
     {
       "$id": 29,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I will ask just in case,\nbut what if I refuse?"
+      "<DBAF43F0>": "Just to be clear, what if I refuse?"
     },
     {
       "$id": 32,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Very well. I accept\nthis \"duel\" of yours."
+      "<DBAF43F0>": "[ML:line len=1 ]Very well. I accept\nthis \"duel\" of yours."
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A wise decision. I will\ncommend your quick judgment."
+      "<DBAF43F0>": "A wise decision. I must say,\nyou're quick to assess the situation."
     },
     {
       "$id": 36,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So, what is next? If we are to fight\nto the death right here, right now..."
+      "<DBAF43F0>": "So, what is next? If we are to fight\nto the death right here, right now[ML:line len=1 ]"
     },
     {
       "$id": 37,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh? You can just tell us now.\nDon't be so damn roundabout."
+      "<DBAF43F0>": "Huh? You can just tell us now.\nQuit beating around the bush."
     },
     {
       "$id": 39,
@@ -418,7 +418,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Watch your mouth. I told\nyou a duel is a custom."
+      "<DBAF43F0>": "Watch your mouth. I told you\nthere's proper etiquette to a duel."
     },
     {
       "$id": 40,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Before that, one thing..."
+      "<DBAF43F0>": "Before that, one thing[ML:line len=1 ]"
     },
     {
       "$id": 42,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "More importantly, this is the\nfinal battle. You would do well\nto prepare your resolve."
+      "<DBAF43F0>": "Never mind that. This is the last\nbattle. You'd better prepare yourself."
     },
     {
       "$id": 45,
@@ -518,7 +518,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For now, I suppose we will return to\nColony 11 and wait for the message."
+      "<DBAF43F0>": "For now, I suppose we'll head back\nto Colony 11 and wait for word."
     }
   ]
 }

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I'm telling you, it's for your\nown good. Take us with you."
+      "<DBAF43F0>": "[ML:line ]Take my advice. Take us with you."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I appreciate the thought, but I\ndon't want to push you too hard.\nEthel's still so small, after all..."
+      "<DBAF43F0>": "I appreciate the thought, but I\ndon't want to push you too hard.\nEthel's still so small, after all[ML:line ]"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We want to repay our debt to you,\neven if only a little... Please."
+      "<DBAF43F0>": "We want to repay our debt to you,\neven if only a little[ML:line ] Please."
     }
   ]
 }

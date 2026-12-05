@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hm? Ah, I don't mind, but[ML:line len=1]"
+      "<DBAF43F0>": "Hm? Ah, I don't mind, but[ML:line len=1 ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Aagh!?"
+      "<DBAF43F0>": "[ML:line len=1 ]Aagh!?"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wh-why is that thing inside the colony...!?\nWhere did it infiltrate from!?"
+      "<DBAF43F0>": "Wh-why is that thing inside the colony...?!\nWhere on earth did it get in?!"
     },
     {
       "$id": 5,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So what you're saying is... the culprit\nwho attacked the transport convoy was..."
+      "<DBAF43F0>": "So what you're saying is... the culprit\nwho attacked the transport convoy was[ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I-it's a misunderstanding! We\ndidn't do anything, and Nagiri..."
+      "<DBAF43F0>": "I-it's a misunderstanding! We\ndidn't do anything, and Nagiri[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "B-but...!"
+      "<DBAF43F0>": "B-but[ML:line len=1 ]!"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To confirm, the Levnis you saw, are\nyou certain it was this very unit?"
+      "<DBAF43F0>": "Just to be sure, is this definitely\nthe Levnis you saw?"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh!? I already told you[ML:line len=1]"
+      "<DBAF43F0>": "Huh!? I already told you[ML:line len=1 ]"
     },
     {
       "$id": 15,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And besides, you all...\nhelped us out before..."
+      "<DBAF43F0>": "Wait, you're the ones who helped us before[ML:line len=1 ]"
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And besides, weren't you all\nwith Commander Isurugi...?"
+      "<DBAF43F0>": "Wait, weren't you the ones\nwith Commander Isurugi[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "M-my apologies...!\nBut that Levnis..."
+      "<DBAF43F0>": "M-my apologies...!\nBut that Levnis[ML:line len=1 ]"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We are currently investigating.\nTo identify the culprit, we\nrequest your cooperation."
+      "<DBAF43F0>": "We are currently investigating.\nWe request information to help\nidentify the culprit."
     },
     {
       "$id": 22,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "To ascertain the truth... should not\nall possibilities be considered?"
+      "<DBAF43F0>": "To get to the truth... shouldn't\nwe consider every possibility?"
     },
     {
       "$id": 30,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In other words, we can't be sure the\nculprit is a Ferron yet... right?"
+      "<DBAF43F0>": "In other words, we can't be sure the\nculprit is an Iron Machine Soldier yet... right?"
     },
     {
       "$id": 31,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is this a coincidence, or..."
+      "<DBAF43F0>": "Is this a coincidence, or[ML:line len=1 ]"
     }
   ]
 }

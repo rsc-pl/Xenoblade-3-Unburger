@@ -1,0 +1,156 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04100100_0010",
+      "style": 124,
+      "name": "What were you thinking about earlier?"
+    },
+    {
+      "$id": 2,
+      "label": "ev04100100_0020",
+      "style": 124,
+      "name": "That light from before[ML:line len=1] I was thinking\nit might have something to do with us."
+    },
+    {
+      "$id": 3,
+      "label": "ev04100100_0030",
+      "style": 124,
+      "name": "You think it was Moebius?"
+    },
+    {
+      "$id": 4,
+      "label": "ev04100100_0040",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04100100_0050",
+      "style": 124,
+      "name": "[ML:line len=1]We are being targeted by Moebius."
+    },
+    {
+      "$id": 6,
+      "label": "ev04100100_0060",
+      "style": 124,
+      "name": "Right[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev04100100_0070",
+      "style": 124,
+      "name": "Taion, you said it before, didn't\nyou? That our Consuls are the same."
+    },
+    {
+      "$id": 8,
+      "label": "ev04100100_0080",
+      "style": 124,
+      "name": "Yes, I did say that, but..."
+    },
+    {
+      "$id": 9,
+      "label": "ev04100100_0090",
+      "style": 124,
+      "name": "After that, even if no one said it out loud,\nI'm sure we were all thinking the same thing."
+    },
+    {
+      "$id": 10,
+      "label": "ev04100100_0100",
+      "style": 124,
+      "name": "The war \"[System:Ruby rt=Keves and Agnus]we[/System:Ruby]\" are fighting, and the Consuls[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev04100100_0110",
+      "style": 124,
+      "name": "No, I mean it must be connected to Moebius somehow."
+    },
+    {
+      "$id": 12,
+      "label": "ev04100100_0120",
+      "style": 124,
+      "name": "It could be that we're being forced\nto fight... by the will of Moebius[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev04100100_0130",
+      "style": 124,
+      "name": "And Ouroboros gets in the way of that."
+    },
+    {
+      "$id": 14,
+      "label": "ev04100100_0140",
+      "style": 124,
+      "name": "Because we're freeing them from their Fire Clocks of Life."
+    },
+    {
+      "$id": 15,
+      "label": "ev04100100_0150",
+      "style": 124,
+      "name": "So that's the reason they're after us?"
+    },
+    {
+      "$id": 16,
+      "label": "ev04100100_0160",
+      "style": 124,
+      "name": "So we're in the way, basically."
+    },
+    {
+      "$id": 17,
+      "label": "ev04100100_0170",
+      "style": 124,
+      "name": "Hmm[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev04100100_0180",
+      "style": 124,
+      "name": "That makes sense as a reason to target us, but it still doesn't\nexplain why they make Keves and Agnus fight in the first place."
+    },
+    {
+      "$id": 19,
+      "label": "ev04100100_0190",
+      "style": 124,
+      "name": "What about that?"
+    },
+    {
+      "$id": 20,
+      "label": "ev04100100_0200",
+      "style": 124,
+      "name": "I don't know[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "label": "ev04100100_0210",
+      "style": 124,
+      "name": "I don't know, but... maybe finding\nthat out is our real purpose."
+    },
+    {
+      "$id": 22,
+      "label": "ev04100100_0220",
+      "style": 124,
+      "name": "Maybe that's what he meant when he told us to head for the City."
+    },
+    {
+      "$id": 23,
+      "label": "ev04100100_0230",
+      "style": 124,
+      "name": "So if we go there, we'll find out?"
+    }
+  ]
+}

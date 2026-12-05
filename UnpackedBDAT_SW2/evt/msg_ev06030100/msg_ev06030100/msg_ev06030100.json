@@ -1,0 +1,60 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06030100_0010",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev06030100_0020",
+      "style": 124,
+      "name": "So powerless."
+    },
+    {
+      "$id": 3,
+      "label": "ev06030100_0030",
+      "style": 124,
+      "name": "Did you truly think that with such meager strength,"
+    },
+    {
+      "$id": 4,
+      "label": "ev06030100_0035",
+      "style": 124,
+      "name": "you could change this flow?"
+    },
+    {
+      "$id": 5,
+      "label": "ev06030100_0040",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06030100_0050",
+      "style": 124,
+      "name": "O one who dwells within the flow..."
+    },
+    {
+      "$id": 7,
+      "label": "ev06030100_0055",
+      "style": 124,
+      "name": "Give yourself over completely."
+    }
+  ]
+}

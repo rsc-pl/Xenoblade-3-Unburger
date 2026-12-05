@@ -1,0 +1,314 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<A01FFE30>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm, what should we do...?\nMaybe we should say something after all."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<51697998>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But we're new here, so it's\nnot our place to interfere..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<110B915A>",
+      "<ACF3531A>": "vp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...What are you two doing?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<0A40FF49>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah... Panacea-san, Rinka-san."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<91D9074B>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "H-Hello..."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<56C7FED8>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You can't buy anything just by looking\nat the supply depot from here."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<3E2E1E82>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, no, we didn't\ncome here to shop..."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<2F00F2E0>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When I was in Keves, I was\nassigned to the Quartermaster\nCorps and managed logistics."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<8224A0E6>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I was in a similar\nposition in Agnus."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<626D612A>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From our perspective, judging by the\nLiberators' supply situation... um..."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<0C284EE3>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It seems quite dire, doesn't it?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<43A633E4>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is that so?"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<D0FF800C>",
+      "<ACF3531A>": "vp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mmm, well, to be honest... yeah."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<A0BD414D>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Keves and Agnus have supplies\nfrom the Castle, but we don't\nhave that kind of support..."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<94C640FC>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So I was right. I had a feeling when I saw\nwhat was stocked at the supply depot."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<F7D40FA3>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's why we have a\nproposal to make..."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<690C6442>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Do you have a solution?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<1031B3BF>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There are supplies from my old colony\nhidden in a cave near Pioneer's Outlook."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<5425A5C8>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There are also supplies captured\nfrom Agnus, so there's a\nconsiderable amount stored there."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<6A4AF4EF>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Keves has already withdrawn and the\nsupplies are abandoned, so I thought\nnow would be a good time to use them."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<69A54D56>",
+      "<ACF3531A>": "vp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'd appreciate that, but are you sure?\nThey were yours to begin with..."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<D040C713>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I was hesitant, but the\nLiberators saved our lives."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<E36AF8A8>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think we know very well how\nhard it is to manage supplies, too."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<1F394603>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You two..."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<9D4CDD50>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I'm grateful for your kindness.\nThanks for telling us."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<036293E2>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "No... actually, we're happy too."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<EB09E2C3>",
+      "<ACF3531A>": "xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because we learned that there is a\nway to live other than fighting..."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<A6E55AC8>",
+      "<ACF3531A>": "yq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "In that case, we'll guide you to the\ncave where the supplies are hidden."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<2ED29AD2>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're here at Siljil's request[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<FA3E1785>",
+      "<ACF3531A>": "@b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh my, is that so, mo? Thank you\nfor going to the trouble, mo."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<4C5AE41D>",
+      "<ACF3531A>": "@b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Here is the stone, mo."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A39F7956>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<F3164614>",
+      "<ACF3531A>": "@b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The pleasure is mine, mo. It's about duty and\nhuman kindness[ML:line len=1 ]... or rather, Nopon kindness, mo."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<2B70E25C>",
+      "<ACF3531A>": "@b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mimumimu treasures her bonds, mo.\nYou can't get by if you're as detached\nas Kinunu, mo."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<54633EA1>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, I think that's a good way to be.\nWe'll deliver this to Siljil, then."
+    }
+  ]
+}

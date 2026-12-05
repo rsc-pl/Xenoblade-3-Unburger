@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07010100_9010",
+      "style": 124,
+      "name": "300 days remain until the \"Day of Intersection.\""
+    },
+    {
+      "$id": 2,
+      "label": "ev07010100_9020",
+      "style": 124,
+      "name": "Looks like we'll make it in time."
+    },
+    {
+      "$id": 3,
+      "label": "ev07010100_9030",
+      "style": 124,
+      "name": "Yes."
+    },
+    {
+      "$id": 4,
+      "label": "ev07010100_9040",
+      "style": 124,
+      "name": "We pooled our wisdom to create it."
+    },
+    {
+      "$id": 5,
+      "label": "ev07010100_9050",
+      "style": 124,
+      "name": "In preparation for the moment our two worlds intersect[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "label": "ev07010100_9060",
+      "style": 124,
+      "name": "Everything we are is in there."
+    },
+    {
+      "$id": 7,
+      "label": "ev07010100_9070",
+      "style": 124,
+      "name": "Our memories, our very souls[ML:line len=1 ]"
+    },
+    {
+      "$id": 8,
+      "label": "ev07010100_9080",
+      "style": 124,
+      "name": "We will vanish, and then be born anew."
+    },
+    {
+      "$id": 9,
+      "label": "ev07010100_9090",
+      "style": 124,
+      "name": "Will this be an end, or a beginning?"
+    },
+    {
+      "$id": 10,
+      "label": "ev07010100_9095",
+      "style": 124,
+      "name": "No one knows."
+    },
+    {
+      "$id": 11,
+      "label": "ev07010100_9100",
+      "style": 124,
+      "name": "Time itself will decide..."
+    },
+    {
+      "$id": 12,
+      "label": "ev07010100_9110",
+      "style": 124,
+      "name": "the true meaning of this [System:Ruby rt=deed ]act[/System:Ruby] of ours[ML:line len=1 ]"
+    }
+  ]
+}

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Are the monsters okay since then? They\nhaven't started increasing again?"
+      "<DBAF43F0>": "Have the monsters been\nunder control since then?\nThey haven't started increasing again?"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see. You're all strong,\nNagiri, so if you work together,\nI'm sure it'll be fine."
+      "<DBAF43F0>": "I see. You're all strong, Nagiri,\nso if you all work together,\nI'm sure you'll be fine."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I would like... to agree, but\nI can't say that for certain."
+      "<DBAF43F0>": "I'd like to agree[ML:line len=1 ] but\nI can't say that for certain."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Depending on the pairing of the partners,\nconflicts can arise between them. ...As\nwas the case with Number 9 and Number 3."
+      "<DBAF43F0>": "Depending on how we pair up the units,\nconflicts can arise between the two...\nlike with Number 9 and Number 3."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hmm, but just because you're\ncomrades, doesn't mean you\nalways have to get along, right?"
+      "<DBAF43F0>": "Hmm, but just because you're comrades\ndoesn't mean you'll always get along, right?"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No... I think it's because you're\ncomrades that you have normal fights."
+      "<DBAF43F0>": "No... I think it's precisely because you're\ncomrades that you'll argue now and then."
     },
     {
       "$id": 9,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If you think of fighting as a result\nof that, doesn't it seem not so bad?"
+      "<DBAF43F0>": "If you think of fighting as a result of that,\ndoesn't it seem like it might not be so bad?"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I had not considered such a line of\nthought. It is worthy of reference."
+      "<DBAF43F0>": "...I hadn't considered that way of thinking.\nThat's worth keeping in mind."
     },
     {
       "$id": 15,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I will do my best."
+      "<DBAF43F0>": "...I'll do what I can."
     }
   ]
 }

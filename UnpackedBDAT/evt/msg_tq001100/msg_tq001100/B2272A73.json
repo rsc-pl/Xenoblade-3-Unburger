@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Futile resistance is pointless."
+      "<DBAF43F0>": "Don't bother resisting."
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This Kamunabi..."
+      "<DBAF43F0>": "This Kamunabi[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You are..."
+      "<DBAF43F0>": "You are[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kamunabi would not attack a defenseless opponent."
+      "<DBAF43F0>": "Kamunabi would not attack\na defenseless opponent."
     },
     {
       "$id": 19,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It's a special place. We can guarantee\nyour safety there better than here."
+      "<DBAF43F0>": "It's a special place. We can guarantee\nyou'll be safer there than here."
     },
     {
       "$id": 30,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "As... myself?"
+      "<DBAF43F0>": "As[ML:line len=1 ] myself?"
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "There was someone who taught us\nthe path of living as we please."
+      "<DBAF43F0>": "There was someone who showed\nus how to live as we wished."
     },
     {
       "$id": 36,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's why, for you..."
+      "<DBAF43F0>": "That's why, for you[ML:line len=1 ]"
     },
     {
       "$id": 37,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Free..."
+      "<DBAF43F0>": "Free[ML:line len=1 ]"
     },
     {
       "$id": 39,
@@ -438,7 +438,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Pay it no mind."
+      "<DBAF43F0>": "Pay it[ML:line len=1 ] no mind."
     },
     {
       "$id": 42,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Could it be... the influence of Miyabi-chan is still...?"
+      "<DBAF43F0>": "Could it be... the influence of Miyabi-chan is still[ML:line len=1 ]?"
     },
     {
       "$id": 44,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, this is from birth."
+      "<DBAF43F0>": "No, I was born this way."
     },
     {
       "$id": 45,
@@ -478,7 +478,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Other than not being able to see, it is nothing serious."
+      "<DBAF43F0>": "Other than not being able\nto see, it is nothing serious."
     },
     {
       "$id": 46,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "From the time you fought O...?"
+      "<DBAF43F0>": "From the time you fought O[ML:line len=1 ]?"
     },
     {
       "$id": 47,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "In exchange for that pain, Kamunabi won his freedom."
+      "<DBAF43F0>": "In exchange for that pain,\nKamunabi won his freedom."
     },
     {
       "$id": 49,
@@ -518,7 +518,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Perhaps, even now..."
+      "<DBAF43F0>": "Perhaps, even now[ML:line len=1 ]"
     }
   ]
 }

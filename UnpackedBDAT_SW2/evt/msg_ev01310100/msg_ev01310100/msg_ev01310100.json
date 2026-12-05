@@ -1,0 +1,1068 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01310100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 2,
+      "label": "ev01310100_0020",
+      "style": 124,
+      "name": "Huh!?"
+    },
+    {
+      "$id": 3,
+      "label": "ev01310100_0030",
+      "style": 124,
+      "name": "You lot[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev01310100_0040",
+      "style": 124,
+      "name": "How long are you gonna stand around like this?"
+    },
+    {
+      "$id": 5,
+      "label": "ev01310100_0045",
+      "style": 124,
+      "name": "Especially with *them*, the enemy."
+    },
+    {
+      "$id": 6,
+      "label": "ev01310100_0050",
+      "style": 124,
+      "name": "Yeah... you're right."
+    },
+    {
+      "$id": 7,
+      "label": "ev01310100_0055",
+      "style": 124,
+      "name": "This feels all kinds of wrong."
+    },
+    {
+      "$id": 8,
+      "label": "ev01310100_0060",
+      "style": 124,
+      "name": "Same here."
+    },
+    {
+      "$id": 9,
+      "label": "ev01310100_0070",
+      "style": 124,
+      "name": "The feeling is mutual."
+    },
+    {
+      "$id": 10,
+      "label": "ev01310100_0080",
+      "style": 124,
+      "name": "Taion, that tone[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev01310100_0090",
+      "style": 124,
+      "name": "...try to tone it down a bit[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev01310100_9450",
+      "style": 124,
+      "name": "\"Do you all want to live?\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev01310100_9455",
+      "style": 124,
+      "name": "\"Do you want to live[ML:line len=1 ] longer?\""
+    },
+    {
+      "$id": 14,
+      "label": "ev01310100_0100",
+      "style": 124,
+      "name": "\"Want to live?\"[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev01310100_0110",
+      "style": 124,
+      "name": "Eh?"
+    },
+    {
+      "$id": 16,
+      "label": "ev01310100_0120",
+      "style": 124,
+      "name": "Does everyone here want to live?"
+    },
+    {
+      "$id": 17,
+      "label": "ev01310100_0125",
+      "style": 124,
+      "name": "To survive?"
+    },
+    {
+      "$id": 18,
+      "label": "ev01310100_0130",
+      "style": 124,
+      "name": "\"Want to survive\"[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev01310100_0140",
+      "style": 124,
+      "name": "Well, that's a given, isn't it?"
+    },
+    {
+      "$id": 20,
+      "label": "ev01310100_0150",
+      "style": 124,
+      "name": "In that case[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev01310100_0160",
+      "style": 124,
+      "name": "[ML:line len=1 ]why don't we try heading for the City?"
+    },
+    {
+      "$id": 22,
+      "label": "ev01310100_0170",
+      "style": 124,
+      "name": "You... what are you talking about all of a sudden[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev01310100_0180",
+      "style": 124,
+      "name": "I think it's true that\nthe whole world is our enemy."
+    },
+    {
+      "$id": 24,
+      "label": "ev01310100_0190",
+      "style": 124,
+      "name": "We can't go back to our Colonies anymore."
+    },
+    {
+      "$id": 25,
+      "label": "ev01310100_0200",
+      "style": 124,
+      "name": "Those eyes[ML:line len=1] the soldiers' red eyes."
+    },
+    {
+      "$id": 26,
+      "label": "ev01310100_0205",
+      "style": 124,
+      "name": "They were just like his[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev01310100_0210",
+      "style": 124,
+      "name": "Yes... I remember[ML:line len=1]"
+    },
+    {
+      "$id": 28,
+      "label": "ev01310100_0220",
+      "style": 124,
+      "name": "This is just a hypothesis, but[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev01310100_0230",
+      "style": 124,
+      "name": "...what if the soldiers perceive us as the enemy?"
+    },
+    {
+      "$id": 30,
+      "label": "ev01310100_0240",
+      "style": 124,
+      "name": "Because of their red eyes?"
+    },
+    {
+      "$id": 31,
+      "label": "ev01310100_0250",
+      "style": 124,
+      "name": "Correct[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev01310100_0260",
+      "style": 124,
+      "name": "But why would our own Colony's soldiers...?"
+    },
+    {
+      "$id": 33,
+      "label": "ev01310100_0270",
+      "style": 124,
+      "name": "Are you saying *he* did it?"
+    },
+    {
+      "$id": 34,
+      "label": "ev01310100_0275",
+      "style": 124,
+      "name": "How?"
+    },
+    {
+      "$id": 35,
+      "label": "ev01310100_0280",
+      "style": 124,
+      "name": "I don't know how, but\nit would explain everything."
+    },
+    {
+      "$id": 36,
+      "label": "ev01310100_0290",
+      "style": 124,
+      "name": "If that's true, then we have all the more reason."
+    },
+    {
+      "$id": 37,
+      "label": "ev01310100_0295",
+      "style": 124,
+      "name": "Rather than running off in different directions..."
+    },
+    {
+      "$id": 38,
+      "label": "ev01310100_0300",
+      "style": 124,
+      "name": "...we stand a better chance of surviving if we work together[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev01310100_0305",
+      "style": 124,
+      "name": "Right?"
+    },
+    {
+      "$id": 40,
+      "label": "ev01310100_0310",
+      "style": 124,
+      "name": "I can't deny that, but[ML:line len=1 ]"
+    },
+    {
+      "$id": 41,
+      "label": "ev01310100_0320",
+      "style": 124,
+      "name": "If we have to be on the run, isn't it better to have a goal?"
+    },
+    {
+      "$id": 42,
+      "label": "ev01310100_0330",
+      "style": 124,
+      "name": "Different people, sharing the same purpose[ML:line len=1 ]"
+    },
+    {
+      "$id": 43,
+      "label": "ev01310100_0335",
+      "style": 124,
+      "name": "Something like that."
+    },
+    {
+      "$id": 44,
+      "label": "ev01310100_0340",
+      "style": 124,
+      "name": "The part about living longer?"
+    },
+    {
+      "$id": 45,
+      "label": "ev01310100_0350",
+      "style": 124,
+      "name": "What're you gonna do about your Coming-of-Age Ceremony?"
+    },
+    {
+      "$id": 46,
+      "label": "ev01310100_0360",
+      "style": 124,
+      "name": "Are you being serious right now?"
+    },
+    {
+      "$id": 47,
+      "label": "ev01310100_0370",
+      "style": 124,
+      "name": "[ML:undisp ]Ugh[ML:line len=1]"
+    },
+    {
+      "$id": 48,
+      "label": "ev01310100_0380",
+      "style": 124,
+      "name": "Deep down, you already know it's impossible, don't you?"
+    },
+    {
+      "$id": 49,
+      "label": "ev01310100_0390",
+      "style": 124,
+      "name": "[ML:undisp ]Mmuh[ML:line len=1]"
+    },
+    {
+      "$id": 50,
+      "label": "ev01310100_0400",
+      "style": 124,
+      "name": "If you still want to go through with\nit no matter what, I won't stop you."
+    },
+    {
+      "$id": 51,
+      "label": "ev01310100_0410",
+      "style": 124,
+      "name": "But to do that, first[ML:line len=1]"
+    },
+    {
+      "$id": 52,
+      "label": "ev01310100_0415",
+      "style": 124,
+      "name": "...you'll have to cut them down."
+    },
+    {
+      "$id": 53,
+      "label": "ev01310100_0420",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 54,
+      "label": "ev01310100_0430",
+      "style": 124,
+      "name": "But to begin with[ML:line len=1]"
+    },
+    {
+      "$id": 55,
+      "label": "ev01310100_0435",
+      "style": 124,
+      "name": "...is that really our goal?"
+    },
+    {
+      "$id": 56,
+      "label": "ev01310100_0440",
+      "style": 124,
+      "name": "You've seen the Coming-of-Age Ceremony before, haven't you?"
+    },
+    {
+      "$id": 57,
+      "label": "ev01310100_0450",
+      "style": 124,
+      "name": "Even if we get to have one, what's left in the end?"
+    },
+    {
+      "$id": 58,
+      "label": "ev01310100_0460",
+      "style": 124,
+      "name": "They were being celebrated, weren't\nthey? By crowds of people."
+    },
+    {
+      "$id": 59,
+      "label": "ev01310100_0465",
+      "style": 124,
+      "name": "Up on that shining pedestal."
+    },
+    {
+      "$id": 60,
+      "label": "ev01310100_0470",
+      "style": 124,
+      "name": "To me, it looked like they were standing on corpses[ML:line len=1]"
+    },
+    {
+      "$id": 61,
+      "label": "ev01310100_0480",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 62,
+      "label": "ev01310100_0490",
+      "style": 124,
+      "name": "It looked like they were kneeling[ML:line len=1] on life itself[ML:line len=1]"
+    },
+    {
+      "$id": 63,
+      "label": "ev01310100_0500",
+      "style": 124,
+      "name": "Is that really what we should be leaving behind[ML:line len=1]"
+    },
+    {
+      "$id": 64,
+      "label": "ev01310100_0510",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 65,
+      "label": "ev01310100_0520",
+      "style": 124,
+      "name": "[ML:line len=1]Then what are we supposed to do!?"
+    },
+    {
+      "$id": 66,
+      "label": "ev01310100_0530",
+      "style": 124,
+      "name": "[ML:line len=1 ]We won't find an answer right away."
+    },
+    {
+      "$id": 67,
+      "label": "ev01310100_0535",
+      "style": 124,
+      "name": "I know that much."
+    },
+    {
+      "$id": 68,
+      "label": "ev01310100_0540",
+      "style": 124,
+      "name": "If we don't have an answer[ML:line len=1]"
+    },
+    {
+      "$id": 69,
+      "label": "ev01310100_0550",
+      "style": 124,
+      "name": "...how about we try looking for one?"
+    },
+    {
+      "$id": 70,
+      "label": "ev01310100_0560",
+      "style": 124,
+      "name": "The reason that man entrusted us with this power...\nand what he meant by our \"real enemy\"..."
+    },
+    {
+      "$id": 71,
+      "label": "ev01310100_0570",
+      "style": 124,
+      "name": "[ML:line len=1 ]So... the City?"
+    },
+    {
+      "$id": 72,
+      "label": "ev01310100_0580",
+      "style": 124,
+      "name": "Yeah."
+    },
+    {
+      "$id": 73,
+      "label": "ev01310100_0590",
+      "style": 124,
+      "name": "I believe he said[ML:line len=1] \"the land pierced by the Great Sword.\""
+    },
+    {
+      "$id": 74,
+      "label": "ev01310100_0600",
+      "style": 124,
+      "name": "The Great Sword... that's the massive\none in the far south, right?"
+    },
+    {
+      "$id": 75,
+      "label": "ev01310100_0610",
+      "style": 124,
+      "name": "\"Defeat your true enemy...\""
+    },
+    {
+      "$id": 76,
+      "label": "ev01310100_0615",
+      "style": 124,
+      "name": "...and take back order and life[ML:line len=1]"
+    },
+    {
+      "$id": 77,
+      "label": "ev01310100_0620",
+      "style": 124,
+      "name": "I think... I'll go along with that."
+    },
+    {
+      "$id": 78,
+      "label": "ev01310100_0630",
+      "style": 124,
+      "name": "Mio?"
+    },
+    {
+      "$id": 79,
+      "label": "ev01310100_0640",
+      "style": 124,
+      "name": "I want to believe what he said too[ML:line len=1]"
+    },
+    {
+      "$id": 80,
+      "label": "ev01310100_0650",
+      "style": 124,
+      "name": "Besides, after everything we've been\nthrough... can we really fight them now?"
+    },
+    {
+      "$id": 81,
+      "label": "ev01310100_0660",
+      "style": 124,
+      "name": "They are the enemy!"
+    },
+    {
+      "$id": 82,
+      "label": "ev01310100_0670",
+      "style": 124,
+      "name": "Even if they were..."
+    },
+    {
+      "$id": 83,
+      "label": "ev01310100_0680",
+      "style": 124,
+      "name": "Right! I agree with Mio-chan!"
+    },
+    {
+      "$id": 84,
+      "label": "ev01310100_0690",
+      "style": 124,
+      "name": "I-It makes sense[ML:line len=1]\nso I won't object, but[ML:line len=1]"
+    },
+    {
+      "$id": 85,
+      "label": "ev01310100_0700",
+      "style": 124,
+      "name": "Wh-What is that look for?"
+    },
+    {
+      "$id": 86,
+      "label": "ev01310100_0705",
+      "style": 124,
+      "name": "Stop trying to pressure me just by staring."
+    },
+    {
+      "$id": 87,
+      "label": "ev01310100_0710",
+      "style": 124,
+      "name": "Well? You heard what their side said."
+    },
+    {
+      "$id": 88,
+      "label": "ev01310100_0720",
+      "style": 124,
+      "name": "Not like we've got a choice, do we?"
+    },
+    {
+      "$id": 89,
+      "label": "ev01310100_0730",
+      "style": 124,
+      "name": "Can't be helped, I guess."
+    },
+    {
+      "$id": 90,
+      "label": "ev01310100_0740",
+      "style": 124,
+      "name": "Alright."
+    },
+    {
+      "$id": 91,
+      "label": "ev01310100_0750",
+      "style": 124,
+      "name": "My name is Noah."
+    },
+    {
+      "$id": 92,
+      "label": "ev01310100_0755",
+      "style": 124,
+      "name": "I'm with Colony 9's frontline Special Ops platoon."
+    },
+    {
+      "$id": 93,
+      "label": "ev01310100_0760",
+      "style": 124,
+      "name": "As you can see, I'm a Sender."
+    },
+    {
+      "$id": 94,
+      "label": "ev01310100_0770",
+      "style": 124,
+      "name": "These three—Lanz, Eunie, and Riku—have\nbeen with me since we were trainees."
+    },
+    {
+      "$id": 95,
+      "label": "ev01310100_0780",
+      "style": 124,
+      "name": "As for hobbies... I suppose it's this flute."
+    },
+    {
+      "$id": 96,
+      "label": "ev01310100_0790",
+      "style": 124,
+      "name": "One day, I hope to play my own melody, not\njust the one I was taught in training."
+    },
+    {
+      "$id": 97,
+      "label": "ev01310100_0800",
+      "style": 124,
+      "name": "That's all."
+    },
+    {
+      "$id": 98,
+      "label": "ev01310100_0810",
+      "style": 124,
+      "name": "What? Introducing ourselves out of nowhere?\nThat's weird, isn't it?"
+    },
+    {
+      "$id": 99,
+      "label": "ev01310100_0820",
+      "style": 124,
+      "name": "It's something we'll need from here on out."
+    },
+    {
+      "$id": 100,
+      "label": "ev01310100_0830",
+      "style": 124,
+      "name": "Need it[ML:line len=1]? You..."
+    },
+    {
+      "$id": 101,
+      "label": "ev01310100_0840",
+      "style": 124,
+      "name": "I'm Mio."
+    },
+    {
+      "$id": 102,
+      "label": "ev01310100_0845",
+      "style": 124,
+      "name": "I'm a Sender with Colony Gamma's military band."
+    },
+    {
+      "$id": 103,
+      "label": "ev01310100_0850",
+      "style": 124,
+      "name": "Um[ML:line len=1]"
+    },
+    {
+      "$id": 104,
+      "label": "ev01310100_0855",
+      "style": 124,
+      "name": "I'm pretty proud of how quick I am.\nI can run 100 metri in the seven-second range."
+    },
+    {
+      "$id": 105,
+      "label": "ev01310100_0860",
+      "style": 124,
+      "name": "That's fast."
+    },
+    {
+      "$id": 106,
+      "label": "ev01310100_0870",
+      "style": 124,
+      "name": "Also, my hobby is keeping a diary."
+    },
+    {
+      "$id": 107,
+      "label": "ev01310100_0880",
+      "style": 124,
+      "name": "I like to write down the events of\neach day. I've never missed one."
+    },
+    {
+      "$id": 108,
+      "label": "ev01310100_0890",
+      "style": 124,
+      "name": "The name's Eunie."
+    },
+    {
+      "$id": 109,
+      "label": "ev01310100_0895",
+      "style": 124,
+      "name": "I guard [System:Ruby rt=the Sender ]Noah[/System:Ruby] in Colony 9's Special Ops platoon."
+    },
+    {
+      "$id": 110,
+      "label": "ev01310100_0900",
+      "style": 124,
+      "name": "I've been stuck with this lot since the day we were born."
+    },
+    {
+      "$id": 111,
+      "label": "ev01310100_0905",
+      "style": 124,
+      "name": "My specialty is Round Healing."
+    },
+    {
+      "$id": 112,
+      "label": "ev01310100_0911",
+      "style": 124,
+      "name": "A real lifesaver that can heal all my allies at once."
+    },
+    {
+      "$id": 113,
+      "label": "ev01310100_0920",
+      "style": 124,
+      "name": "My hobby is[ML:line len=1]"
+    },
+    {
+      "$id": 114,
+      "label": "ev01310100_0925",
+      "style": 124,
+      "name": "...collecting Fortune Clovers, I suppose."
+    },
+    {
+      "$id": 115,
+      "label": "ev01310100_0930",
+      "style": 124,
+      "name": "I'm Sena!"
+    },
+    {
+      "$id": 116,
+      "label": "ev01310100_0940",
+      "style": 124,
+      "name": "Since being assigned to Gamma, Mio-chan\nand I have always been roommates."
+    },
+    {
+      "$id": 117,
+      "label": "ev01310100_0950",
+      "style": 124,
+      "name": "My specialty is[ML:line len=1]"
+    },
+    {
+      "$id": 118,
+      "label": "ev01310100_0960",
+      "style": 124,
+      "name": "my brute strength[ML:line len=1 ], I guess."
+    },
+    {
+      "$id": 119,
+      "label": "ev01310100_0970",
+      "style": 124,
+      "name": "I might not look it, but I can lift some really heavy stuff!"
+    },
+    {
+      "$id": 120,
+      "label": "ev01310100_0980",
+      "style": 124,
+      "name": "And my hobby is[ML:line len=1]"
+    },
+    {
+      "$id": 121,
+      "label": "ev01310100_0985",
+      "style": 124,
+      "name": "...muscle training!"
+    },
+    {
+      "$id": 122,
+      "label": "ev01310100_0990",
+      "style": 124,
+      "name": "Working out? So you've got the same hobby as Lanz!"
+    },
+    {
+      "$id": 123,
+      "label": "ev01310100_1000",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]Tch."
+    },
+    {
+      "$id": 124,
+      "label": "ev01310100_1005",
+      "style": 124,
+      "name": "I[ML:line len=1] am Taion."
+    },
+    {
+      "$id": 125,
+      "label": "ev01310100_1010",
+      "style": 124,
+      "name": "I belong to Colony Gamma's Topography\nBureau, Strategy Division."
+    },
+    {
+      "$id": 126,
+      "label": "ev01310100_1020",
+      "style": 124,
+      "name": "For this mission, I was assigned to escort the Sender."
+    },
+    {
+      "$id": 127,
+      "label": "ev01310100_1030",
+      "style": 124,
+      "name": "A specialty[ML:line len=1] A specialty[ML:line len=1]"
+    },
+    {
+      "$id": 128,
+      "label": "ev01310100_1040",
+      "style": 124,
+      "name": "Do I even have one[ML:line len=1]"
+    },
+    {
+      "$id": 129,
+      "label": "ev01310100_1050",
+      "style": 124,
+      "name": "Talking about specialties is[ML:line len=1] pointless."
+    },
+    {
+      "$id": 130,
+      "label": "ev01310100_1060",
+      "style": 124,
+      "name": "I also have[ML:line len=1] no hobbies."
+    },
+    {
+      "$id": 131,
+      "label": "ev01310100_1070",
+      "style": 124,
+      "name": "Whoa, what a bore[ML:line len=1]"
+    },
+    {
+      "$id": 132,
+      "label": "ev01310100_1080",
+      "style": 124,
+      "name": "Riku here."
+    },
+    {
+      "$id": 133,
+      "label": "ev01310100_1090",
+      "style": 124,
+      "name": "In Colony 9, I was in charge of\nmaintenance and crafting, mo."
+    },
+    {
+      "$id": 134,
+      "label": "ev01310100_1100",
+      "style": 124,
+      "name": "Also, these guys are Riku's attendants, mo."
+    },
+    {
+      "$id": 135,
+      "label": "ev01310100_1105",
+      "style": 124,
+      "name": "Feel free to work them to the bone, mo."
+    },
+    {
+      "$id": 136,
+      "label": "ev01310100_1110",
+      "style": 124,
+      "name": "What's this about \"attendants\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 137,
+      "label": "ev01310100_1120",
+      "style": 124,
+      "name": "I'm Manana, mo!"
+    },
+    {
+      "$id": 138,
+      "label": "ev01310100_1130",
+      "style": 124,
+      "name": "I was the cook at the colony where\nMio-san and the others served, mo!"
+    },
+    {
+      "$id": 139,
+      "label": "ev01310100_1140",
+      "style": 124,
+      "name": "Stews, roasts, fried foods... I can do it all, mo!"
+    },
+    {
+      "$id": 140,
+      "label": "ev01310100_1150",
+      "style": 124,
+      "name": "I can even whip up a delicious meal\nfrom a Gonzalez's eyeball, mo!"
+    },
+    {
+      "$id": 141,
+      "label": "ev01310100_1160",
+      "style": 124,
+      "name": "An eyeball[ML:line len=1]"
+    },
+    {
+      "$id": 142,
+      "label": "ev01310100_1170",
+      "style": 124,
+      "name": "So, assigning Nopon to a Sender's platoon\nis something both our sides do, huh."
+    },
+    {
+      "$id": 143,
+      "label": "ev01310100_1180",
+      "style": 124,
+      "name": "Yeah. I didn't expect us to have that in common."
+    },
+    {
+      "$id": 144,
+      "label": "ev01310100_1190",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 145,
+      "label": "ev01310100_1200",
+      "style": 124,
+      "name": "Come on."
+    },
+    {
+      "$id": 146,
+      "label": "ev01310100_1210",
+      "style": 124,
+      "name": "M-My name is Lanz."
+    },
+    {
+      "$id": 147,
+      "label": "ev01310100_1215",
+      "style": 124,
+      "name": "From the same Colony as Noah."
+    },
+    {
+      "$id": 148,
+      "label": "ev01310100_1220",
+      "style": 124,
+      "name": "I'm the platoon's Defender."
+    },
+    {
+      "$id": 149,
+      "label": "ev01310100_1230",
+      "style": 124,
+      "name": "As for my specialty[ML:line len=1]"
+    },
+    {
+      "$id": 150,
+      "label": "ev01310100_1235",
+      "style": 124,
+      "name": "...use your imagination!"
+    },
+    {
+      "$id": 151,
+      "label": "ev01310100_1240",
+      "style": 124,
+      "name": "[ML:undisp ]Hah[ML:line len=1]"
+    },
+    {
+      "$id": 152,
+      "label": "ev01310100_1245",
+      "style": 124,
+      "name": "This is a farce."
+    },
+    {
+      "$id": 153,
+      "label": "ev01310100_1250",
+      "style": 124,
+      "name": "But it's our reality."
+    },
+    {
+      "$id": 154,
+      "label": "ev01310100_1255",
+      "style": 124,
+      "name": "We accept it, then think about what to do."
+    },
+    {
+      "$id": 155,
+      "label": "ev01310100_1260",
+      "style": 124,
+      "name": "So you don't even stop to think\nabout whether to accept it."
+    },
+    {
+      "$id": 156,
+      "label": "ev01310100_1270",
+      "style": 124,
+      "name": "[ML:line len=1]Dammit... fine."
+    },
+    {
+      "$id": 157,
+      "label": "ev01310100_1275",
+      "style": 124,
+      "name": "I'm on board."
+    },
+    {
+      "$id": 158,
+      "label": "ev01310100_1280",
+      "style": 124,
+      "name": "Are you sure?"
+    },
+    {
+      "$id": 159,
+      "label": "ev01310100_1290",
+      "style": 124,
+      "name": "Don't have a choice, do we? Not now."
+    },
+    {
+      "$id": 160,
+      "label": "ev01310100_1300",
+      "style": 124,
+      "name": "[ML:line len=1 ]So, what's our first move?"
+    },
+    {
+      "$id": 161,
+      "label": "ev01310100_1310",
+      "style": 124,
+      "name": "We've put some distance between us, but we're\nstill within the Colony's search radius."
+    },
+    {
+      "$id": 162,
+      "label": "ev01310100_1320",
+      "style": 124,
+      "name": "Fortunately, there are no Colonies deployed south of here."
+    },
+    {
+      "$id": 163,
+      "label": "ev01310100_1330",
+      "style": 124,
+      "name": "And on your side?"
+    },
+    {
+      "$id": 164,
+      "label": "ev01310100_1340",
+      "style": 124,
+      "name": "Our Colony shouldn't be deployed there either."
+    },
+    {
+      "$id": 165,
+      "label": "ev01310100_1350",
+      "style": 124,
+      "name": "So, we head south first?"
+    },
+    {
+      "$id": 166,
+      "label": "ev01310100_1360",
+      "style": 124,
+      "name": "Yeah[ML:line len=1]"
+    },
+    {
+      "$id": 167,
+      "label": "ev01310100_1365",
+      "style": 124,
+      "name": "Hey, Eunie, what are you doing?"
+    },
+    {
+      "$id": 168,
+      "label": "ev01310100_1370",
+      "style": 124,
+      "name": "Huh? Oh, my clothes. Got pretty dirty in that fight."
+    },
+    {
+      "$id": 169,
+      "label": "ev01310100_1380",
+      "style": 124,
+      "name": "Just seeing if there's anything else to change into."
+    },
+    {
+      "$id": 170,
+      "label": "ev01310100_1390",
+      "style": 124,
+      "name": "Oh?"
+    },
+    {
+      "$id": 171,
+      "label": "ev01310100_1395",
+      "style": 124,
+      "name": "This one looks pretty good."
+    },
+    {
+      "$id": 172,
+      "label": "ev01310100_1400",
+      "style": 124,
+      "name": "I want to change, too."
+    },
+    {
+      "$id": 173,
+      "label": "ev01310100_1405",
+      "style": 124,
+      "name": "Can't really stay like this[ML:line len=1]"
+    },
+    {
+      "$id": 174,
+      "label": "ev01310100_1410",
+      "style": 124,
+      "name": "Not just clothes."
+    },
+    {
+      "$id": 175,
+      "label": "ev01310100_1420",
+      "style": 124,
+      "name": "We need to think ahead. If there's\nanything useful, let's take it with us."
+    }
+  ]
+}

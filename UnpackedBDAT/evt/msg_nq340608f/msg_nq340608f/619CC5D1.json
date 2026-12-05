@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...What's this place?"
+      "<DBAF43F0>": "[ML:line ]What's this place?"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A bookstore...?"
+      "<DBAF43F0>": "A bookstore[ML:line ]?"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Explaining every little thing is a pain.\nIt's probably written in one of those."
+      "<DBAF43F0>": "Explaining every little thing is a pain.\nThere's probably something about it in there."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I-Is that so... Then..."
+      "<DBAF43F0>": "I-I see[ML:line ] Then..."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Was there something\ninteresting written?"
+      "<DBAF43F0>": "Anything interesting\nwritten in there?"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This... stimulates my\nintellectual curiosity..."
+      "<DBAF43F0>": "This... piques my\nintellectual curiosity..."
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The more I read, the more I come to\nunderstand the things I found mysterious."
+      "<DBAF43F0>": "The more I read, the more I understand\nthe things I'd been wondering about."
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What's with you?\nYou've gone strange."
+      "<DBAF43F0>": "What's with you?\nNow you're acting weird."
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Or rather, is this\nhis true nature...?"
+      "<DBAF43F0>": "Or is this who he really is...?"
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We must indeed join\nhands and move forward."
+      "<DBAF43F0>": "We really do have to work together\nand move forward."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's true that seeing an unknown\nculture has been a stimulus..."
+      "<DBAF43F0>": "It's true that seeing an unfamiliar culture\nhas been genuinely inspiring..."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Agnus and Keves... Transcending\nsuch boundaries..."
+      "<DBAF43F0>": "Agnus and Keves[ML:line ]\nGoing beyond barriers like those[ML:line ]"
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ghondor-san, too..."
+      "<DBAF43F0>": "Ghondor-san, too[ML:line ]"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, if you're serious,\nI'll acknowledge it."
+      "<DBAF43F0>": "Well, if you're serious\nabout it, I'll give you that much."
     },
     {
       "$id": 22,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now that you know about this\nplace, running away is not\nan option. Remember that."
+      "<DBAF43F0>": "Now that you know about this place,\nI won't let you run away. Remember that."
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes, of course. For we will\nwalk towards the future,\nwithout fleeing or hiding..."
+      "<DBAF43F0>": "Yes, of course. We intend to walk toward\nthe future without running or hiding..."
     }
   ]
 }

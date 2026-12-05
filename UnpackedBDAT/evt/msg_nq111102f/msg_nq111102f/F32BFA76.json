@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We brought the parts you asked for.\nCan you fix it with this much?"
+      "<DBAF43F0>": "We brought the parts you asked for.\nIs this enough to fix it?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah, this is perfect! Now, time\nfor the maintenance and development\nsquad to show its skills..."
+      "<DBAF43F0>": "Yeah, this is perfect! Now, time\nfor the maintenance and development\nsquad to show its skills[ML:line ]"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! The noise attracted\nmonsters, ssu mo!"
+      "<DBAF43F0>": "[ML:line ]Wait! The noise from earlier is drawing\nmonsters here, mo!"
     },
     {
       "$id": 4,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I don't want to die, ssu mo! I\ndon't want to die, ssu mo!!"
+      "<DBAF43F0>": "I don't want to die, mo! I\ndon't want to die, mo!!"
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Sheesh, can't be helped!\nLet's finish this quickly!"
+      "<DBAF43F0>": "[ML:line ]Sheesh, we've got no choice!\nLet's get this over with!"
     }
   ]
 }

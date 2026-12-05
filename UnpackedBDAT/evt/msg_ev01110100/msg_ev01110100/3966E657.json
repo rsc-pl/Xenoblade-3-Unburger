@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<057BC922>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Seriously...? I only just got to sleep."
+      "<DBAF43F0>": "Seriously[ML:line len=1]? I only just got to sleep."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<CDB48B62>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It is your fault for staying up late, mo."
+      "<DBAF43F0>": "That's what you get for staying up late, mo."
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<B934C7D9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And whose fault do you think it is I couldn't sleep?"
+      "<DBAF43F0>": "Whose fault do you think it was that I couldn't sleep?"
     },
     {
       "$id": 7,
@@ -72,13 +72,13 @@
       "$id": 10,
       "<8C7DD24D>": "<7EA457BB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Riku is very popular, so Riku gets flooded\nwith offers from all sorts of people, mo."
+      "<DBAF43F0>": "Riku is popular, so offers come\npouring in from all sorts of people, mo."
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<59632553>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They must have gotten mixed up, mo."
+      "<DBAF43F0>": "That's how they got mixed up, mo."
     },
     {
       "$id": 12,
@@ -90,7 +90,7 @@
       "$id": 13,
       "<8C7DD24D>": "<1C0B1C6F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "That's why I'm running on no sleep!"
+      "<DBAF43F0>": "[ML:line len=1]That's why I'm running on no sleep!"
     },
     {
       "$id": 14,
@@ -102,7 +102,7 @@
       "$id": 15,
       "<8C7DD24D>": "<278300CB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The mission's objective is this target,\ncurrently approaching our controlled territory."
+      "<DBAF43F0>": "The target of this mission is this object,\ncurrently approaching our controlled territory."
     },
     {
       "$id": 16,
@@ -120,7 +120,7 @@
       "$id": 18,
       "<8C7DD24D>": "<262A7D5A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "A significant amount of ether energy\nis being emitted from the target."
+      "<DBAF43F0>": "Powerful ether energy is emanating\nfrom the target."
     },
     {
       "$id": 19,
@@ -168,7 +168,7 @@
       "$id": 26,
       "<8C7DD24D>": "<F3C39972>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In that case, it would be best to\nassume it belongs to a third party."
+      "<DBAF43F0>": "In that case, it would be best to\nassume it belongs to a third party[ML:line len=1]"
     },
     {
       "$id": 27,

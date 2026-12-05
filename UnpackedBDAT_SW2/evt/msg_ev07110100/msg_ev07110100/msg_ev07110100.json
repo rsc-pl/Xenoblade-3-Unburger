@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07110100_0010",
+      "style": 124,
+      "name": "\"The formless ones\"[ML:line len=1 ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07110100_0015",
+      "style": 124,
+      "name": "Are they responding to the Queen's awakening?"
+    },
+    {
+      "$id": 3,
+      "label": "ev07110100_0020",
+      "style": 124,
+      "name": "The Sword of the End[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev07110100_0030",
+      "style": 124,
+      "name": "To think remnants of Origin, scattered\nthroughout the world that day, still remain."
+    },
+    {
+      "$id": 5,
+      "label": "ev07110100_0040",
+      "style": 124,
+      "name": "That is now outside the Flow."
+    },
+    {
+      "$id": 6,
+      "label": "ev07110100_0045",
+      "style": 124,
+      "name": "We have no way to control it."
+    },
+    {
+      "$id": 7,
+      "label": "ev07110100_0050",
+      "style": 124,
+      "name": "Will you go?"
+    },
+    {
+      "$id": 8,
+      "label": "ev07110100_0060",
+      "style": 124,
+      "name": "No[ML:line len=1 ] There is no need."
+    },
+    {
+      "$id": 9,
+      "label": "ev07110100_0070",
+      "style": 124,
+      "name": "He will come of his own accord."
+    },
+    {
+      "$id": 10,
+      "label": "ev07110100_0073",
+      "style": 124,
+      "name": "Without fail[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev07110100_0076",
+      "style": 124,
+      "name": "To deliver his feelings to me[ML:line len=1 ]"
+    }
+  ]
+}

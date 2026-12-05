@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That's enough. Please\nsheathe your Blades."
+      "<DBAF43F0>": "[ML:line ]That's enough. Please\nsheathe your Blades."
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I would have liked you to fight\nmore, but for now, I have collected\nthe minimum amount of data."
+      "<DBAF43F0>": "I was hoping you'd fight a little longer,\nbut I've got the minimum data I need for now."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I will share the combat logs with\neveryone later. Please use them to\nimprove each member's performance."
+      "<DBAF43F0>": "I'll share the combat logs with everyone later.\nUse them to improve how each of you fights."
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Thank you, Kamuki! As expected!"
+      "<DBAF43F0>": "Thanks, Kamuki! You're amazing!"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well then, I still have something\nto discuss with the senpais, so\nplease disperse as you see fit."
+      "<DBAF43F0>": "Well then, I still have something\nto discuss with the seniors,\nso you're free to go."
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Thank you for your hard work!"
+      "<DBAF43F0>": "Good work, everyone!"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Yeah, you too."
+      "<DBAF43F0>": "...Good work."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Though it is brief, I will\nnow give you my combat\nevaluation of the three Kevesi."
+      "<DBAF43F0>": "I'll give a brief combat assessment\nof the three of you from Keves."
     },
     {
       "$id": 12,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Your abilities are well-balanced,\nand you are able to adapt to\nchanging situations..."
+      "<DBAF43F0>": "Your abilities are well-balanced,\nand you can adapt to changing\nsituations[ML:line ]"
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You are skilled at\nhandling ether..."
+      "<DBAF43F0>": "You excel at handling ether[ML:line ]"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...or rather, your body has an extremely\nhigh physical affinity for ether."
+      "<DBAF43F0>": "...or rather, your body itself has an\nextremely high affinity for ether."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The ether flowing through your body\nis efficiently converted into Arts,\nlike a high-performance circuit..."
+      "<DBAF43F0>": "The ether flowing through your body\nis converted into Arts very efficiently,\nlike a high-performance circuit..."
     },
     {
       "$id": 19,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "In my opinion, I think the secret\nlies in those wings on your head..."
+      "<DBAF43F0>": "I think those wings on your head\nhold the secret[ML:line ]"
     },
     {
       "$id": 21,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Can you give me one of them..."
+      "<DBAF43F0>": "Could you give me one of them[ML:line ]"
     },
     {
       "$id": 22,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Mister Lanz!!"
+      "<DBAF43F0>": "Lanz-shi!!"
     },
     {
       "$id": 25,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Personally, I find you, Mister\nLanz, the most interesting..."
+      "<DBAF43F0>": "Personally, you're the one I find\nmost interesting, Lanz-shi[ML:line ]"
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hah, of course. I don't\ntrain lightly, you know."
+      "<DBAF43F0>": "Hah, of course. I don't exactly\ntake it easy when I train."
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No, even before that, I believe your\nbody was originally built to be sturdy."
+      "<DBAF43F0>": "No, I mean your body seems to have\nbeen built to be sturdy in the first place."
     },
     {
       "$id": 30,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Or rather... was it\nmade to be so...?"
+      "<DBAF43F0>": "Or rather... was it built that way\non purpose[ML:line ]?"
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If we look closely, your body tissue\nis different from that of Mister Noah\nand Miss Eunie, a different kind..."
+      "<DBAF43F0>": "Look closely and even your tissues\ndiffer from Noah-shi's and Eunie-shi's.\nYou're a different kind of[ML:line ]"
     },
     {
       "$id": 32,
@@ -388,7 +388,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Of course you haven't, of course."
+      "<DBAF43F0>": "Of course. Of course."
     },
     {
       "$id": 37,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We are the same, yet not the same...\nAnd yet, no one pays it any mind."
+      "<DBAF43F0>": "We're alike, yet not the same[ML:line ]\nAnd yet no one takes any interest in that."
     },
     {
       "$id": 38,
@@ -408,7 +408,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Setting aside the investigation of this\nincongruity, we still need more samples\nto prove that we are \"not the same.\""
+      "<DBAF43F0>": "Putting that discrepancy aside for now,\nwe still need many more samples\nto prove that we are \"not the same.\""
     },
     {
       "$id": 39,
@@ -418,7 +418,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "For that reason..."
+      "<DBAF43F0>": "Which is why[ML:line ]"
     },
     {
       "$id": 40,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Mister Lanz, next we will conduct\na physical examination, so please\ntake off your clothes."
+      "<DBAF43F0>": "Lanz-shi, next we'll conduct\na physical examination, so please\ntake off your clothes."
     },
     {
       "$id": 41,
@@ -448,7 +448,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, if you tell me to\ntake them off, I will..."
+      "<DBAF43F0>": "Well, if you're telling me to strip,\nthen I will[ML:line ]"
     },
     {
       "$id": 43,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Oww...!?"
+      "<DBAF43F0>": "Ow[ML:line ]!?"
     },
     {
       "$id": 44,
@@ -468,7 +468,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That hurts!! What\nare you doing!?"
+      "<DBAF43F0>": "[ML:line ]That hurts!! What are you doing!?"
     },
     {
       "$id": 45,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Of course there is..."
+      "<DBAF43F0>": "Of course there is[ML:line ]"
     },
     {
       "$id": 49,
@@ -528,7 +528,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Um, actually, there might\nnot be... a problem?"
+      "<DBAF43F0>": "Um, no particular\nproblems... maybe?"
     },
     {
       "$id": 51,
@@ -548,7 +548,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, well... it was a reflex?"
+      "<DBAF43F0>": "Uh, well... I just reacted\nwithout thinking?"
     },
     {
       "$id": 53,
@@ -558,7 +558,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Y-yeah! You know, Lanz,\nyou're just so hittable!"
+      "<DBAF43F0>": "Y-yeah! I mean, Lanz is just\nso satisfying to hit!"
     },
     {
       "$id": 54,
@@ -588,7 +588,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What kind of reaction is this? Is it\nlimited to just Mister Lanz, or perhaps..."
+      "<DBAF43F0>": "What kind of reaction is this?\nIs it unique to Lanz-shi, or perhaps..."
     },
     {
       "$id": 57,
@@ -598,7 +598,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! I can't just stand here! I\nneed to consider the next test!"
+      "<DBAF43F0>": "[ML:line ]! I can't just stand here!\nI need to think up the next test!"
     },
     {
       "$id": 58,
@@ -618,7 +618,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah... my apologies, my feelings\ngot ahead of themselves again..."
+      "<DBAF43F0>": "Ah... there I go again,\ngetting carried away..."
     },
     {
       "$id": 60,
@@ -628,7 +628,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Mister Lanz, please accompany\nme again next time."
+      "<DBAF43F0>": "Lanz-shi, I do hope you'll\njoin me again next time."
     },
     {
       "$id": 61,
@@ -638,7 +638,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I have... special\nexpectations of you."
+      "<DBAF43F0>": "I have... especially high hopes for you."
     },
     {
       "$id": 62,
@@ -658,7 +658,7 @@
       "<2B51649C>": 268451969,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Mainly in the ecological sense."
+      "<DBAF43F0>": "Mainly in terms of biology."
     },
     {
       "$id": 64,
@@ -688,7 +688,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well then, I will be..."
+      "<DBAF43F0>": "Well then, I'll be going[ML:line ]"
     },
     {
       "$id": 67,
@@ -698,7 +698,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Did you hear that, Noah? He said\nhe has \"expectations\" of me."
+      "<DBAF43F0>": "Did you hear that, Noah?\nHe's got \"high hopes\" for me."
     },
     {
       "$id": 68,
@@ -718,7 +718,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...It's good to be a junior."
+      "<DBAF43F0>": "...It's nice having a junior."
     }
   ]
 }

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……!? You all are……"
+      "<DBAF43F0>": "[ML:line len=1 ]!? You're..."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Don't worry, we're allies."
+      "<DBAF43F0>": "Don't worry. We're on your side."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're acquaintances of Monica-san. We\nwere wondering if we could help you."
+      "<DBAF43F0>": "We know Monica-san. We thought\nwe might be able to help you."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "From Elder Monica……? Does\nthat mean you're Ouroboros!"
+      "<DBAF43F0>": "You know Elder Monica...?\nThen you must be Ouroboros!"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's a huge help. We're fine here, so\nplease go support the captain up ahead……"
+      "<DBAF43F0>": "Thanks for the help. We're fine here.\nPlease go assist the captain up ahead[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……!? You all are……"
+      "<DBAF43F0>": "[ML:line len=1 ]!? You're..."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Don't worry, we're……"
+      "<DBAF43F0>": "Don't worry, we're[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ouroboros, right? You found\neveryone's keepsakes……"
+      "<DBAF43F0>": "Ouroboros, right? You found\neveryone's keepsakes[ML:line len=1 ]"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……I was at the Remembrance\nStones that time."
+      "<DBAF43F0>": "[ML:line len=1 ]I was at the Remembrance\nStone then."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……! Then, your comrade……"
+      "<DBAF43F0>": "...! Then your comrades..."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You \"brought them home.\"\nI'm truly grateful……"
+      "<DBAF43F0>": "You \"brought them home.\"\nI'm truly grateful[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, relying on your skills, I\nhave a favor. I want you to\nsupport the captain up ahead……"
+      "<DBAF43F0>": "Hey, seeing what you're capable of,\nI have a favor to ask. Please support\nthe captain up ahead[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……Understood. Leave it to us."
+      "<DBAF43F0>": "[ML:line len=1 ]Understood. Leave it to us."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Are you alright over here?"
+      "<DBAF43F0>": "Are things all right on your end?"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah, no problem here. The scavenging\nis going smoothly. We'll bring every\nlast piece back to the City."
+      "<DBAF43F0>": "Yeah, no problem here. The capture is\ngoing smoothly. We'll bring every\nlast piece back to the City."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This wreckage is what supports us. We\nhave to make sure to use it carefully……"
+      "<DBAF43F0>": "It's this wreckage that keeps us going.\nWe'd better make good use of it..."
     },
     {
       "$id": 18,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "……Are you okay? You\nseem to be in pain……"
+      "<DBAF43F0>": "...Are you okay?\nYou look like this is hard on you..."
     },
     {
       "$id": 20,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wreckage means someone died there.\nI've been forced to realize that……"
+      "<DBAF43F0>": "Wreckage means someone died there.\nThat really brought it home to me..."
     },
     {
       "$id": 23,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're fine here, so please go\nsupport the captain up ahead……"
+      "<DBAF43F0>": "We're fine here, so please go\nsupport the captain up ahead[ML:line len=1 ]"
     },
     {
       "$id": 26,

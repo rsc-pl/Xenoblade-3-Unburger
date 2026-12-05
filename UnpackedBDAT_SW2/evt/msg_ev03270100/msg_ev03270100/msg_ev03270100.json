@@ -1,0 +1,36 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03270100_0010",
+      "style": 124,
+      "name": "This is it[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03270100_0020",
+      "style": 124,
+      "name": "They're here! I can't see them,\nbut there's a whole lot of 'em."
+    },
+    {
+      "$id": 3,
+      "label": "ev03270100_0030",
+      "style": 124,
+      "name": "We're jumping in! Take the deepest breath you can!"
+    }
+  ]
+}

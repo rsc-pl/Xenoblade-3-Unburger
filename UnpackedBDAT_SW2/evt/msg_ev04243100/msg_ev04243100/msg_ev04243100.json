@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04243100_0010",
+      "style": 124,
+      "name": "An Iron Giant God[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev04243100_0015",
+      "style": 124,
+      "name": "This is for me?"
+    },
+    {
+      "$id": 3,
+      "label": "ev04243100_0020",
+      "style": 124,
+      "name": "Absolutely."
+    },
+    {
+      "$id": 4,
+      "label": "ev04243100_0025",
+      "style": 124,
+      "name": "It was specially built to suit you."
+    },
+    {
+      "$id": 5,
+      "label": "ev04243100_0030",
+      "style": 124,
+      "name": "And that Iron Giant God over there, too."
+    },
+    {
+      "$id": 6,
+      "label": "ev04243100_0040",
+      "style": 124,
+      "name": "Use it to your heart's content,"
+    },
+    {
+      "$id": 7,
+      "label": "ev04243100_0045",
+      "style": 124,
+      "name": "until your life ends."
+    },
+    {
+      "$id": 8,
+      "label": "ev04243100_0050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 9,
+      "label": "ev04243100_0060",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04243100_0070",
+      "style": 124,
+      "name": "I'm impressed you noticed."
+    },
+    {
+      "$id": 11,
+      "label": "ev04243100_0075",
+      "style": 124,
+      "name": "As expected of Silver Ethel, I suppose."
+    },
+    {
+      "$id": 12,
+      "label": "ev04243100_0080",
+      "style": 124,
+      "name": "Those are specially made."
+    },
+    {
+      "$id": 13,
+      "label": "ev04243100_0085",
+      "style": 124,
+      "name": "They are linked to your life and Kamunabi's."
+    },
+    {
+      "$id": 14,
+      "label": "ev04243100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]!"
+    },
+    {
+      "$id": 15,
+      "label": "ev04243100_0100",
+      "style": 124,
+      "name": "The more fiercely your lives burn,"
+    },
+    {
+      "$id": 16,
+      "label": "ev04243100_0105",
+      "style": 124,
+      "name": "the more their power multiplies!"
+    },
+    {
+      "$id": 17,
+      "label": "ev04243100_0110",
+      "style": 124,
+      "name": "Well? Wonderful, isn't it?"
+    },
+    {
+      "$id": 18,
+      "label": "ev04243100_0120",
+      "style": 124,
+      "name": "Even after being freed from\ntaking one another's lives,"
+    },
+    {
+      "$id": 19,
+      "label": "ev04243100_0125",
+      "style": 124,
+      "name": "your lives[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev04243100_0130",
+      "style": 124,
+      "name": "are connected to the \"[System:Ruby rt=Origin]Fire Clock of Life[/System:Ruby]\"[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev04243100_0140",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

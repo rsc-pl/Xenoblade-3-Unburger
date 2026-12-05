@@ -1,0 +1,126 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05406100_0010",
+      "style": 124,
+      "name": "Now! Go, Ghondor!"
+    },
+    {
+      "$id": 2,
+      "label": "ev05406100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 3,
+      "label": "ev05406100_0030",
+      "style": 124,
+      "name": "Miss, we'll handle things here!"
+    },
+    {
+      "$id": 4,
+      "label": "ev05406100_0040",
+      "style": 124,
+      "name": "Once you're past here, you can get away! Hurry!"
+    },
+    {
+      "$id": 5,
+      "label": "ev05406100_0050",
+      "style": 124,
+      "name": "What?! Don't screw with me!"
+    },
+    {
+      "$id": 6,
+      "label": "ev05406100_0055",
+      "style": 124,
+      "name": "If I leave you lot behind too[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05406100_0060",
+      "style": 124,
+      "name": "The Ouroboros candidates are the hope of the City."
+    },
+    {
+      "$id": 8,
+      "label": "ev05406100_0070",
+      "style": 124,
+      "name": "So please, go."
+    },
+    {
+      "$id": 9,
+      "label": "ev05406100_0080",
+      "style": 124,
+      "name": "You guys[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev05406100_0090",
+      "style": 124,
+      "name": "Heh... We've gotten pretty fond of the prison food."
+    },
+    {
+      "$id": 11,
+      "label": "ev05406100_0100",
+      "style": 124,
+      "name": "And the beds aren't half bad either. So\nplease, don't worry about us."
+    },
+    {
+      "$id": 12,
+      "label": "ev05406100_0110",
+      "style": 124,
+      "name": "Agyou... Ungyou[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05406100_0120",
+      "style": 124,
+      "name": "Go. Don't look back."
+    },
+    {
+      "$id": 14,
+      "label": "ev05406100_0130",
+      "style": 124,
+      "name": "Ghondor!"
+    },
+    {
+      "$id": 15,
+      "label": "ev05406100_0140",
+      "style": 124,
+      "name": "Shania[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev05406100_0150",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 17,
+      "label": "ev05406100_0160",
+      "style": 124,
+      "name": "This isn't the end[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05406100_0165",
+      "style": 124,
+      "name": "I won't let it end here[ML:line len=1 ]"
+    }
+  ]
+}

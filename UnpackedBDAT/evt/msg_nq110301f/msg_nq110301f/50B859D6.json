@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I'll go get the doctor! Just\nhang on a little longer!"
+      "<DBAF43F0>": "I'll go get the medic! Just\nhang on a little longer!"
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah... I've calmed down a\nlot. Thank you so much."
+      "<DBAF43F0>": "Ah... I'm feeling much better now.\nThank you so much."
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Th-That is..."
+      "<DBAF43F0>": "W-Well..."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's all right. There's\nno problem with them."
+      "<DBAF43F0>": "It's all right. You can trust them."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "My subordinate is in your debt. It seems\nwe are always being helped by you."
+      "<DBAF43F0>": "Thanks for helping my subordinate.\nYou keep coming to our aid."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Captain Maxie... I..."
+      "<DBAF43F0>": "Squad Leader Maxie... I..."
     },
     {
       "$id": 12,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Secret envoys... So he's..."
+      "<DBAF43F0>": "Secret envoys... So he's[ML:line ]"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That's right. He's one of the covert\nunit dispatched by the tactics squad."
+      "<DBAF43F0>": "That's right. He's one of the covert\noperatives sent by the tactics squad."
     },
     {
       "$id": 17,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I apologize, Captain."
+      "<DBAF43F0>": "...I apologize, Squad Leader."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The unit... was annihilated."
+      "<DBAF43F0>": "The unit... was wiped out."
     },
     {
       "$id": 20,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "An Agnian Levnis?"
+      "<DBAF43F0>": "An Agnus Levnis?"
     },
     {
       "$id": 24,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It appeared out of nowhere and in\nan instant, the escort unit..."
+      "<DBAF43F0>": "It suddenly appeared right in front of us,\nand in an instant, the escort unit..."
     },
     {
       "$id": 27,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If they inflicted even a little damage on the unit,\nthey should have realized we don't have a Fire Clock\nof Life and can't have our life flame taken..."
+      "<DBAF43F0>": "If they did even a little damage to the unit,\nthey'd realize we had no Fire Clock of Life\nand that they couldn't take our life flames..."
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And yet, the enemy...\nannihilated the unit."
+      "<DBAF43F0>": "And yet, the enemy...\nwiped out the unit."
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is strange, but if we consider\nthat they acted knowing our\nobjective, then perhaps..."
+      "<DBAF43F0>": "It is strange, but if we consider\nthat they acted knowing our\nobjective, then perhaps[ML:line ]"
     },
     {
       "$id": 33,
@@ -358,7 +358,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The enemy's aim was to prevent\nthe transmission of information\nand to isolate Colony 4?"
+      "<DBAF43F0>": "So the enemy's aim was to stop the information\nfrom getting through and isolate Colony 4?"
     },
     {
       "$id": 34,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...! Could it be..."
+      "<DBAF43F0>": "[ML:line ]! Could it be..."
     },
     {
       "$id": 36,
@@ -428,7 +428,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...So he says. Don't tell\nme you're planning to go?"
+      "<DBAF43F0>": "[ML:line ]That's what he says.\nYou're not planning to go, are you?"
     },
     {
       "$id": 41,
@@ -458,7 +458,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I don't know yet. That's why I\nwant to investigate it directly."
+      "<DBAF43F0>": "I don't know yet. That's why\nI want to investigate in person."
     },
     {
       "$id": 44,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...No, rather, it's a welcome\noffer. But I have a condition."
+      "<DBAF43F0>": "...No, in fact, I appreciate the offer.\nBut I have one condition."
     },
     {
       "$id": 47,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I want you to let me accompany you."
+      "<DBAF43F0>": "Let me come with you."
     },
     {
       "$id": 48,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh? I don't mind, but... is it okay\nfor the captain to leave his post?"
+      "<DBAF43F0>": "Huh? I don't mind, but... is it okay for\nthe Squad Leader to leave his post?"
     },
     {
       "$id": 49,
@@ -518,7 +518,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's not okay. But I'm\ngoing with that knowledge."
+      "<DBAF43F0>": "No. I'm aware of that,\nbut I'm going anyway."
     },
     {
       "$id": 50,
@@ -538,7 +538,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Captain..."
+      "<DBAF43F0>": "Squad Leader..."
     },
     {
       "$id": 52,
@@ -558,7 +558,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Yes. Please... good luck..."
+      "<DBAF43F0>": "...Yes. May fortune\nbe with you..."
     }
   ]
 }

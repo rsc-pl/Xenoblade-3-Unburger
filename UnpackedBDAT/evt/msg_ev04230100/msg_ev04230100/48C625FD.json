@@ -24,7 +24,7 @@
       "$id": 2,
       "<8C7DD24D>": "<C2C167A3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I'll be praying for your success."
+      "<DBAF43F0>": "I wish you all good luck."
     },
     {
       "$id": 3,
@@ -36,7 +36,7 @@
       "$id": 4,
       "<8C7DD24D>": "<D2601FD2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "But... our opponent is the Castle."
+      "<DBAF43F0>": "But[ML:line len=1] it's the Castle we're up against."
     },
     {
       "$id": 5,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<C5C9A98A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see... The Black Fog..."
+      "<DBAF43F0>": "I see... The Black Fog[ML:line len=1]"
     },
     {
       "$id": 10,
@@ -132,7 +132,7 @@
       "$id": 20,
       "<8C7DD24D>": "<B8616D81>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Behind the Castle, the area by the\nlake serves as an ether collection site."
+      "<DBAF43F0>": "Behind the Castle, the area by the lake\nis the Ether Collection Site."
     },
     {
       "$id": 21,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<042B4C97>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we can get to the containers without\nbeing spotted by the guards..."
+      "<DBAF43F0>": "If we can get to the containers without\nbeing spotted by the guards[ML:line len=1]"
     },
     {
       "$id": 25,
@@ -186,7 +186,7 @@
       "$id": 29,
       "<8C7DD24D>": "<A5FBEE39>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Here... in the personnel standby block, there's a\nmaintenance hatch that leads to the Castle's outer shell."
+      "<DBAF43F0>": "Here[ML:line len=1] in the Troop Reserve Section, there's a\nmaintenance hatch that leads to the Castle's outer shell."
     },
     {
       "$id": 30,
@@ -228,7 +228,7 @@
       "$id": 36,
       "<8C7DD24D>": "<705A8303>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Though it's not as if we have no escape route."
+      "<DBAF43F0>": "[ML:line len=1]We do have a possible escape route, though."
     },
     {
       "$id": 37,
@@ -240,7 +240,7 @@
       "$id": 38,
       "<8C7DD24D>": "<B3A17F8A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In Keves, after the Coming-of-Age Ceremony..."
+      "<DBAF43F0>": "In Keves, after the Coming-of-Age Ceremony[ML:line len=1]"
     },
     {
       "$id": 39,
@@ -264,13 +264,13 @@
       "$id": 42,
       "<8C7DD24D>": "<8E24764A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I see..."
+      "<DBAF43F0>": "I see[ML:line len=1]"
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<C5265C81>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "If we can open the hatch next to the Annihilator\nand ride the waterway's current out to the lake..."
+      "<DBAF43F0>": "If we can open the hatch next to the Annihilator\nand ride the waterway's current out to the lake[ML:line len=1]"
     },
     {
       "$id": 44,
@@ -294,7 +294,7 @@
       "$id": 47,
       "<8C7DD24D>": "<82A393C4>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What d'ya mean, every time? It\nwas just that one other time!"
+      "<DBAF43F0>": "Every time? That happened just once,\nthe other day!"
     },
     {
       "$id": 48,

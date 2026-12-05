@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Alright, there we go."
+      "<DBAF43F0>": "[ML:line len=1 ]...Alright, there we go."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Identification device is attached."
+      "<DBAF43F0>": "I've put the identification device on."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I believe our preparations\nhave been thorough, but..."
+      "<DBAF43F0>": "I believe our preparations\nhave been thorough, but[ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's go over the route for after we\nland one more time before we go."
+      "<DBAF43F0>": "Before we go, let's take a closer look\nat the route we'll take after landing."
     },
     {
       "$id": 14,

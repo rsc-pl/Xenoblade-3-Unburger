@@ -1,0 +1,48 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07331100_0010",
+      "style": 124,
+      "name": "Y[ML:line ]"
+    },
+    {
+      "$id": 2,
+      "label": "ev07331100_0020",
+      "style": 124,
+      "name": "Welcome, Ouroboros.\nI've been waiting for you."
+    },
+    {
+      "$id": 3,
+      "label": "ev07331100_0030",
+      "style": 124,
+      "name": "Mio-chan..."
+    },
+    {
+      "$id": 4,
+      "label": "ev07331100_0040",
+      "style": 124,
+      "name": "We end this here."
+    },
+    {
+      "$id": 5,
+      "label": "ev07331100_0050",
+      "style": 124,
+      "name": "Well then, allow me to test that resolve."
+    }
+  ]
+}

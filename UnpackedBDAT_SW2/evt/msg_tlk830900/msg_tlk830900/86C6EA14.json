@@ -1,0 +1,94 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<FBF90370>",
+      "<ACF3531A>": "pq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Since then, Keely and I have taken the time\nto talk things over... about our future."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C9F5295F>",
+      "<ACF3531A>": "b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...And what will you do?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<8783F8A6>",
+      "<ACF3531A>": "pq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course. For the sake of our friends\nhere, we're prepared to fight if need be."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<CB4CA078>",
+      "<ACF3531A>": "pq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But just as much as that, I want to\ncherish the time we spend together..."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<7D7451B5>",
+      "<ACF3531A>": "pq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Precisely because this is a path we cannot\nturn back from, I want to walk it without\nregrets. Together with Keely..."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<CD0A5622>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right... That's the\nway. Take care of her."
+    }
+  ]
+}

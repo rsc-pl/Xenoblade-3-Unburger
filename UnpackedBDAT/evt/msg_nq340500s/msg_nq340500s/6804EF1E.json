@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I heard a rumor that there's\nsomeone being held in the cells..."
+      "<DBAF43F0>": "I heard a rumor that someone's\nbeing held in the cells[ML:line ]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Being imprisoned for a violation of\nmilitary regulations is not unheard of."
+      "<DBAF43F0>": "...It's not unheard of for someone to be locked\nup for violating military regulations, but..."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "And apparently, they're\nquite strong..."
+      "<DBAF43F0>": "And apparently, he's pretty strong[ML:line ]"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah, an Agnian soldier. Just as Taion said, he's\napparently been put in solitary confinement for\na military regulation violation or something."
+      "<DBAF43F0>": "Yeah, an Agnus soldier. Just as Taion said,\napparently he's been put in solitary confinement\nfor breaking military regulations or something."
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Is there any point in\nkeeping them locked up now?"
+      "<DBAF43F0>": "Is there any point in\nkeeping him locked up now?"
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I hope they're someone who can\nlend their strength for the sake\nof the Castle and the City..."
+      "<DBAF43F0>": "I just hope he'll be willing to help\nthe Castle and the City[ML:line ]"
     }
   ]
 }

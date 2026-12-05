@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Welcome, once again. To\nour base... \"Colony 9.\""
+      "<DBAF43F0>": "Once again, welcome to our base[ML:line ]\n\"Colony 9.\""
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Though saying that, I doubt\nyou'd understand what it means."
+      "<DBAF43F0>": "[ML:line ]...Though I suppose that won't\nmean anything to you."
     },
     {
       "$id": 5,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I will go to the command post\nfirst and arrange your lodgings."
+      "<DBAF43F0>": "I will go to the Command Center\nfirst and arrange your lodgings."
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well then, Matthew. Let's talk again\nlater when you're settled in."
+      "<DBAF43F0>": "See you, Matthew. Once things settle down,\nlet's have a proper chat again."
     },
     {
       "$id": 12,

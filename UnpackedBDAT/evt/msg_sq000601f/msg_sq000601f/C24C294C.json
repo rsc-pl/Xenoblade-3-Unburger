@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Hm?"
+      "<DBAF43F0>": "[ML:line ]...Hm?"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is..."
+      "<DBAF43F0>": "This is[ML:line ]"
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...So this was the cause."
+      "<DBAF43F0>": "[ML:line ]So this was the cause."
     },
     {
       "$id": 6,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is called a Kaimin Mushroom.\nWhen consumed, it's a mushroom\nthat induces strong drowsiness."
+      "<DBAF43F0>": "This is called a Kaimindake. Eating\nthis mushroom causes intense drowsiness."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Eh..."
+      "<DBAF43F0>": "Eh[ML:line ]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So that means..."
+      "<DBAF43F0>": "So that means[ML:line ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We ate this, and because of\nit, we didn't notice the Tirkins\nand they stole our food."
+      "<DBAF43F0>": "Because we ate this, we didn't notice the\nTirkins, and they stole our ingredients."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...That is likely what happened."
+      "<DBAF43F0>": "[ML:line ]...That is likely what happened."
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It was Manana's fault for putting\nit in the food, desu mo."
+      "<DBAF43F0>": "It was Manana's fault for putting\nit in the food, mo."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We all gathered the food together,\nso it's not your fault, Manana..."
+      "<DBAF43F0>": "We all gathered the food together,\nso it's not your fault, Manana[ML:line ]"
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But Manana got very, very\nangry at Lanz-san, desu mo."
+      "<DBAF43F0>": "But I scolded Lanz-san so much, mo."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I am sorry... desu mo."
+      "<DBAF43F0>": "I am sorry... mo."
     },
     {
       "$id": 19,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes! Desu mo!"
+      "<DBAF43F0>": "Yes! Mo~!"
     }
   ]
 }

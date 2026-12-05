@@ -72,7 +72,7 @@
       "$id": 10,
       "<8C7DD24D>": "<7E13CB85>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts Block Rate by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts Guard Rate by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 11,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<ACCD6B50>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases Block Rate by [ML:EnhanceParam paramtype=1 ]\npercentage points."
+      "<DBAF43F0>": "Increases Guard Rate by [ML:EnhanceParam paramtype=1 ]\npercentage points."
     },
     {
       "$id": 20,
@@ -168,19 +168,19 @@
       "$id": 26,
       "<8C7DD24D>": "<F18462EA>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt to\nKeves Forces by [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Boosts damage dealt to\nKeves Soldiers by [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<EF78D8B0>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt to\nAgnus Forces by [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Boosts damage dealt to\nAgnus Soldiers by [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 28,
       "<8C7DD24D>": "<51731EE9>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Generates more aggro and\nboosts damage to Agnus Forces\nby [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Generates more Hate and\nboosts damage to Agnus Soldiers\nby [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 29,
@@ -276,19 +276,19 @@
       "$id": 44,
       "<8C7DD24D>": "<1DC83C3F>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt when\nattacking toppled enemies\nby [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts damage dealt when\nattacking enemies in Down\nby [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 45,
       "<8C7DD24D>": "<2ADE2F56>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt when\nattacking launched enemies\nby [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts damage dealt when\nattacking enemies in Rising\nby [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 46,
       "<8C7DD24D>": "<E6FDDC5C>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage to launched enemies\nby [ML:EnhanceParam paramtype=1 ]%. Also evades attacks while\nArt is active."
+      "<DBAF43F0>": "Boosts damage to enemies in Rising\nby [ML:EnhanceParam paramtype=1 ]%. Also evades attacks while\nArt is active."
     },
     {
       "$id": 47,
@@ -300,7 +300,7 @@
       "$id": 48,
       "<8C7DD24D>": "<7B2CE5B5>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt when\nattacking dazed enemies by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts damage dealt when\nattacking Stunned enemies by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 49,
@@ -372,19 +372,19 @@
       "$id": 60,
       "<8C7DD24D>": "<8FCFC856>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Extends Topple duration by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Extends Down duration by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 61,
       "<8C7DD24D>": "<40F5A785>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Extends Launch duration [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Extends Rising duration by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 62,
       "<8C7DD24D>": "<E59BE277>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Extends Daze duration by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Extends Stun duration by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 63,
@@ -474,13 +474,13 @@
       "$id": 77,
       "<8C7DD24D>": "<A5180447>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When blocking, deals [ML:EnhanceParam paramtype=1 ]%\nof Attack damage to enemy,\ndrawing aggro."
+      "<DBAF43F0>": "When blocking, deals damage equal to\n[ML:EnhanceParam paramtype=1 ]% of Attack to the enemy\nand draws Hate."
     },
     {
       "$id": 78,
       "<8C7DD24D>": "<4249D5C6>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When blocking, adds [ML:EnhanceParam paramtype=1 ]%\nchance to reflect attack. (Absorbed\nattacks cannot be reflected.)"
+      "<DBAF43F0>": "When blocking, there is a [ML:EnhanceParam paramtype=1 ]%\nchance to reflect the attack. (Absorbed\nattacks cannot be reflected.)"
     },
     {
       "$id": 79,
@@ -510,7 +510,7 @@
       "$id": 83,
       "<8C7DD24D>": "<94F98D21>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts Block Rate by [ML:EnhanceParam paramtype=2 ] percentage\npoints when HP is at [ML:EnhanceParam paramtype=1 ]% or lower."
+      "<DBAF43F0>": "Boosts Guard Rate by [ML:EnhanceParam paramtype=2 ] percentage\npoints when HP is at [ML:EnhanceParam paramtype=1 ]% or lower."
     },
     {
       "$id": 84,
@@ -540,13 +540,13 @@
       "$id": 88,
       "<8C7DD24D>": "<1A2BA1DA>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases Topple resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
+      "<DBAF43F0>": "Increases Down resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
     },
     {
       "$id": 89,
       "<8C7DD24D>": "<A5A3170A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases Launch resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
+      "<DBAF43F0>": "Increases Rising resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
     },
     {
       "$id": 90,
@@ -558,7 +558,7 @@
       "$id": 91,
       "<8C7DD24D>": "<1E5037A9>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases Daze resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
+      "<DBAF43F0>": "Increases Stun resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
     },
     {
       "$id": 92,
@@ -570,7 +570,7 @@
       "$id": 93,
       "<8C7DD24D>": "<81734921>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases Blowdown resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
+      "<DBAF43F0>": "Increases Blow resistance\nby [ML:EnhanceParam paramtype=1 ] percentage points."
     },
     {
       "$id": 94,
@@ -582,85 +582,85 @@
       "$id": 95,
       "<8C7DD24D>": "<2BCB6027>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces aggro generated from\nauto-attacks by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Reduces Hate generated from\nauto-attacks by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 96,
       "<8C7DD24D>": "<841CCC08>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts aggro generated from\nauto-attacks by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts Hate generated from\nauto-attacks by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 97,
       "<8C7DD24D>": "<F4291D0D>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces aggro generated when\nusing Art by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Reduces Hate generated by\nArts by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 98,
       "<8C7DD24D>": "<14C93EC8>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts aggro generated when\nusing Art by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts Hate generated by\nArts by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 99,
       "<8C7DD24D>": "<1AB1FFC9>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Deals damage that ignores defense.\nAlso boosts aggro generated when\nusing Art by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Deals damage that ignores defense.\nAlso boosts Hate generated by Arts\nby [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 100,
       "<8C7DD24D>": "<47055F0A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Evades attacks. Also boosts aggro\ngenerated when using Art by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Evades attacks. Also boosts Hate\ngenerated by Arts by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 101,
       "<8C7DD24D>": "<8E88557E>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts aggro reduction over time\nby [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts Hate reduction over time\nby [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 102,
       "<8C7DD24D>": "<4B454F2E>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Accrues Aggro every second."
+      "<DBAF43F0>": "Gradually accrues Hate every second."
     },
     {
       "$id": 103,
       "<8C7DD24D>": "<64813517>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Accrues Aggro every second.\n(Minor effect.)"
+      "<DBAF43F0>": "Gradually accrues Hate every second.\n(Minor effect.)"
     },
     {
       "$id": 104,
       "<8C7DD24D>": "<DD035830>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Accrues Aggro every second.\n(Medium effect.)"
+      "<DBAF43F0>": "Gradually accrues Hate every second.\n(Medium effect.)"
     },
     {
       "$id": 105,
       "<8C7DD24D>": "<F85DE7E0>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Accrues Aggro every second.\n(Major effect.)"
+      "<DBAF43F0>": "Gradually accrues Hate every second.\n(Major effect.)"
     },
     {
       "$id": 106,
       "<8C7DD24D>": "<BFD40CCE>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Accrues Aggro every second.\n(Extra-major effect.)"
+      "<DBAF43F0>": "Gradually accrues Hate every second.\n(Very large effect.)"
     },
     {
       "$id": 107,
       "<8C7DD24D>": "<D60DC966>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Start each battle with aggro."
+      "<DBAF43F0>": "Start battle with a certain amount of Hate."
     },
     {
       "$id": 108,
       "<8C7DD24D>": "<D079F3EB>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts aggro generated from\ndealing damage by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts Hate generated from\ndealing damage by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 109,
@@ -690,7 +690,7 @@
       "$id": 113,
       "<8C7DD24D>": "<9AF02DC5>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces aggro generated from\nhealing Arts by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Reduces Hate generated from\nhealing Arts by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 114,
@@ -846,7 +846,7 @@
       "$id": 139,
       "<8C7DD24D>": "<421A8D34>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces aggro generated from\nattacks by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Reduces Hate generated from\nattacks by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 140,
@@ -864,13 +864,13 @@
       "$id": 142,
       "<8C7DD24D>": "<4A08A63E>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to reflect\nenemy attack."
+      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to reflect\nenemy attacks."
     },
     {
       "$id": 143,
       "<8C7DD24D>": "<B1B1DC0B>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt to toppled\nand launched targets by [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts damage dealt to targets\nin Down or Rising by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 144,
@@ -888,19 +888,19 @@
       "$id": 146,
       "<8C7DD24D>": "<E74F3CC0>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "If an ally is down/has low HP,\ndeal [ML:EnhanceParam paramtype=1 ]% more damage and\ntake [ML:EnhanceParam paramtype=2 ]% less damage."
+      "<DBAF43F0>": "If an ally is incapacitated or at low HP,\ndeal [ML:EnhanceParam paramtype=1 ]% more damage and\ntake [ML:EnhanceParam paramtype=2 ]% less damage."
     },
     {
       "$id": 147,
       "<8C7DD24D>": "<9FB346A7>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Slightly boosts damage dealt\nwhen an ally is down/has low HP."
+      "<DBAF43F0>": "Slightly boosts damage dealt when an ally\nis incapacitated or at low HP."
     },
     {
       "$id": 148,
       "<8C7DD24D>": "<5FA03956>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Greatly boosts damage dealt\nwhen an ally is down/has low HP."
+      "<DBAF43F0>": "Greatly boosts damage dealt when an ally\nis incapacitated or at low HP."
     },
     {
       "$id": 149,
@@ -942,7 +942,7 @@
       "$id": 155,
       "<8C7DD24D>": "<92EC8869>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases the performance speed of\nauto-attacks by [ML:EnhanceParam paramtype=1 ]% and shortens\ntheir interval by [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Speeds up auto-attack motions by [ML:EnhanceParam paramtype=1 ]%\nand shortens their intervals by [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 156,
@@ -966,7 +966,7 @@
       "$id": 159,
       "<8C7DD24D>": "<9A7409A3>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduce aggro toward self\nwhen Art hits."
+      "<DBAF43F0>": "Reduces Hate toward the user\nwhen an Art hits."
     },
     {
       "$id": 160,
@@ -1014,7 +1014,7 @@
       "$id": 167,
       "<8C7DD24D>": "<8984DB17>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "While performing guard Arts,\nperiodically recover [ML:EnhanceParam paramtype=1 ]% of HP."
+      "<DBAF43F0>": "While performing Guard Arts,\nperiodically recover [ML:EnhanceParam paramtype=1 ]% of HP."
     },
     {
       "$id": 168,
@@ -1026,7 +1026,7 @@
       "$id": 169,
       "<8C7DD24D>": "<6957C274>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When incapacitated, aggro does not\nreset, but remains at [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "When incapacitated, retains [ML:EnhanceParam paramtype=1 ]%\nof Hate instead of resetting it."
     },
     {
       "$id": 170,
@@ -1080,7 +1080,7 @@
       "$id": 178,
       "<8C7DD24D>": "<1E6E2A8F>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces enemy physical and\nether defense by [ML:EnhanceParam paramtype=1 ]% during\nChain Attack."
+      "<DBAF43F0>": "Reduces enemy Physical Defense and\nEther Defense by [ML:EnhanceParam paramtype=1 ]% during\nChain Attack."
     },
     {
       "$id": 179,
@@ -1122,7 +1122,7 @@
       "$id": 185,
       "<8C7DD24D>": "<AAA3A70B>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Depletes Art recharge.\nAlso boosts damage relative to\nnumber of Arts used up."
+      "<DBAF43F0>": "Consumes Art recharge to increase damage.\nThe more Arts consumed, the higher the damage."
     },
     {
       "$id": 186,
@@ -1164,7 +1164,7 @@
       "$id": 192,
       "<8C7DD24D>": "<6052EE95>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt by [ML:EnhanceParam paramtype=2 ]%\nwhen attacking an enemy\nsuffering from Blaze."
+      "<DBAF43F0>": "Boosts damage dealt by [ML:EnhanceParam paramtype=2 ]%\nwhen attacking an enemy\nsuffering from Burning Heat."
     },
     {
       "$id": 193,
@@ -1242,7 +1242,7 @@
       "$id": 205,
       "<8C7DD24D>": "<7EF2340A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage from Blaze\nby [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Boosts damage from Burning Heat\nby [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 206,
@@ -1326,31 +1326,31 @@
       "$id": 219,
       "<8C7DD24D>": "<68385DF4>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts aggro reduction by [ML:EnhanceParam paramtype=1 ]%\nwhen targeted by an enemy."
+      "<DBAF43F0>": "Boosts Hate reduction by [ML:EnhanceParam paramtype=1 ]%\nwhen targeted by an enemy."
     },
     {
       "$id": 220,
       "<8C7DD24D>": "<B528BB7D>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When an attack is evaded,\nincreases attacker's aggro towards\nuser."
+      "<DBAF43F0>": "When evading an attack, draws Hate\nfrom the attacking enemy."
     },
     {
       "$id": 221,
       "<8C7DD24D>": "<2C723449>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When an attack is evaded,\nincreases attacker's aggro towards\nuser by a small amount."
+      "<DBAF43F0>": "When evading an attack, draws a small\namount of Hate from the attacking enemy."
     },
     {
       "$id": 222,
       "<8C7DD24D>": "<31FF40B3>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When an attack is evaded,\nincreases attacker's aggro towards\nuser by a large amount."
+      "<DBAF43F0>": "When evading an attack, draws a large\namount of Hate from the attacking enemy."
     },
     {
       "$id": 223,
       "<8C7DD24D>": "<B6CB14C3>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Each attack that hits boosts damage\ndealt by [ML:EnhanceParam paramtype=1 ]% (max. [ML:EnhanceParam paramtype=3 ]%).\nMissing cancels the boost."
+      "<DBAF43F0>": "Each attack that hits boosts damage\ndealt by [ML:EnhanceParam paramtype=1 ]% (max. [ML:EnhanceParam paramtype=3 ]%).\nA miss resets the boost."
     },
     {
       "$id": 224,
@@ -1374,13 +1374,13 @@
       "$id": 227,
       "<8C7DD24D>": "<1EA7D511>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Ignore Blowdown and Launch\nby somersaulting."
+      "<DBAF43F0>": "Negates Blow and Rising\nwith a breakfall."
     },
     {
       "$id": 228,
       "<8C7DD24D>": "<D7F09C0F>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Ignore Blowdown and Launch by\nsomersaulting. Also has [ML:EnhanceParam paramtype=1 ]%\nchance to grant Attack Up."
+      "<DBAF43F0>": "Negates Blow and Rising with a breakfall.\nAlso has [ML:EnhanceParam paramtype=1 ]% chance to grant\nAttack Up."
     },
     {
       "$id": 229,
@@ -1410,7 +1410,7 @@
       "$id": 233,
       "<8C7DD24D>": "<385EB3E4>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to deal extra\ndamage when inflicting Knockback\nand Blowdown."
+      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to deal extra\ndamage when inflicting Knockback\nor Blow."
     },
     {
       "$id": 234,
@@ -1440,7 +1440,7 @@
       "$id": 238,
       "<8C7DD24D>": "<BFE152FF>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts field dissolution damage by\n[ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Boosts damage dealt when a field\ndisappears by [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 239,
@@ -1596,7 +1596,7 @@
       "$id": 264,
       "<8C7DD24D>": "<63B24417>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Grants Awakening when damage\ntaken exceeds [ML:EnhanceParam paramtype=1 ]% of max HP."
+      "<DBAF43F0>": "Grants Awakening when damage\ntaken reaches [ML:EnhanceParam paramtype=1 ]% or more of max HP."
     },
     {
       "$id": 265,
@@ -1608,7 +1608,7 @@
       "$id": 266,
       "<8C7DD24D>": "<06C755D3>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts allies' damage by [ML:EnhanceParam paramtype=1 ]%\nand reduces enemy Block Rate\nby [ML:EnhanceParam paramtype=2 ]% (does not stack)."
+      "<DBAF43F0>": "Boosts allies' damage by [ML:EnhanceParam paramtype=1 ]%\nand reduces enemy Guard Rate\nby [ML:EnhanceParam paramtype=2 ]% (does not stack)."
     },
     {
       "$id": 267,
@@ -1632,7 +1632,7 @@
       "$id": 270,
       "<8C7DD24D>": "<22C48F11>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Grants Armor Veil to revived allies."
+      "<DBAF43F0>": "Grants Damage Armor to revived allies."
     },
     {
       "$id": 271,
@@ -1656,7 +1656,7 @@
       "$id": 274,
       "<8C7DD24D>": "<FE279BCA>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Extends duration of Break, Topple,\nLaunch, Daze whenever Art hits."
+      "<DBAF43F0>": "Extends duration of Break, Down,\nRising, Stun whenever Art hits."
     },
     {
       "$id": 275,
@@ -1680,13 +1680,13 @@
       "$id": 278,
       "<8C7DD24D>": "<90E27804>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Revives all allies with critically low\nHP, but applies Overheated status\nand draws enemy aggro."
+      "<DBAF43F0>": "Revives all allies with critically low\nHP, but leaves the user Overheated\nand draws enemy Hate."
     },
     {
       "$id": 279,
       "<8C7DD24D>": "<C2F12F2C>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Revives all allies with low HP,\nbut applies Overheated status\nand draws enemy aggro."
+      "<DBAF43F0>": "Revives all allies with low HP,\nbut leaves the user Overheated\nand draws enemy Hate."
     },
     {
       "$id": 280,
@@ -1794,7 +1794,7 @@
       "$id": 297,
       "<8C7DD24D>": "<26AEC39B>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Negates enemy guard, with a\n[ML:EnhanceParam paramtype=1 ]% chance to inflict Break."
+      "<DBAF43F0>": "Negates enemy guard. If successful,\n[ML:EnhanceParam paramtype=1 ]% chance to inflict Break."
     },
     {
       "$id": 298,
@@ -1824,13 +1824,13 @@
       "$id": 302,
       "<8C7DD24D>": "<635FA1E8>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Grants [ML:EnhanceParam paramtype=2 ]% resistance to\nShackle Arts."
+      "<DBAF43F0>": "Grants [ML:EnhanceParam paramtype=2 ]% resistance to\nArts Seal."
     },
     {
       "$id": 303,
       "<8C7DD24D>": "<D7C3E0F3>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Grants [ML:EnhanceParam paramtype=2 ]% resistance to\nShackle Healing."
+      "<DBAF43F0>": "Grants [ML:EnhanceParam paramtype=2 ]% resistance to\nHealing Seal."
     },
     {
       "$id": 304,
@@ -1848,7 +1848,7 @@
       "$id": 306,
       "<8C7DD24D>": "<D6B5A179>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Grants [ML:EnhanceParam paramtype=2 ]% resistance to\nShackle Blocking."
+      "<DBAF43F0>": "Grants [ML:EnhanceParam paramtype=2 ]% resistance to\nGuard Seal."
     },
     {
       "$id": 307,
@@ -1872,7 +1872,7 @@
       "$id": 310,
       "<8C7DD24D>": "<CD43B50D>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts Critical Rate by [ML:EnhanceParam paramtype=1 ]%\nwhen attacking a launched enemy."
+      "<DBAF43F0>": "Boosts Critical Rate by [ML:EnhanceParam paramtype=1 ]%\nwhen attacking an enemy in Rising."
     },
     {
       "$id": 311,
@@ -1884,7 +1884,7 @@
       "$id": 312,
       "<8C7DD24D>": "<A2FCCDCD>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces aggro on self by [ML:EnhanceParam paramtype=1 ]%\nwhen an ally is incapacitated."
+      "<DBAF43F0>": "Reduces own Hate by [ML:EnhanceParam paramtype=1 ]%\nwhen an ally is incapacitated."
     },
     {
       "$id": 313,
@@ -1896,7 +1896,7 @@
       "$id": 314,
       "<8C7DD24D>": "<48DD3761>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Adds [ML:EnhanceParam paramtype=1 ]% chance to grant\nFast Recharge when evading."
+      "<DBAF43F0>": "Adds [ML:EnhanceParam paramtype=1 ]% chance to grant\nRecast Up when evading."
     },
     {
       "$id": 315,
@@ -1914,7 +1914,7 @@
       "$id": 317,
       "<8C7DD24D>": "<5958F8E5>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduce aggro toward self by\n[ML:EnhanceParam paramtype=1 ]% when auto-attack hits."
+      "<DBAF43F0>": "Reduces Hate toward the user by\n[ML:EnhanceParam paramtype=1 ]% when an auto-attack hits."
     },
     {
       "$id": 318,
@@ -1938,7 +1938,7 @@
       "$id": 321,
       "<8C7DD24D>": "<6A7594DB>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to grant\nAwakening and Critical Rate Up\non enemy defeat."
+      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to grant\nAwakening and Critical Up\non enemy defeat."
     },
     {
       "$id": 322,
@@ -1956,19 +1956,19 @@
       "$id": 324,
       "<8C7DD24D>": "<3110D7E4>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt for each\nSoulhacker Art or Skill learned."
+      "<DBAF43F0>": "Boosts damage dealt for each\nSoul Hacker Art or Skill learned."
     },
     {
       "$id": 325,
       "<8C7DD24D>": "<1FD976D8>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces damage taken for each\nSoulhacker Art or Skill learned."
+      "<DBAF43F0>": "Reduces damage taken for each\nSoul Hacker Art or Skill learned."
     },
     {
       "$id": 326,
       "<8C7DD24D>": "<0148229E>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts amount of HP healed for each\nSoulhacker Art or Skill learned."
+      "<DBAF43F0>": "Boosts amount of HP healed for each\nSoul Hacker Art or Skill learned."
     },
     {
       "$id": 327,
@@ -2046,7 +2046,7 @@
       "$id": 339,
       "<8C7DD24D>": "<5E1BB978>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Blocks enemy attacks while\nArt is active."
+      "<DBAF43F0>": "Guards against enemy attacks while\nArt is active."
     },
     {
       "$id": 340,
@@ -2088,13 +2088,13 @@
       "$id": 346,
       "<8C7DD24D>": "<6393454D>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Grants Critical Rate Up\non Art execution."
+      "<DBAF43F0>": "Grants Critical Up\non Art execution."
     },
     {
       "$id": 347,
       "<8C7DD24D>": "<25A64690>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Grants Critical Hit Plus\non Art execution."
+      "<DBAF43F0>": "Grants Critical Enhancement\non Art execution."
     },
     {
       "$id": 348,
@@ -2106,25 +2106,25 @@
       "$id": 349,
       "<8C7DD24D>": "<620A3482>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Deals defense-bypassing damage\nand grants Break > Topple > Launch."
+      "<DBAF43F0>": "Deals defense-bypassing damage\nand grants Break > Down > Rising."
     },
     {
       "$id": 350,
       "<8C7DD24D>": "<A85A53B6>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Nullifies Knockback and Blowdown\nwhile Art is active."
+      "<DBAF43F0>": "Nullifies Knockback and Blow\nwhile Art is active."
     },
     {
       "$id": 351,
       "<8C7DD24D>": "<4E5E5F18>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Halves own aggro value."
+      "<DBAF43F0>": "Halves own Hate value."
     },
     {
       "$id": 352,
       "<8C7DD24D>": "<7A9C9C8B>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Fully removes own aggro."
+      "<DBAF43F0>": "Fully removes own Hate."
     },
     {
       "$id": 353,
@@ -2172,7 +2172,7 @@
       "$id": 360,
       "<8C7DD24D>": "<2D11069A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Deals continuous damage to\nenemies in a fixed radius and\ndraws more aggro."
+      "<DBAF43F0>": "Deals continuous damage to\nenemies in a fixed radius and\ndraws more Hate."
     },
     {
       "$id": 361,
@@ -2190,7 +2190,7 @@
       "$id": 363,
       "<8C7DD24D>": "<5AB4AD2E>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts Block Rate by [ML:EnhanceParam paramtype=1 ]% and\nreduces damage dealt by [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Boosts Guard Rate by [ML:EnhanceParam paramtype=1 ]% and\nreduces damage dealt by [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 364,
@@ -2202,13 +2202,13 @@
       "$id": 365,
       "<8C7DD24D>": "<ABE09223>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts back attack damage by\n[ML:EnhanceParam paramtype=1 ]% and reduces aggro drawn\nwhen attacking."
+      "<DBAF43F0>": "Boosts back attack damage by\n[ML:EnhanceParam paramtype=1 ]% and reduces Hate drawn\nwhen attacking."
     },
     {
       "$id": 366,
       "<8C7DD24D>": "<E75D3279>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts damage dealt by [ML:EnhanceParam paramtype=1 ]%\nand aggro drawn when attacking\nby [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Boosts damage dealt by [ML:EnhanceParam paramtype=1 ]%\nand Hate drawn when attacking\nby [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 367,
@@ -2250,7 +2250,7 @@
       "$id": 373,
       "<8C7DD24D>": "<DE198F52>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Reduces Attacker and Healer aggro\nby [ML:EnhanceParam paramtype=1 ]%."
+      "<DBAF43F0>": "Reduces Attacker and Healer Hate\nby [ML:EnhanceParam paramtype=1 ]%."
     },
     {
       "$id": 374,
@@ -2280,25 +2280,25 @@
       "$id": 378,
       "<8C7DD24D>": "<B763B01D>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to revive all downed\nparty members, allowing them to\nparticipate in the Chain Attack."
+      "<DBAF43F0>": "[ML:EnhanceParam paramtype=1 ]% chance to revive all incapacitated\nparty members, allowing them to\nparticipate in the Chain Attack."
     },
     {
       "$id": 379,
       "<8C7DD24D>": "<590C0E0F>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Heals all allies for [ML:EnhanceParam paramtype=1 ]% HP and\ngrants them Regenerate."
+      "<DBAF43F0>": "Heals all allies for [ML:EnhanceParam paramtype=1 ]% HP and\ngrants them Regeneration."
     },
     {
       "$id": 380,
       "<8C7DD24D>": "<189FE95A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases Defender aggro by\n[ML:EnhanceParam paramtype=1 ]% and grants Attack Up\nto all allies."
+      "<DBAF43F0>": "Increases Defender Hate by\n[ML:EnhanceParam paramtype=1 ]% and grants Attack Up\nto all allies."
     },
     {
       "$id": 381,
       "<8C7DD24D>": "<613193B2>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases Defender aggro by [ML:EnhanceParam paramtype=1 ]%\nand grants Armor Veil to all allies."
+      "<DBAF43F0>": "Increases Defender Hate by [ML:EnhanceParam paramtype=1 ]%\nand grants Damage Armor to all allies."
     },
     {
       "$id": 382,
@@ -2334,7 +2334,7 @@
       "$id": 387,
       "<8C7DD24D>": "<82982A4A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Increases damage ratio by [ML:EnhanceParam paramtype=1 ]\npercentage points and grants\nCritical Rate Up to all allies."
+      "<DBAF43F0>": "Increases damage ratio by [ML:EnhanceParam paramtype=1 ]\npercentage points and grants\nCritical Up to all allies."
     },
     {
       "$id": 388,
@@ -2364,7 +2364,7 @@
       "$id": 392,
       "<8C7DD24D>": "<4FA8E2D2>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Greatly increases damage ratio and\nreduces Attacker and Healer aggro."
+      "<DBAF43F0>": "Greatly increases the damage multiplier\nand reduces Attacker and Healer Hate."
     },
     {
       "$id": 393,
@@ -2382,7 +2382,7 @@
       "$id": 395,
       "<8C7DD24D>": "<8C14729A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Greatly increases damage ratio and\nreduces Attacker and Healer aggro."
+      "<DBAF43F0>": "Greatly increases the damage multiplier\nand reduces Attacker and Healer Hate."
     },
     {
       "$id": 396,
@@ -2460,31 +2460,31 @@
       "$id": 408,
       "<8C7DD24D>": "<463DAC98>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Topple on enemy when\nattacking from front."
+      "<DBAF43F0>": "Inflicts Down on enemy when\nattacking from front."
     },
     {
       "$id": 409,
       "<8C7DD24D>": "<6EB83ED8>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Topple on enemy when\nattacking from side."
+      "<DBAF43F0>": "Inflicts Down on enemy when\nattacking from side."
     },
     {
       "$id": 410,
       "<8C7DD24D>": "<6949EAB3>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Launch on enemy when\nattacking from side."
+      "<DBAF43F0>": "Inflicts Rising on enemy when\nattacking from side."
     },
     {
       "$id": 411,
       "<8C7DD24D>": "<1FFD9CFA>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Daze on enemy when\nattacking from side."
+      "<DBAF43F0>": "Inflicts Stun on enemy when\nattacking from side."
     },
     {
       "$id": 412,
       "<8C7DD24D>": "<02BFCC80>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Blowdown on enemy when\nattacking from front."
+      "<DBAF43F0>": "Inflicts Blow on enemy when\nattacking from front."
     },
     {
       "$id": 413,
@@ -2550,13 +2550,13 @@
       "$id": 423,
       "<8C7DD24D>": "<69F1C117>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Topple on all enemies when\nInterlink is at level 3."
+      "<DBAF43F0>": "Inflicts Down on all enemies when\nInterlink is at level 3."
     },
     {
       "$id": 424,
       "<8C7DD24D>": "<3D5686E8>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Launch on all enemies when\nInterlink is at level 3."
+      "<DBAF43F0>": "Inflicts Rising on all enemies when\nInterlink is at level 3."
     },
     {
       "$id": 425,
@@ -2568,7 +2568,7 @@
       "$id": 426,
       "<8C7DD24D>": "<3BA40FAA>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Daze on all enemies when\nInterlink is at level 3."
+      "<DBAF43F0>": "Inflicts Stun on all enemies when\nInterlink is at level 3."
     },
     {
       "$id": 427,
@@ -2604,7 +2604,7 @@
       "$id": 432,
       "<8C7DD24D>": "<EB58D375>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Recovers [ML:EnhanceParam paramtype=1 ]% of recharge for\nown Arts upon reviving an ally."
+      "<DBAF43F0>": "Restores [ML:EnhanceParam paramtype=1 ]% of the user's Arts\nrecharge when reviving an ally."
     },
     {
       "$id": 433,
@@ -2622,7 +2622,7 @@
       "$id": 435,
       "<8C7DD24D>": "<2C79A628>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Changes role to Defender, granting a\nhigh HP value to take enemy attacks."
+      "<DBAF43F0>": "Changes role to Defender.\nUses its high HP to withstand enemy attacks."
     },
     {
       "$id": 436,
@@ -2640,7 +2640,7 @@
       "$id": 438,
       "<8C7DD24D>": "<DA48A359>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Changes role to Attacker, giving\nan excellent balance of accuracy\nand evasion."
+      "<DBAF43F0>": "Changes role to Attacker.\nA balanced type with excellent\naccuracy and evasion."
     },
     {
       "$id": 439,
@@ -2652,7 +2652,7 @@
       "$id": 440,
       "<8C7DD24D>": "<4647D22B>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Changes role to Healer, giving\na balanced set of abilities."
+      "<DBAF43F0>": "Changes role to Healer.\nAn all-rounder with balanced abilities."
     },
     {
       "$id": 441,
@@ -2688,7 +2688,7 @@
       "$id": 446,
       "<8C7DD24D>": "<829BC283>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Allows you to cancel one Art into\nanother Art, but doing so will fill up\nthe heat gauge slightly."
+      "<DBAF43F0>": "Allows you to cancel one Art into\nanother Art, but doing so\nincreases the heat gauge."
     },
     {
       "$id": 447,
@@ -2772,13 +2772,13 @@
       "$id": 460,
       "<8C7DD24D>": "<AB1C1870>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Multiplies TP by 200% when first\nin line to attack, but TP returns to\npre-action state upon reactivation."
+      "<DBAF43F0>": "Multiplies TP by 200% when chosen\nfirst, but TP returns to its value\nbefore selection upon reactivation."
     },
     {
       "$id": 461,
       "<8C7DD24D>": "<151DFE26>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Multiplies TP by 200% when first\nin line to attack, but TP returns to\npre-action state upon reactivation."
+      "<DBAF43F0>": "Multiplies TP by 200% when chosen\nfirst, but TP returns to its value\nbefore selection upon reactivation."
     },
     {
       "$id": 462,
@@ -2994,13 +2994,13 @@
       "$id": 497,
       "<8C7DD24D>": "<259F6678>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Evades attacks. Also boosts aggro\ngenerated when using Art by [ML:EnhanceParam paramtype=1 ]%\nat the cost of a low Critical Rate."
+      "<DBAF43F0>": "Evades attacks and boosts Hate\ngenerated by Arts by [ML:EnhanceParam paramtype=1 ]%,\nbut has a low Critical Rate."
     },
     {
       "$id": 498,
       "<8C7DD24D>": "<0CF8E3C0>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Boosts evasion by [ML:EnhanceParam paramtype=1 ]% and\nboosts aggro drawn when attacking\nby [ML:EnhanceParam paramtype=2 ]%."
+      "<DBAF43F0>": "Increases evasion rate by [ML:EnhanceParam paramtype=1 ]%\nof its original value, and boosts Hate\ngenerated by attacks by [ML:EnhanceParam paramtype=2 ]%."
     },
     {
       "$id": 499,
@@ -3042,13 +3042,13 @@
       "$id": 505,
       "<8C7DD24D>": "<9586EFC5>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When chosen, adds [ML:EnhanceParam paramtype=1 ] to TP of\nall active characters, and removes\n[ML:EnhanceParam paramtype=2 ] from own TP."
+      "<DBAF43F0>": "When chosen, adds [ML:EnhanceParam paramtype=1 ] to TP of\nall other active characters, and removes\n[ML:EnhanceParam paramtype=2 ] from own TP."
     },
     {
       "$id": 506,
       "<8C7DD24D>": "<EFB95786>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "When chosen, adds [ML:EnhanceParam paramtype=1 ] to TP of\nall active characters, and removes\n[ML:EnhanceParam paramtype=2 ] from own TP."
+      "<DBAF43F0>": "When chosen, adds [ML:EnhanceParam paramtype=1 ] to TP of\nall other active characters, and removes\n[ML:EnhanceParam paramtype=2 ] from own TP."
     },
     {
       "$id": 507,
@@ -3126,7 +3126,7 @@
       "$id": 519,
       "<8C7DD24D>": "<014C9C3F>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Inflicts Blaze upon landing hit."
+      "<DBAF43F0>": "Also inflicts Burning Heat on hit."
     },
     {
       "$id": 520,
@@ -3162,7 +3162,7 @@
       "$id": 525,
       "<8C7DD24D>": "<C05EF926>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Starting a battle with an attack from\nthe back grants the whole party\nFast Recharge."
+      "<DBAF43F0>": "Starting a battle with an attack from\nthe back grants the whole party\nRecast Up."
     },
     {
       "$id": 526,
@@ -3174,19 +3174,19 @@
       "$id": 527,
       "<8C7DD24D>": "<3F1C391A>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Starting a battle with an attack from\nthe side grants the whole party\nArmor Veil."
+      "<DBAF43F0>": "Starting a battle with an attack from\nthe side grants the whole party\nDamage Armor."
     },
     {
       "$id": 528,
       "<8C7DD24D>": "<E6E43177>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Starting a battle with an attack from\nthe back grants the whole party\nCritical Rate Up."
+      "<DBAF43F0>": "Starting a battle with an attack from\nthe back grants the whole party\nCritical Up."
     },
     {
       "$id": 529,
       "<8C7DD24D>": "<8A5866E6>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Starting a battle with an attack from\nthe side inflicts Launch on the\nenemy."
+      "<DBAF43F0>": "Starting a battle with an attack from\nthe side inflicts Rising on the\nenemy."
     },
     {
       "$id": 530,
@@ -3216,7 +3216,7 @@
       "$id": 534,
       "<8C7DD24D>": "<F7D68247>",
       "<554EE944>": 79,
-      "<DBAF43F0>": "Fills the Union pairing's Special gauge\nby [ML:EnhanceParam paramtype=1 ]% at start of battle."
+      "<DBAF43F0>": "Fills Union Special recharge\nby [ML:EnhanceParam paramtype=1 ]% at start of battle."
     },
     {
       "$id": 535,

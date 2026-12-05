@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "H-Hey, something's not right..."
+      "<DBAF43F0>": "H-Hey, something's not right[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "There's no time to hesitate. We need to help them now..."
+      "<DBAF43F0>": "There's no time to hesitate.\nWe need to help them now[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Haaaaaah!"
+      "<DBAF43F0>": "[ML:undisp ]Haaaaaah[ML:line len=1 ]!"
     },
     {
       "$id": 6,

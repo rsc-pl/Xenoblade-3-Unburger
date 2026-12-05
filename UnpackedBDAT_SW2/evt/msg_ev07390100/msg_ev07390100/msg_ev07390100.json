@@ -1,0 +1,54 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07390100_0010",
+      "style": 124,
+      "name": "Right now, within Origin,"
+    },
+    {
+      "$id": 2,
+      "label": "ev07390100_0015",
+      "style": 124,
+      "name": "there are those fighting to create our future."
+    },
+    {
+      "$id": 3,
+      "label": "ev07390100_0020",
+      "style": 124,
+      "name": "They are trying to teach us the true\nmeaning of living."
+    },
+    {
+      "$id": 4,
+      "label": "ev07390100_0030",
+      "style": 124,
+      "name": "The future they are trying to create..."
+    },
+    {
+      "$id": 5,
+      "label": "ev07390100_0040",
+      "style": 124,
+      "name": "Following the [System:Ruby rt=path ]guidance[/System:Ruby] they have shown us..."
+    },
+    {
+      "$id": 6,
+      "label": "ev07390100_0045",
+      "style": 124,
+      "name": "Let us go forth together."
+    }
+  ]
+}

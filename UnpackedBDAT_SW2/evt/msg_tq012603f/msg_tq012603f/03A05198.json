@@ -1,0 +1,324 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<4E46EB1D>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What were they all about?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<467AF11D>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They looked like Lost Numbers, though."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<1221D2EA>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<16C2E21F>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then... aren't they allies?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<19B043DE>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They're probably just expendable\npawns meant to keep me occupied."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<1BD7ECF3>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Why would they want to delay you[ML:line ]? Could\nit be, they're the opposing faction?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<90AA4E1F>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "............"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<47708F73>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then, these soldiers are..."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<EBD105BB>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There's no doubt they belong\nto Monica's faction."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<67139794>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But among them, these are the\nones called hardliners, the ones\nwho \"try to start something.\""
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<3D71B4D8>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You mean they're out to stir up trouble?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<13021A86>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Their main goal is to defeat Moebius, but[ML:line ]\nthey'll stop at nothing to achieve it."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<91DDCB38>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "With enough pieces on the board,\nand Ouroboros in hand..."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<782702E6>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then if they can strip Monica of her\nposition as commander, they'll be\nable to mobilize the entire City."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<84DC2E3E>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is that possible?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<115438B6>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "There is a way. If they steal the\nLevnises and wear down the forces of those who\nfollow Monica, they can do as they please."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<12FB4D62>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I don't know how they'll act, but they\nmust have judged that the conditions\nfor attacking the enemy are met."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<37F7A8F7>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...And how does that explain why\nthey're trying to hold you up?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<009A4836>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm the one in the City with the most\nfreedom of movement. They probably\nthink they can't account for me."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<53309BD1>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To keep Gray in check when he's usually\noutside the City, it's best to steer him\nwhere you want and control his movements[ML:line ]"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<379478DE>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah, I see now."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<FFD2259F>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<9EAB682B>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh...? But still, doesn't\nthat seem strange?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<1E0FA3BD>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because the one who told us to\ngo here was Rozana, right?"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<F700B14E>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's true. If they ambushed us,\ndoes that mean there was a leak somewhere?"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<FFB1E545>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...What will you do now?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<D5A75002>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If they are hostile, I will\ncrush them. That is all."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<1E62B198>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What about Rozana-san[ML:line ]"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<19BD49A2>",
+      "<ACF3531A>": "R",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm returning to the\nCity. Follow me."
+    }
+  ]
+}

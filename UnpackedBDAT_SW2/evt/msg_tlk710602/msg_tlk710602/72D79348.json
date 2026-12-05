@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<C2E980E8>",
+      "<ACF3531A>": "wk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Adults have it tough. They have to\nconsider their \"position\" all the time,\nor they can't even make a single friend."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<56144FFA>",
+      "<ACF3531A>": "wk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We kids don't care about\nthat kind of thing at all."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<034F6020>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"We kids\"[ML:line ] you mean you, Neon,\nand San, who you're always with?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<C4445E30>",
+      "<ACF3531A>": "wk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's right. Especially San's parents, they're\nteachers and conservatives, so they're strict.\nThey don't think much of me either[ML:line ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<D4739C1D>",
+      "<ACF3531A>": "wk1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But I won't give in. I don't want to be a weak\nsoldier who can't even look after his own friends."
+    }
+  ]
+}

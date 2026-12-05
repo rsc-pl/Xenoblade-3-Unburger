@@ -1,0 +1,36 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02280100_0010",
+      "style": 124,
+      "name": "Ouroboros are beings that must not exist in this world."
+    },
+    {
+      "$id": 2,
+      "label": "ev02280100_0013",
+      "style": 124,
+      "name": "Their very existence[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev02280100_0016",
+      "style": 124,
+      "name": "...is to be erased, without leaving\na single speck of dust behind."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<5A79ABF3>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is bad... The battle\nhas already started."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<CA1D6442>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, look. The enemy isn't a colony.\nIt's a mixed army of Keves and Agnus."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<A0C76372>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "R's private army, you could say.\nLooks like she's been gathering\nforces by whatever means she can."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<278D4AF1>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At this rate, I can't tell friend\nfrom foe... What should we do?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<F5C153E2>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've got a good idea. Let's just kill them all[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<0FFD95DF>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Of course that's out of the question!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<AA9FBE21>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just kidding. First, let's rendezvous\nwith Colony 11's main force."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<443EC9EF>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll attack from both sides as Tson planned\nand advance to the bridge. All right?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<57ACAB6C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yeah... Understood."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<9211F8BA>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That was surprisingly sensible..."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<923A81C6>",
+      "<ACF3531A>": "M",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, in short, we're gonna charge\nstraight into that hellish mess."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<D45DDDB6>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...So that's what it comes down to, huh?"
+    }
+  ]
+}

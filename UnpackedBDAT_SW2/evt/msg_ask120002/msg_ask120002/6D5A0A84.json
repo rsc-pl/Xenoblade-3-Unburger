@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<2AED5914>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I wonder if we've become\nanything like Ethel..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<FFAFA005>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What about Ethel?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<EC0D258A>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Well, you know how we saved Kyrie\nfrom the enemy the other day?"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<A0EA45C4>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It made me think... a long time ago,\nEthel saved us in the exact same way[ML:line ]"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<173445AA>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ah... Now that you mention\nit, you're right."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<2A2028DE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33056,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And this time, we were the ones\ndoing the saving... It's pretty\nmoving to think about."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<9CEDB809>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, but Ethel back then took on a\nLevnis all by herself, y'know. And\nshe was only in her third term!"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<1A686849>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33120,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ugh... Well, yeah, you're right. Guess\nwe can't catch up to Ethel that easily."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<340D9304>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I had heard the rumors, but... it\nseems she was an even more exceptional\nsoldier than I had imagined."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<1748EE37>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33120,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If I tried to live up to Ethel-san,\nI'd probably just lose confidence instead..."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<A3A7F2B9>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We need to work hard so that\nsomeone can look up to us, too."
+    }
+  ]
+}

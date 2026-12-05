@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<63C402C6>",
       "<554EE944>": 125,
-      "<DBAF43F0>": "This is what they call a \"coffin.\" Inside,\na body... no, a husk, is laid to rest."
+      "<DBAF43F0>": "This is what they call a \"coffin.\" Inside,\na body[ML:line ] the remains are laid to rest."
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<828AC6E9>",
       "<554EE944>": 125,
-      "<DBAF43F0>": "A husk...?"
+      "<DBAF43F0>": "The remains...?"
     },
     {
       "$id": 4,
@@ -54,7 +54,7 @@
       "$id": 7,
       "<8C7DD24D>": "<DC315C8C>",
       "<554EE944>": 125,
-      "<DBAF43F0>": "...Let's get the hell outta here."
+      "<DBAF43F0>": "...Time to get out of here."
     }
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04083100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Kyaa!"
+    },
+    {
+      "$id": 2,
+      "label": "ev04083100_0020",
+      "style": 124,
+      "name": "Wh-What!? What was that light!?"
+    },
+    {
+      "$id": 3,
+      "label": "ev04083100_0030",
+      "style": 124,
+      "name": "Lightning[ML:line len=1] maybe?"
+    },
+    {
+      "$id": 4,
+      "label": "ev04083100_0040",
+      "style": 124,
+      "name": "Wasn't that awfully bright for lightning?"
+    },
+    {
+      "$id": 5,
+      "label": "ev04083100_0050",
+      "style": 124,
+      "name": "And the sound was incredible, mo."
+    },
+    {
+      "$id": 6,
+      "label": "ev04083100_0060",
+      "style": 124,
+      "name": "Where did the light come from?"
+    },
+    {
+      "$id": 7,
+      "label": "ev04083100_0070",
+      "style": 124,
+      "name": "I don't know."
+    },
+    {
+      "$id": 8,
+      "label": "ev04083100_0080",
+      "style": 124,
+      "name": "But I've got a bad feeling about it[ML:line len=1]"
+    }
+  ]
+}

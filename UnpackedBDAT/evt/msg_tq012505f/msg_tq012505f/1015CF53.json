@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Let's see... Juicy\nTomatoes and Zapcaps..."
+      "<DBAF43F0>": "Let's see... Juicy\nTomatoes and Electric Mushrooms..."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I just gathered a rough amount,\nbut I wonder if it's enough...?"
+      "<DBAF43F0>": "I just guessed how much to gather.\nI wonder if it's enough...?"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It's fine to be approximate. Those\nguys won't know the difference."
+      "<DBAF43F0>": "A rough guess is fine. Those guys\nwon't know the difference anyway."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "With that much, it should be enough for\nthe kids, even if not for that big oaf."
+      "<DBAF43F0>": "With that much, never mind that big guy,\nthere should at least be enough for the kid."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ghondor, could it be that you're\nworrying about those little Tirkins..."
+      "<DBAF43F0>": "Ghondor, could it be you're worried\nabout that little Tirkin...?"
     },
     {
       "$id": 6,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If we make them move quickly,\ntroubles like this will disappear."
+      "<DBAF43F0>": "If we got them to move right away, we wouldn't\nhave problems like this anymore, would we?"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then let's hurry and bring this to[ML:line len=1]"
+      "<DBAF43F0>": "Then let's hurry and bring this to[ML:line ]"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wha[ML:line len=1]!?"
+      "<DBAF43F0>": "Wha[ML:line ]!?"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That bastard... what did he do!"
+      "<DBAF43F0>": "That bastard[ML:line ] did he do something?!"
     },
     {
       "$id": 15,

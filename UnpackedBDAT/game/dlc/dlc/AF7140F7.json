@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<27BEA495>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Max HP Boost"
+      "<DBAF43F0>": "Max HP Plus"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<84023C0F>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Attack Boost"
+      "<DBAF43F0>": "Attack Plus"
     },
     {
       "$id": 3,
@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<B121DE4C>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Dexterity Boost"
+      "<DBAF43F0>": "Dexterity Plus"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<C1B498F8>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Agility Boost"
+      "<DBAF43F0>": "Agility Plus"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<F4415CFB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Healing Boost"
+      "<DBAF43F0>": "Healing Plus"
     },
     {
       "$id": 7,
@@ -72,13 +72,13 @@
       "$id": 10,
       "<8C7DD24D>": "<9904BFAB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Absorb % HP"
+      "<DBAF43F0>": "HP Absorption Rate"
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<0C4BA8BF>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Inflict Debuff Chance"
+      "<DBAF43F0>": "Debuff Infliction Chance"
     },
     {
       "$id": 12,
@@ -90,31 +90,31 @@
       "$id": 13,
       "<8C7DD24D>": "<B087AF37>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chain Fills Faster"
+      "<DBAF43F0>": "Chain Gauge Gain Increase"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<20BE20DB>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Chain Attack Gain"
+      "<DBAF43F0>": "Chain Gauge Increase Rate"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<104ACE42>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Restore Chain Attack"
+      "<DBAF43F0>": "Chain Gauge Refund Rate"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<2464D6B7>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "After Use: Attack Up"
+      "<DBAF43F0>": "After Use: Attack Plus"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<3ED31772>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Debuff % Up"
+      "<DBAF43F0>": "Debuff Success Rate Plus"
     },
     {
       "$id": 18,
@@ -126,13 +126,13 @@
       "$id": 19,
       "<8C7DD24D>": "<F5975AEE>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Break % Up"
+      "<DBAF43F0>": "Break Success Rate Increase"
     },
     {
       "$id": 20,
       "<8C7DD24D>": "<E5CFF5EA>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Combo Time Up"
+      "<DBAF43F0>": "Combo Duration Increase"
     },
     {
       "$id": 21,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<6BE50A07>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Gain Score Faster"
+      "<DBAF43F0>": "Score Gain Increase"
     },
     {
       "$id": 23,
@@ -156,7 +156,7 @@
       "$id": 24,
       "<8C7DD24D>": "<88489E16>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Recover Recharge"
+      "<DBAF43F0>": "Recast Recovery Rate"
     },
     {
       "$id": 25,
@@ -168,13 +168,13 @@
       "$id": 26,
       "<8C7DD24D>": "<DD4B95DD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Max HP Up Per Member"
+      "<DBAF43F0>": "Max HP Plus Per Member"
     },
     {
       "$id": 27,
       "<8C7DD24D>": "<990E0B05>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Attack Up Per Member"
+      "<DBAF43F0>": "Attack Plus Per Member"
     },
     {
       "$id": 28,
@@ -210,7 +210,7 @@
       "$id": 33,
       "<8C7DD24D>": "<01C359B1>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Event Rate Up"
+      "<DBAF43F0>": "Happening Rate Up"
     },
     {
       "$id": 34,
@@ -258,19 +258,19 @@
       "$id": 41,
       "<8C7DD24D>": "<61191A28>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Slower Recharge"
+      "<DBAF43F0>": "Slower Recast"
     },
     {
       "$id": 42,
       "<8C7DD24D>": "<06451B43>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Slow Charge Build"
+      "<DBAF43F0>": "Charge Gain Reduction"
     },
     {
       "$id": 43,
       "<8C7DD24D>": "<07C7A8DD>",
       "<554EE944>": 15,
-      "<DBAF43F0>": "Event Rate Down"
+      "<DBAF43F0>": "Happening Rate Down"
     },
     {
       "$id": 44,

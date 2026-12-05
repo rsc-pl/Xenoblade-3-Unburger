@@ -1,0 +1,126 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev07190100_0010",
+      "style": 124,
+      "name": "We're fine over here."
+    },
+    {
+      "$id": 2,
+      "label": "ev07190100_0020",
+      "style": 124,
+      "name": "But[ML:line len=1 ]\nto think they'd attack their own forces too[ML:line len=1 ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev07190100_0030",
+      "style": 124,
+      "name": "I thought we were the only ones marked for annihilation."
+    },
+    {
+      "$id": 4,
+      "label": "ev07190100_0040",
+      "style": 124,
+      "name": "Yeah[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev07190100_0050",
+      "style": 124,
+      "name": "At this rate, they're basically\nscorching the whole world."
+    },
+    {
+      "$id": 6,
+      "label": "ev07190100_0060",
+      "style": 124,
+      "name": "Life is what they're after, right?"
+    },
+    {
+      "$id": 7,
+      "label": "ev07190100_0070",
+      "style": 124,
+      "name": "As long as Origin exists, they can\nregenerate as many lives as they want."
+    },
+    {
+      "$id": 8,
+      "label": "ev07190100_0080",
+      "style": 124,
+      "name": "They may even be feeding on this."
+    },
+    {
+      "$id": 9,
+      "label": "ev07190100_0090",
+      "style": 124,
+      "name": "So they can savor the final light of life."
+    },
+    {
+      "$id": 10,
+      "label": "ev07190100_0100",
+      "style": 124,
+      "name": "The final light of life?"
+    },
+    {
+      "$id": 11,
+      "label": "ev07190100_0110",
+      "style": 124,
+      "name": "Once that light goes out, they mean\nto start over from the beginning."
+    },
+    {
+      "$id": 12,
+      "label": "ev07190100_0120",
+      "style": 124,
+      "name": "In a world without \"us.\""
+    },
+    {
+      "$id": 13,
+      "label": "ev07190100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1 ]"
+    },
+    {
+      "$id": 14,
+      "label": "ev07190100_0140",
+      "style": 124,
+      "name": "That's twisted beyond belief."
+    },
+    {
+      "$id": 15,
+      "label": "ev07190100_0150",
+      "style": 124,
+      "name": "Look there, mo!"
+    },
+    {
+      "$id": 16,
+      "label": "ev07190100_0160",
+      "style": 124,
+      "name": "Isn't that the unit from Colony 30?!"
+    },
+    {
+      "$id": 17,
+      "label": "ev07190100_0170",
+      "style": 124,
+      "name": "That's far too reckless."
+    },
+    {
+      "$id": 18,
+      "label": "ev07190100_0180",
+      "style": 124,
+      "name": "Run!"
+    }
+  ]
+}

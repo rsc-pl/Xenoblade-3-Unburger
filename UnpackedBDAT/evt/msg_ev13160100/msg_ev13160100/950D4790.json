@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<AF67F99D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Your sister..."
+      "<DBAF43F0>": "Your younger sister[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<116879EC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     },
     {
       "$id": 6,
@@ -60,7 +60,7 @@
       "$id": 8,
       "<8C7DD24D>": "<B6CB34F8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "It was..."
+      "<DBAF43F0>": "It was[ML:line len=1]"
     },
     {
       "$id": 9,

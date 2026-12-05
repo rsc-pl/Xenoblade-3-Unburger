@@ -18,37 +18,37 @@
       "$id": 1,
       "<8C7DD24D>": "<A461FD6E>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sound of panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<327074DD>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sound of panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<9F4CA750>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sound of panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 4,
       "<8C7DD24D>": "<837473DC>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sound of panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<A26A7E90>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sound of panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<B8C15405>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Sound of panting)"
+      "<DBAF43F0>": "[ML:undisp ]Haa... Haa... Haa[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<8C60DEB6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!!"
     },
     {
       "$id": 10,
@@ -108,13 +108,13 @@
       "$id": 16,
       "<8C7DD24D>": "<AEA52623>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1]!"
     },
     {
       "$id": 17,
       "<8C7DD24D>": "<AA56E600>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guh... ngh..."
+      "<DBAF43F0>": "[ML:undisp ]Guh[ML:line len=1] ngh[ML:line len=1]"
     },
     {
       "$id": 18,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<63DDD9FB>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "G-"
+      "<DBAF43F0>": "G[ML:line len=1]"
     },
     {
       "$id": 23,
@@ -198,31 +198,31 @@
       "$id": 31,
       "<8C7DD24D>": "<538D27CF>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Y-You..."
+      "<DBAF43F0>": "Y-You[ML:line len=1]"
     },
     {
       "$id": 32,
       "<8C7DD24D>": "<C7908BF8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Idiot..."
+      "<DBAF43F0>": "Idiot[ML:line len=1]"
     },
     {
       "$id": 33,
       "<8C7DD24D>": "<4ACC3F6B>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why...?"
+      "<DBAF43F0>": "Why[ML:line len=1 ]"
     },
     {
       "$id": 34,
       "<8C7DD24D>": "<E6A9159C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Joran..."
+      "<DBAF43F0>": "Joran[ML:line len=1]"
     },
     {
       "$id": 35,
       "<8C7DD24D>": "<F79E8A18>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 36,
@@ -276,7 +276,7 @@
       "$id": 44,
       "<8C7DD24D>": "<CF54CFB0>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Ngh... gnhh..."
+      "<DBAF43F0>": "[ML:undisp ]Ngh[ML:line len=1] gnhh[ML:line len=1]"
     },
     {
       "$id": 45,
@@ -318,7 +318,7 @@
       "$id": 51,
       "<8C7DD24D>": "<CD88973A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Guh..."
+      "<DBAF43F0>": "[ML:undisp ]Guh[ML:line len=1]"
     },
     {
       "$id": 52,
@@ -336,13 +336,13 @@
       "$id": 54,
       "<8C7DD24D>": "<61E66874>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... somehow."
+      "<DBAF43F0>": "Yeah... somehow[ML:line len=1 ]"
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<5CD9A8A1>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Joran... you..."
+      "<DBAF43F0>": "Joran[ML:line len=1 ] you[ML:line len=1 ]"
     },
     {
       "$id": 56,
@@ -354,7 +354,7 @@
       "$id": 57,
       "<8C7DD24D>": "<559A2C86>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah..."
+      "<DBAF43F0>": "Yeah[ML:line len=1]"
     },
     {
       "$id": 58,
@@ -390,7 +390,7 @@
       "$id": 63,
       "<8C7DD24D>": "<1D9CE967>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Pushing ad-lib)"
+      "<DBAF43F0>": "[ML:undisp ](Knockback ad-lib)"
     },
     {
       "$id": 64,
@@ -444,7 +444,7 @@
       "$id": 72,
       "<8C7DD24D>": "<C0E58DC5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Joran?"
+      "<DBAF43F0>": "Joran[ML:line len=1]?"
     },
     {
       "$id": 73,

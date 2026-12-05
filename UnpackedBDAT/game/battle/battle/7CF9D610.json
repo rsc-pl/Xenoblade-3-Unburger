@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<68A5A4A1>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Nullifies set no. of combo reactions."
+      "<DBAF43F0>": "Nullifies a set number of combos/reactions."
     },
     {
       "$id": 6,
@@ -66,13 +66,13 @@
       "$id": 9,
       "<8C7DD24D>": "<9524C9E4>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Heals HP when below set value."
+      "<DBAF43F0>": "Heals HP when at or below the set value."
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<BE4FF25E>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Heal HP when hit, for set no. of hits."
+      "<DBAF43F0>": "Heals HP when hit, for a set number of hits."
     },
     {
       "$id": 11,
@@ -108,7 +108,7 @@
       "$id": 16,
       "<8C7DD24D>": "<D34747B3>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Evade attacks set no. of times."
+      "<DBAF43F0>": "Evades a set number of enemy attacks."
     },
     {
       "$id": 17,
@@ -216,7 +216,7 @@
       "$id": 34,
       "<8C7DD24D>": "<EE295BF2>",
       "<554EE944>": 19,
-      "<DBAF43F0>": "Makes allies attack one another."
+      "<DBAF43F0>": "Makes the target attack allies."
     },
     {
       "$id": 35,

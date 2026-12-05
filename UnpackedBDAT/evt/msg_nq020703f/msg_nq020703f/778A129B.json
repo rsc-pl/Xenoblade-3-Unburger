@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...And that's why I'm having\nyou go to Colony Gamma."
+      "<DBAF43F0>": "[ML:line ]So I'm sending you\nto Colony Gamma."
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Understood, Captain!"
+      "<DBAF43F0>": "Understood, Squad Leader!"
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Wait, wait, wait!\nHold on a second!"
+      "<DBAF43F0>": "[ML:line ]W-wait, wait, wait!\nHold on a second!"
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "A problem? It's... Colony Gamma,\nright? That's an Agnian..."
+      "<DBAF43F0>": "Of course there's a problem...\nIt's Colony Gamma, right?\nThat's an Agnian[ML:line ]"
     },
     {
       "$id": 6,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Captain Olesha..."
+      "<DBAF43F0>": "Squad Leader Olesha..."
     },
     {
       "$id": 12,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I don't know how much I can\ndo, but I will do my best."
+      "<DBAF43F0>": "I don't know how much I can do,\nbut I'll do what I can."
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Do your best, Maybach. Say hello to\nthe little doctor-in-training for me."
+      "<DBAF43F0>": "Do your best, Maiback. Say hello to\nthe little doctor-in-training for me."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes! Captain! Maybach, moving out!"
+      "<DBAF43F0>": "Yes! Squad Leader!\nMaiback, moving out!"
     }
   ]
 }

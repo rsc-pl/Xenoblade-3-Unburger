@@ -1,0 +1,114 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06140100_0010",
+      "style": 124,
+      "name": "You became Moebius."
+    },
+    {
+      "$id": 2,
+      "label": "ev06140100_0015",
+      "style": 124,
+      "name": "To live in the \"eternal now\" together."
+    },
+    {
+      "$id": 3,
+      "label": "ev06140100_9010",
+      "style": 124,
+      "name": "Was that really for the best?"
+    },
+    {
+      "$id": 4,
+      "label": "ev06140100_9020",
+      "style": 124,
+      "name": "For time to stop once more[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev06140100_9025",
+      "style": 124,
+      "name": "is that what you wish for?"
+    },
+    {
+      "$id": 6,
+      "label": "ev06140100_0020",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev06140100_0030",
+      "style": 124,
+      "name": "Why are you here?"
+    },
+    {
+      "$id": 8,
+      "label": "ev06140100_0040",
+      "style": 124,
+      "name": "After separating from your other self..."
+    },
+    {
+      "$id": 9,
+      "label": "ev06140100_0045",
+      "style": 124,
+      "name": "Why do you both exist?"
+    },
+    {
+      "$id": 10,
+      "label": "ev06140100_0050",
+      "style": 124,
+      "name": "I wanted to know."
+    },
+    {
+      "$id": 11,
+      "label": "ev06140100_0060",
+      "style": 124,
+      "name": "Know what?"
+    },
+    {
+      "$id": 12,
+      "label": "ev06140100_0070",
+      "style": 124,
+      "name": "The reason for that smile[ML:line len=1 ]"
+    },
+    {
+      "$id": 13,
+      "label": "ev06140100_0071",
+      "style": 124,
+      "name": "That's why I became a Sender."
+    },
+    {
+      "$id": 14,
+      "label": "ev06140100_0080",
+      "style": 124,
+      "name": "Tell me."
+    },
+    {
+      "$id": 15,
+      "label": "ev06140100_0090",
+      "style": 124,
+      "name": "[ML:line len=1]I had a friend."
+    },
+    {
+      "$id": 16,
+      "label": "ev06140100_0100",
+      "style": 124,
+      "name": "Someone as precious to me\nas Lanz, Eunie[ML:line len=1] or Joran."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<20A04273>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Looks like we managed\nto shake them."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<19118698>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Sheesh, what's with them?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<18794473>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "To put it simply, they're a\ncapable colony. They fight an\nambitious and unbeautiful battle."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<CF3179B9>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What's an \"unbeautiful battle\"...?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<96AF7116>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They earn combat assessment\npoints efficiently."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<CF84FC3B>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because of that, they finally ranked up\nto Silver the other day[ML:line ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<CEEDA4D0>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They even share supplies\nwith other colonies. It's amazing."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<D29AA43C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Supplies? Why go to the trouble?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<DB4D009E>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because it'll give them an advantage\nin the long run... I think."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<5A81697C>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "By putting other colonies in their\ndebt and adding allies to their hand,\nthey broaden their tactical options."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<80D3986C>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So doing well in battle earns them\neven more supplies... Is that it?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<2B2C0FF2>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's gonna be a real pain..."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<5A10F35E>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. Just as Niina herself declared,\nthey'll surely attack again."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<32B83715>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Because if they defeat the traitors,\nthey'll get a lot of assessment points..."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<3C5E9389>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Want to shut them up with a few punches?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<CE1CB660>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Are you stupid? They're\nSilver-rank, you know?"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<D830480F>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...In any case, Colony Iota's mobile\nforce is composed of four units."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<514019EB>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We're likely to run into them even if we're\ncareful. We should decide how to respond."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<D8BE8D67>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then[ML:line ]"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<9B44E1B5>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "They have the advantage in terms\nof combat strength. We should\navoid a head-on confrontation."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<01D869BD>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, if we can defeat\nthat mobile force, their\nstrength will decrease, and[ML:line ]"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<ADB97C5C>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "that would give us\nan opening to attack too?"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<543E84CE>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes. If it becomes\nnecessary, that is..."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<91BBE2AD>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So basically, we'll try to avoid\nfighting. I'm all for that."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<2FE8662A>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I have no objections either."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<3C67F108>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'm just praying we\ndon't run into them[ML:line ]"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<1BA7F466>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I want to fend off any trouble\nthat comes our way. Better yet,\nlet's take the fight to them."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<F9B33A58>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You mean we should go\ndirectly into Colony Iota?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<2C411A21>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From a purely tactical standpoint,\nthe side that takes the initiative\ntends to gain the advantage."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<CA055784>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I think we can do it with our\ncurrent strength... but I will\nleave the decision to you."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<B0DD269A>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even if we do go in,\nwe'll need to prepare."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<21175414>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Understood. I also agree\nwith attacking Colony Iota."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<03853C7C>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However, our target is solely the\nFire Clock of Life. When we challenge\nthem, let us be fully prepared."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<EE5366B7>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right."
+    }
+  ]
+}

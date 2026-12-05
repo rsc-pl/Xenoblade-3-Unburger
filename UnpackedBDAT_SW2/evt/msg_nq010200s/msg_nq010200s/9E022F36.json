@@ -1,0 +1,374 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<9926FA55>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From what I've heard, Colony\n9 seems to be suffering from\nquite a supply shortage."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<C14C2040>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This isn't anything new."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<D697AF50>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "However[ML:line len=1 ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<173FBBC2>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Before Colony 9's rank dropped, we rarely\nhad problems with resources or food."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<0F1DD211>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's exactly why frustration over the shortage\ncan build up all the more easily..."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<DE1D5322>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33056,
+      "<2B51649C>": 44056706,
+      "<C1A03E98>": 1074,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If there's anything we\ncan do to help, we will."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<80A5FAF3>",
+      "<ACF3531A>": "I",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 8405121,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That would be a great help."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<56281D76>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Still... Isn't there something\nwe can do right now...?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<95026A2B>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The priority is solving\nthe food problem, right?"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<1AF0A752>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33120,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "A rumbling stomach is a\nvery sad thing, mo."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<3BF7FC4F>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And the plants we're growing in the\nfields will take time to mature..."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<614D0B6F>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmmm."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<76E709B3>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If only there were something\nto tide them over until Zeon's field is ready..."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<377F5C83>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 32768,
+      "<2B51649C>": 268451969,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "..."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<83790221>",
+      "<ACF3531A>": "XW1",
+      "<9EE99B1E>": 33176,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Phew... You're all as much trouble\nas ever, mo."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<64B545FB>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 23085185,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What is it, Riku? If you've got a good\nidea, quit keeping it to yourself."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<B37B1624>",
+      "<ACF3531A>": "XW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo mo. You should know\nthis as well, mo."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<BFDF8A5B>",
+      "<ACF3531A>": "XW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If there is no owner, no one will\ncomplain if you pick it up, mo."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<E8155AD6>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33104,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You mean[ML:line len=1 ]"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<D01526B3>",
+      "<ACF3531A>": "XW1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we go to old battlefields, there are\nstill usable things left behind, mo."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<E78700BF>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33056,
+      "<2B51649C>": 49281,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...That's true."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<82577660>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When we couldn't go back to our colony,\nwe survived on what we picked up\non the battlefield too."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<04960D4D>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Use whatever\nyou can to stay alive."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<F9D8E171>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I agree."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<449D8292>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "At old battlefields, we can find\nresources as well as food."
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<AAAC7208>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "How about the battlefield\nat Incurable Plains, near Colony 9?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<20459099>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And there's one more place[ML:line len=1 ]"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<323F9509>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We should also consider the\nplace where we met Guernica."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<AC6C704F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Right."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<110DE644>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Once we've gathered a decent amount,\nlet's give it to the Quartermaster Corps."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<5FB3E32F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If we give it to Camilla, she should\nmake sure it's shared out fairly."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<179C0398>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 805322881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Alright! Now that that's settled[ML:line len=1 ]"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<FDF46E7E>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Um[ML:line len=1 ] I'll help!"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<99720809>",
+      "<ACF3531A>": "tV",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Manana will help too, mo~!"
+    }
+  ]
+}

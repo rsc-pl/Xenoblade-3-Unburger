@@ -1,0 +1,384 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<A2075233>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...What's this? Are they busy?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<224FFCD4>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo-mo! Th-This is...!"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<B5B705EB>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ino's Nopon-Trouble-Sensor is\ngoing off like crazy, mo!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<0ECFC537>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This must be something serious, mo! Master-dono!\nLet's start asking around at once, mo!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<6D6632CD>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "R-Right... Good idea. No\nharm in asking, I suppose."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<0B4EF903>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo-mo! Why, if it isn't Ino-sama...\nAnd her companions, too."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<27117E0C>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What was that gathering just now?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<F7C370E8>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It was an emergency meeting\nof the Caravan mo."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<1127BDCC>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "When a problem affecting the whole\nCaravan occurs, it's tradition for the\nrepresentatives to hold a meeting mo."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<76F87874>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...So there's been\nsome sort of trouble."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<9D14E547>",
+      "<ACF3531A>": "dp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh my, you see right through me mo?\nWe're in a real pickle this time mo~"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<1C932335>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Nopon problems are Ino's problems,\nmo! Please tell us all about it, mo!"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<24491BAB>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo-mo~! That's Ino-sama for you!\nSo reliable, mo!"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<37266559>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...That said, this is once-in-a-century\ntrouble, mo. That's because[ML:line ]"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<83BBA107>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The natural enemy of us Nopon[ML:line ]\nthe \"Nopon Eater\" has appeared, mo!"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<FFABF3B9>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33025,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wh-What did you sayyyy?!"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<9FF3E374>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Nopon..."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<80B58DF3>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Eater?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<AF576DC0>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "What's this Nopon Eater?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<D4294006>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The Nopon Eater, just as its name\nsuggests, is a super-evil monster\nthat only attacks Nopon, mo!!"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<B56065C3>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ino's greatest archnemesis of all!\nWhat you might call a fated rival, mo!"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<19BF738A>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "From what I heard at the meeting,\nit was spotted at the caravan\nin Morukuna Great Forest, mo."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<28025E37>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I hear there might even be a\nNopon who's already been\ngobbled up... Mo mo mo mo..."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<9BA14BB0>",
+      "<ACF3531A>": "dp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mo! It's so scary, mo! I won't be able\nto go to the toilet in the middle\nof the night, mo!"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<4957333F>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Muu! This is a grave situation, mo!\nHowever! If we know where it is,\nthen we have the upper hand, mo!"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<D1EFE136>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You heard him, Master-dono, mo!\nAt this rate, the Nopon are\nfacing extinction, mo!"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<7DFA1BDB>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Now it's Ino and the others' turn, mo!\nOn behalf of all Nopon, we'll\ntake down the Nopon Eater, mo!"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<9B35B7E8>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're right, we can't just ignore\nthis. Let's do what we can."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<7133BE2E>",
+      "<ACF3531A>": "dp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That's a huge help, mo! But I feel a little\nbad, like we're pushing this onto you, mo..."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<7FFC6DE1>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Please don't say that, mo! I'm the one who should\napologize for putting you all in danger, mo!"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<42028CC1>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ino is an artificial Blade, created to\nbe the guardian of the Nopon, mo! So\nplease don't worry about it, mo!"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<80EC87C0>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So, where in Morukuna Great Forest\nshould we head?"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<58389CA2>",
+      "<ACF3531A>": "cp1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "First, you should visit Kehakebaa at the\ncaravan in Engardo Pass mo. He was\napparently the first one to see it mo."
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<F217E7A6>",
+      "<ACF3531A>": "V",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Understood, mo! I've helped\nKehakebaa-dono carry his luggage\nbefore, mo!"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<7E6B7779>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "All right, let's head\nfor Engardo Pass."
+    }
+  ]
+}

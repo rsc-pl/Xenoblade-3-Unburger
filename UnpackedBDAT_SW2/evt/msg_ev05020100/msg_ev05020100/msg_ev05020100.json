@@ -1,0 +1,132 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05020100_0010",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 2,
+      "label": "ev05020100_0015",
+      "style": 124,
+      "name": "Sena, I thought you didn't like fish."
+    },
+    {
+      "$id": 3,
+      "label": "ev05020100_0020",
+      "style": 124,
+      "name": "Huh? Ah[ML:line len=1] um[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev05020100_0030",
+      "style": 124,
+      "name": "I-I was just thinking I can't\nget strong if I'm a picky eater..."
+    },
+    {
+      "$id": 5,
+      "label": "ev05020100_0035",
+      "style": 124,
+      "name": "[ML:undisp ]Ehehe[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev05020100_0040",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev05020100_0050",
+      "style": 124,
+      "name": "Hey, Sena[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev05020100_0055",
+      "style": 124,
+      "name": "Let's stop doing that."
+    },
+    {
+      "$id": 9,
+      "label": "ev05020100_0060",
+      "style": 124,
+      "name": "[ML:line len=1]Huh?"
+    },
+    {
+      "$id": 10,
+      "label": "ev05020100_0070",
+      "style": 124,
+      "name": "You're you, Sena."
+    },
+    {
+      "$id": 11,
+      "label": "ev05020100_0075",
+      "style": 124,
+      "name": "You don't need to force yourself to match me, you know?"
+    },
+    {
+      "$id": 12,
+      "label": "ev05020100_0080",
+      "style": 124,
+      "name": "N-No, that's not it! This is[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev05020100_0090",
+      "style": 124,
+      "name": "Sena[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev05020100_0100",
+      "style": 124,
+      "name": "S-Sorry[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev05020100_0110",
+      "style": 124,
+      "name": "There you go again[ML:line len=1] Don't be so quick to apologize."
+    },
+    {
+      "$id": 16,
+      "label": "ev05020100_0115",
+      "style": 124,
+      "name": "You haven't done anything wrong, Sena. Not at all."
+    },
+    {
+      "$id": 17,
+      "label": "ev05020100_0120",
+      "style": 124,
+      "name": "R-Right[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev05020100_0130",
+      "style": 124,
+      "name": "Eat what you like, and be yourself, Sena. Okay?"
+    },
+    {
+      "$id": 19,
+      "label": "ev05020100_0140",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    }
+  ]
+}

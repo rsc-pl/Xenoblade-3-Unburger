@@ -1,0 +1,144 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02070100_0010",
+      "style": 124,
+      "name": "Wh-What a filthy room."
+    },
+    {
+      "$id": 2,
+      "label": "ev02070100_0020",
+      "style": 124,
+      "name": "Is this what Dirt rank is like these days?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02070100_0025",
+      "style": 124,
+      "name": "Well, I suppose the proper course of action\nwould be to complain to the [System:Ruby rt=Castle ]homeland[/System:Ruby], but..."
+    },
+    {
+      "$id": 4,
+      "label": "ev02070100_0030",
+      "style": 124,
+      "name": "As this is an old-model Iron Giant God,\nI apologize for the inconvenience."
+    },
+    {
+      "$id": 5,
+      "label": "ev02070100_0035",
+      "style": 124,
+      "name": "I humbly ask for your forbearance."
+    },
+    {
+      "$id": 6,
+      "label": "ev02070100_0040",
+      "style": 124,
+      "name": "Oh? Are you being defiant?"
+    },
+    {
+      "$id": 7,
+      "label": "ev02070100_0050",
+      "style": 124,
+      "name": "No, that was not my intention at all[ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev02070100_0060",
+      "style": 124,
+      "name": "I'm joking, I'm joking."
+    },
+    {
+      "$id": 9,
+      "label": "ev02070100_0070",
+      "style": 124,
+      "name": "Anyway, let's get straight to business[ML:line len=1]"
+    },
+    {
+      "$id": 10,
+      "label": "ev02070100_0080",
+      "style": 124,
+      "name": "There are some people I want you to eliminate."
+    },
+    {
+      "$id": 11,
+      "label": "ev02070100_0090",
+      "style": 124,
+      "name": "Eliminate?"
+    },
+    {
+      "$id": 12,
+      "label": "ev02070100_0100",
+      "style": 124,
+      "name": "No Agnus Iron Giant Gods have been\nsighted in this area, though."
+    },
+    {
+      "$id": 13,
+      "label": "ev02070100_0110",
+      "style": 124,
+      "name": "No, no."
+    },
+    {
+      "$id": 14,
+      "label": "ev02070100_0115",
+      "style": 124,
+      "name": "People. Soldiers."
+    },
+    {
+      "$id": 15,
+      "label": "ev02070100_0120",
+      "style": 124,
+      "name": "A joint force of Keves and Agnus[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev02070100_0125",
+      "style": 124,
+      "name": "...or something of that nature."
+    },
+    {
+      "$id": 17,
+      "label": "ev02070100_0130",
+      "style": 124,
+      "name": "A \"joint force\"[ML:line len=1]?"
+    },
+    {
+      "$id": 18,
+      "label": "ev02070100_0140",
+      "style": 124,
+      "name": "Well, seeing it for yourself is quicker\nthan having me explain it."
+    },
+    {
+      "$id": 19,
+      "label": "ev02070100_0150",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]?"
+    },
+    {
+      "$id": 20,
+      "label": "ev02070100_0160",
+      "style": 124,
+      "name": "Her Majesty specifically asked for this."
+    },
+    {
+      "$id": 21,
+      "label": "ev02070100_0170",
+      "style": 124,
+      "name": "I'll leave it in your hands[ML:line len=1] all right?"
+    }
+  ]
+}

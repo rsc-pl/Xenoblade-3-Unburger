@@ -1,0 +1,726 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05335100_0010",
+      "style": 124,
+      "name": "[ML:line len=1]I'll tell you what I've decided."
+    },
+    {
+      "$id": 2,
+      "label": "ev05335100_0020",
+      "style": 124,
+      "name": "It's \"do nothing\"[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05335100_0030",
+      "style": 124,
+      "name": "\"Do nothing\"?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05335100_0040",
+      "style": 124,
+      "name": "If we just stay here[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev05335100_0050",
+      "style": 124,
+      "name": "If we just live quietly in the City..."
+    },
+    {
+      "$id": 6,
+      "label": "ev05335100_0055",
+      "style": 124,
+      "name": "...we won't lose lives needlessly."
+    },
+    {
+      "$id": 7,
+      "label": "ev05335100_0060",
+      "style": 124,
+      "name": "Is that what \"the now\" means?"
+    },
+    {
+      "$id": 8,
+      "label": "ev05335100_0070",
+      "style": 124,
+      "name": "That's the gist of it."
+    },
+    {
+      "$id": 9,
+      "label": "ev05335100_0080",
+      "style": 124,
+      "name": "I heard you're set to be executed next month."
+    },
+    {
+      "$id": 10,
+      "label": "ev05335100_0090",
+      "style": 124,
+      "name": "Even then, that's fewer than ten people at most."
+    },
+    {
+      "$id": 11,
+      "label": "ev05335100_0095",
+      "style": 124,
+      "name": "There are over a thousand prisoners in here."
+    },
+    {
+      "$id": 12,
+      "label": "ev05335100_0100",
+      "style": 124,
+      "name": "Not even one percent."
+    },
+    {
+      "$id": 13,
+      "label": "ev05335100_0110",
+      "style": 124,
+      "name": "You talk about human life and death\nin terms of percentages?!"
+    },
+    {
+      "$id": 14,
+      "label": "ev05335100_0120",
+      "style": 124,
+      "name": "If you let that bitch sweet-talk you into action,"
+    },
+    {
+      "$id": 15,
+      "label": "ev05335100_0125",
+      "style": 124,
+      "name": "I'm telling you, a thousand lives will be lost!"
+    },
+    {
+      "$id": 16,
+      "label": "ev05335100_0130",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05335100_0140",
+      "style": 124,
+      "name": "And another thing."
+    },
+    {
+      "$id": 18,
+      "label": "ev05335100_0145",
+      "style": 124,
+      "name": "\"Return the world to its proper state\"?"
+    },
+    {
+      "$id": 19,
+      "label": "ev05335100_0150",
+      "style": 124,
+      "name": "Then what's that on your arm?"
+    },
+    {
+      "$id": 20,
+      "label": "ev05335100_0155",
+      "style": 124,
+      "name": "What's that on your chest?"
+    },
+    {
+      "$id": 21,
+      "label": "ev05335100_0160",
+      "style": 124,
+      "name": "And especially you[ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev05335100_0170",
+      "style": 124,
+      "name": "A little over a month left, right?"
+    },
+    {
+      "$id": 23,
+      "label": "ev05335100_0180",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev05335100_0190",
+      "style": 124,
+      "name": "You'll be the first to go among this lot."
+    },
+    {
+      "$id": 25,
+      "label": "ev05335100_0200",
+      "style": 124,
+      "name": "You...!"
+    },
+    {
+      "$id": 26,
+      "label": "ev05335100_0210",
+      "style": 124,
+      "name": "[ML:undisp ]Hmph[ML:line len=1]"
+    },
+    {
+      "$id": 27,
+      "label": "ev05335100_0215",
+      "style": 124,
+      "name": "\"For the sake of the world\"... Don't make me laugh."
+    },
+    {
+      "$id": 28,
+      "label": "ev05335100_0220",
+      "style": 124,
+      "name": "You talk all high and mighty..."
+    },
+    {
+      "$id": 29,
+      "label": "ev05335100_0225",
+      "style": 124,
+      "name": "but in the end, you're only doing\nit for yourself, aren't you?!"
+    },
+    {
+      "$id": 30,
+      "label": "ev05335100_0230",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev05335100_0240",
+      "style": 124,
+      "name": "Out of pity for people with no future..."
+    },
+    {
+      "$id": 32,
+      "label": "ev05335100_0245",
+      "style": 124,
+      "name": "...you're just fighting on impulse!"
+    },
+    {
+      "$id": 33,
+      "label": "ev05335100_0250",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!"
+    },
+    {
+      "$id": 34,
+      "label": "ev05335100_0260",
+      "style": 124,
+      "name": "As if you could send off lives \"on impulse\"!"
+    },
+    {
+      "$id": 35,
+      "label": "ev05335100_0270",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 36,
+      "label": "ev05335100_0280",
+      "style": 124,
+      "name": "\"Just one more day[ML:line len=1] just one more minute[ML:line len=1]\""
+    },
+    {
+      "$id": 37,
+      "label": "ev05335100_0290",
+      "style": 124,
+      "name": "So often I've sent off comrades who faded away\nwith that wish[ML:line len=1 ] More times than I can count."
+    },
+    {
+      "$id": 38,
+      "label": "ev05335100_0300",
+      "style": 124,
+      "name": "That was our everyday life[ML:line len=1]"
+    },
+    {
+      "$id": 39,
+      "label": "ev05335100_0310",
+      "style": 124,
+      "name": "It was all we knew, so we never doubted\nit was the truth. Day after day[ML:line len=1]"
+    },
+    {
+      "$id": 40,
+      "label": "ev05335100_0320",
+      "style": 124,
+      "name": "You[ML:line len=1]"
+    },
+    {
+      "$id": 41,
+      "label": "ev05335100_0325",
+      "style": 124,
+      "name": "You're a Sender?"
+    },
+    {
+      "$id": 42,
+      "label": "ev05335100_0330",
+      "style": 124,
+      "name": "We barely managed to make it to the City..."
+    },
+    {
+      "$id": 43,
+      "label": "ev05335100_0335",
+      "style": 124,
+      "name": "and learned that a completely different world exists."
+    },
+    {
+      "$id": 44,
+      "label": "ev05335100_0340",
+      "style": 124,
+      "name": "\"I envy them...\"[ML:line len=1]"
+    },
+    {
+      "$id": 45,
+      "label": "ev05335100_0345",
+      "style": 124,
+      "name": "That's honestly how I felt."
+    },
+    {
+      "$id": 46,
+      "label": "ev05335100_0350",
+      "style": 124,
+      "name": "I never imagined how much could change\nif we lived several times longer than ten years."
+    },
+    {
+      "$id": 47,
+      "label": "ev05335100_0360",
+      "style": 124,
+      "name": "I even saw the birth of a new life[ML:line len=1]"
+    },
+    {
+      "$id": 48,
+      "label": "ev05335100_0365",
+      "style": 124,
+      "name": "That tiny hand that grasped my finger[ML:line len=1 ]"
+    },
+    {
+      "$id": 49,
+      "label": "ev05335100_0370",
+      "style": 124,
+      "name": "I understand why you want to protect that."
+    },
+    {
+      "$id": 50,
+      "label": "ev05335100_0380",
+      "style": 124,
+      "name": "If that is what you call \"the now,\" then\nwe have no intention of destroying it."
+    },
+    {
+      "$id": 51,
+      "label": "ev05335100_0390",
+      "style": 124,
+      "name": "But that's exactly why I want you\nto let us protect it, too."
+    },
+    {
+      "$id": 52,
+      "label": "ev05335100_0400",
+      "style": 124,
+      "name": "The lives of our comrades[ML:line len=1]"
+    },
+    {
+      "$id": 53,
+      "label": "ev05335100_0410",
+      "style": 124,
+      "name": "and the future that may still be possible[ML:line len=1 ]"
+    },
+    {
+      "$id": 54,
+      "label": "ev05335100_0420",
+      "style": 124,
+      "name": "A little over a month..."
+    },
+    {
+      "$id": 55,
+      "label": "ev05335100_0425",
+      "style": 124,
+      "name": "You think you can do that? In that time?"
+    },
+    {
+      "$id": 56,
+      "label": "ev05335100_0430",
+      "style": 124,
+      "name": "I don't know[ML:line len=1]"
+    },
+    {
+      "$id": 57,
+      "label": "ev05335100_0435",
+      "style": 124,
+      "name": "My time may come before I finish."
+    },
+    {
+      "$id": 58,
+      "label": "ev05335100_0440",
+      "style": 124,
+      "name": "Probably[ML:line len=1]\nI'd say that's more likely."
+    },
+    {
+      "$id": 59,
+      "label": "ev05335100_0450",
+      "style": 124,
+      "name": "Mio[ML:line len=1]"
+    },
+    {
+      "$id": 60,
+      "label": "ev05335100_0460",
+      "style": 124,
+      "name": "But I want to move forward."
+    },
+    {
+      "$id": 61,
+      "label": "ev05335100_0465",
+      "style": 124,
+      "name": "As far as I can go, for as long as\nthis life of mine lasts[ML:line len=1]"
+    },
+    {
+      "$id": 62,
+      "label": "ev05335100_0470",
+      "style": 124,
+      "name": "And after that[ML:line len=1]"
+    },
+    {
+      "$id": 63,
+      "label": "ev05335100_0480",
+      "style": 124,
+      "name": "Yeah. I'll take all those feelings to heart."
+    },
+    {
+      "$id": 64,
+      "label": "ev05335100_0490",
+      "style": 124,
+      "name": "Right, Noah?"
+    },
+    {
+      "$id": 65,
+      "label": "ev05335100_0500",
+      "style": 124,
+      "name": "[ML:line len=1]That's right."
+    },
+    {
+      "$id": 66,
+      "label": "ev05335100_0505",
+      "style": 124,
+      "name": "To be honest, I don't even want to think about that day."
+    },
+    {
+      "$id": 67,
+      "label": "ev05335100_0510",
+      "style": 124,
+      "name": "But... we cannot run from it."
+    },
+    {
+      "$id": 68,
+      "label": "ev05335100_0520",
+      "style": 124,
+      "name": "And if we can't run, all we can do is move forward."
+    },
+    {
+      "$id": 69,
+      "label": "ev05335100_0530",
+      "style": 124,
+      "name": "That day[ML:line len=1] Guernica entrusted this power to us."
+    },
+    {
+      "$id": 70,
+      "label": "ev05335100_0540",
+      "style": 124,
+      "name": "Thanks to this power, we're here together,\neven though we used to be enemies."
+    },
+    {
+      "$id": 71,
+      "label": "ev05335100_0550",
+      "style": 124,
+      "name": "We want to protect \"the now,\" too."
+    },
+    {
+      "$id": 72,
+      "label": "ev05335100_0555",
+      "style": 124,
+      "name": "The \"now\" we have here[ML:line len=1]"
+    },
+    {
+      "$id": 73,
+      "label": "ev05335100_0560",
+      "style": 124,
+      "name": "and the future[ML:line len=1]"
+    },
+    {
+      "$id": 74,
+      "label": "ev05335100_0570",
+      "style": 124,
+      "name": "Is that your \"world\"?"
+    },
+    {
+      "$id": 75,
+      "label": "ev05335100_0580",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 76,
+      "label": "ev05335100_0590",
+      "style": 124,
+      "name": "What is this[ML:line len=1]?"
+    },
+    {
+      "$id": 77,
+      "label": "ev05335100_0600",
+      "style": 124,
+      "name": "The Sky Fortress[ML:line len=1]"
+    },
+    {
+      "$id": 78,
+      "label": "ev05335100_0605",
+      "style": 124,
+      "name": "The place where the true Queen of Agnus sleeps."
+    },
+    {
+      "$id": 79,
+      "label": "ev05335100_0610",
+      "style": 124,
+      "name": "To reach it[ML:line len=1]"
+    },
+    {
+      "$id": 80,
+      "label": "ev05335100_0615",
+      "style": 124,
+      "name": "it's like a key."
+    },
+    {
+      "$id": 81,
+      "label": "ev05335100_0620",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]!!"
+    },
+    {
+      "$id": 82,
+      "label": "ev05335100_0630",
+      "style": 124,
+      "name": "That thing... the two of you[ML:line len=1]"
+    },
+    {
+      "$id": 83,
+      "label": "ev05335100_0635",
+      "style": 124,
+      "name": "Uh, what were your names again?"
+    },
+    {
+      "$id": 84,
+      "label": "ev05335100_0640",
+      "style": 124,
+      "name": "Noah."
+    },
+    {
+      "$id": 85,
+      "label": "ev05335100_0650",
+      "style": 124,
+      "name": "Mio."
+    },
+    {
+      "$id": 86,
+      "label": "ev05335100_0660",
+      "style": 124,
+      "name": "Noah and Mio, huh[ML:line len=1]"
+    },
+    {
+      "$id": 87,
+      "label": "ev05335100_0665",
+      "style": 124,
+      "name": "I'll be sure to remember that."
+    },
+    {
+      "$id": 88,
+      "label": "ev05335100_0670",
+      "style": 124,
+      "name": "Well, anyway."
+    },
+    {
+      "$id": 89,
+      "label": "ev05335100_0675",
+      "style": 124,
+      "name": "It reacted strongly when you two were linked."
+    },
+    {
+      "$id": 90,
+      "label": "ev05335100_0680",
+      "style": 124,
+      "name": "Probably means I should hand it over to you."
+    },
+    {
+      "$id": 91,
+      "label": "ev05335100_0690",
+      "style": 124,
+      "name": "Ghondor[ML:line len=1]"
+    },
+    {
+      "$id": 92,
+      "label": "ev05335100_0700",
+      "style": 124,
+      "name": "You're going to help us?"
+    },
+    {
+      "$id": 93,
+      "label": "ev05335100_0710",
+      "style": 124,
+      "name": "I don't like that it's the damn bitch's scheme..."
+    },
+    {
+      "$id": 94,
+      "label": "ev05335100_0715",
+      "style": 124,
+      "name": "but if this thing chose you, I guess I have no choice."
+    },
+    {
+      "$id": 95,
+      "label": "ev05335100_0720",
+      "style": 124,
+      "name": "It's a \"promise,\" after all[ML:line len=1]"
+    },
+    {
+      "$id": 96,
+      "label": "ev05335100_0730",
+      "style": 124,
+      "name": "A promise?"
+    },
+    {
+      "$id": 97,
+      "label": "ev05335100_0740",
+      "style": 124,
+      "name": "Word is there's a large-scale Agnian military\nexercise on Didaara Island in three days."
+    },
+    {
+      "$id": 98,
+      "label": "ev05335100_0750",
+      "style": 124,
+      "name": "Naturally, the number of soldiers here will be minimal."
+    },
+    {
+      "$id": 99,
+      "label": "ev05335100_0755",
+      "style": 124,
+      "name": "That'll be our chance to escape."
+    },
+    {
+      "$id": 100,
+      "label": "ev05335100_0760",
+      "style": 124,
+      "name": "How?"
+    },
+    {
+      "$id": 101,
+      "label": "ev05335100_0770",
+      "style": 124,
+      "name": "There's only one way for something like this!"
+    },
+    {
+      "$id": 102,
+      "label": "ev05335100_0780",
+      "style": 124,
+      "name": "Right, you lot?!"
+    },
+    {
+      "$id": 103,
+      "label": "ev05335100_0790",
+      "style": 124,
+      "name": "[ML:undisp ]Yeah!"
+    },
+    {
+      "$id": 104,
+      "label": "ev05335100_0800",
+      "style": 124,
+      "name": "I have a bad feeling about this[ML:line len=1]"
+    },
+    {
+      "$id": 105,
+      "label": "ev05335100_0810",
+      "style": 124,
+      "name": "Yeah. This is definitely gonna be a huge mess."
+    },
+    {
+      "$id": 106,
+      "label": "ev05335100_0820",
+      "style": 124,
+      "name": "So that's the deal."
+    },
+    {
+      "$id": 107,
+      "label": "ev05335100_0825",
+      "style": 124,
+      "name": "You good with that?"
+    },
+    {
+      "$id": 108,
+      "label": "ev05335100_0830",
+      "style": 124,
+      "name": "[ML:line len=1]Understood. Three days from now."
+    },
+    {
+      "$id": 109,
+      "label": "ev05335100_0840",
+      "style": 124,
+      "name": "Until then, just go through the\nmotions of prison work."
+    },
+    {
+      "$id": 110,
+      "label": "ev05335100_0845",
+      "style": 124,
+      "name": "Oh[ML:line len=1 ] but make sure you act like model prisoners."
+    },
+    {
+      "$id": 111,
+      "label": "ev05335100_0850",
+      "style": 124,
+      "name": "Don't get noticed, whatever you do."
+    },
+    {
+      "$id": 112,
+      "label": "ev05335100_0860",
+      "style": 124,
+      "name": "We'll keep that in mind."
+    },
+    {
+      "$id": 113,
+      "label": "ev05335100_0870",
+      "style": 124,
+      "name": "And one more piece of advice."
+    },
+    {
+      "$id": 114,
+      "label": "ev05335100_0880",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 115,
+      "label": "ev05335100_0890",
+      "style": 124,
+      "name": "When the time comes, have the courage to let go."
+    },
+    {
+      "$id": 116,
+      "label": "ev05335100_0895",
+      "style": 124,
+      "name": "Got it?"
+    },
+    {
+      "$id": 117,
+      "label": "ev05335100_0900",
+      "style": 124,
+      "name": "The courage... to let go[ML:line len=1 ]?"
+    },
+    {
+      "$id": 118,
+      "label": "ev05335100_0910",
+      "style": 124,
+      "name": "That's what your power is for."
+    }
+  ]
+}

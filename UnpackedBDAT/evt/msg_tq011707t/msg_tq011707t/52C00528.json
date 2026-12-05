@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Not here, it seems..."
+      "<DBAF43F0>": "Not here, it seems[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ugh, part of me wants to find it, but\nthe other part really doesn't..."
+      "<DBAF43F0>": "Ugh, part of me wants to find it, but\nthe other part really doesn't[ML:line len=1 ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Alright, not here! Let's\nmove on to the next spot!"
+      "<DBAF43F0>": "[ML:line len=1 ]Alright, not here! Let's\nmove on to the next spot!"
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Not here... a shame."
+      "<DBAF43F0>": "It's not here... That's a shame."
     },
     {
       "$id": 7,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...It does not appear to be here."
+      "<DBAF43F0>": "...This doesn't seem to be the place."
     }
   ]
 }

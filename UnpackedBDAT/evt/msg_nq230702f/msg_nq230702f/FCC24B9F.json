@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But what's the matter? You seem to have\nrushed here with a look of alarm..."
+      "<DBAF43F0>": "But what's the matter? You've come rushing\nhere in such a state... Something's clearly wrong."
     },
     {
       "$id": 3,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hm? Sure about what...?"
+      "<DBAF43F0>": "Hm? What do you mean,\n\"will it be all right\"[ML:line ]"
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It seems they understand\nyour characters very well."
+      "<DBAF43F0>": "It seems they know you all\npretty well."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Don't worry. Your concerns\nare quite valid, but..."
+      "<DBAF43F0>": "Don't worry. Your concerns are\nentirely reasonable, but[ML:line ]"
     },
     {
       "$id": 10,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The vanguard of our Guard, the\nfirst unit... \"Antares Squad.\""
+      "<DBAF43F0>": "The Guard's vanguard, its First Unit[ML:line ]\n\"Antares Squad.\""
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wait a minute. By\n'they', do you mean..."
+      "<DBAF43F0>": "Wait. By \"they\", you mean[ML:line ]"
     },
     {
       "$id": 16,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Officially, we belong to Colony 11, but\neven now, we sometimes take on personal\nrequests from the Guard Captain."
+      "<DBAF43F0>": "Officially, we belong to Colony 11, but\neven now we sometimes take personal requests\nfrom the Captain of the Guard."
     },
     {
       "$id": 19,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hmm... let's change\nlocation. Follow me."
+      "<DBAF43F0>": "Hmm... let's move somewhere else.\nFollow me."
     }
   ]
 }

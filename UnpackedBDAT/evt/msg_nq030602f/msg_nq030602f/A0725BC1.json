@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "This is... apparently called a \"painting.\"\nIt's one of the relics I recovered."
+      "<DBAF43F0>": "This is... apparently called a \"painting.\"\nIt's one of the relics Number 8 recovered."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh... So this is one of\nthose painting things."
+      "<DBAF43F0>": "So this is one of those\npaintings too, huh?"
     },
     {
       "$id": 6,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ah, I remember paintings... Hm?"
+      "<DBAF43F0>": "Ah, a painting, that's[ML:line len=1 ] Hm?"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wait a minute. You just said you\ndisposed of all the relics..."
+      "<DBAF43F0>": "Wait a minute. You just said you\ndisposed of all the relics[ML:line len=1 ]"
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "He ordered me to dispose of it immediately.\n...But I couldn't help but wonder."
+      "<DBAF43F0>": "He ordered Number 8 to dispose of it immediately.\n...But I couldn't get it off my mind."
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What could be depicted here that would\nmake a Consul say such a thing?"
+      "<DBAF43F0>": "Something that would make the Consul\nsay such a thing[ML:line len=1 ]\nWhat could be depicted here?"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So I... secretly... this relic..."
+      "<DBAF43F0>": "So Number 8... um... secretly... this relic[ML:line len=1 ]"
     },
     {
       "$id": 12,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Besides me, only Number 10\nknows this relic was hidden."
+      "<DBAF43F0>": "...Other than Number 8, only Number 10\nknows this relic was hidden."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I isolated it, and Number 10 has\nbeen searching for a way to restore\nit in between missions..."
+      "<DBAF43F0>": "Number 8 kept it hidden, while Number 10\nkept looking for a way to restore it\nbetween missions[ML:line len=1 ]"
     },
     {
       "$id": 16,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yes... So, I need to get this to\nNumber 10 in the City, but..."
+      "<DBAF43F0>": "Yes... So, I need to get this to\nNumber 10 in the City, but[ML:line len=1 ]"
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I would like to ask you\nto undertake that task."
+      "<DBAF43F0>": "I'd like you to take\non that mission."
     },
     {
       "$id": 20,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I have been ordered by Number\n6 to guard the facility. ...I\ncannot leave my post."
+      "<DBAF43F0>": "Number 8 was ordered by Number 6\nto guard the prison camp. ...I\ncannot leave my post."
     },
     {
       "$id": 22,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Number 10 is hiding among the\npeople of the City. I'd like you\nto rendezvous with her first."
+      "<DBAF43F0>": "Number 10 is hiding among the people\nof the City. I'd like you to meet up with her first."
     },
     {
       "$id": 25,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Um... I don't know if this\ncounts as a reward, but..."
+      "<DBAF43F0>": "Um... I don't know if this will\nsuffice as thanks, but[ML:line len=1 ]"
     },
     {
       "$id": 30,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If it can be successfully restored...\nI'll show you the painting... I promise."
+      "<DBAF43F0>": "If it can be successfully restored...\nI'll show you the painting too... I promise."
     }
   ]
 }

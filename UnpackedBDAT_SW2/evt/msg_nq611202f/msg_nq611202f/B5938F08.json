@@ -1,0 +1,694 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<6CEE7CF1>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I've been waiting for you. I've\nreceived word from Carrom."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<DA29C3C4>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I hear you'll be helping with\nthe opening of the new shop."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<CE8A2941>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-Yes...! Nice to meet you!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<2DBAC071>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Nice to meet you!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<328AB1B2>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hehe, you're so energetic. Now\nthen, let's get started right away[ML:line len=1 ]"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<B856868C>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line len=1 ]is what I'd like to say, but\nfirst, let's have you go\nthrough some simple training."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<03DCFD8C>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Training...?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<06F36909>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This shop handles various materials,\nso sorting them will be the job\nfor you two."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<5CF03AA9>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Simply put, it's the task of\nseparating items by type."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<5CC1D5DB>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's practice that\nnow. Are you ready?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<BB6D9935>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes!"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<0A85A15F>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I'll do it!"
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<32DA966A>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Axel, Finny, do your best!"
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<78C0C7B9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 49,
+      "<DBAF43F0>": "Choose the category of the item presented\nby the shopkeeper from the options."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<B2DA7E96>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 49,
+      "<DBAF43F0>": "Answer every question correctly to pass\nthe training. You can retry even if\nyou make a mistake."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<D1A96E83>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Kelp Mushroom?"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<323A4D11>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Kogasa Mushroom?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<6A2F874F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category of Spicy Enoki?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<99BDAD6F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category of Milky Soy?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<92222B73>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Lucky Rats?"
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<901C9186>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Filling Onion?"
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<331237D8>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Walnut Grape?"
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<5AA88F22>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Crazy Potato?"
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<ADF95D8E>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Humming Plum?"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<74723EAA>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category of Oil Beans?"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<B1738BA5>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Sharp Cranberry?"
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<241FF2B9>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Comet Carrot?"
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<117E66B1>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category\nof Strange Shell?"
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<A9E50D3F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category of Varochini?"
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<3B0A58B7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "What is the category of Red Durian?"
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<598E47DE>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Tree"
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<4BB93B28>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Seed"
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<3B7BAF17>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Grass"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<A5B262ED>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Flower"
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<32D85D21>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Fruit"
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<51CCBD98>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Vegetable"
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<51BDC623>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Mushroom"
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<C5F34FA7>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Gem"
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<6BEE1344>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Ore"
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<B6EBF793>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Fossil"
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<A9B5A430>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Machine Part"
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<751ED425>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, this is it."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<62A18B4A>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This one goes here..."
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<8D10188C>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Um... this one!"
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<BAA00648>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This should do it!"
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<DA41F0FB>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I-Is it this one...?"
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<B4A85681>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Wait, what was this one again..."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<3826573B>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mmm, I don't know..."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<E25160C7>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I wonder what this is..."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<877DFBD8>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, perfect. You've\nsorted them correctly."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<A1CFBCED>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Looks like I can trust you\nwith organizing the stock."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<41CA8444>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Can we help with the shop?"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<9CF009E5>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yes, of course. If anything,\nI'd be the one asking you to help."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<03D53C05>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's run the shop together. I\nlook forward to working with you."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<FE892978>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The rest is up to you.\nDo your best, both of you."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<011A232D>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Thank you, Matthew-san!"
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<E00A4ADA>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You have to come to\nthe shop! Promise!"
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<6A39E3C2>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah, of course."
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<A18F656F>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 79,
+      "<DBAF43F0>": "The new Colony 9 Supply Depot has been set up.\nNew items are now available for purchase."
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<DE8A223A>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Mmm, that was close. It seems\nyou got a few types wrong."
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<E9BB8476>",
+      "<ACF3531A>": "aq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I-I'm sorry..."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<76FA5F62>",
+      "<ACF3531A>": "Xq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh? That's strange..."
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<6C3D954B>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's understandable at first. Even\nadults make mistakes sometimes."
+    },
+    {
+      "$id": 64,
+      "<8C7DD24D>": "<05413B44>",
+      "<ACF3531A>": "_q1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Let's practice again later.\nWe'll start when you're ready."
+    },
+    {
+      "$id": 65,
+      "<8C7DD24D>": "<F538F674>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "If there's anything you don't\nunderstand, ask. We'll help you too."
+    },
+    {
+      "$id": 66,
+      "<8C7DD24D>": "<A4DEF809>",
+      "<ACF3531A>": "",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 19,
+      "<DBAF43F0>": "Shell"
+    }
+  ]
+}

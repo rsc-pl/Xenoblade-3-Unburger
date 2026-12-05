@@ -1,0 +1,240 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03260100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 2,
+      "label": "ev03260100_0020",
+      "style": 124,
+      "name": "What the—!? A smokescreen!?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03260100_0030",
+      "style": 124,
+      "name": "The smell is strange, mo!"
+    },
+    {
+      "$id": 4,
+      "label": "ev03260100_0035",
+      "style": 124,
+      "name": "This is not ordinary smoke, mo!"
+    },
+    {
+      "$id": 5,
+      "label": "ev03260100_0040",
+      "style": 124,
+      "name": "[ML:undisp ]Hah!"
+    },
+    {
+      "$id": 6,
+      "label": "ev03260100_0050",
+      "style": 124,
+      "name": "[ML:undisp ]Tch!"
+    },
+    {
+      "$id": 7,
+      "label": "ev03260100_0060",
+      "style": 124,
+      "name": "From inside the smoke!"
+    },
+    {
+      "$id": 8,
+      "label": "ev03260100_0070",
+      "style": 124,
+      "name": "More of them!"
+    },
+    {
+      "$id": 9,
+      "label": "ev03260100_0080",
+      "style": 124,
+      "name": "Ah, my legs!?"
+    },
+    {
+      "$id": 10,
+      "label": "ev03260100_0090",
+      "style": 124,
+      "name": "[ML:undisp ]Guh!"
+    },
+    {
+      "$id": 11,
+      "label": "ev03260100_0100",
+      "style": 124,
+      "name": "Mio-chan!"
+    },
+    {
+      "$id": 12,
+      "label": "ev03260100_0110",
+      "style": 124,
+      "name": "This smoke... is it from paralyzing shots?"
+    },
+    {
+      "$id": 13,
+      "label": "ev03260100_0120",
+      "style": 124,
+      "name": "Who the hell are these guys!?"
+    },
+    {
+      "$id": 14,
+      "label": "ev03260100_0130",
+      "style": 124,
+      "name": "They are Agnian soldiers, mo!"
+    },
+    {
+      "$id": 15,
+      "label": "ev03260100_0140",
+      "style": 124,
+      "name": "Th-This fighting style[ML:line len=1]"
+    },
+    {
+      "$id": 16,
+      "label": "ev03260100_0150",
+      "style": 124,
+      "name": "You recognize it?"
+    },
+    {
+      "$id": 17,
+      "label": "ev03260100_0160",
+      "style": 124,
+      "name": "The special tactics of Colony 13[ML:line len=1]"
+    },
+    {
+      "$id": 18,
+      "label": "ev03260100_0170",
+      "style": 124,
+      "name": "You mean, it's the same as back then?"
+    },
+    {
+      "$id": 19,
+      "label": "ev03260100_0175",
+      "style": 124,
+      "name": "But these guys are Agnian soldiers!"
+    },
+    {
+      "$id": 20,
+      "label": "ev03260100_0180",
+      "style": 124,
+      "name": "I don't understand[ML:line len=1 ]\nWhy are they using these tactics[ML:line len=1 ]"
+    },
+    {
+      "$id": 21,
+      "label": "ev03260100_0190",
+      "style": 124,
+      "name": "Is it really the Commander[ML:line len=1]?"
+    },
+    {
+      "$id": 22,
+      "label": "ev03260100_0200",
+      "style": 124,
+      "name": "This is trouble."
+    },
+    {
+      "$id": 23,
+      "label": "ev03260100_0210",
+      "style": 124,
+      "name": "We have no idea where they'll attack from next."
+    },
+    {
+      "$id": 24,
+      "label": "ev03260100_0220",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]"
+    },
+    {
+      "$id": 25,
+      "label": "ev03260100_0230",
+      "style": 124,
+      "name": "The water[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev03260100_0240",
+      "style": 124,
+      "name": "Water?"
+    },
+    {
+      "$id": 27,
+      "label": "ev03260100_0250",
+      "style": 124,
+      "name": "Yes."
+    },
+    {
+      "$id": 28,
+      "label": "ev03260100_0260",
+      "style": 124,
+      "name": "There are underground waterways here.\nWe can use them to get outside."
+    },
+    {
+      "$id": 29,
+      "label": "ev03260100_0270",
+      "style": 124,
+      "name": "You mean we can escape?"
+    },
+    {
+      "$id": 30,
+      "label": "ev03260100_0280",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 31,
+      "label": "ev03260100_0290",
+      "style": 124,
+      "name": "Taion, make the call!"
+    },
+    {
+      "$id": 32,
+      "label": "ev03260100_0295",
+      "style": 124,
+      "name": "I trust your judgment."
+    },
+    {
+      "$id": 33,
+      "label": "ev03260100_0300",
+      "style": 124,
+      "name": "Lanz?"
+    },
+    {
+      "$id": 34,
+      "label": "ev03260100_0310",
+      "style": 124,
+      "name": "[ML:line len=1]Yes... we have to retreat. For now, I\njudge that to be our best option."
+    },
+    {
+      "$id": 35,
+      "label": "ev03260100_0320",
+      "style": 124,
+      "name": "Then let's move!"
+    },
+    {
+      "$id": 36,
+      "label": "ev03260100_0330",
+      "style": 124,
+      "name": "Lead the way!"
+    },
+    {
+      "$id": 37,
+      "label": "ev03260100_0340",
+      "style": 124,
+      "name": "Understood."
+    }
+  ]
+}

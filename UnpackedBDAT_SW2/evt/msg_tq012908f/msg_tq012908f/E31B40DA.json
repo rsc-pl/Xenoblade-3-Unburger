@@ -1,0 +1,234 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<F6B964CA>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Kaguya-senpai! Long time no see!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<5717EADA>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Oh, you two.\nHas it really been that long?"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<19C1EB1E>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It has!\nWe haven't seen you for days now."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<77F61E66>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Calling a few days a long time?\nYou certainly are impatient."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<5097947E>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But when you're not around, Kaguya-senpai,\nwe always have such a hard time in battle."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<1BE3A8DC>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We thought you'd abandoned us!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<2FCEF369>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]I'm sorry.\nI didn't mean it like that."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<0A2765F3>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then why[ML:line ]"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<ADA4A126>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]"
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<770AE210>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, the Castle's garrison sometimes\nchanges the makeup of its units, right?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<7E1AB5A6>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yeah."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<DB3D1503>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Then it's not good to keep\nrelying on a single senpai forever."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<C38CA6A9>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You'll lose the chance to grow."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<CCE2B790>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Exactly. I was worried that if things went on\nlike this, none of you would survive[ML:line ]"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<53EF5DA7>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Huh! Kaguya-senpai, did you leave so suddenly\nfor our sake?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<71E25322>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Y-yes[ML:line ]"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<A5E15A9E>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We understand!\nThen we'll work hard to get stronger!"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<9C3F4F4D>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Once we stop relying on you for everything,\nyou can come back without worrying,\nright, Kaguya-senpai?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<6767973D>",
+      "<ACF3531A>": "h1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "[ML:line ]Yes."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<9C843A5D>",
+      "<ACF3531A>": "mr1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We'll work hard\nto make that day come sooner!"
+    }
+  ]
+}

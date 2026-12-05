@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "When I heard you were gonna make this\nplace your home, I thought you were\ncrazy, but I guess it's working out."
+      "<DBAF43F0>": "When I heard you were going\nto live here, I thought, seriously?\nBut you're managing surprisingly well."
     },
     {
       "$id": 4,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Um."
+      "<DBAF43F0>": "[ML:line len=1 ]Um."
     },
     {
       "$id": 6,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Sena's onigiri... I would like... to share\nthem with everyone in the colony..."
+      "<DBAF43F0>": "Sena's onigiri... I would like... to share\nthem with everyone in the colony[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I have done nothing but force\nhardship upon everyone until now..."
+      "<DBAF43F0>": "...I've put everyone through nothing\nbut hardship on the way here[ML:line len=1 ]"
     },
     {
       "$id": 13,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So at the very least... if I\ncould repay them somehow..."
+      "<DBAF43F0>": "I thought... if only I could do something\nto thank them for their efforts, even a little..."
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But are you sure onigiri are okay?\nThere's plenty of other tasty food..."
+      "<DBAF43F0>": "But are you sure onigiri will do?\nThere's other tasty food too[ML:line len=1 ]"
     },
     {
       "$id": 16,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well, that's good, Sena. Seems\nyou've made quite an impression."
+      "<DBAF43F0>": "Good for you, Sena. Looks like\nyou've really won them over."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Ahaha... If you're gonna say that,\nI'll have to give it my all."
+      "<DBAF43F0>": "Ahaha... If you're gonna say all\nthat, I'll have to give it my all, too."
     },
     {
       "$id": 19,
@@ -238,7 +238,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I will provide support. A Ferron's\nmanipulators are capable of forming onigiri."
+      "<DBAF43F0>": "Nagiri will help too. An Iron Machine Soldier's\nmanipulators can even form onigiri."
     },
     {
       "$id": 22,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Sena, is that permissible?"
+      "<DBAF43F0>": "Sena, is that all right?"
     },
     {
       "$id": 27,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Understood. I will rendezvous as\nsoon as the report is concluded."
+      "<DBAF43F0>": "Understood. I'll join you as soon\nas I'm done reporting."
     }
   ]
 }

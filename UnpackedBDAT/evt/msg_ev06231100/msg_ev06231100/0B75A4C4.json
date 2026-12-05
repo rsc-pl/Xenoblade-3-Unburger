@@ -18,13 +18,13 @@
       "$id": 1,
       "<8C7DD24D>": "<815BB23C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "The people of the City were descendants of N, M,"
+      "<DBAF43F0>": "As for the people of the City, N and M[ML:line len=1]"
     },
     {
       "$id": 2,
       "<8C7DD24D>": "<795BF5A6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "and those who became Ouroboros in the distant past."
+      "<DBAF43F0>": "and others who became Ouroboros long ago\nwere their ancestors."
     },
     {
       "$id": 3,
@@ -36,13 +36,13 @@
       "$id": 4,
       "<8C7DD24D>": "<A5A42966>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "ordered the people of the City annihilated."
+      "<DBAF43F0>": "ordered the people of the City\nto be wiped out."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<A6FA4681>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "No..."
+      "<DBAF43F0>": "No[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,19 +54,19 @@
       "$id": 7,
       "<8C7DD24D>": "<18DC084D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I... don't want to lose anything else."
+      "<DBAF43F0>": "I[ML:line len=1] don't want to lose anything else."
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<AD7856E8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "\"Lose anything more\"...?"
+      "<DBAF43F0>": "You don't want to lose anything more[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<0FA12840>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "After losing all these lives... the thing most precious to us?!"
+      "<DBAF43F0>": "Even after losing all these lives...\nafter losing what was most precious to us?!"
     },
     {
       "$id": 10,
@@ -84,31 +84,31 @@
       "$id": 12,
       "<8C7DD24D>": "<2E33ED91>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<C8B8CE5F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "So that's how you shut it away..."
+      "<DBAF43F0>": "So that's how you shut it away[ML:line len=1]"
     },
     {
       "$id": 14,
       "<8C7DD24D>": "<A12398B5>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Our eternity..."
+      "<DBAF43F0>": "Our eternity[ML:line len=1]"
     },
     {
       "$id": 15,
       "<8C7DD24D>": "<A57172D8>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "sealed away the future that had just begun to sprout..."
+      "<DBAF43F0>": "sealed away the future that had just begun to sprout[ML:line len=1]"
     },
     {
       "$id": 16,
       "<8C7DD24D>": "<57DFA8C3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "And now... we can't even disappear..."
+      "<DBAF43F0>": "And now... we can't even disappear[ML:line len=1]"
     }
   ]
 }

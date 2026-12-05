@@ -1,0 +1,396 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<04D830AE>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "It's almost night..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<246E2518>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "We're still tired from that last fight. Let's find a place to rest before the sun goes down."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<290A6AE2>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Yeah. I'm getting hungry, too. Let's make camp around here for tonight."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<B16F8F83>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "[ML:line ]...Tch, that really held us up."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<EDC60E84>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Let's hurry, Matthew. At this rate, we'll only fall further behind her."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<465CA913>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I know, I know. Uh... where were we headed again[ML:line ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<439854B2>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "North-west."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<1A9252E1>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Right, right, north-west. This is the right path, yeah?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<664A3506>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Yes, it should be."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<58C4AD67>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Nikol, how's your weapon holding up? Everything seem okay?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<18D76F0E>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Yes, there are no problems."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<A8A9EDB6>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "That's good to hear."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<DE216C43>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Also, you can drop the formal speech, 'kay? That kinda thing's a pain."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<0235FBCD>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": ""
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<9240F3E3>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": ""
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<13CCB7E4>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Matthew, building camaraderie is fine, but for now we should focus on the pursuit."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<2BF52BB2>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Yeah, yeah, I get it!"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<48A41D53>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "By the way, the \"Liberators,\" was it? What kind of group are you guys, anyway?"
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<4A59FABC>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "The Liberators are a resistance organization that Rex and I formed in order to fight Moebius."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<3D0CF9D0>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "So you guys were fighting Moebius too."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<26206846>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Yes..."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<C9B268E4>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "To liberate this world—\nand return it to how it was meant to be."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<AF3B6E59>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "But right now, we have other things we must do."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<549354C0>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Things you must do?"
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<B9038637>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "People from the City, like you and Dillon, and the soldiers who have been freed from the Fire Clock of Life[ML:line ]"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<D2DCF67C>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "...rescuing and protecting them."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<2AC4F2D1>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "The Liberators are currently operating with that as our top priority."
+    },
+    {
+      "$id": 28,
+      "<8C7DD24D>": "<64D902AB>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "..."
+    },
+    {
+      "$id": 29,
+      "<8C7DD24D>": "<D9A9E76B>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "When we first started, it was just me and Rex, along with a few other allies, but..."
+    },
+    {
+      "$id": 30,
+      "<8C7DD24D>": "<BD5CEC1E>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Gradually, the people we protected offered to help, and thanks to them, we've become quite a large group now."
+    },
+    {
+      "$id": 31,
+      "<8C7DD24D>": "<F4CE9740>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "[ML:line ]...Ah, it's coming into view now.\nThat's our temporary camp up ahead."
+    },
+    {
+      "$id": 32,
+      "<8C7DD24D>": "<E2F03E14>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Many of our fellow Liberators live here in Colony 9."
+    },
+    {
+      "$id": 33,
+      "<8C7DD24D>": "<95CE7C02>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I can't pretend our situation is comfortable by any means, but[ML:line ]"
+    },
+    {
+      "$id": 34,
+      "<8C7DD24D>": "<D5454878>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "...even so, by cooperating with one another, we've managed to build proper lives for ourselves."
+    },
+    {
+      "$id": 35,
+      "<8C7DD24D>": "<438C323E>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "The fact that they help each other shows\nthat the organization is working properly."
+    },
+    {
+      "$id": 36,
+      "<8C7DD24D>": "<01280054>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "And over there is the colony's central plaza."
+    },
+    {
+      "$id": 37,
+      "<8C7DD24D>": "<1C8AF7E5>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "The large Ether Light serves as a landmark."
+    },
+    {
+      "$id": 38,
+      "<8C7DD24D>": "<29CA7811>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I saw everyone from the City. I'm glad they seem to be doing better than I expected."
+    },
+    {
+      "$id": 39,
+      "<8C7DD24D>": "<74ABF035>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "They're our comrades in the Liberators now. It's only natural that we support each other."
+    },
+    {
+      "$id": 40,
+      "<8C7DD24D>": "<792678D8>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Uh... thanks for that. I'm really grateful."
+    },
+    {
+      "$id": 41,
+      "<8C7DD24D>": "<BB916F78>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Well, for our part, we're always happy to have more helping hands."
+    },
+    {
+      "$id": 42,
+      "<8C7DD24D>": "<D3896BFC>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "By the way, there are tents everywhere."
+    },
+    {
+      "$id": 43,
+      "<8C7DD24D>": "<1377D7E0>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "You've got proper buildings here. Why not just live inside those?"
+    },
+    {
+      "$id": 44,
+      "<8C7DD24D>": "<C5AF35D8>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "They might look fine, but they're basically ruins on the inside. There's a risk of collapse, so they're generally off-limits."
+    },
+    {
+      "$id": 45,
+      "<8C7DD24D>": "<342C0E76>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Hmm... seems like a waste."
+    },
+    {
+      "$id": 46,
+      "<8C7DD24D>": "<B952B26F>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "[ML:line ]...! That machine is..."
+    },
+    {
+      "$id": 47,
+      "<8C7DD24D>": "<5A002E9F>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "It's a Gemcrafting device. A pretty old model."
+    },
+    {
+      "$id": 48,
+      "<8C7DD24D>": "<CA592427>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Besides, it's been broken for ages, so at this point it's just a piece of junk."
+    },
+    {
+      "$id": 49,
+      "<8C7DD24D>": "<AE7A1A53>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I see..."
+    },
+    {
+      "$id": 50,
+      "<8C7DD24D>": "<F9E6147C>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "This is the last place."
+    },
+    {
+      "$id": 51,
+      "<8C7DD24D>": "<ACC3A714>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "The tents we've prepared are just down this path."
+    },
+    {
+      "$id": 52,
+      "<8C7DD24D>": "<6A446E19>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "What did you think of Colony 9?"
+    },
+    {
+      "$id": 53,
+      "<8C7DD24D>": "<A1D004BB>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Yeah, it's a good place. Perfect for settling down."
+    },
+    {
+      "$id": 54,
+      "<8C7DD24D>": "<719FF46D>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "There were so many people, and it was so lively... It was completely different from our colony."
+    },
+    {
+      "$id": 55,
+      "<8C7DD24D>": "<011BDCD8>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "...For the time being, we'll be staying with you."
+    },
+    {
+      "$id": 56,
+      "<8C7DD24D>": "<75DFC38F>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I see."
+    },
+    {
+      "$id": 57,
+      "<8C7DD24D>": "<E1CDA2C1>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": ""
+    },
+    {
+      "$id": 58,
+      "<8C7DD24D>": "<0A485919>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Hey, what the hell is going on?"
+    },
+    {
+      "$id": 59,
+      "<8C7DD24D>": "<72D92401>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "..."
+    },
+    {
+      "$id": 60,
+      "<8C7DD24D>": "<F3CAFE67>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Where in the world are we...?"
+    },
+    {
+      "$id": 61,
+      "<8C7DD24D>": "<CF2958D2>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "I don't know... but for now, it seems the path continues."
+    },
+    {
+      "$id": 62,
+      "<8C7DD24D>": "<7E049769>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Then let's move forward. There's no point in just staying here."
+    },
+    {
+      "$id": 63,
+      "<8C7DD24D>": "<D578D4EA>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "In a situation like this, anything could happen. Everyone, stay sharp."
+    }
+  ]
+}

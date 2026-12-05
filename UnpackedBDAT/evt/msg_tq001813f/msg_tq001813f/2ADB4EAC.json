@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is quiet, refreshing...\nIt calms the heart."
+      "<DBAF43F0>": "It's quiet and refreshing...\nIt puts your mind at ease."
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "[ML:line ]! Yes... Actually, what I wanted\nto talk about was that..."
+      "<DBAF43F0>": "[ML:line ]! Yes... Actually, what I wanted\nto talk about was that[ML:line ]"
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...? What do you mean by that..."
+      "<DBAF43F0>": "...? What do you mean by that[ML:line ]"
     },
     {
       "$id": 10,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It means that you will\nbe disposed of here."
+      "<DBAF43F0>": "You will be disposed of here[ML:line ] That is what I mean."
     },
     {
       "$id": 12,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I have not informed everyone in\nthe colony of your identities."
+      "<DBAF43F0>": "I haven't told anyone in the colony\nwho you really are."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Please understand that this not\nbeing a public place is a result\nof respecting your honor."
+      "<DBAF43F0>": "Please understand that we chose to meet\nin private out of respect for your honor."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Please wait, Commander! Just\nfor a little while! Please\nlisten to what we have to say..."
+      "<DBAF43F0>": "Please wait, Commander! Just\nfor a little while! Please\nlisten to what we have to say[ML:line ]"
     },
     {
       "$id": 20,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Kuh, do we have no choice\nbut to do this...!"
+      "<DBAF43F0>": "Ngh, do we really have no choice\nbut to fight...?!"
     },
     {
       "$id": 23,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Now then... I shall begin."
+      "<DBAF43F0>": "Now then[ML:line ] I shall begin."
     }
   ]
 }

@@ -1,0 +1,304 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<28E9DC2C>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"From the gate, look up to see\nthe end of the homeland\"..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<94342CEC>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "\"Look at your feet for the\nmemory of the lost king\"..."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<77B4B22A>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is...!"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<3CA9DDC7>",
+      "<ACF3531A>": "c1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Some kind of instrument... maybe?\nI've never seen one like it."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<3B556E3E>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hey, could this be the\n\"answer\" to the message?"
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<B1F08EE3>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's just a piece of junk, isn't it...?\nTalk about a letdown!"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<63B77B2E>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "........."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<CED66715>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sensei?"
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<F65E2C83>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Good grief... I thought I'd\nlost this long, long ago."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<D3BD4CD2>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I never thought I'd find it like this...\nI guess this is what they call fate."
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<1B2C4D2E>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Rex, do you know\nwhat this relic is?"
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<5C3F6C1F>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Yeah, I do."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<7DF55860>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I found it when I was a kid,\nat the request of a certain king."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<63ED67B2>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Pulling up ancient relics from the Cloud\nSea... That was our job as salvagers."
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<9754D06D>",
+      "<ACF3531A>": "a1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Salvager?"
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<6B5BFE00>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Cloud Sea...?"
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<2AF17199>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Well, I'll explain all that\nas we go along."
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<EA5F6EE9>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Anyway, it seems that mysterious message\nwas addressed to me from the start."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<6791518A>",
+      "<ACF3531A>": "b1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So you're saying it was all\nplanned from the beginning?"
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<A77A0AA2>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It's not some grand conspiracy.\nThis is... just a lesson."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<D6793421>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Just because we've lost the past and can't go\nback doesn't mean everything has disappeared."
+    },
+    {
+      "$id": 22,
+      "<8C7DD24D>": "<554C1FE1>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Some things will always remain. So, it's\na reminder not to neglect the past."
+    },
+    {
+      "$id": 23,
+      "<8C7DD24D>": "<98CB3C10>",
+      "<ACF3531A>": "gq1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Sensei..."
+    },
+    {
+      "$id": 24,
+      "<8C7DD24D>": "<6E51447A>",
+      "<ACF3531A>": "e1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "........."
+    },
+    {
+      "$id": 25,
+      "<8C7DD24D>": "<EF31A927>",
+      "<ACF3531A>": "d1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "By the way, what are you\ngoing to do with that?"
+    },
+    {
+      "$id": 26,
+      "<8C7DD24D>": "<91D3163C>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Yeah... Since we have it, maybe I'll put\nit on display in the Command Center."
+    },
+    {
+      "$id": 27,
+      "<8C7DD24D>": "<95D71DF5>",
+      "<ACF3531A>": "f1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It wouldn't be so bad to look\nat it and reminisce about the\nold days from time to time."
+    }
+  ]
+}

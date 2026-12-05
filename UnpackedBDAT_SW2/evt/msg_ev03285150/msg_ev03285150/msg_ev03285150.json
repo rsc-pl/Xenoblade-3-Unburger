@@ -1,0 +1,60 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03285150_0230",
+      "style": 124,
+      "name": "It is... my fault, isn't it[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03285150_0240",
+      "style": 124,
+      "name": "That I made the Commander, who was kinder than anyone,"
+    },
+    {
+      "$id": 3,
+      "label": "ev03285150_0250",
+      "style": 124,
+      "name": "use the very enemy tactics that took Nami-san's life[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev03285150_0260",
+      "style": 124,
+      "name": "That I drove you so far you resolved to kill me[ML:line len=1 ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev03285150_0270",
+      "style": 124,
+      "name": "That is exactly right, Taion."
+    },
+    {
+      "$id": 6,
+      "label": "ev03285150_0273",
+      "style": 124,
+      "name": "The past[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev03285150_0276",
+      "style": 124,
+      "name": "it drives people mad."
+    }
+  ]
+}

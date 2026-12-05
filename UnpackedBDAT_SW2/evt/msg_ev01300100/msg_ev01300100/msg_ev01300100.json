@@ -1,0 +1,60 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev01300100_0010",
+      "style": 124,
+      "name": "They'll find us no matter where we hide."
+    },
+    {
+      "$id": 2,
+      "label": "ev01300100_0020",
+      "style": 124,
+      "name": "Do you understand what that means, Taion?"
+    },
+    {
+      "$id": 3,
+      "label": "ev01300100_0030",
+      "style": 124,
+      "name": "No[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev01300100_0040",
+      "style": 124,
+      "name": "That light is[ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev01300100_0050",
+      "style": 124,
+      "name": "It can't be[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev01300100_0060",
+      "style": 124,
+      "name": "You figured it out?"
+    },
+    {
+      "$id": 7,
+      "label": "ev01300100_0070",
+      "style": 124,
+      "name": "I'll explain later. Our priority\nnow is getting away from here."
+    }
+  ]
+}

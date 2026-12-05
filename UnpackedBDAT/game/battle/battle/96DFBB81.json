@@ -24,13 +24,13 @@
       "$id": 2,
       "<8C7DD24D>": "<FCBF0C4B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Default"
+      "<DBAF43F0>": "Basic Setup"
     },
     {
       "$id": 3,
       "<8C7DD24D>": "<3759B801>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Optimized"
+      "<DBAF43F0>": "Strongest"
     },
     {
       "$id": 4,
@@ -42,31 +42,31 @@
       "$id": 5,
       "<8C7DD24D>": "<AD21E4ED>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Offensive"
+      "<DBAF43F0>": "Attack-Focused"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<F736C447>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Defensive"
+      "<DBAF43F0>": "Defense-Focused"
     },
     {
       "$id": 7,
       "<8C7DD24D>": "<166C09C6>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Medical"
+      "<DBAF43F0>": "Healing-Focused"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<304717BF>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "To Level"
+      "<DBAF43F0>": "Training"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<11FB5077>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Story Progress"
+      "<DBAF43F0>": "Main Story Progress"
     },
     {
       "$id": 10,

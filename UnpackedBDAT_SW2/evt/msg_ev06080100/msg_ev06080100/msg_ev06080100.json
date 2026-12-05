@@ -1,0 +1,60 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06080100_0010",
+      "style": 124,
+      "name": "Wasn't it for your own sake?"
+    },
+    {
+      "$id": 2,
+      "label": "ev06080100_0020",
+      "style": 124,
+      "name": "No... That's not me..."
+    },
+    {
+      "$id": 3,
+      "label": "ev06080100_0030",
+      "style": 124,
+      "name": "Could you only see yourself?"
+    },
+    {
+      "$id": 4,
+      "label": "ev06080100_0040",
+      "style": 124,
+      "name": "No... That's not true..."
+    },
+    {
+      "$id": 5,
+      "label": "ev06080100_0043",
+      "style": 124,
+      "name": "I[ML:line len=1]"
+    },
+    {
+      "$id": 6,
+      "label": "ev06080100_0046",
+      "style": 124,
+      "name": "I was[ML:line len=1]"
+    },
+    {
+      "$id": 7,
+      "label": "ev06080100_0050",
+      "style": 124,
+      "name": "But... you began to change[ML:line len=1]"
+    }
+  ]
+}

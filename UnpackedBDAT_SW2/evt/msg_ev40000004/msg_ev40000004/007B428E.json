@@ -1,0 +1,66 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<87068E13>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Looking at all this really makes\nyou feel how vast the world is."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<185D5B79>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Matthew, the world truly is vast. It is filled\nwith more unknowns than you can imagine."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<5C4E6FA5>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "We can't afford to travel carefree right now, but[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<C46DB30C>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "One day, you should travel freely on your own two\nfeet. I am sure you will gain a great deal from it."
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<60153992>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Or perhaps you people of the City\nmight even find a new land to settle."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<183F8518>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Heh. Were you like that too, A?"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<E7CDE0AE>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "Hmph... There may have been such a time."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<9CA90A23>",
+      "<554EE944>": 125,
+      "<DBAF43F0>": "What's that supposed to mean? So cryptic."
+    }
+  ]
+}

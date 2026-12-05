@@ -1,0 +1,84 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<650FA9CF>",
+      "<ACF3531A>": "Xl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Giulietta has become\na Levnis pilot!"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<CA67198B>",
+      "<ACF3531A>": "Xl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "She says she wants to go to Origin and\ndefeat Moebius with her own hands[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<A8D667AA>",
+      "<ACF3531A>": "Xl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I feel the same way, so I volunteered for\nthe battle at Origin, but I was assigned\nto the City's defense."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<C17D50A6>",
+      "<ACF3531A>": "Xl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So I've decided to put all\nmy effort into protecting the\nplace she will return to!"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<F291727F>",
+      "<ACF3531A>": "Xl1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You're all going to Origin\ntoo, right? Let's both do our\nbest to reclaim the world!"
+    }
+  ]
+}

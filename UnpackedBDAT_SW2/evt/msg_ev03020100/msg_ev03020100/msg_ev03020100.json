@@ -1,0 +1,162 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03020100_0010",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev03020100_0020",
+      "style": 124,
+      "name": "A decoy unit draws the enemy's attention..."
+    },
+    {
+      "$id": 3,
+      "label": "ev03020100_0025",
+      "style": 124,
+      "name": "...while the main force advances on their flank,\nwhere the terrain leaves them less defended."
+    },
+    {
+      "$id": 4,
+      "label": "ev03020100_0030",
+      "style": 124,
+      "name": "This is our best option."
+    },
+    {
+      "$id": 5,
+      "label": "ev03020100_0035",
+      "style": 124,
+      "name": "Is that about right, Taion?"
+    },
+    {
+      "$id": 6,
+      "label": "ev03020100_0040",
+      "style": 124,
+      "name": "Y[ML:line len=1 ]yes, that's right."
+    },
+    {
+      "$id": 7,
+      "label": "ev03020100_0050",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 8,
+      "label": "ev03020100_0060",
+      "style": 124,
+      "name": "[ML:line len=1]Alright, then."
+    },
+    {
+      "$id": 9,
+      "label": "ev03020100_0070",
+      "style": 124,
+      "name": "If that's what you think is best, we'll go with your plan."
+    },
+    {
+      "$id": 10,
+      "label": "ev03020100_0075",
+      "style": 124,
+      "name": "Right, Isurugi?"
+    },
+    {
+      "$id": 11,
+      "label": "ev03020100_0080",
+      "style": 124,
+      "name": "Mm. If you approve, I have no objections."
+    },
+    {
+      "$id": 12,
+      "label": "ev03020100_0090",
+      "style": 124,
+      "name": "You're ready for this, Taion?"
+    },
+    {
+      "$id": 13,
+      "label": "ev03020100_0100",
+      "style": 124,
+      "name": "Y-Yes[ML:line len=1]"
+    },
+    {
+      "$id": 14,
+      "label": "ev03020100_0110",
+      "style": 124,
+      "name": "Commander, Chief Strategist."
+    },
+    {
+      "$id": 15,
+      "label": "ev03020100_0120",
+      "style": 124,
+      "name": "It is almost time for the new\nConsul to arrive from the Castle."
+    },
+    {
+      "$id": 16,
+      "label": "ev03020100_0130",
+      "style": 124,
+      "name": "Understood. I'm on my way."
+    },
+    {
+      "$id": 17,
+      "label": "ev03020100_0140",
+      "style": 124,
+      "name": "Oh my, is it that time already?"
+    },
+    {
+      "$id": 18,
+      "label": "ev03020100_0150",
+      "style": 124,
+      "name": "Nami, are you still using that thing?"
+    },
+    {
+      "$id": 19,
+      "label": "ev03020100_0160",
+      "style": 124,
+      "name": "\"Still\"? That's a little rude, Isurugi."
+    },
+    {
+      "$id": 20,
+      "label": "ev03020100_0170",
+      "style": 124,
+      "name": "This mechanical one..."
+    },
+    {
+      "$id": 21,
+      "label": "ev03020100_0175",
+      "style": 124,
+      "name": "...is far more accurate than the\nclock in our Irises, you know."
+    },
+    {
+      "$id": 22,
+      "label": "ev03020100_0180",
+      "style": 124,
+      "name": "And it isn't affected by the Black Fog, either."
+    },
+    {
+      "$id": 23,
+      "label": "ev03020100_0190",
+      "style": 124,
+      "name": "Isn't that right, Taion?"
+    },
+    {
+      "$id": 24,
+      "label": "ev03020100_0200",
+      "style": 124,
+      "name": "Huh? Y-Yes[ML:line len=1]"
+    }
+  ]
+}

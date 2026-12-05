@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<463F5DD2>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Joran..."
+      "<DBAF43F0>": "Joran[ML:line len=1]"
     },
     {
       "$id": 7,
@@ -78,7 +78,7 @@
       "$id": 11,
       "<8C7DD24D>": "<20135B28>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "What did you say...?"
+      "<DBAF43F0>": "What did you say[ML:line len=1 ]?"
     },
     {
       "$id": 12,
@@ -96,7 +96,7 @@
       "$id": 14,
       "<8C7DD24D>": "<32D86CB7>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "See you around."
+      "<DBAF43F0>": "See you around[ML:line len=1]"
     }
   ]
 }

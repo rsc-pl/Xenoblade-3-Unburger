@@ -1,0 +1,78 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev10010100_0010",
+      "style": 124,
+      "name": "Is this a name tag?"
+    },
+    {
+      "$id": 2,
+      "label": "ev10010100_0020",
+      "style": 124,
+      "name": "Guernica[ML:line ] Vandham[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "label": "ev10010100_0030",
+      "style": 124,
+      "name": "So that's his name[ML:line ]"
+    },
+    {
+      "$id": 4,
+      "label": "ev10010100_0040",
+      "style": 124,
+      "name": "I'm glad[ML:line ]"
+    },
+    {
+      "$id": 5,
+      "label": "ev10010100_0050",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 6,
+      "label": "ev10010100_0060",
+      "style": 124,
+      "name": "I just didn't like the thought of\nnot even knowing who he was."
+    },
+    {
+      "$id": 7,
+      "label": "ev10010100_0070",
+      "style": 124,
+      "name": "[ML:line ]Right, yeah."
+    },
+    {
+      "$id": 8,
+      "label": "ev10010100_0080",
+      "style": 124,
+      "name": "Let's remember it..."
+    },
+    {
+      "$id": 9,
+      "label": "ev10010100_0090",
+      "style": 124,
+      "name": "...the name of the man who gave us a new goal,\nand choices."
+    },
+    {
+      "$id": 10,
+      "label": "ev10010100_0100",
+      "style": 124,
+      "name": "Yeah[ML:line ]"
+    }
+  ]
+}

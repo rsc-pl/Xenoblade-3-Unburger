@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<54D3F0A9>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "This feels awkward..."
+      "<DBAF43F0>": "This feels awkward[ML:line len=1]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "$id": 6,
       "<8C7DD24D>": "<D347CBB3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Mm..."
+      "<DBAF43F0>": "Mm[ML:line len=1]"
     }
   ]
 }

@@ -1,0 +1,124 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<65D64CC8>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Hmm... I know it's necessary, but fighting\nwith an eyepatch on is difficult..."
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<82487588>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33144,
+      "<2B51649C>": 18890881,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "I know what you mean, Sena... It's\nhard to judge distance, and my aim\ngets thrown off sometimes."
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<2F5B79F9>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But if we are to enter Moebius's\nterritory, there is nothing more useful."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<59481F3F>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "So Moebius knew everything we did\nuntil Monica gave us those eyepatches,\nright?"
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<0D017DAE>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33064,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The ambushes at Colony 4 and Lambda were\na result of that... except for when we\nwere in the Black Fog, of course."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<36EB38E3>",
+      "<ACF3531A>": "3",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "That being said, we can't just\nhide in the Black Fog forever."
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<B6999D30>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And we don't know when an Annihilation\nEvent might happen... It's too dangerous."
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<827BE215>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Ugh... So we really do have\nto wear the eyepatches..."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<07E2CCBB>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33048,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It doesn't seem like the Lost Numbers\nwear them all the time, so we should\njust use them as needed."
+    }
+  ]
+}

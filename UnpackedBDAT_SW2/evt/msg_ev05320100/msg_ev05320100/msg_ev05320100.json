@@ -1,0 +1,348 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev05320100_0010",
+      "style": 124,
+      "name": "What the hell do you want[ML:line len=1]"
+    },
+    {
+      "$id": 2,
+      "label": "ev05320100_0020",
+      "style": 124,
+      "name": "Ghondor[ML:line len=1]"
+    },
+    {
+      "$id": 3,
+      "label": "ev05320100_0030",
+      "style": 124,
+      "name": "That's[ML:line len=1] Ghondor?"
+    },
+    {
+      "$id": 4,
+      "label": "ev05320100_0040",
+      "style": 124,
+      "name": "I asked you a question."
+    },
+    {
+      "$id": 5,
+      "label": "ev05320100_0045",
+      "style": 124,
+      "name": "Answer me, you moron."
+    },
+    {
+      "$id": 6,
+      "label": "ev05320100_0050",
+      "style": 124,
+      "name": "[ML:line len=1]Huh?"
+    },
+    {
+      "$id": 7,
+      "label": "ev05320100_0060",
+      "style": 124,
+      "name": "Don't \"huh\" me!"
+    },
+    {
+      "$id": 8,
+      "label": "ev05320100_0065",
+      "style": 124,
+      "name": "Is your brain rotten, you blockhead?"
+    },
+    {
+      "$id": 9,
+      "label": "ev05320100_0070",
+      "style": 124,
+      "name": "Don't tell me... Ghondor is a[ML:line len=1]?"
+    },
+    {
+      "$id": 10,
+      "label": "ev05320100_0080",
+      "style": 124,
+      "name": "\"Don't tell me\"[ML:line len=1]"
+    },
+    {
+      "$id": 11,
+      "label": "ev05320100_0085",
+      "style": 124,
+      "name": "...the hell is that supposed to mean, huh?!"
+    },
+    {
+      "$id": 12,
+      "label": "ev05320100_0090",
+      "style": 124,
+      "name": "What? My name?!"
+    },
+    {
+      "$id": 13,
+      "label": "ev05320100_0095",
+      "style": 124,
+      "name": "You mean this name?!"
+    },
+    {
+      "$id": 14,
+      "label": "ev05320100_0100",
+      "style": 124,
+      "name": "She... is Ghondor[ML:line len=1]"
+    },
+    {
+      "$id": 15,
+      "label": "ev05320100_0110",
+      "style": 124,
+      "name": "That damn bitch[ML:line len=1] giving me a ridiculous name like this."
+    },
+    {
+      "$id": 16,
+      "label": "ev05320100_0120",
+      "style": 124,
+      "name": "[ML:undisp ]Pfft-[ML:line len=1]"
+    },
+    {
+      "$id": 17,
+      "label": "ev05320100_0130",
+      "style": 124,
+      "name": "[ML:undisp ]!!"
+    },
+    {
+      "$id": 18,
+      "label": "ev05320100_0140",
+      "style": 124,
+      "name": "You bastard! You just laughed, didn't you!"
+    },
+    {
+      "$id": 19,
+      "label": "ev05320100_0150",
+      "style": 124,
+      "name": "N-No?! Th-That's not it!"
+    },
+    {
+      "$id": 20,
+      "label": "ev05320100_0160",
+      "style": 124,
+      "name": "I wasn't laughing or anyth[ML:line len=1]"
+    },
+    {
+      "$id": 21,
+      "label": "ev05320100_0165",
+      "style": 124,
+      "name": "[ML:undisp ](Ad-lib getting drop-kicked)"
+    },
+    {
+      "$id": 22,
+      "label": "ev05320100_0170",
+      "style": 124,
+      "name": "Stay down forever, you piece of shit!"
+    },
+    {
+      "$id": 23,
+      "label": "ev05320100_0180",
+      "style": 124,
+      "name": "Whoa[ML:line len=1] To think someone\nhas a fouler mouth than Eunie[ML:line len=1]"
+    },
+    {
+      "$id": 24,
+      "label": "ev05320100_0190",
+      "style": 124,
+      "name": "Don't copy her, Sena."
+    },
+    {
+      "$id": 25,
+      "label": "ev05320100_0200",
+      "style": 124,
+      "name": "Yeah[ML:line len=1] I know."
+    },
+    {
+      "$id": 26,
+      "label": "ev05320100_0210",
+      "style": 124,
+      "name": "Hey, are you two taking shots at me like it's nothing?"
+    },
+    {
+      "$id": 27,
+      "label": "ev05320100_0220",
+      "style": 124,
+      "name": "[ML:line len=1 ]So, what was it again?"
+    },
+    {
+      "$id": 28,
+      "label": "ev05320100_0230",
+      "style": 124,
+      "name": "Weren't you asking why they came here?"
+    },
+    {
+      "$id": 29,
+      "label": "ev05320100_0240",
+      "style": 124,
+      "name": "Oh, right."
+    },
+    {
+      "$id": 30,
+      "label": "ev05320100_0250",
+      "style": 124,
+      "name": "What the hell did you lot come here for?"
+    },
+    {
+      "$id": 31,
+      "label": "ev05320100_0260",
+      "style": 124,
+      "name": "...And we're back to that."
+    },
+    {
+      "$id": 32,
+      "label": "ev05320100_0270",
+      "style": 124,
+      "name": "Are you Ghondor?"
+    },
+    {
+      "$id": 33,
+      "label": "ev05320100_0280",
+      "style": 124,
+      "name": "What if I am?"
+    },
+    {
+      "$id": 34,
+      "label": "ev05320100_0290",
+      "style": 124,
+      "name": "We came here because we heard about\nyou from Monica in the City."
+    },
+    {
+      "$id": 35,
+      "label": "ev05320100_0295",
+      "style": 124,
+      "name": "She said you know where the Queen is."
+    },
+    {
+      "$id": 36,
+      "label": "ev05320100_0300",
+      "style": 124,
+      "name": "[ML:undisp ]Tch[ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev05320100_0305",
+      "style": 124,
+      "name": "So that damn bitch is behind this after all."
+    },
+    {
+      "$id": 38,
+      "label": "ev05320100_0310",
+      "style": 124,
+      "name": "If you know, please tell us."
+    },
+    {
+      "$id": 39,
+      "label": "ev05320100_0315",
+      "style": 124,
+      "name": "We have to meet the Queen."
+    },
+    {
+      "$id": 40,
+      "label": "ev05320100_0320",
+      "style": 124,
+      "name": "To return this world to its proper state."
+    },
+    {
+      "$id": 41,
+      "label": "ev05320100_0330",
+      "style": 124,
+      "name": "I'm so sick of hearing that[ML:line len=1]"
+    },
+    {
+      "$id": 42,
+      "label": "ev05320100_0340",
+      "style": 124,
+      "name": "Huh?"
+    },
+    {
+      "$id": 43,
+      "label": "ev05320100_0350",
+      "style": 124,
+      "name": "I told you, I'm sick of hearing that phrase!"
+    },
+    {
+      "$id": 44,
+      "label": "ev05320100_0360",
+      "style": 124,
+      "name": "So you have no intention of helping us?"
+    },
+    {
+      "$id": 45,
+      "label": "ev05320100_0370",
+      "style": 124,
+      "name": "Not as long as you keep destroying the \"now.\""
+    },
+    {
+      "$id": 46,
+      "label": "ev05320100_0380",
+      "style": 124,
+      "name": "\"Destroying the now\"?"
+    },
+    {
+      "$id": 47,
+      "label": "ev05320100_0390",
+      "style": 124,
+      "name": "Exactly what it sounds like."
+    },
+    {
+      "$id": 48,
+      "label": "ev05320100_0395",
+      "style": 124,
+      "name": "Don't you get it?"
+    },
+    {
+      "$id": 49,
+      "label": "ev05320100_0400",
+      "style": 124,
+      "name": "Then I'll make you understand."
+    },
+    {
+      "$id": 50,
+      "label": "ev05320100_0410",
+      "style": 124,
+      "name": "Agyou! Ungyou!"
+    },
+    {
+      "$id": 51,
+      "label": "ev05320100_0420",
+      "style": 124,
+      "name": "Ma'am!"
+    },
+    {
+      "$id": 52,
+      "label": "ev05320100_0430",
+      "style": 124,
+      "name": "Your orders!"
+    },
+    {
+      "$id": 53,
+      "label": "ev05320100_0440",
+      "style": 124,
+      "name": "Roll 'em up in mats and toss 'em\ninto the disposal chute."
+    },
+    {
+      "$id": 54,
+      "label": "ev05320100_0450",
+      "style": 124,
+      "name": "Yes, ma'am!"
+    },
+    {
+      "$id": 55,
+      "label": "ev05320100_0460",
+      "style": 124,
+      "name": "Understood!"
+    }
+  ]
+}

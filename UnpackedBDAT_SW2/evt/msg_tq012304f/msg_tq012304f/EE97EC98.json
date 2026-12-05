@@ -1,0 +1,244 @@
+{
+  "schema": [
+    {
+      "name": "<8C7DD24D>",
+      "type": 9
+    },
+    {
+      "name": "<ACF3531A>",
+      "type": 7
+    },
+    {
+      "name": "<9EE99B1E>",
+      "type": 2
+    },
+    {
+      "name": "<2B51649C>",
+      "type": 3
+    },
+    {
+      "name": "<C1A03E98>",
+      "type": 3
+    },
+    {
+      "name": "<554EE944>",
+      "type": 2
+    },
+    {
+      "name": "<DBAF43F0>",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "<8C7DD24D>": "<A4402657>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Is this[ML:line ] Ichika-chan's personal data?"
+    },
+    {
+      "$id": 2,
+      "<8C7DD24D>": "<BCA3C1DA>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "And this is someone else's[ML:line ]"
+    },
+    {
+      "$id": 3,
+      "<8C7DD24D>": "<B2164235>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "It might be a profile\nfor a cover identity."
+    },
+    {
+      "$id": 4,
+      "<8C7DD24D>": "<12F00272>",
+      "<ACF3531A>": "4",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This is likely how she decided what\nkind of person she would \"become.\""
+    },
+    {
+      "$id": 5,
+      "<8C7DD24D>": "<82477185>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "She might've needed to change her\nappearance to deal with Keves, too."
+    },
+    {
+      "$id": 6,
+      "<8C7DD24D>": "<841190B3>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "This here is the target\nlist for the \"harvest\"[ML:line ]"
+    },
+    {
+      "$id": 7,
+      "<8C7DD24D>": "<7F5FB4D9>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...There's a Kevesi section too?"
+    },
+    {
+      "$id": 8,
+      "<8C7DD24D>": "<FF1FEAE7>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "She must have been a\nKevesi Consul as well."
+    },
+    {
+      "$id": 9,
+      "<8C7DD24D>": "<CB12A11F>",
+      "<ACF3531A>": "1",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "The periods when she disappeared\nwere because she was acting\nas a Kevesi Consul..."
+    },
+    {
+      "$id": 10,
+      "<8C7DD24D>": "<17FAA0A7>",
+      "<ACF3531A>": "6",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Mashiro-chan, are you okay?"
+    },
+    {
+      "$id": 11,
+      "<8C7DD24D>": "<A9A92B2E>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...I thought I understood, though."
+    },
+    {
+      "$id": 12,
+      "<8C7DD24D>": "<251DC616>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Why does it hurt so much..."
+    },
+    {
+      "$id": 13,
+      "<8C7DD24D>": "<16CE904B>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...It hurts, doesn't it? It's like the you who didn't\nknow anything is being cut to pieces over and over."
+    },
+    {
+      "$id": 14,
+      "<8C7DD24D>": "<630B4790>",
+      "<ACF3531A>": "2",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "But still, you decided you wanted to\nknow the truth, Mashiro-chan[ML:line ] Right?"
+    },
+    {
+      "$id": 15,
+      "<8C7DD24D>": "<6DDF991E>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...You're not wrong."
+    },
+    {
+      "$id": 16,
+      "<8C7DD24D>": "<97C9C344>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Even if it's painful, I won't forget.\nThat's what I decided[ML:line ] back then."
+    },
+    {
+      "$id": 17,
+      "<8C7DD24D>": "<CA841F3E>",
+      "<ACF3531A>": "5",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Besides, it's too\nearly to decide, right?"
+    },
+    {
+      "$id": 18,
+      "<8C7DD24D>": "<F0AE7483>",
+      "<ACF3531A>": "9",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "We haven't used the key, mo."
+    },
+    {
+      "$id": 19,
+      "<8C7DD24D>": "<CCC0026B>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "Get a hold of yourself, mo."
+    },
+    {
+      "$id": 20,
+      "<8C7DD24D>": "<AB144510>",
+      "<ACF3531A>": "8",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "You should've learned by now, Mashiro,\nthat there's more than what you can see, mo."
+    },
+    {
+      "$id": 21,
+      "<8C7DD24D>": "<F6BBBD1C>",
+      "<ACF3531A>": "O",
+      "<9EE99B1E>": 33024,
+      "<2B51649C>": 16513,
+      "<C1A03E98>": 1072,
+      "<554EE944>": 126,
+      "<DBAF43F0>": "...Yeah. Thanks, Riku-kun."
+    }
+  ]
+}

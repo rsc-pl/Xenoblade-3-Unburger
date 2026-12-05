@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Are you alright, desu mo~?"
+      "<DBAF43F0>": "Are you alright, mo~?"
     },
     {
       "$id": 4,
@@ -98,7 +98,7 @@
       "<2B51649C>": 268451969,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...!"
+      "<DBAF43F0>": "[ML:line len=1 ]...!"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "That thing from before...\nyou're looking for the real\ncommander of this place, right?"
+      "<DBAF43F0>": "That thing from before[ML:line len=1 ]\nyou're looking for the real\ncommander of this place, right?"
     },
     {
       "$id": 9,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But..."
+      "<DBAF43F0>": "But[ML:line len=1 ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "No... my apologies. I'm going!"
+      "<DBAF43F0>": "No... my apologies. I'm going[ML:line len=1 ]!"
     }
   ]
 }

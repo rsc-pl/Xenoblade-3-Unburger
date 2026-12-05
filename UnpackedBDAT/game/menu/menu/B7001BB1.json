@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<1401DC7F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "ACCEPTED"
+      "<DBAF43F0>": "ORDERED"
     },
     {
       "$id": 2,
@@ -438,7 +438,7 @@
       "$id": 71,
       "<8C7DD24D>": "<8E6CE5BD>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Item List"
+      "<DBAF43F0>": "Wish List"
     },
     {
       "$id": 72,
@@ -510,7 +510,7 @@
       "$id": 83,
       "<8C7DD24D>": "<DB47527B>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Gem Formula"
+      "<DBAF43F0>": "Gem Recipe"
     }
   ]
 }

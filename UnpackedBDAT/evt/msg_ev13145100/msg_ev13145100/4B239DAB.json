@@ -30,7 +30,7 @@
       "$id": 3,
       "<8C7DD24D>": "<CDBB7249>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Go away..."
+      "<DBAF43F0>": "Stop it[ML:line len=1]"
     },
     {
       "$id": 4,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<C18F4107>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "In the end, people kill each other..."
+      "<DBAF43F0>": "In the end, it's people who kill people[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -54,43 +54,43 @@
       "$id": 7,
       "<8C7DD24D>": "<BB684F86>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They were probably under someone's control..."
+      "<DBAF43F0>": "They were probably under someone's control[ML:line len=1]"
     },
     {
       "$id": 8,
       "<8C7DD24D>": "<CCD17E8A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Their Irises weren't red..."
+      "<DBAF43F0>": "Their Irises weren't red[ML:line len=1]"
     },
     {
       "$id": 9,
       "<8C7DD24D>": "<70831F6C>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "They did that to Kaira just to stave off their own\nhunger..."
+      "<DBAF43F0>": "They did that to Kaira just to stave off their own\nhunger[ML:line len=1]"
     },
     {
       "$id": 10,
       "<8C7DD24D>": "<87F90229>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "...Not everyone is like that."
+      "<DBAF43F0>": "[ML:line len=1]Not everyone is like that."
     },
     {
       "$id": 11,
       "<8C7DD24D>": "<7A10794A>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is your head full of flowers or what...?"
+      "<DBAF43F0>": "Are you living in some kind of fantasy[ML:line len=1]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<C490CD4D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Na'el...?"
+      "<DBAF43F0>": "Na'el[ML:line len=1]?"
     },
     {
       "$id": 13,
       "<8C7DD24D>": "<CEBFD1EE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why do you try to satisfy everyone!?"
+      "<DBAF43F0>": "Why do you have to fix everything?!"
     },
     {
       "$id": 14,
@@ -126,7 +126,7 @@
       "$id": 19,
       "<8C7DD24D>": "<DC1C6341>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "I..."
+      "<DBAF43F0>": "I[ML:line len=1]"
     },
     {
       "$id": 20,
@@ -144,7 +144,7 @@
       "$id": 22,
       "<8C7DD24D>": "<7F3F6E31>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]"
     }
   ]
 }

@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You there! What is\nyour affiliation!"
+      "<DBAF43F0>": "You lot! What unit are you with?!"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Did you see a man in a\nmask? We were chasing him[ML:line len=1]"
+      "<DBAF43F0>": "Did you see a man in a\nmask? We were chasing him[ML:line ]"
     },
     {
       "$id": 4,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Huh? What are you talking[ML:line len=1]"
+      "<DBAF43F0>": "Huh? What are you talking[ML:line ]"
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Did you think you could play\ndumb?! Hey, let's get them!"
+      "<DBAF43F0>": "Did you think you could keep playing\ndumb?! Come on, let's get them!"
     },
     {
       "$id": 8,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Tch, one after another.\nWhat is going on!"
+      "<DBAF43F0>": "[ML:line ]Tch, one after another.\nWhat is going on!"
     }
   ]
 }

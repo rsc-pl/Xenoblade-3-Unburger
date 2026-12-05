@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "My life is short, so it is unlikely\nwe will meet again, but..."
+      "<DBAF43F0>": "With so little of my life left,\nI doubt we'll meet again, but[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Live without regrets. Your tale is one I\nshall pass down to future generations."
+      "<DBAF43F0>": "Live without regrets. I shall tell future\ngenerations how you lived."
     },
     {
       "$id": 3,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...It was a pleasure to meet you. My blood\npressure is through the roof, ho ho."
+      "<DBAF43F0>": "[ML:line len=1 ]It was a pleasure to meet you. My blood\npressure is still through the roof, ho ho."
     }
   ]
 }

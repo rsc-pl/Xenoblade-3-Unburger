@@ -1,0 +1,90 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev06230100_0010",
+      "style": 124,
+      "name": "What you wished for is right in front of you."
+    },
+    {
+      "$id": 2,
+      "label": "ev06230100_0020",
+      "style": 124,
+      "name": "It has no life yet."
+    },
+    {
+      "$id": 3,
+      "label": "ev06230100_0025",
+      "style": 124,
+      "name": "You must breathe life into her yourself[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev06230100_0030",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1]Wh-?!"
+    },
+    {
+      "$id": 5,
+      "label": "ev06230100_0033",
+      "style": 124,
+      "name": "The lives of the people of the City?!"
+    },
+    {
+      "$id": 6,
+      "label": "ev06230100_0036",
+      "style": 124,
+      "name": "You're telling me to do it?!"
+    },
+    {
+      "$id": 7,
+      "label": "ev06230100_0040",
+      "style": 124,
+      "name": "Why do you hesitate?"
+    },
+    {
+      "$id": 8,
+      "label": "ev06230100_0050",
+      "style": 124,
+      "name": "The fact that you're here was your own choice."
+    },
+    {
+      "$id": 9,
+      "label": "ev06230100_0060",
+      "style": 124,
+      "name": "It is the form of one who chose the \"eternal now.\""
+    },
+    {
+      "$id": 10,
+      "label": "ev06230100_0070",
+      "style": 124,
+      "name": "Hasn't the answer already been decided?"
+    },
+    {
+      "$id": 11,
+      "label": "ev06230100_0080",
+      "style": 124,
+      "name": "What a pity[ML:line len=1]"
+    },
+    {
+      "$id": 12,
+      "label": "ev06230100_0090",
+      "style": 124,
+      "name": "W-Wait!"
+    }
+  ]
+}

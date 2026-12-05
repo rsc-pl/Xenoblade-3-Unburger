@@ -36,19 +36,19 @@
       "$id": 4,
       "<8C7DD24D>": "<E6D384E6>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Noah... morning."
+      "<DBAF43F0>": "Noah[ML:line len=1] morning."
     },
     {
       "$id": 5,
       "<8C7DD24D>": "<B1218CD3>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Lanz, too... g-good morning..."
+      "<DBAF43F0>": "And Lanz[ML:line len=1 ] g-good morning[ML:line len=1 ]"
     },
     {
       "$id": 6,
       "<8C7DD24D>": "<E6AB9038>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ](Grunt)"
+      "<DBAF43F0>": "[ML:undisp ]Hmph[ML:line len=1]"
     },
     {
       "$id": 7,

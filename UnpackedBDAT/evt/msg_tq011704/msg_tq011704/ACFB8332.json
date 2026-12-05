@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]Hmm..."
+      "<DBAF43F0>": "[ML:undisp ]Hmm[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This is likely one such type."
+      "<DBAF43F0>": "I suspect this is another such case."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "So it is..."
+      "<DBAF43F0>": "So it is[ML:line len=1 ]"
     },
     {
       "$id": 5,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I do not mind my own hardships."
+      "<DBAF43F0>": "I don't mind as long as I'm the one\nwho has to go through the hardship."
     },
     {
       "$id": 8,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I want them to feel joy more than hardship."
+      "<DBAF43F0>": "I want them to feel joy rather than hardship."
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "...I understand that feeling."
+      "<DBAF43F0>": "[ML:line len=1 ]I understand how you feel."
     },
     {
       "$id": 12,
@@ -148,7 +148,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "If this one is able to grow here, then I\nhave a vegetable I would like to recommend."
+      "<DBAF43F0>": "If this can grow here, there's a\nvegetable I'd like to recommend."
     },
     {
       "$id": 13,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "You're slow, Kite."
+      "<DBAF43F0>": "You're late, Kaitz!"
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Sorry, I actually got lost..."
+      "<DBAF43F0>": "Sorry, I actually got lost[ML:line len=1 ]"
     },
     {
       "$id": 17,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "This one grows easily even in barren soil..."
+      "<DBAF43F0>": "This one grows easily even in barren soil[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!?"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!?"
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I-I'm Kite, second-in-command of Colony 9..."
+      "<DBAF43F0>": "I-I'm Kaitz, second-in-command of Colony 9[ML:line len=1 ]"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kite-san."
+      "<DBAF43F0>": "Kaitz-san."
     },
     {
       "$id": 24,
@@ -288,7 +288,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "What is this... my chest hurts..."
+      "<DBAF43F0>": "What is this... my chest hurts[ML:line len=1 ]"
     },
     {
       "$id": 27,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Um...?"
+      "<DBAF43F0>": "Um[ML:line len=1 ]?"
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "No, it's nothing. I'm fine..."
+      "<DBAF43F0>": "No, it's nothing. I'm fine[ML:line len=1 ]"
     },
     {
       "$id": 29,
@@ -318,7 +318,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Is that..."
+      "<DBAF43F0>": "Is that[ML:line len=1 ]"
     },
     {
       "$id": 30,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "It certainly looks similar, but..."
+      "<DBAF43F0>": "It certainly looks similar, but[ML:line len=1 ]"
     },
     {
       "$id": 32,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I knew it! This was an Agnian scheme after all..."
+      "<DBAF43F0>": "I knew it! This was an Agnian scheme after all[ML:line len=1 ]"
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Kite."
+      "<DBAF43F0>": "Kaitz"
     },
     {
       "$id": 36,
@@ -398,7 +398,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "However, this Spongy Spud is..."
+      "<DBAF43F0>": "However, this Chewy Potato is[ML:line len=1 ]"
     },
     {
       "$id": 38,
@@ -418,7 +418,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]!"
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1 ]!"
     },
     {
       "$id": 40,
@@ -488,7 +488,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "That is... a prized vegetable we grow here."
+      "<DBAF43F0>": "That is[ML:line len=1 ] a prized vegetable we grow here."
     },
     {
       "$id": 47,
@@ -498,7 +498,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "I am glad that it suited your palate."
+      "<DBAF43F0>": "If you enjoyed it, I'm glad."
     },
     {
       "$id": 48,
@@ -508,7 +508,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Why... how can you change so easily?"
+      "<DBAF43F0>": "How[ML:line len=1 ] can you change so easily?"
     },
     {
       "$id": 49,
@@ -548,7 +548,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 124,
-      "<DBAF43F0>": "Me too... If only you weren't Agnian..."
+      "<DBAF43F0>": "Me too... If only you weren't Agnian[ML:line len=1 ]"
     }
   ]
 }

@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "We're looking for something\ncalled an onsen..."
+      "<DBAF43F0>": "We're looking for something\ncalled a hot spring..."
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "An onsen? Hmm..."
+      "<DBAF43F0>": "A hot spring? Hmm..."
     },
     {
       "$id": 5,
@@ -78,7 +78,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I have never seen a natural\none myself. Unfortunately."
+      "<DBAF43F0>": "I've never seen a natural one\nin person, unfortunately."
     },
     {
       "$id": 6,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "What, you don't even know... No, I\nsuppose... it's only natural for young\nfolk to have never heard of such a thing."
+      "<DBAF43F0>": "What, you don't even know...? Ah, right.\nOf course the youngsters wouldn't have\nseen or even heard of it."
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There were people who looked for\nit in the past... It's a hidden\nspring that was never found."
+      "<DBAF43F0>": "There were people who looked for\nit in the past[ML:line len=1 ] It's a hidden\nspring that was never found."
     },
     {
       "$id": 10,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Wait, maybe that old man has\nbeen there... no, is he dead?"
+      "<DBAF43F0>": "Wait, maybe that old man has\nbeen there[ML:line len=1 ] no, is he dead?"
     },
     {
       "$id": 14,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I see... I'm sorry to have\nbothered you. This was helpful."
+      "<DBAF43F0>": "I see... Sorry to bother\nyou. You've been a help."
     },
     {
       "$id": 16,

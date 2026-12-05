@@ -150,7 +150,7 @@
       "$id": 23,
       "<8C7DD24D>": "<0DCF33D0>",
       "<554EE944>": 7,
-      "<DBAF43F0>": "Named Grave"
+      "<DBAF43F0>": "Named One's Grave"
     },
     {
       "$id": 24,
@@ -312,7 +312,7 @@
       "$id": 50,
       "<8C7DD24D>": "<EE6E1CC7>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Named Graves"
+      "<DBAF43F0>": "Named One's Graves"
     },
     {
       "$id": 51,
@@ -336,19 +336,19 @@
       "$id": 54,
       "<8C7DD24D>": "<579EAB5B>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Sand Spike"
+      "<DBAF43F0>": "Field Skills"
     },
     {
       "$id": 55,
       "<8C7DD24D>": "<9E5EAAE9>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Fabricators"
+      "<DBAF43F0>": "Plant"
     },
     {
       "$id": 56,
       "<8C7DD24D>": "<E1FA4032>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Points of Interest"
+      "<DBAF43F0>": "Access Point"
     },
     {
       "$id": 57,
@@ -450,7 +450,7 @@
       "$id": 73,
       "<8C7DD24D>": "<F1A7DFF9>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Iron Giant God Hulk"
+      "<DBAF43F0>": "Decayed Iron Giant God"
     },
     {
       "$id": 74,
@@ -534,7 +534,7 @@
       "$id": 87,
       "<8C7DD24D>": "<B264B03F>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Ether Masts"
+      "<DBAF43F0>": "Ether Tower"
     },
     {
       "$id": 88,
@@ -564,7 +564,7 @@
       "$id": 92,
       "<8C7DD24D>": "<67F13572>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Interventions"
+      "<DBAF43F0>": "Reinforcement"
     },
     {
       "$id": 93,
@@ -606,7 +606,7 @@
       "$id": 99,
       "<8C7DD24D>": "<A3156A25>",
       "<554EE944>": 11,
-      "<DBAF43F0>": "Exploration"
+      "<DBAF43F0>": "Explorer"
     },
     {
       "$id": 100,
@@ -636,7 +636,7 @@
       "$id": 104,
       "<8C7DD24D>": "<ED40F5B7>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Unknown Mast Signal"
+      "<DBAF43F0>": "Tower-Detected Object"
     },
     {
       "$id": 105,
@@ -702,7 +702,7 @@
       "$id": 115,
       "<8C7DD24D>": "<F0BFC9CF>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Ether Mast"
+      "<DBAF43F0>": "Ether Tower"
     },
     {
       "$id": 116,
@@ -714,7 +714,7 @@
       "$id": 117,
       "<8C7DD24D>": "<448BE510>",
       "<554EE944>": 14,
-      "<DBAF43F0>": "Unknown Mast Signals"
+      "<DBAF43F0>": "Tower-Detected Objects"
     }
   ]
 }

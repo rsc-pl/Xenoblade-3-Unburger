@@ -1,0 +1,108 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev02060100_0010",
+      "style": 124,
+      "name": "[ML:undisp ]Kuh[ML:line len=1]!"
+    },
+    {
+      "$id": 2,
+      "label": "ev02060100_0013",
+      "style": 124,
+      "name": "A hover transport... seriously?"
+    },
+    {
+      "$id": 3,
+      "label": "ev02060100_0016",
+      "style": 124,
+      "name": "They could at least *think* about the model they send[ML:line len=1]"
+    },
+    {
+      "$id": 4,
+      "label": "ev02060100_0020",
+      "style": 124,
+      "name": "[ML:undisp ]Koff! Koff![ML:line len=1]"
+    },
+    {
+      "$id": 5,
+      "label": "ev02060100_0030",
+      "style": 124,
+      "name": "My, what a dreadfully dusty place."
+    },
+    {
+      "$id": 6,
+      "label": "ev02060100_0040",
+      "style": 124,
+      "name": "A truly fitting location for a\n\"Dirt\" rank, wouldn't you say?"
+    },
+    {
+      "$id": 7,
+      "label": "ev02060100_0050",
+      "style": 124,
+      "name": "The rainy season will begin shortly."
+    },
+    {
+      "$id": 8,
+      "label": "ev02060100_0055",
+      "style": 124,
+      "name": "Only briefly, but it should\nsettle the dust somewhat."
+    },
+    {
+      "$id": 9,
+      "label": "ev02060100_0060",
+      "style": 124,
+      "name": "Oh, is that so?"
+    },
+    {
+      "$id": 10,
+      "label": "ev02060100_0070",
+      "style": 124,
+      "name": "Then, putting the dust issue aside[ML:line len=1 ]"
+    },
+    {
+      "$id": 11,
+      "label": "ev02060100_0080",
+      "style": 124,
+      "name": "...there is an awful lot of \"fog\" here, isn't there?"
+    },
+    {
+      "$id": 12,
+      "label": "ev02060100_0090",
+      "style": 124,
+      "name": "It obstructs my \"vision,\" so I can't say I'm fond of it[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev02060100_0100",
+      "style": 124,
+      "name": "Well, no matter."
+    },
+    {
+      "$id": 14,
+      "label": "ev02060100_0110",
+      "style": 124,
+      "name": "[ML:line len=1 ]So then, where is my [System:Ruby rt=room ]office[/System:Ruby]?"
+    },
+    {
+      "$id": 15,
+      "label": "ev02060100_0120",
+      "style": 124,
+      "name": "Y-Yes! This way."
+    }
+  ]
+}

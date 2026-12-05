@@ -48,7 +48,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Yes, received."
+      "<DBAF43F0>": "[ML:line ]Right, got them!"
     },
     {
       "$id": 3,
@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "My name is..."
+      "<DBAF43F0>": "My name is[ML:line ]..."
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I will not be able to\nbe with you anymore."
+      "<DBAF43F0>": "I won't be able to stay by her side anymore."
     },
     {
       "$id": 7,
@@ -98,7 +98,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Could it be, your\ntime is already...?"
+      "<DBAF43F0>": "Don't tell me your time is already[ML:line ]?"
     },
     {
       "$id": 8,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is not just about\nyour remaining time..."
+      "<DBAF43F0>": "It's not just about how much time\nyou have left[ML:line ]"
     },
     {
       "$id": 10,
@@ -128,7 +128,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "You are planning to leave\nhere, are you not?"
+      "<DBAF43F0>": "You're planning to leave\nthis place, aren't you?"
     },
     {
       "$id": 11,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I have not heard about that!?"
+      "<DBAF43F0>": "You never told me about that!?"
     },
     {
       "$id": 14,
@@ -168,7 +168,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Yeah, I just decided."
+      "<DBAF43F0>": "Yeah, I decided a little while ago."
     },
     {
       "$id": 15,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I am going to try going to\nColony 4. I hear they have a\nstrong hunger for success."
+      "<DBAF43F0>": "I will try Colony 4. I hear they are\nreally hungry to prove themselves."
     },
     {
       "$id": 16,
@@ -188,7 +188,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I want to test how far my\ncurrent skills will take me."
+      "<DBAF43F0>": "I want to see how far I can get\nwith the strength I have now."
     },
     {
       "$id": 17,
@@ -198,7 +198,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I am going to try going to Colony\n30. It is full of Nopon, so it does\nnot seem like it will be boring."
+      "<DBAF43F0>": "I'll try Colony 30. It's full of Nopon,\nso I doubt I'll get bored."
     },
     {
       "$id": 18,
@@ -208,7 +208,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Living life to the fullest, you\nknow? I want to try it once."
+      "<DBAF43F0>": "You know, that whole \"enjoying life\" thing?\nI want to give it a try."
     },
     {
       "$id": 19,
@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "It is thanks to Mio\ngiving me the hint."
+      "<DBAF43F0>": "Mio gave me the idea."
     },
     {
       "$id": 20,
@@ -228,7 +228,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Are you really sure?\nIf you leave now..."
+      "<DBAF43F0>": "[ML:line ]Are you really sure?\nIf you leave now..."
     },
     {
       "$id": 21,
@@ -248,7 +248,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...But you are still\ngoing, are you not?"
+      "<DBAF43F0>": "[ML:line ]But you are still going, aren't you?"
     },
     {
       "$id": 23,
@@ -258,7 +258,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...Colony Iota is wonderful.\nIf you work hard, your evaluation\nand treatment improve."
+      "<DBAF43F0>": "...Colony Iota is great. Work hard and\nthey recognize it and treat you better."
     },
     {
       "$id": 24,
@@ -268,7 +268,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "But I realized that I should be\nthe one to evaluate my own life."
+      "<DBAF43F0>": "But I realized I should be the one\nto decide what my life is worth."
     },
     {
       "$id": 25,
@@ -278,7 +278,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I am so shocked I am\nat a loss for words."
+      "<DBAF43F0>": "...I'm so exasperated I don't know what to say."
     },
     {
       "$id": 26,
@@ -298,7 +298,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Deciding things on\nyour own again..."
+      "<DBAF43F0>": "Deciding things on your own again[ML:line ]..."
     },
     {
       "$id": 28,
@@ -308,7 +308,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Would it be easier to understand if I\nsaid you can let go of your burdens?"
+      "<DBAF43F0>": "Would it make more sense if I said\nyou can take that weight off your shoulders?"
     },
     {
       "$id": 29,
@@ -328,7 +328,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "...I have thought this for a while,\nbut you really are an idiot, Captain."
+      "<DBAF43F0>": "...I've thought this for a while, but\nyou really are an idiot, Captain."
     },
     {
       "$id": 31,
@@ -338,7 +338,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "So mean to the very end...\nThough I admit I am an idiot."
+      "<DBAF43F0>": "You're harsh right to the end.\nI mean, I am an idiot, but still..."
     },
     {
       "$id": 32,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "I will take over properly\nfrom here. So..."
+      "<DBAF43F0>": "I'll make sure I take over everything\nproperly. So[ML:line ]"
     },
     {
       "$id": 33,
@@ -368,7 +368,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hahaha! If that is the\ncase, leave it to me."
+      "<DBAF43F0>": "Hahaha! In that case,\nleave it to me!"
     },
     {
       "$id": 35,
@@ -378,7 +378,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Well then... I am leaving\nbefore things get sentimental."
+      "<DBAF43F0>": "Well... I hate sappy goodbyes, so I'm off."
     },
     {
       "$id": 36,

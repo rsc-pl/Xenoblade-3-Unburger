@@ -1,0 +1,246 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev04360100_0010",
+      "style": 124,
+      "name": "Just like you said, Noah. There are a lot of containers."
+    },
+    {
+      "$id": 2,
+      "label": "ev04360100_0020",
+      "style": 124,
+      "name": "Indeed, it looks like we can sneak inside them, mo."
+    },
+    {
+      "$id": 3,
+      "label": "ev04360100_0030",
+      "style": 124,
+      "name": "Let's go over this one more time."
+    },
+    {
+      "$id": 4,
+      "label": "ev04360100_0040",
+      "style": 124,
+      "name": "First, we make our way to those containers while staying hidden."
+    },
+    {
+      "$id": 5,
+      "label": "ev04360100_0050",
+      "style": 124,
+      "name": "Got it so far?"
+    },
+    {
+      "$id": 6,
+      "label": "ev04360100_0060",
+      "style": 124,
+      "name": "If a guard happens to spot us, we\ntake them down quickly and quietly."
+    },
+    {
+      "$id": 7,
+      "label": "ev04360100_0070",
+      "style": 124,
+      "name": "Once we're inside, we wait for the\nright moment and move through the hangar."
+    },
+    {
+      "$id": 8,
+      "label": "ev04360100_0080",
+      "style": 124,
+      "name": "Our destination is... here."
+    },
+    {
+      "$id": 9,
+      "label": "ev04360100_0090",
+      "style": 124,
+      "name": "The maintenance hatch leading to the outer shell, right?"
+    },
+    {
+      "$id": 10,
+      "label": "ev04360100_0100",
+      "style": 124,
+      "name": "From there, we head for the outer rim, mo."
+    },
+    {
+      "$id": 11,
+      "label": "ev04360100_0110",
+      "style": 124,
+      "name": "That's right."
+    },
+    {
+      "$id": 12,
+      "label": "ev04360100_0115",
+      "style": 124,
+      "name": "We'll head for the base of the Annihilator from the\nouter rim, where surveillance is relatively light."
+    },
+    {
+      "$id": 13,
+      "label": "ev04360100_0120",
+      "style": 124,
+      "name": "Assuming we make it to the base, how do we bust it?"
+    },
+    {
+      "$id": 14,
+      "label": "ev04360100_0130",
+      "style": 124,
+      "name": "I'll explain what comes next."
+    },
+    {
+      "$id": 15,
+      "label": "ev04360100_0140",
+      "style": 124,
+      "name": "After analyzing the data we received from Bolearis,\nI discovered a structural weak point in the Annihilator."
+    },
+    {
+      "$id": 16,
+      "label": "ev04360100_0150",
+      "style": 124,
+      "name": "A weak point, mo?"
+    },
+    {
+      "$id": 17,
+      "label": "ev04360100_0160",
+      "style": 124,
+      "name": "Yes. This is it."
+    },
+    {
+      "$id": 18,
+      "label": "ev04360100_0170",
+      "style": 124,
+      "name": "The Annihilator is designed to first deactivate the\nBlack Fog, concentrate it, and then fire it all at once."
+    },
+    {
+      "$id": 19,
+      "label": "ev04360100_0180",
+      "style": 124,
+      "name": "The ideal would be to destroy the deactivation device\nthat serves as its energy source, but..."
+    },
+    {
+      "$id": 20,
+      "label": "ev04360100_0190",
+      "style": 124,
+      "name": "...it's in the heart of the Castle, and getting there won't be easy."
+    },
+    {
+      "$id": 21,
+      "label": "ev04360100_0200",
+      "style": 124,
+      "name": "So we will destroy this Auto-Balancer\nlocated at the base of the cannon barrel."
+    },
+    {
+      "$id": 22,
+      "label": "ev04360100_0210",
+      "style": 124,
+      "name": "It was likely built in a hurry. Given the strength of this outer\nshell ring, which holds the mobile barrel in place,"
+    },
+    {
+      "$id": 23,
+      "label": "ev04360100_0220",
+      "style": 124,
+      "name": "it cannot fully absorb the barrel's\nweight and the recoil from firing."
+    },
+    {
+      "$id": 24,
+      "label": "ev04360100_0230",
+      "style": 124,
+      "name": "That is why this Auto-Balancer was added afterward."
+    },
+    {
+      "$id": 25,
+      "label": "ev04360100_0240",
+      "style": 124,
+      "name": "So in other words, if we just smash that thing to bits[ML:line len=1]"
+    },
+    {
+      "$id": 26,
+      "label": "ev04360100_0250",
+      "style": 124,
+      "name": "...the outer shell ring will lose its support and\ncollapse, and the barrel will fall under its own weight."
+    },
+    {
+      "$id": 27,
+      "label": "ev04360100_0260",
+      "style": 124,
+      "name": "How strong is the Auto-Balancer?"
+    },
+    {
+      "$id": 28,
+      "label": "ev04360100_0265",
+      "style": 124,
+      "name": "Is it not that strong?"
+    },
+    {
+      "$id": 29,
+      "label": "ev04360100_0270",
+      "style": 124,
+      "name": "It can be destroyed by an Ouroboros."
+    },
+    {
+      "$id": 30,
+      "label": "ev04360100_0280",
+      "style": 124,
+      "name": "Hey, what's this?"
+    },
+    {
+      "$id": 31,
+      "label": "ev04360100_0290",
+      "style": 124,
+      "name": "That is the barrel's cooling mechanism. An enormous\namount of energy flows through the cannon."
+    },
+    {
+      "$id": 32,
+      "label": "ev04360100_0300",
+      "style": 124,
+      "name": "If it is not forcibly cooled, it will go out of\ncontrol. That device keeps it in check."
+    },
+    {
+      "$id": 33,
+      "label": "ev04360100_0310",
+      "style": 124,
+      "name": "It's pretty damn big."
+    },
+    {
+      "$id": 34,
+      "label": "ev04360100_0320",
+      "style": 124,
+      "name": "That, too, seems to have been built in a hurry.\nThat's why it's so heavy."
+    },
+    {
+      "$id": 35,
+      "label": "ev04360100_0330",
+      "style": 124,
+      "name": "They probably couldn't make it any smaller."
+    },
+    {
+      "$id": 36,
+      "label": "ev04360100_0340",
+      "style": 124,
+      "name": "Hmm[ML:line len=1] A rush job, huh."
+    },
+    {
+      "$id": 37,
+      "label": "ev04360100_0350",
+      "style": 124,
+      "name": "Alright then, that settles it."
+    },
+    {
+      "$id": 38,
+      "label": "ev04360100_0360",
+      "style": 124,
+      "name": "Yeah. We can't take our time.\nLet's put it into action right away."
+    }
+  ]
+}

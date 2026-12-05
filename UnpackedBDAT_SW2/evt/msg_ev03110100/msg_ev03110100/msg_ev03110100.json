@@ -1,0 +1,456 @@
+{
+  "schema": [
+    {
+      "name": "label",
+      "type": 9
+    },
+    {
+      "name": "style",
+      "type": 2
+    },
+    {
+      "name": "name",
+      "type": 7
+    }
+  ],
+  "rows": [
+    {
+      "$id": 1,
+      "label": "ev03110100_0010",
+      "style": 124,
+      "name": "Before you leave, I want to ask you something."
+    },
+    {
+      "$id": 2,
+      "label": "ev03110100_0015",
+      "style": 124,
+      "name": "Why do you all stay together?"
+    },
+    {
+      "$id": 3,
+      "label": "ev03110100_0020",
+      "style": 124,
+      "name": "It's just the way things turned out.\nWe don't have much of a choice."
+    },
+    {
+      "$id": 4,
+      "label": "ev03110100_0030",
+      "style": 124,
+      "name": "Besides, we get attacked on sight no matter what."
+    },
+    {
+      "$id": 5,
+      "label": "ev03110100_0040",
+      "style": 124,
+      "name": "For now... \"it just feels right\"[ML:line len=1 ]\nis all I can really say."
+    },
+    {
+      "$id": 6,
+      "label": "ev03110100_0050",
+      "style": 124,
+      "name": "Is that really all?"
+    },
+    {
+      "$id": 7,
+      "label": "ev03110100_0055",
+      "style": 124,
+      "name": "It does not look that way to me."
+    },
+    {
+      "$id": 8,
+      "label": "ev03110100_0060",
+      "style": 124,
+      "name": "But... I can say this much."
+    },
+    {
+      "$id": 9,
+      "label": "ev03110100_0070",
+      "style": 124,
+      "name": "We were enemies. But our desire to live\nin the here and now was the same for all of us."
+    },
+    {
+      "$id": 10,
+      "label": "ev03110100_0080",
+      "style": 124,
+      "name": "Becoming Ouroboros is what made us realize that."
+    },
+    {
+      "$id": 11,
+      "label": "ev03110100_0090",
+      "style": 124,
+      "name": "If you share those feelings, that is more\nthan enough reason to be together."
+    },
+    {
+      "$id": 12,
+      "label": "ev03110100_0100",
+      "style": 124,
+      "name": "I see[ML:line len=1]"
+    },
+    {
+      "$id": 13,
+      "label": "ev03110100_0110",
+      "style": 124,
+      "name": "Not everyone fights because they want to."
+    },
+    {
+      "$id": 14,
+      "label": "ev03110100_0115",
+      "style": 124,
+      "name": "Lanz said it couldn't be helped."
+    },
+    {
+      "$id": 15,
+      "label": "ev03110100_0120",
+      "style": 124,
+      "name": "Yes... right now, everyone is forced into this."
+    },
+    {
+      "$id": 16,
+      "label": "ev03110100_0130",
+      "style": 124,
+      "name": "And it would obviously be better\nif that necessity did not exist."
+    },
+    {
+      "$id": 17,
+      "label": "ev03110100_0140",
+      "style": 124,
+      "name": "[ML:line len=1 ]Your journey began out of necessity..."
+    },
+    {
+      "$id": 18,
+      "label": "ev03110100_0145",
+      "style": 124,
+      "name": "but if you are now bound together by a shared desire[ML:line len=1]"
+    },
+    {
+      "$id": 19,
+      "label": "ev03110100_0150",
+      "style": 124,
+      "name": "then that[ML:line len=1]"
+    },
+    {
+      "$id": 20,
+      "label": "ev03110100_0155",
+      "style": 124,
+      "name": "may be the form of the world\neveryone wishes for."
+    },
+    {
+      "$id": 21,
+      "label": "ev03110100_0160",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 22,
+      "label": "ev03110100_0170",
+      "style": 124,
+      "name": "The world's[ML:line len=1] shape[ML:line len=1]"
+    },
+    {
+      "$id": 23,
+      "label": "ev03110100_0180",
+      "style": 124,
+      "name": "Are you preparing for a journey too, Ethel?"
+    },
+    {
+      "$id": 24,
+      "label": "ev03110100_0190",
+      "style": 124,
+      "name": "I will head to the Castle from here."
+    },
+    {
+      "$id": 25,
+      "label": "ev03110100_0200",
+      "style": 124,
+      "name": "What!?"
+    },
+    {
+      "$id": 26,
+      "label": "ev03110100_0210",
+      "style": 124,
+      "name": "I am this Colony's commander."
+    },
+    {
+      "$id": 27,
+      "label": "ev03110100_0220",
+      "style": 124,
+      "name": "Since I have not declared rebellion against\nmy homeland, I am obligated to report."
+    },
+    {
+      "$id": 28,
+      "label": "ev03110100_0230",
+      "style": 124,
+      "name": "Ethel[ML:line len=1] that's[ML:line len=1]"
+    },
+    {
+      "$id": 29,
+      "label": "ev03110100_0240",
+      "style": 124,
+      "name": "Do not worry. I will not tell them about you."
+    },
+    {
+      "$id": 30,
+      "label": "ev03110100_0250",
+      "style": 124,
+      "name": "That's not it! That Consul became Moebius."
+    },
+    {
+      "$id": 31,
+      "label": "ev03110100_0255",
+      "style": 124,
+      "name": "What if[ML:line len=1]"
+    },
+    {
+      "$id": 32,
+      "label": "ev03110100_0260",
+      "style": 124,
+      "name": "I know about the monster you speak of."
+    },
+    {
+      "$id": 33,
+      "label": "ev03110100_0270",
+      "style": 124,
+      "name": "Then why?"
+    },
+    {
+      "$id": 34,
+      "label": "ev03110100_0280",
+      "style": 124,
+      "name": "Because it's my duty as commander of this Colony."
+    },
+    {
+      "$id": 35,
+      "label": "ev03110100_0290",
+      "style": 124,
+      "name": "I'll report that the Consul died in an accident."
+    },
+    {
+      "$id": 36,
+      "label": "ev03110100_0300",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 37,
+      "label": "ev03110100_0310",
+      "style": 124,
+      "name": "Can't you do it by comms?"
+    },
+    {
+      "$id": 38,
+      "label": "ev03110100_0320",
+      "style": 124,
+      "name": "With our Consul and Fire Clock of Life both gone,\na simple message will hardly suffice, will it?"
+    },
+    {
+      "$id": 39,
+      "label": "ev03110100_0330",
+      "style": 124,
+      "name": "And we need to receive supplies."
+    },
+    {
+      "$id": 40,
+      "label": "ev03110100_0340",
+      "style": 124,
+      "name": "What if they build a new Fire\nClock of Life after you're resupplied?"
+    },
+    {
+      "$id": 41,
+      "label": "ev03110100_0350",
+      "style": 124,
+      "name": "Hmph. If that happens, I will deal with it then."
+    },
+    {
+      "$id": 42,
+      "label": "ev03110100_0360",
+      "style": 124,
+      "name": "And you're okay with that?"
+    },
+    {
+      "$id": 43,
+      "label": "ev03110100_0370",
+      "style": 124,
+      "name": "Do not worry about us."
+    },
+    {
+      "$id": 44,
+      "label": "ev03110100_0375",
+      "style": 124,
+      "name": "You should all follow the path you want to take."
+    },
+    {
+      "$id": 45,
+      "label": "ev03110100_0380",
+      "style": 124,
+      "name": "Consider this a once-in-a-lifetime meeting."
+    },
+    {
+      "$id": 46,
+      "label": "ev03110100_0390",
+      "style": 124,
+      "name": "Ethel[ML:line len=1]"
+    },
+    {
+      "$id": 47,
+      "label": "ev03110100_0400",
+      "style": 124,
+      "name": "Noah. Let me offer you all one piece\nof advice for the journey ahead."
+    },
+    {
+      "$id": 48,
+      "label": "ev03110100_0410",
+      "style": 124,
+      "name": "[ML:undisp ]?"
+    },
+    {
+      "$id": 49,
+      "label": "ev03110100_0420",
+      "style": 124,
+      "name": "The Consul was trying to eliminate you."
+    },
+    {
+      "$id": 50,
+      "label": "ev03110100_0430",
+      "style": 124,
+      "name": "Then fighting other colonies will probably\nbe unavoidable from here on."
+    },
+    {
+      "$id": 51,
+      "label": "ev03110100_0440",
+      "style": 124,
+      "name": "Listen. Avoid contact whenever possible."
+    },
+    {
+      "$id": 52,
+      "label": "ev03110100_0450",
+      "style": 124,
+      "name": "With any Colony, whether Keves or Agnus."
+    },
+    {
+      "$id": 53,
+      "label": "ev03110100_0460",
+      "style": 124,
+      "name": "But[ML:line len=1] if the Fire Clock of Life no longer\nbound them, like in Colony 4..."
+    },
+    {
+      "$id": 54,
+      "label": "ev03110100_0470",
+      "style": 124,
+      "name": "wouldn't everyone[ML:line len=1 ] be liberated?"
+    },
+    {
+      "$id": 55,
+      "label": "ev03110100_0480",
+      "style": 124,
+      "name": "Not everyone thinks as I do."
+    },
+    {
+      "$id": 56,
+      "label": "ev03110100_0490",
+      "style": 124,
+      "name": "Even within this Colony,"
+    },
+    {
+      "$id": 57,
+      "label": "ev03110100_0495",
+      "style": 124,
+      "name": "there are still many who have not\nfully accepted the situation."
+    },
+    {
+      "$id": 58,
+      "label": "ev03110100_0500",
+      "style": 124,
+      "name": "Ah[ML:line len=1]"
+    },
+    {
+      "$id": 59,
+      "label": "ev03110100_0510",
+      "style": 124,
+      "name": "Even more troublesome is that[ML:line len=1]"
+    },
+    {
+      "$id": 60,
+      "label": "ev03110100_0513",
+      "style": 124,
+      "name": "in other Colonies..."
+    },
+    {
+      "$id": 61,
+      "label": "ev03110100_0516",
+      "style": 124,
+      "name": "there are those who actually enjoy fighting."
+    },
+    {
+      "$id": 62,
+      "label": "ev03110100_0520",
+      "style": 124,
+      "name": "You are saying that thoughtless sympathy and\na shallow sense of justice are unnecessary?"
+    },
+    {
+      "$id": 63,
+      "label": "ev03110100_0530",
+      "style": 124,
+      "name": "[ML:undisp ][ML:line len=1][ML:line len=1]"
+    },
+    {
+      "$id": 64,
+      "label": "ev03110100_0540",
+      "style": 124,
+      "name": "Yes. That is exactly right."
+    },
+    {
+      "$id": 65,
+      "label": "ev03110100_0550",
+      "style": 124,
+      "name": "Your involvement will drastically change\nthe fate of anyone you deal with."
+    },
+    {
+      "$id": 66,
+      "label": "ev03110100_0560",
+      "style": 124,
+      "name": "By the time you understand its\nweight, it may already be too late."
+    },
+    {
+      "$id": 67,
+      "label": "ev03110100_0570",
+      "style": 124,
+      "name": "The weight... of fate[ML:line len=1]"
+    },
+    {
+      "$id": 68,
+      "label": "ev03110100_0580",
+      "style": 124,
+      "name": "Even so, you still have to fend off\nany trouble that comes your way."
+    },
+    {
+      "$id": 69,
+      "label": "ev03110100_0590",
+      "style": 124,
+      "name": "When a situation is hopeless, know when to give up."
+    },
+    {
+      "$id": 70,
+      "label": "ev03110100_0595",
+      "style": 124,
+      "name": "Think of the best course, and give it your all."
+    },
+    {
+      "$id": 71,
+      "label": "ev03110100_0600",
+      "style": 124,
+      "name": "I pray your journey bears fruit."
+    },
+    {
+      "$id": 72,
+      "label": "ev03110100_0610",
+      "style": 124,
+      "name": "Ouroboros, huh[ML:line len=1]"
+    },
+    {
+      "$id": 73,
+      "label": "ev03110100_0615",
+      "style": 124,
+      "name": "If only we could have been there, too[ML:line len=1]"
+    }
+  ]
+}

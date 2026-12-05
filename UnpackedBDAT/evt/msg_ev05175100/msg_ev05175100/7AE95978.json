@@ -18,7 +18,7 @@
       "$id": 1,
       "<8C7DD24D>": "<0F167B91>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     },
     {
       "$id": 2,
@@ -42,7 +42,7 @@
       "$id": 5,
       "<8C7DD24D>": "<8348147F>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Just a rambling conversation."
+      "<DBAF43F0>": "Just idle talk[ML:line len=1]"
     },
     {
       "$id": 6,
@@ -66,7 +66,7 @@
       "$id": 9,
       "<8C7DD24D>": "<09DD4CAE>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah... I will."
+      "<DBAF43F0>": "Yeah[ML:line len=1] I will."
     },
     {
       "$id": 10,
@@ -78,13 +78,13 @@
       "$id": 11,
       "<8C7DD24D>": "<4442DD3D>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "Yeah, good night."
+      "<DBAF43F0>": "Yeah, good night[ML:line len=1]"
     },
     {
       "$id": 12,
       "<8C7DD24D>": "<E9393333>",
       "<554EE944>": 124,
-      "<DBAF43F0>": "[ML:undisp ]..."
+      "<DBAF43F0>": "[ML:undisp ][ML:line len=1][ML:line len=1]"
     }
   ]
 }
