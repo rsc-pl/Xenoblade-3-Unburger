@@ -68,7 +68,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Technically, it's the Senate[ML:line len=1 ] Why do you ask?"
+      "<DBAF43F0>": "Technically,\nit's the Senate[ML:line len=1 ] Why do you ask?"
     },
     {
       "$id": 5,
@@ -178,7 +178,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "[ML:line len=1 ]I hope my son Shino grows up to be like you."
+      "<DBAF43F0>": "[ML:line len=1 ]I hope my son Shino\ngrows up to be like you."
     }
   ]
 }

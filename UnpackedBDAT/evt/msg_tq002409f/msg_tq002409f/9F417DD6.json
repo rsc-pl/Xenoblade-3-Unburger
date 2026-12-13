@@ -218,7 +218,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "The intent of your question[ML:line len=1 ] cannot be deter[ML:line len=1 ] mined[ML:line len=1 ]"
+      "<DBAF43F0>": "The intent of your question[ML:line len=1 ] cannot\nbe deter[ML:line len=1 ] mined[ML:line len=1 ]"
     },
     {
       "$id": 20,
@@ -348,7 +348,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "One concern: if Number Six points out the salt\ncontent, a slight adjustment will be necessary, but[ML:line len=1 ]"
+      "<DBAF43F0>": "One concern: if Number Six\npoints out the salt content, a slight\nadjustment will be necessary, but[ML:line len=1 ]"
     },
     {
       "$id": 33,
@@ -738,7 +738,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Whatever you choose to call Number Seven,\nNumber Seven has no authority to object."
+      "<DBAF43F0>": "Whatever you choose to call\nNumber Seven, Number Seven\nhas no authority to object."
     },
     {
       "$id": 72,

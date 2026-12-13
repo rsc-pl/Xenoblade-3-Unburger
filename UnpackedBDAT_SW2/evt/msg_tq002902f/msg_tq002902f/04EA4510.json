@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "[ML:line ]Still, you knew unusual ore could be found\nnear this coast. Are you well versed in geology?"
+      "<DBAF43F0>": "[ML:line ]Still, you knew unusual ore\ncould be found near this coast.\nAre you well versed in geology?"
     },
     {
       "$id": 2,
@@ -58,7 +58,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "There are rocks here with holes\nfrom salt weathering.\nIf we find one with the same bore as the valve"
+      "<DBAF43F0>": "There are rocks here with holes\nfrom salt weathering. If we find one\nwith the same bore as the valve"
     },
     {
       "$id": 4,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hey, do you even understand what you're saying?"
+      "<DBAF43F0>": "Hey, do you even understand\nwhat you're saying?"
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Hmm, about half of it. What about you, Lanz?"
+      "<DBAF43F0>": "Hmm, about half of it.\nWhat about you, Lanz?"
     },
     {
       "$id": 10,
@@ -158,7 +158,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Th-the Libra around here are very aggressive[ML:line ]"
+      "<DBAF43F0>": "Th-the Libra around\nhere are very aggressive[ML:line ]"
     },
     {
       "$id": 14,

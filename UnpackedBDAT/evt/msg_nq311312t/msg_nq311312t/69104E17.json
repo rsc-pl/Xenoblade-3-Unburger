@@ -38,7 +38,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "[ML:line len=1 ]Is that true!? Then we'd better get ready too[ML:line len=1 ]"
+      "<DBAF43F0>": "[ML:line len=1 ]Is that true!? Then we'd\nbetter get ready too[ML:line len=1 ]"
     },
     {
       "$id": 2,
@@ -108,7 +108,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "Then we're short on[ML:line ] Perfume Herb, Thinskin\nGreens, and Triplet Tomatoes, I think."
+      "<DBAF43F0>": "Then we're short on[ML:line ] Perfume Herb,\nThinskin Greens,\nand Triplet Tomatoes, I think."
     },
     {
       "$id": 9,
@@ -118,7 +118,7 @@
       "<2B51649C>": 16513,
       "<C1A03E98>": 1072,
       "<554EE944>": 126,
-      "<DBAF43F0>": "If we can get those, we can manage the rest, but[ML:line ]"
+      "<DBAF43F0>": "If we can get those,\nwe can manage the rest, but[ML:line ]"
     },
     {
       "$id": 10,
